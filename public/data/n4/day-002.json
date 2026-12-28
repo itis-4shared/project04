@@ -1,0 +1,367 @@
+{
+  "day": 2,
+  "date": "2026-12-29",
+  "title": "JLPT N4 어휘 및 문법 Day 2",
+  "theme": "직장 업무·일정 관리",
+  "words": [
+    {
+      "id": "day002-w01",
+      "kanji": "予定",
+      "ruby": "予[よ]定[てい]",
+      "reading": "よてい",
+      "meaning_ko": "예정, 계획",
+      "shinjitai_note": "두 한자 모두 표준 신자체와 동일하며 일상 업무에서 일정 관리에 가장 빈번하게 쓰이는 명사입니다.",
+      "kanji_details": [
+        {
+          "char": "予",
+          "hun_eum": "미리 예",
+          "radical": "乙(새을)",
+          "formation": "지사자",
+          "breakdown": "실을 감아 놓은 모양이나 미리 준비함을 나타내는 지사자",
+          "shinjitai": "신자체 (구자체: 予)"
+        },
+        {
+          "char": "定",
+          "hun_eum": "정할 정",
+          "radical": "宀(갓머리)",
+          "formation": "회의자",
+          "breakdown": "집을 뜻하는 宀과 발을 뜻하는 正이 합쳐져 자리에 머물러 정함을 뜻함",
+          "shinjitai": "신자체 (구자체: 定)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "今[こん]週[しゅう]の予[よ]定[てい]を確認[かくにん]します。",
+        "ko": "이번 주 예정(계획)을 확인합니다."
+      }
+    },
+    {
+      "id": "day002-w02",
+      "kanji": "会議",
+      "ruby": "会[かい]議[ぎ]",
+      "reading": "かいぎ",
+      "meaning_ko": "회의",
+      "shinjitai_note": "会와 議 모두 간소화된 신자체 형태를 취하며, 직장 업무 대화의 핵심 어휘입니다.",
+      "kanji_details": [
+        {
+          "char": "会",
+          "hun_eum": "모을 회",
+          "radical": "曰(가로되 왈)",
+          "formation": "회의자",
+          "breakdown": "사람들이 모여서 의논함을 나타냄",
+          "shinjitai": "신자체 (구자체: 會)"
+        },
+        {
+          "char": "議",
+          "hun_eum": "의논할 의",
+          "radical": "言(말씀 언)",
+          "formation": "형성자",
+          "breakdown": "의부 言(말하다)과 성부 義(옳을 의)가 결합된 형성자",
+          "shinjitai": "신자체 (구자체: 議)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "午[ご]後[ご]二[に]時[じ]から会[かい]議[ぎ]があります。",
+        "ko": "오후 2시부터 회의가 있습니다."
+      }
+    },
+    {
+      "id": "day002-w03",
+      "kanji": "締切り",
+      "ruby": "締[しめ]切[き]り",
+      "reading": "しめきり",
+      "meaning_ko": "마감, 기한",
+      "shinjitai_note": "동사 締[しめ]る와 切[き]る의 연용형이 결합된 명사로, 문서나 보고서 제출 기한을 뜻합니다.",
+      "kanji_details": [
+        {
+          "char": "締",
+          "hun_eum": "맺을 체",
+          "radical": "糸(실 사)",
+          "formation": "형성자",
+          "breakdown": "의부 糸(실)과 성부 帝(임금 제)가 결합된 형성자",
+          "shinjitai": "신자체 (구자체: 締)"
+        },
+        {
+          "char": "切",
+          "hun_eum": "끊을 절",
+          "radical": "刀(칼 도)",
+          "formation": "형성자",
+          "breakdown": "의부 刀(칼)과 성부 七(일곱 칠)이 결합된 형성자",
+          "shinjitai": "신자체 (구자체: 切)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "この報[ほう]告[こく]書[しょ]の締[しめ]切[き]りは明日[あした]です。",
+        "ko": "이 보고서의 마감은 내일입니다."
+      }
+    },
+    {
+      "id": "day002-w04",
+      "kanji": "調整",
+      "ruby": "調[ちょう]整[せい]",
+      "reading": "ちょうせい",
+      "meaning_ko": "조정, 조율",
+      "shinjitai_note": "일정이나 시간을 맞추어 바르게 고치는 비즈니스 필수 한자어입니다.",
+      "kanji_details": [
+        {
+          "char": "調",
+          "hun_eum": "고를 조",
+          "radical": "言(말씀 언)",
+          "formation": "형성자",
+          "breakdown": "의부 言과 성부 周(두루 주)가 결합된 형성자",
+          "shinjitai": "신자체 (구자체: 調)"
+        },
+        {
+          "char": "整",
+          "hun_eum": "가지런할 정",
+          "radical": "攴(칠 복)",
+          "formation": "형성자",
+          "breakdown": "질서 있게 가지런히 정리함을 뜻함",
+          "shinjitai": "신자체 (구자체: 整)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "来[らい]週[しゅう]の日[に]程[てい]を調[ちょう]整[せい]してください。",
+        "ko": "다음 주 일정을 조정해 주세요."
+      }
+    },
+    {
+      "id": "day002-w05",
+      "kanji": "書類",
+      "ruby": "書[しょ]類[るい]",
+      "reading": "しょるい",
+      "meaning_ko": "서류",
+      "shinjitai_note": "사무실에서 다루는 문서 묶음을 나타내는 대표적인 N4 어휘입니다.",
+      "kanji_details": [
+        {
+          "char": "書",
+          "hun_eum": "글 서",
+          "radical": "曰(가로되 왈)",
+          "formation": "형성자",
+          "breakdown": "붓을 들고 글을 쓰는 모습을 나타냄",
+          "shinjitai": "신자체 (구자체: 書)"
+        },
+        {
+          "char": "類",
+          "hun_eum": "무리 류",
+          "radical": "頁(머리 혈)",
+          "formation": "형성자",
+          "breakdown": "의부 頁과 성부 米(쌀 미) 계열이 합쳐진 형태",
+          "shinjitai": "신자체 (구자체: 類)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "この書[しょ]類[るい]を防[ぼう]2階[かい]の机[つくえ]に置[お]いてください。",
+        "ko": "이 서류를 2층 책상 위에 놓아주세요."
+      }
+    },
+    {
+      "id": "day002-w06",
+      "kanji": "報告",
+      "ruby": "報[ほう]告[こく]",
+      "reading": "ほうこく",
+      "meaning_ko": "보고",
+      "shinjitai_note": "업무상 상사에게 결과를 알릴 때 쓰는 필수 한자어입니다.",
+      "kanji_details": [
+        {
+          "char": "報",
+          "hun_eum": "알릴 보",
+          "radical": "土(흙 토)",
+          "formation": "형성자",
+          "breakdown": "의부 幸(다행 행)과 다른 요소가 결합해 소식을 알림",
+          "shinjitai": "신자체 (구자체: 報)"
+        },
+        {
+          "char": "告",
+          "hun_eum": "알릴 고",
+          "radical": "口(입 구)",
+          "formation": "회의자",
+          "breakdown": "소나무(木) 아래 입(口)으로 소식을 전함을 나타냄",
+          "shinjitai": "신자체 (구자체: 告)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "仕[し]事[ごと]が終[お]わ[お]わったら、すぐに報[ほう]告[こく]してください。",
+        "ko": "일이 끝나면 바로 보고해 주세요."
+      }
+    },
+    {
+      "id": "day002-w07",
+      "kanji": "スケジュール",
+      "ruby": "スケジュール",
+      "reading": "すけじゅーる",
+      "meaning_ko": "스케줄, 일정표",
+      "shinjitai_note": "",
+      "kanji_details": [],
+      "example": {
+        "jp_ruby": "今[こん]月[げつ]のスケジュールを帳[ちょう]面[めん]に書[か]きます。",
+        "ko": "이번 달 스케줄을 수첩에 적습니다."
+      }
+    },
+    {
+      "id": "day002-w08",
+      "kanji": "メール",
+      "ruby": "メール",
+      "reading": "めーる",
+      "meaning_ko": "메일, 이메일",
+      "shinjitai_note": "",
+      "kanji_details": [],
+      "example": {
+        "jp_ruby": "客[きゃく]様[さま]にメールを送[おく]りました。",
+        "ko": "고객님께 메일을 보냈습니다."
+      }
+    },
+    {
+      "id": "day002-w09",
+      "kanji": "コピー",
+      "ruby": "コピー",
+      "reading": "こぴー",
+      "meaning_ko": "복사",
+      "shinjitai_note": "",
+      "kanji_details": [],
+      "example": {
+        "jp_ruby": "この紙[かみ]を三[みっ]枚[まい]コピーしてください。",
+        "ko": "이 종이를 세 장 복사해 주세요."
+      }
+    },
+    {
+      "id": "day002-w10",
+      "kanji": "チェック",
+      "ruby": "チェック",
+      "reading": "ちぇっく",
+      "meaning_ko": "체크, 확인",
+      "shinjitai_note": "",
+      "kanji_details": [],
+      "example": {
+        "jp_ruby": "出[で]発[ぱつ]前[まえ]にもう一[いち]度[ど]チェックします。",
+        "ko": "출발 전에 한 번 더 체크(확인)합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day002-w01",
+      "targetWord": "予定",
+      "targetReading": "よてい",
+      "targetMeaning": "예정, 계획",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "来[らい]週[しゅう]の<u>予定</u>をカレンダーに書[か]きました。",
+      "translation_ko": "다음 주 예정을 캘린더에 적었습니다.",
+      "choices": [
+        "よてい",
+        "よだい",
+        "はてい",
+        "よでん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「予定」는 'よてい'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답: よてい (예정)",
+        "오답: よだい",
+        "오답: はてい",
+        "오답: よでん"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_writing",
+      "word_id": "day002-w03",
+      "targetWord": "締切り",
+      "targetReading": "しめきり",
+      "targetMeaning": "마감, 기한",
+      "instruction_ko": "다음 밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "報[ほう]告[こく]書[しょ]の<u>しめきり</u>に間[ま]に合[あ]いました。",
+      "translation_ko": "보고서 마감에 제때 맞췄습니다.",
+      "choices": [
+        "締切",
+        "切締",
+        "結切",
+        "締切る"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "마감이나 기한을 뜻하는 단어는 「締切」입니다.",
+      "choice_details_ko": [
+        "정답: 締切 (마감)",
+        "오답: 切締",
+        "오답: 結切",
+        "오답: 締切る (동사형 오기)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "context_usage",
+      "word_id": "day002-w04",
+      "targetWord": "調整",
+      "targetReading": "ちょうせい",
+      "targetMeaning": "조정, 조율",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "明[あす]の会[かい]議[ぎ]の時[じ]間[かん]を（　　）してください。",
+      "translation_ko": "내일 회의 시간을 조정해 주세요.",
+      "choices": [
+        "調[ちょう]整[せい]",
+        "報[ほう]告[こく]",
+        "書[しょ]類[るい]",
+        "会[かい]議[ぎ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시간이나 일정을 맞출 때는 「調整」를 사용합니다.",
+      "choice_details_ko": [
+        "정답: 調[ちょう]整[せい] (조정)",
+        "오답: 報[ほう]告[こく] (보고)",
+        "오답: 書[しょ]類[るい] (서류)",
+        "오답: 会[かい]議[ぎ] (회의)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "synonym",
+      "word_id": "day002-w10",
+      "targetWord": "チェック",
+      "targetReading": "ちぇっく",
+      "targetMeaning": "체크, 확인",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "出[しゅっ]発[ぱつ]前[まえ]に荷[に]物[もつ]を<u>チェック</u>します。",
+      "translation_ko": "출발 전에 짐을 체크(확인)합니다.",
+      "choices": [
+        "確[かく]認[にん]",
+        "准[じゅん]備[び]",
+        "安[あん]全[ぜん]",
+        "案[あん]内[ない]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「チェック」는 '확인'을 뜻하는 「確認」과 유의어입니다.",
+      "choice_details_ko": [
+        "정답: 確[かく]認[にん] (확인)",
+        "오답: 准[じゅん]備[び] (준비)",
+        "오답: 安[あん]全[ぜん] (안전)",
+        "오답: 案[あん]内[ない] (안내)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "grammar_usage",
+      "word_id": "day002-w02",
+      "targetWord": "会議",
+      "targetReading": "かいぎ",
+      "targetMeaning": "회의",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>会[かい]議[ぎ]</u> 】",
+      "translation_ko": "제시어: 회의",
+      "choices": [
+        "午[ご]後[ご]三[みっ]時[じ]から新[あたら]しい企[き]画[かく]の会[かい]議[ぎ]をします。",
+        "この会[かい]議[ぎ]をきれいにお掃[そう]除[じ]してください。",
+        "毎[まい]朝[あさ]おいしいコーヒーを会[かい]議[ぎ]します。",
+        "駅[えき]までこの会[かい]議[ぎ]で行[い]きました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "회의는 오후 3시부터 새로운 기획에 대해 한다는 1번 예문이 올바릅니다.",
+      "choice_details_ko": [
+        "정답: 오후 3시부터 새로운 기획의 회의를 합니다.",
+        "오답: 청소의 대상으로 쓰일 수 없습니다.",
+        "오답: 음료를 마시는 행동과 결합할 수 없습니다.",
+        "오답: 이동 수단으로 쓰일 수 없습니다."
+      ]
+    }
+  ]
+}

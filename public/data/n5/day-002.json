@@ -1,0 +1,411 @@
+{
+  "day": 2,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 2 직장 업무·일정 관리",
+  "theme": "직장 업무·일정 관리",
+  "words": [
+    {
+      "id": "day002-w01",
+      "kanji": "予定",
+      "ruby": "予[よ]定[てい]",
+      "reading": "よてい",
+      "meaning_ko": "예정",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일한 단어입니다.",
+      "kanji_details": [
+        {
+          "char": "予",
+          "hun_eum": "미리 예",
+          "radical": "乙(새을)",
+          "formation": "지사자",
+          "breakdown": "실을 베 짜는 모양에서 유래하여 미리 준비한다는 뜻을 나타냅니다.",
+          "shinjitai": "신자체 (구자체: 予)"
+        },
+        {
+          "char": "定",
+          "hun_eum": "정할 정",
+          "radical": "宀(갓머리)",
+          "formation": "회의자",
+          "breakdown": "집 안을 바르게 정돈하여 안정시킨다는 뜻에서 정하다를 의미합니다.",
+          "shinjitai": "신자체 (구자체: 定)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "あしたの予[よ]定[てい]をしらべます。",
+        "ko": "내일의 예정을 조사합니다."
+      }
+    },
+    {
+      "id": "day002-w02",
+      "kanji": "仕事",
+      "ruby": "仕[し]事[ごと]",
+      "reading": "しごと",
+      "meaning_ko": "일, 업무",
+      "shinjitai_note": "일상생활과 직장에서 가장 자주 쓰는 기초 명사입니다.",
+      "kanji_details": [
+        {
+          "char": "仕",
+          "hun_eum": "섬길 사",
+          "radical": "亻(사람인변)",
+          "formation": "형성자",
+          "breakdown": "사람이 다른 사람을 섬기거나 일을 한다는 의미를 나타냅니다.",
+          "shinjitai": "신자체 (구자체: 仕)"
+        },
+        {
+          "char": "事",
+          "hun_eum": "일 사",
+          "radical": "亅(갈고리궐)",
+          "formation": "형성자",
+          "breakdown": "손에 깃발을 들고 일을 처리하는 모양에서 유래했습니다.",
+          "shinjitai": "신자체 (구자체: 事)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "まいにち仕[し]事[ごと]をします。",
+        "ko": "매일 일을 합니다."
+      }
+    },
+    {
+      "id": "day002-w03",
+      "kanji": "会議",
+      "ruby": "会[かい]議[ぎ]",
+      "reading": "かいぎ",
+      "meaning_ko": "회의",
+      "shinjitai_note": "회의를 뜻하는 필수 한자어입니다.",
+      "kanji_details": [
+        {
+          "char": "会",
+          "hun_eum": "모을 회",
+          "radical": "曰(가로되일)",
+          "formation": "회의자",
+          "breakdown": "여러 사람이 모여서 의논하는 모습을 나타냅니다.",
+          "shinjitai": "신자체 (구자체: 會)"
+        },
+        {
+          "char": "議",
+          "hun_eum": "의논할 의",
+          "radical": "言(말씀언)",
+          "formation": "형성자",
+          "breakdown": "말씀으로 바른길을 의논한다는 의미입니다.",
+          "shinjitai": "신자체 (구자체: 議)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "ごごに会[かい]議[ぎ]があります。",
+        "ko": "오후에 회의가 있습니다."
+      }
+    },
+    {
+      "id": "day002-w04",
+      "kanji": "会社",
+      "ruby": "会[かい]社[しゃ]",
+      "reading": "かいしゃ",
+      "meaning_ko": "회사",
+      "shinjitai_note": "모임과 사회를 뜻하는 한자가 결합된 단어입니다.",
+      "kanji_details": [
+        {
+          "char": "会",
+          "hun_eum": "모을 회",
+          "radical": "曰(가로되일)",
+          "formation": "회의자",
+          "breakdown": "여러 사람이 모이는 것을 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 會)"
+        },
+        {
+          "char": "社",
+          "hun_eum": "모일 사",
+          "radical": "示(보일시)",
+          "formation": "형성자",
+          "breakdown": "신을 모시는 장소나 모임을 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 社)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "まいにち会[かい]社[しゃ]へいきます。",
+        "ko": "매일 회사에 갑니다."
+      }
+    },
+    {
+      "id": "day002-w05",
+      "kanji": "始まる",
+      "ruby": "始[はじ]まる",
+      "reading": "はじまる",
+      "meaning_ko": "시작되다",
+      "shinjitai_note": "자동사 형태로 '시작되다'를 뜻합니다.",
+      "kanji_details": [
+        {
+          "char": "始",
+          "hun_eum": "비로소 시",
+          "radical": "女(계집녀)",
+          "formation": "형성자",
+          "breakdown": "여자가 아이를 낳아 만물의 근원이 시작됨을 나타냅니다.",
+          "shinjitai": "신자체 (구자체: 始)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "じゅぎょうが始[はじ]まります。",
+        "ko": "수업이 시작됩니다."
+      }
+    },
+    {
+      "id": "day002-w06",
+      "kanji": "終わる",
+      "ruby": "終[お]わる",
+      "reading": "おわる",
+      "meaning_ko": "끝나다",
+      "shinjitai_note": "실생활에서 마감을 나타낼 때 자주 쓰이는 자동사입니다.",
+      "kanji_details": [
+        {
+          "char": "終",
+          "hun_eum": "마칠 종",
+          "radical": "糸(실사)",
+          "formation": "형성자",
+          "breakdown": "실의 끝을 맺는다는 의미에서 마치다를 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 終)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "ごごにおわります。",
+        "ko": "오후에 끝납니다."
+      }
+    },
+    {
+      "id": "day002-w07",
+      "kanji": "手帳",
+      "ruby": "手[て]帳[ちょう]",
+      "reading": "てちょう",
+      "meaning_ko": "수첩",
+      "shinjitai_note": "손과 장부를 뜻하는 한자가 합쳐진 단어입니다.",
+      "kanji_details": [
+        {
+          "char": "手",
+          "hun_eum": "손 수",
+          "radical": "手(손수)",
+          "formation": "상형자",
+          "breakdown": "사람의 손 모양을 본뜬 글자입니다.",
+          "shinjitai": "신자체 (구자체: 手)"
+        },
+        {
+          "char": "帳",
+          "hun_eum": "휘장 장",
+          "radical": "巾(수건건)",
+          "formation": "형성자",
+          "breakdown": "천이나 장부를 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 帳)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "手[て]帳[ちょう]に書[か]きます。",
+        "ko": "수첩에 적습니다."
+      }
+    },
+    {
+      "id": "day002-w08",
+      "kanji": "机",
+      "ruby": "机[つくえ]",
+      "reading": "つくえ",
+      "meaning_ko": "책상",
+      "shinjitai_note": "가구를 나타내는 기초 명사입니다.",
+      "kanji_details": [
+        {
+          "char": "机",
+          "hun_eum": "안석 기",
+          "radical": "木(나무목)",
+          "formation": "형성자",
+          "breakdown": "나무로 만든 가구를 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 機)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "机[つくえ]のうえにおきます。",
+        "ko": "책상 위에 둡니다."
+      }
+    },
+    {
+      "id": "day002-w09",
+      "kanji": "電話",
+      "ruby": "電[でん]話[わ]",
+      "reading": "でんわ",
+      "meaning_ko": "전화",
+      "shinjitai_note": "전기를 뜻하는 電과 말을 뜻하는 話가 합쳐진 단어입니다.",
+      "kanji_details": [
+        {
+          "char": "電",
+          "hun_eum": "번개 전",
+          "radical": "雨(비우)",
+          "formation": "형성자",
+          "breakdown": "비가 올 때 치는 번개에서 유래하여 전기를 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 電)"
+        },
+        {
+          "char": "話",
+          "hun_eum": "말할 화",
+          "radical": "言(말씀언)",
+          "formation": "형성자",
+          "breakdown": "말을 주고받는다는 뜻입니다.",
+          "shinjitai": "신자체 (구자체: 話)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "電[でん]話[わ]をかけます。",
+        "ko": "전화를 겁니다."
+      }
+    },
+    {
+      "id": "day002-w10",
+      "kanji": "連絡",
+      "ruby": "連[れん]絡[らく]",
+      "reading": "れんらく",
+      "meaning_ko": "연락",
+      "shinjitai_note": "업무상 연락을 주고받을 때 쓰는 필수 한자어입니다.",
+      "kanji_details": [
+        {
+          "char": "連",
+          "hun_eum": "이어질 연",
+          "radical": "辶(책받침)",
+          "formation": "형성자",
+          "breakdown": "길을 따라 차례로 이어진다는 의미입니다.",
+          "shinjitai": "신자체 (구자체: 連)"
+        },
+        {
+          "char": "絡",
+          "hun_eum": "얽을 락",
+          "radical": "糸(실사)",
+          "formation": "형성자",
+          "breakdown": "실처럼 서로 이어지고 얽혀있음을 뜻합니다.",
+          "shinjitai": "신자체 (구자체: 絡)"
+        }
+      ],
+      "example": {
+        "jp_ruby": "連[れん]絡[らく]をします。",
+        "ko": "연락을 합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day002-w01",
+      "targetWord": "予定",
+      "targetReading": "よてい",
+      "targetMeaning": "예정",
+      "instruction_ko": "다음 밑줄 친 한자의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "あしたの<u>予定</u>をかくにんします。",
+      "translation_ko": "내일의 예정을 확인합니다.",
+      "choices": [
+        "よてい",
+        "よだい",
+        "よとう",
+        "よてき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "予[よ]定[てい]는 'よてい'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답입니다. よていは 예정이라는 뜻입니다.",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_writing",
+      "word_id": "day002-w02",
+      "targetWord": "仕事",
+      "targetReading": "しごと",
+      "targetMeaning": "일, 업무",
+      "instruction_ko": "다음 빈칸의 히라가나에 알맞은 한자 표기를 고르세요.",
+      "prompt_ruby": "まいにち<u>しごと</u>をします。",
+      "translation_ko": "매일 일을 합니다.",
+      "choices": [
+        "仕事",
+        "私事",
+        "事事",
+        "仕業"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일이나 업무를 뜻하는 올바른 한자는 仕事입니다.",
+      "choice_details_ko": [
+        "정답입니다. 仕事는 일이라는 뜻입니다.",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "context_usage",
+      "word_id": "day002-w03",
+      "targetWord": "会議",
+      "targetReading": "かいぎ",
+      "targetMeaning": "회의",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ごごに（　　）があります。",
+      "translation_ko": "오후에 회의가 있습니다.",
+      "choices": [
+        "会[かい]議[ぎ]",
+        "予[よ]定[てい]",
+        "仕[し]事[ごと]",
+        "電[でん]話[わ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "오후에 열리는 모임인 '회의'는 会議가 적절합니다.",
+      "choice_details_ko": [
+        "정답입니다. 회의라는 뜻입니다.",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "synonym",
+      "word_id": "day002-w05",
+      "targetWord": "始まる",
+      "targetReading": "はじまる",
+      "targetMeaning": "시작되다",
+      "instruction_ko": "밑줄 친 표현과 의미가 비슷한 것을 고르세요.",
+      "prompt_ruby": "じゅぎょうが<u>始[はじ]まる</u>。",
+      "translation_ko": "수업이 시작된다.",
+      "choices": [
+        "始[はじ]まる",
+        "終[お]わる",
+        "見[み]る",
+        "行[い]く"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "始[はじ]まる는 시작된다는 뜻입니다.",
+      "choice_details_ko": [
+        "정답입니다. 같은 의미의 단어입니다.",
+        "오답입니다. 끝나다라는 뜻입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "grammar_usage",
+      "word_id": "day002-w10",
+      "targetWord": "連絡",
+      "targetReading": "れんらく",
+      "targetMeaning": "연락",
+      "instruction_ko": "제시된 단어가 바르게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>連[れん]絡[らく]</u> 】",
+      "translation_ko": "연락",
+      "choices": [
+        "あしたに連[れん]絡[らく]をします。",
+        "あしたに連[れん]絡[らく]をたべます。",
+        "あしたに連[れん]絡[らく]をみます。",
+        "あしたに連[れん]絡[らく]をいきます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "연락을 하다라는 표현은 '連絡をします'가 맞습니다.",
+      "choice_details_ko": [
+        "정답입니다. 연락을 합니다라는 올바른 문장입니다.",
+        "오답입니다. 비문입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    }
+  ]
+}
