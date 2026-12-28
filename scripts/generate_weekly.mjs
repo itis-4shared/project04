@@ -3,6 +3,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { autoAnnotateJapanese } from './auto_furigana.mjs';
 import {
+  LEVEL_GUIDELINES,
   annotateKnownWords,
   callGeminiJson,
   detectKoreanPronunciation,
@@ -49,6 +50,8 @@ const REQUIRED_QUIZ_TYPES = [
 ];
 
 const PURE_HIRAGANA_RE = /^[\u3041-\u3096ー]+$/;
+const PURE_KANA_RE = /^[\u3041-\u3096\u30A1-\u30FAー]+$/;
+const HAS_KANJI_RE = /[\u4E00-\u9FFF\u3400-\u4DBF]/;
 const HANGUL_ANY_RE = /[가-힣ㄱ-ㅎㅏ-ㅣ]/;
 const KANJI_CHAR_RE = /[\u4E00-\u9FFF\u3400-\u4DBF々ヶ]/g;
 const RUBY_TOKEN_RE = /([\u4E00-\u9FFF\u3400-\u4DBF々ヶ〆〇]+)\[([^\[\]\n]+)\]/g;
@@ -369,9 +372,22 @@ export function validateWeeklyData(
         errors.push(`${prefix}.targetWord에 한글이 포함되었습니다.`);
       }
 
-      if (typeof quiz.targetReading !== 'string' || !PURE_HIRAGANA_RE.test(quiz.targetReading)) {
+      const isKanjiQuiz = quiz.type === 'kanji_reading' || quiz.type === 'kanji_writing';
+      if (isKanjiQuiz && typeof quiz.targetWord === 'string' && quiz.targetWord.trim() && !HAS_KANJI_RE.test(quiz.targetWord)) {
         errors.push(
-          `${prefix}.targetReading은 순수 히라가나여야 합니다. (현재: ${String(quiz.targetReading)})`
+          `${prefix}: ${quiz.type} 문항은 한자가 포함된 단어를 대상으로 해야 합니다. (현재: ${quiz.targetWord})`
+        );
+      }
+
+      if (isKanjiQuiz) {
+        if (typeof quiz.targetReading !== 'string' || !PURE_HIRAGANA_RE.test(quiz.targetReading)) {
+          errors.push(
+            `${prefix}.targetReading은 순수 히라가나여야 합니다. (현재: ${String(quiz.targetReading)})`
+          );
+        }
+      } else if (typeof quiz.targetReading !== 'string' || !PURE_KANA_RE.test(quiz.targetReading)) {
+        errors.push(
+          `${prefix}.targetReading은 히라가나 또는 카타카나여야 합니다. (현재: ${String(quiz.targetReading)})`
         );
       }
 
@@ -569,20 +585,23 @@ ${JSON.stringify(previousCandidate, null, 2)}\n`
   return `당신은 JLPT ${levelUpper} 주간 종합 복습 퀴즈 출제 전문가입니다.
 최근 학습 단어에서 ${weekId} (${targetDate}, 일요일) 주간 복습 퀴즈 JSON 1개를 생성하세요.
 
+[레벨 난이도 가이드 (${levelUpper})]
+- ${LEVEL_GUIDELINES[levelUpper]}
+
 [출제 대상 최근 7일 단어 목록]
 ${wordListText}
 
 [필수 규칙]
 1. 출력은 순수 JSON 객체 1개만 반환 (코드펜스 금지).
 2. 출제 문항 수는 정확히 ${quizCount}문항이며, 4개 \`choices\`는 반드시 서로 다른 4개의 값이어야 합니다(중복 보기 절대 금지). 아래 5대 유형을 각 ${perType}문항씩 고르게 출제합니다:
-   - \`kanji_reading\`: \`<u>한자</u>\` 밑줄 안에는 후리가나([읽기]) 금지, \`choices\`는 순수 히라가나 4개
+   - \`kanji_reading\` (한자 포함 단어 필수): \`<u>한자</u>\` 밑줄 안에는 후리가나([읽기]) 금지, \`choices\`는 순수 히라가나 4개
      예) \`prompt_ruby\`: \`"駅[えき]の<u>改札</u>を通[とお]りました。"\`
-   - \`kanji_writing\`: 반드시 \`<u>순수히라가나</u>\` 밑줄, \`choices\`는 한자 표기 4개(후리가나 금지)
+   - \`kanji_writing\` (한자 포함 단어 필수): 반드시 \`<u>순수히라가나</u>\` 밑줄, \`choices\`는 한자 표기 4개(후리가나 금지)
      예) \`prompt_ruby\`: \`"電[でん]車[しゃ]の<u>ちえん</u>が続[つづ]いています。"\`
-   - \`context_usage\`: \`（　　）\` 빈칸 문맥 규정, 모든 한자(기본 동사·명사 포함) 후리가나 필수
-   - \`synonym\`: \`<u>...</u>\` 유의어, 모든 한자 후리가나 필수
-   - \`grammar_usage\`: 제시어 올바른 용법 예문 고르기, 모든 한자 후리가나 필수
-3. **기존 일일 퀴즈와 겹치지 않는 새로운 실전 예문**을 작성하세요. \`prompt_ruby\`와 \`choices\`에는 한글을 절대 넣지 마세요.
+   - \`context_usage\` (한자 또는 카타카나·히라가나 단어 가능): \`（　　）\` 빈칸 문맥 규정, 모든 한자(기본 동사·명사 포함) 후리가나 필수
+   - \`synonym\` (한자 또는 카타카나·히라가나 단어 가능): \`<u>...</u>\` 유의어, 모든 한자 후리가나 필수
+   - \`grammar_usage\` (한자 또는 카타카나·히라가나 단어 가능): 제시어 올바른 용법 예문 고르기, 모든 한자 후리가나 필수
+3. **기존 일일 퀴즈와 겹치지 않는 새로운 실전 예문**을 작성하되, 예문·지문·보기의 나머지 단어와 문법도 반드시 **실제 JLPT ${levelUpper} 수준**을 지키세요. \`prompt_ruby\`와 \`choices\`에는 한글을 절대 넣지 마세요.
 4. **한국어 발음 표기 절대 금지**: 일본어 발음을 한글(예: 아리가또, 발음: 카이삿츠)로 적지 마세요.
 5. \`target_word_id\`는 위 목록의 \`id\` 중 하나를 정확히 사용하고, \`targetWord\`, \`targetReading\`, \`targetMeaning\`도 일치시키세요.
 6. 모든 문항에 \`translation_ko\`(지문 전체 한국어 번역), \`explanation_ko\`(정답·오답 상세 해설), \`choice_details_ko\`(4개 보기별 상세 해설)를 포함하세요.

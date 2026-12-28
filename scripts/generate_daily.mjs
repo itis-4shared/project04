@@ -6,12 +6,12 @@ import { alignSurfaceAndReading, autoAnnotateJapanese } from './auto_furigana.mj
 const ROOT_DIR = process.cwd();
 const VALID_LEVELS = new Set(['N5', 'N4', 'N3', 'N2', 'N1']);
 
-const LEVEL_GUIDELINES = {
-  N5: '기초 필수 한자 포함 어휘(학교·가족·시간·교통·날씨·음식 등, 한자가 포함된 단어로만 10개 선정하여 한자 읽기/표기 출제 보장). 짧고 쉬운 ~です/~ます 형태의 자연스러운 예문을 작성하세요.',
-  N4: '초중급 일상·여행·학교·생활 회화 한자 어휘 10개. 기본 복문과 정중한 회화·실생활 예문을 작성하세요.',
-  N3: '중급 일상·직장·사회 실용 한자 어휘 10개. 자연스러운 실전 문맥 예문을 작성하세요.',
-  N2: '중고급 비즈니스·뉴스·사설 핵심 한자 어휘 10개. 논리적이고 실무적인 문맥 예문을 작성하세요.',
-  N1: '고급 학술·언론·공식 문서 한자 어휘 10개. 정교한 유의어 및 용법 구분이 드러나는 예문을 작성하세요.',
+export const LEVEL_GUIDELINES = {
+  N5: '입문 어휘 10개(한자 포함 어휘 6~8개 + 필수 카타카나·히라가나 어휘 2~4개). 반드시 단어뿐만 아니라 예문, 퀴즈 지문, 모든 보기의 나머지 단어와 문법도 실제 JLPT N5 시험 수준(~です/~ます, 기본 조사, 기초 형용사·동사: おおきい, おいしい, いく, かう, たべる, のむ, みる, あう, まいにち, あした 등)만 사용하세요. N4 이상 한자어(会議, 足りる, 友人, 教師, 連絡, 教室 등)나 복문 사용을 금지합니다. synonym 유형도 N5 기초 표현 바꿔쓰기(예: おいしい↔うまい 대신 아주 쉬운 N5 표현)로 출제하세요.',
+  N4: '초급 어휘 10개(한자 포함 어휘 6~8개 + 필수 카타카나·히라가나 어휘 2~4개). 예문, 퀴즈 지문, 모든 보기의 나머지 어휘와 문법도 반드시 JLPT N5~N4 범위(~てから, ~と思います, ~ことができます, ~ながら 등)로만 구성하세요. N3 이상 비즈니스·추상 한자어 사용을 금지합니다.',
+  N3: '중급 일상·직장 실용 어휘 10개(한자 포함 어휘 7~8개 + 실용 카타카나·히라가나 어휘 2~3개). 실제 JLPT N3 기출 난이도에 맞춰 예문·지문·보기를 구성하고, N2/N1 학술·사설 문어 표현을 과도하게 섞지 마세요.',
+  N2: '중고급 비즈니스·뉴스 실용 어휘 10개(한자 포함 어휘 7~8개 + 카타카나·부사·관용 히라가나 어휘 2~3개). 실제 JLPT N2 시험 수준에 맞는 자연스러운 문맥과 보기를 구성하세요.',
+  N1: '고급 논설·사회·공식 문서 어휘 10개(한자 포함 어휘 8개 내외 + 고급 카타카나·히라가나 어휘 1~2개). 실제 JLPT N1 시험 수준에 맞는 정교한 유의어 및 용법 구분 예문을 구성하세요.',
 };
 
 function normalizeLevel(raw) {
@@ -52,6 +52,8 @@ const SINGLE_KANJI_CHAR_RE = /^[\u4E00-\u9FFF\u3400-\u4DBF]$/;
 const KANJI_DETAIL_CHAR_RE = /[\u4E00-\u9FFF\u3400-\u4DBF]/g;
 
 const PURE_HIRAGANA_RE = /^[\u3041-\u3096ー]+$/;
+const PURE_KANA_RE = /^[\u3041-\u3096\u30A1-\u30FAー]+$/;
+const HAS_KANJI_RE = /[\u4E00-\u9FFF\u3400-\u4DBF]/;
 const HANGUL_ANY_RE = /[가-힣ㄱ-ㅎㅏ-ㅣ]/;
 const KANJI_CHAR_RE = /[\u4E00-\u9FFF\u3400-\u4DBF々ヶ]/g;
 const RUBY_TOKEN_RE = /([\u4E00-\u9FFF\u3400-\u4DBF々ヶ〆〇]+)\[([^\[\]\n]+)\]/g;
@@ -271,7 +273,12 @@ export async function normalizeDayData(
       if (typeof word.reading === 'string') word.reading = word.reading.trim();
       if (typeof word.meaning_ko === 'string') word.meaning_ko = word.meaning_ko.trim();
 
-      if (
+      if (typeof word.kanji === 'string' && word.kanji && !HAS_KANJI_RE.test(word.kanji)) {
+        // Pure Hiragana / Katakana word: no furigana, no shinjitai note, no kanji_details
+        word.ruby = word.kanji;
+        word.shinjitai_note = typeof word.shinjitai_note === 'string' ? word.shinjitai_note.trim() : '';
+        word.kanji_details = [];
+      } else if (
         typeof word.kanji === 'string' &&
         word.kanji &&
         !HANGUL_ANY_RE.test(word.kanji) &&
@@ -717,14 +724,34 @@ export function validateDayData(
         }
       }
 
-      if (typeof word.reading !== 'string' || !PURE_HIRAGANA_RE.test(word.reading)) {
+      const hasKanji = typeof word.kanji === 'string' && HAS_KANJI_RE.test(word.kanji);
+
+      if (hasKanji) {
+        if (typeof word.reading !== 'string' || !PURE_HIRAGANA_RE.test(word.reading)) {
+          errors.push(
+            `${prefix}.reading은 순수 히라가나여야 합니다. (현재: ${String(word.reading)})`
+          );
+        }
+      } else if (typeof word.reading !== 'string' || !PURE_KANA_RE.test(word.reading)) {
         errors.push(
-          `${prefix}.reading은 순수 히라가나여야 합니다. (현재: ${String(word.reading)})`
+          `${prefix}.reading은 히라가나 또는 카타카나여야 합니다. (현재: ${String(word.reading)})`
         );
       }
 
       if (typeof word.ruby !== 'string' || !word.ruby.trim()) {
         errors.push(`${prefix}.ruby가 비어 있습니다.`);
+      } else if (!hasKanji) {
+        if (HANGUL_ANY_RE.test(word.ruby)) {
+          errors.push(`${prefix}.ruby에 한글이 포함되었습니다.`);
+        }
+        if (word.ruby.includes('[') || word.ruby.includes(']')) {
+          errors.push(`${prefix}.ruby: 가나 단어에는 후리가나([읽기])를 넣으면 안 됩니다.`);
+        }
+        if (typeof word.kanji === 'string' && word.ruby !== word.kanji) {
+          errors.push(
+            `${prefix}.ruby(${word.ruby})가 kanji(${word.kanji})와 일치하지 않습니다.`
+          );
+        }
       } else {
         if (HANGUL_ANY_RE.test(word.ruby)) {
           errors.push(`${prefix}.ruby에 한글이 포함되었습니다.`);
@@ -748,15 +775,25 @@ export function validateDayData(
         errors.push(...detectKoreanPronunciation(word.meaning_ko, `${prefix}.meaning_ko`));
       }
 
-      if (typeof word.shinjitai_note !== 'string' || !word.shinjitai_note.trim()) {
-        errors.push(`${prefix}.shinjitai_note가 비어 있습니다.`);
-      } else {
-        errors.push(
-          ...detectKoreanPronunciation(word.shinjitai_note, `${prefix}.shinjitai_note`)
-        );
+      if (hasKanji) {
+        if (typeof word.shinjitai_note !== 'string' || !word.shinjitai_note.trim()) {
+          errors.push(`${prefix}.shinjitai_note가 비어 있습니다.`);
+        } else {
+          errors.push(
+            ...detectKoreanPronunciation(word.shinjitai_note, `${prefix}.shinjitai_note`)
+          );
+        }
+      } else if (word.shinjitai_note !== undefined && word.shinjitai_note !== '') {
+        if (typeof word.shinjitai_note !== 'string') {
+          errors.push(`${prefix}.shinjitai_note는 문자열이어야 합니다.`);
+        } else {
+          errors.push(
+            ...detectKoreanPronunciation(word.shinjitai_note, `${prefix}.shinjitai_note`)
+          );
+        }
       }
 
-      if (requireKanjiDetails || word.kanji_details !== undefined) {
+      if (hasKanji && (requireKanjiDetails || word.kanji_details !== undefined)) {
         const expectedKanjiChars = Array.from(
           new Set(
             typeof word.kanji === 'string'
@@ -851,10 +888,21 @@ export function validateDayData(
     });
   }
 
+  if (Array.isArray(data.words)) {
+    const kanjiWordCount = data.words.filter(
+      (w) => w && typeof w.kanji === 'string' && HAS_KANJI_RE.test(w.kanji)
+    ).length;
+    if (kanjiWordCount < 2) {
+      errors.push(
+        `한자 읽기·표기 퀴즈 출제를 위해 한자가 포함된 단어가 최소 2개 이상 필요합니다. (현재: ${kanjiWordCount})`
+      );
+    }
+  }
+
   // Validate quizzes
-  if (!Array.isArray(data.quizzes) || data.quizzes.length !== 10) {
+  if (!Array.isArray(data.quizzes) || data.quizzes.length !== 5) {
     errors.push(
-      `quizzes는 정확히 10문항이어야 합니다. (현재: ${
+      `quizzes는 정확히 5문항이어야 합니다. (현재: ${
         Array.isArray(data.quizzes) ? data.quizzes.length : 'not-array'
       })`
     );
@@ -906,9 +954,22 @@ export function validateDayData(
         }
       }
 
-      if (typeof quiz.targetReading !== 'string' || !PURE_HIRAGANA_RE.test(quiz.targetReading)) {
+      const isKanjiQuiz = quiz.type === 'kanji_reading' || quiz.type === 'kanji_writing';
+      if (isKanjiQuiz && refWord && !HAS_KANJI_RE.test(refWord.kanji)) {
         errors.push(
-          `${prefix}.targetReading은 순수 히라가나여야 합니다. (현재: ${String(quiz.targetReading)})`
+          `${prefix}: ${quiz.type} 문항은 한자가 포함된 단어를 대상으로 해야 합니다. (현재: ${refWord.kanji})`
+        );
+      }
+
+      if (isKanjiQuiz) {
+        if (typeof quiz.targetReading !== 'string' || !PURE_HIRAGANA_RE.test(quiz.targetReading)) {
+          errors.push(
+            `${prefix}.targetReading은 순수 히라가나여야 합니다. (현재: ${String(quiz.targetReading)})`
+          );
+        }
+      } else if (typeof quiz.targetReading !== 'string' || !PURE_KANA_RE.test(quiz.targetReading)) {
+        errors.push(
+          `${prefix}.targetReading은 히라가나 또는 카타카나여야 합니다. (현재: ${String(quiz.targetReading)})`
         );
       }
 
@@ -1045,9 +1106,9 @@ export function validateDayData(
   }
 
   for (const type of REQUIRED_QUIZ_TYPES) {
-    if (typeCounts[type] !== 2) {
+    if (typeCounts[type] !== 1) {
       errors.push(
-        `퀴즈 유형 ${type}는 정확히 2문항이어야 합니다. (현재: ${typeCounts[type]})`
+        `퀴즈 유형 ${type}는 정확히 1문항이어야 합니다. (현재: ${typeCounts[type]})`
       );
     }
   }
@@ -1138,17 +1199,19 @@ Day ${nextDay} (${targetDate}) 학습용 JSON 데이터 1개를 생성하세요.
 
 [필수 규칙 — 단 하나도 위반 금지]
 1. 출력은 오직 순수 JSON 객체 하나만 반환합니다. 마크다운 코드펜스(\`\`\`)나 추가 설명 금지.
-2. 아래 기존 학습 단어 목록과 **단 한 단어도 중복되지 않는** 실용적인 JLPT ${levelUpper} 핵심 한자 단어 10개를 하나의 일관된 생활/직장/사회 테마로 선정하세요:${themeInstruction}
+2. 아래 기존 학습 단어 목록과 **단 한 단어도 중복되지 않는** 실용적인 JLPT ${levelUpper} 핵심 단어 10개(레벨에 맞는 한자 단어 + 카타카나·히라가나 필수 단어 조합)를 하나의 일관된 생활/직장/사회 테마로 선정하세요:${themeInstruction}
 ${studiedWords.join(', ')}
-3. **한글 발음 표기 절대 금지**: 일본어 발음을 한글(예: 아리가또, 타베루, 발음: 카이삿츠)로 절대 적지 마세요. 읽기는 반드시 히라가나 또는 후리가나로만 표기하세요.
+3. **한글 발음 표기 절대 금지**: 일본어 발음을 한글(예: 아리가또, 타베루, 발음: 카이삿츠)로 절대 적지 마세요. 읽기는 반드시 가나/후리가나로만 표기하세요.
 4. **후리가나 표기 규칙**:
    - 모든 한자에는 \`漢[かん]字[じ]\` 형태(한자 바로 뒤 대괄호 히라가나)로 후리가나를 붙입니다. 숙자훈은 \`大人[おとな]\`, \`明日[あした]\`처럼 묶어서 표기합니다.
+   - 순수 카타카나·히라가나 단어(한자 미포함)는 \`ruby\`를 \`kanji\`와 똑같이 적고(후리가나 \`[...]\` 금지), \`shinjitai_note\`는 빈 문자열 \`""\`, \`kanji_details\`는 빈 배열 \`[]\`로 둡니다.
    - 기본 동사·명사(\`話[はな]す\`, \`聞[き]く\`, \`行[い]く\`, \`見[み]る\`, \`今[いま]\`, \`何[なに]\`, \`決[き]める\`, \`考[かんが]える\`, \`調[しら]べる\`)에도 빠짐없이 \`[후리가나]\`를 붙입니다.
    - \`kanji\`와 \`ruby\`의 오쿠리가나는 반드시 정확히 일치시킵니다. (예: \`kanji: "締切"\`이면 \`ruby: "締[しめ]切[きり]"\`, \`kanji: "締切り"\`이면 \`ruby: "締[しめ]切[き]り"\`)
    - 예외 1: \`kanji_reading\` 문항의 \`prompt_ruby\` 안 \`<u>...</u>\` 대상 한자에는 절대 \`[읽기]\`를 넣지 마세요 (정답 노출 방지). 밑줄 바깥의 다른 한자에는 모두 후리가나를 붙입니다.
    - 예외 2: \`kanji_writing\` 문항의 \`choices\`(4개 한자 보기)에는 후리가나를 넣지 마세요.
    - \`example.jp_ruby\`와 \`prompt_ruby\`에는 한글을 절대 넣지 마세요.
 5. **신자체·어원 포인트 및 한자별 구성 원리(\`kanji_details\`)**:
+   - **한자가 포함된 단어**만 \`shinjitai_note\`와 \`kanji_details\`를 작성합니다. (순수 카타카나·히라가나 단어는 \`shinjitai_note: ""\`, \`kanji_details: []\`)
    - \`shinjitai_note\`에는 단어 전체의 신자체/구자체 비교 또는 부수·어원 포인트를 한국어로 명확히 적습니다(일본어 한글 발음 표기 금지).
    - \`kanji_details\`에는 \`word.kanji\`에 포함된 **모든 고유 한자**(가나·반복 부호 \`々\` 제외)마다 아래 항목을 반드시 채웁니다:
      - \`char\`: 단일 한자 (예: \`"学"\`)
@@ -1157,16 +1220,17 @@ ${studiedWords.join(', ')}
      - \`formation\`: 육서 구성 원리 — 반드시 \`"상형자"\`, \`"지사자"\`, \`"회의자"\`, \`"형성자"\` 중 하나
      - \`breakdown\`: 의부(뜻 부분)/성부(소리 부분) 또는 자원 분해 설명(일본어 발음을 한글로 표기 절대 금지)
      - \`shinjitai\`: 신자체/구자체 비교 정보(해당하는 한자만 선택 기재, 예: \`"신자체 (구자체: 學)"\`)
-6. **퀴즈 10문항 구성 (4개 \`choices\`는 반드시 서로 다른 4개의 값이어야 하며 중복 보기 절대 금지, 일본어만 사용)**:
-   - \`kanji_reading\` (2문항): 밑줄 한자에 후리가나 없음, \`choices\`는 **서로 다른 순수 히라가나** 4개(한글 절대 금지!)
+6. **퀴즈 5문항 구성 (정확히 5문항, 5대 유형 각 1문항씩! 4개 \`choices\`는 반드시 서로 다른 4개의 값이며 일본어만 사용)**:
+   - 모든 예문·지문·보기의 나머지 단어와 문법도 반드시 **실제 JLPT ${levelUpper} 시험 난이도**에 맞추세요(타깃 단어보다 어려운 상위 급수 어휘 금지).
+   - \`kanji_reading\` (1문항, **한자 단어 필수**): 밑줄 한자에 후리가나 없음, \`choices\`는 **서로 다른 순수 히라가나** 4개(한글 절대 금지!)
      예) \`prompt_ruby\`: \`"駅[えき]の<u>改札</u>を通[とお]りました。"\`, \`choices\`: \`["かいさつ", "かいさっ", "がくさつ", "かいしゅ"]\`
-   - \`kanji_writing\` (2문항): 반드시 \`<u>순수히라가나</u>\` 태그 사용, \`choices\`는 **서로 다른 한자 4개**(후리가나 없음)
+   - \`kanji_writing\` (1문항, **한자 단어 필수**): 반드시 \`<u>순수히라가나</u>\` 태그 사용, \`choices\`는 **서로 다른 한자 4개**(후리가나 없음)
      예) \`prompt_ruby\`: \`"電[でん]車[しゃ]の<u>ちえん</u>が続[つづ]いています。"\`, \`choices\`: \`["遅延", "地延", "遅縁", "知延"]\`
-   - \`context_usage\` (2문항): \`（　　）\` 빈칸 문맥 규정, 모든 한자에 후리가나 필수
+   - \`context_usage\` (1문항, 한자 또는 카타카나·히라가나 단어 가능): \`（　　）\` 빈칸 문맥 규정, 모든 한자에 후리가나 필수
      예) \`prompt_ruby\`: \`"先[さき]に（　　）を済[す]ませました。"\`, \`choices\`: \`["調[ちょう]整[せい]", "提[てい]案[あん]", "実[じっ]行[こう]", "誤[ご]解[かい]"]\`
-   - \`synonym\` (2문항): \`<u>...</u>\` 유의어/바꿔쓰기, 모든 한자에 후리가나 필수
+   - \`synonym\` (1문항, 한자 또는 카타카나·히라가나 단어 가능): \`<u>...</u>\` 유의어/바꿔쓰기, 모든 한자에 후리가나 필수
      예) \`prompt_ruby\`: \`"<u>開[かい]始[し]</u>します。"\`, \`choices\`: \`["始[はじ]める", "終[お]わる", "止[と]める", "変[か]える"]\`
-   - \`grammar_usage\` (2문항): 제시어가 바르게 쓰인 예문 고르기, 모든 한자에 후리가나 필수
+   - \`grammar_usage\` (1문항, 한자 또는 카타카나·히라가나 단어 가능): 제시어가 바르게 쓰인 예문 고르기, 모든 한자에 후리가나 필수
      예) \`prompt_ruby\`: \`"【 <u>提[てい]案[あん]</u> 】"\`, \`choices\`: 각 예문 안 모든 한자에 후리가나 필수
 
 [JSON 스키마]

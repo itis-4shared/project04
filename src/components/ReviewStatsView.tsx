@@ -234,7 +234,9 @@ export function ReviewStatsView({
                 className="rounded-xl border border-[#fecaca] bg-white p-3 text-[0.84rem]"
               >
                 <div className="font-bold text-[var(--text-main)]">
-                  {item.targetWord} ({item.targetReading}) — {item.targetMeaning}
+                  {item.targetWord}
+                  {item.targetReading !== item.targetWord ? ` (${item.targetReading})` : ''} —{' '}
+                  {item.targetMeaning}
                 </div>
                 <div className="mt-1 text-[#475569] keep-all">
                   <RubyText text={item.explanation_ko} showFurigana={true} />
@@ -298,9 +300,11 @@ export function ReviewStatsView({
                       <span className="text-[1.06rem] font-bold text-[var(--text-main)]">
                         {item.word}
                       </span>
-                      <span className="text-[0.82rem] text-[var(--text-sub)]">
-                        ({item.reading})
-                      </span>
+                      {item.reading !== item.word && (
+                        <span className="text-[0.82rem] text-[var(--text-sub)]">
+                          ({item.reading})
+                        </span>
+                      )}
                       <span className="text-[0.9rem] font-medium text-[#334155] keep-all">
                         {item.meaning}
                       </span>

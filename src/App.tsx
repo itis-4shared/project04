@@ -38,7 +38,6 @@ import {
   createEmptyTypeAccuracy,
   enqueueWrongWordsToSrs,
   loadAccuracyLog,
-  loadCheckedWords,
   loadQuizHistory,
   loadSettings,
   loadSrsState,
@@ -49,8 +48,6 @@ import {
   saveQuizResult,
   saveSettings,
   saveWeeklyResult,
-  toggleCheckedWord,
-  upsertWordToSrs,
 } from './utils/storage';
 import {
   clearActiveSyncContext,
@@ -91,7 +88,6 @@ export default function App() {
     createEmptyTypeAccuracy()
   );
   const [srsState, setSrsState] = useState<SrsStateMap>({});
-  const [checkedWordIds, setCheckedWordIds] = useState<string[]>([]);
   const [latestResult, setLatestResult] = useState<QuizResultRecord | null>(null);
 
   const resetStudyState = useCallback(() => {
@@ -103,7 +99,6 @@ export default function App() {
     setAccuracyLog({});
     setTypeAccuracy(createEmptyTypeAccuracy());
     setSrsState({});
-    setCheckedWordIds([]);
     setLatestResult(null);
     setShowFurigana(true);
     setActiveTab('study');
@@ -286,7 +281,6 @@ export default function App() {
           setAccuracyLog(loadAccuracyLog());
           setTypeAccuracy(loadTypeAccuracy());
           setSrsState(loadSrsState());
-          setCheckedWordIds(loadCheckedWords(loadedDay.day));
           setLatestResult(loadQuizHistory()[0] ?? null);
         }
       } catch (err) {
@@ -352,7 +346,6 @@ export default function App() {
         setLoadError(null);
         const loadedDay = await loadDayByEntry(entry.file);
         setDayData(loadedDay);
-        setCheckedWordIds(loadCheckedWords(loadedDay.day));
         if (activeUserId && activeLevel) {
           updateUserCurrentDay(activeUserId, activeLevel, targetDay);
           setProfile((prev) =>
@@ -429,20 +422,6 @@ export default function App() {
     });
   }, []);
 
-  const handleToggleChecked = useCallback(
-    (wordId: string) => {
-      if (!dayData) return;
-      const updated = toggleCheckedWord(dayData.day, wordId);
-      setCheckedWordIds(updated);
-    },
-    [dayData]
-  );
-
-  const handleAddToSrs = useCallback((word: WordItem) => {
-    const updated = upsertWordToSrs(word);
-    setSrsState(updated);
-  }, []);
-
   const handleReviewSrsCard = useCallback((word: string, rating: SrsRating) => {
     const updated = applySrsReview(word, rating);
     setSrsState(updated);
@@ -460,8 +439,23 @@ export default function App() {
         const updatedSrs = enqueueWrongWordsToSrs(record.items, dayData.words);
         setSrsState(updatedSrs);
       }
+      if (activeUserId && activeLevel) {
+        updateUserCurrentDay(activeUserId, activeLevel, record.day);
+        setProfile((prev) =>
+          prev
+            ? {
+                ...prev,
+                currentDay: record.day,
+                progressByLevel: {
+                  ...prev.progressByLevel,
+                  [activeLevel]: record.day,
+                },
+              }
+            : prev
+        );
+      }
     },
-    [dayData]
+    [activeLevel, activeUserId, dayData]
   );
 
   const handleCompleteWeeklyQuiz = useCallback(
@@ -487,10 +481,7 @@ export default function App() {
     setSrsState(loadSrsState());
     setShowFurigana(loadSettings().showFurigana);
     setLatestResult(loadQuizHistory()[0] ?? null);
-    if (dayData) {
-      setCheckedWordIds(loadCheckedWords(dayData.day));
-    }
-  }, [dayData]);
+  }, []);
 
   const handleTabChange = useCallback((tab: ActiveTab) => {
     setActiveTab(tab);
@@ -633,12 +624,9 @@ export default function App() {
               {activeTab === 'study' && (
                 <WordStudyView
                   words={dayData.words}
+                  quizCount={dayData.quizzes.length}
                   showFurigana={showFurigana}
                   onToggleFurigana={handleToggleFurigana}
-                  checkedWordIds={checkedWordIds}
-                  onToggleChecked={handleToggleChecked}
-                  srsState={srsState}
-                  onAddToSrs={handleAddToSrs}
                   onStartQuiz={() => handleTabChange('quiz')}
                 />
               )}
@@ -646,17 +634,13 @@ export default function App() {
               {activeTab === 'quiz' && (
                 <QuizView
                   key={`${profile.jlptLevel}-${dayData.day}`}
-                  level={profile.jlptLevel}
                   dayData={dayData}
-                  accuracyLog={accuracyLog}
                   onCompleteQuiz={handleCompleteQuiz}
-                  onGoToStats={() => handleTabChange('stats')}
                 />
               )}
 
               {activeTab === 'weekly' && (
                 <WeeklyQuizView
-                  level={profile.jlptLevel}
                   weeklyIndex={weeklyIndex}
                   weeklyData={weeklyData}
                   isLoadingWeek={isLoadingWeek}
@@ -665,7 +649,6 @@ export default function App() {
                   srsState={srsState}
                   recentDays={recentDaysData}
                   onCompleteWeeklyQuiz={handleCompleteWeeklyQuiz}
-                  onGoToStats={() => handleTabChange('stats')}
                 />
               )}
 
@@ -692,8 +675,6 @@ export default function App() {
             <BottomNav
               activeTab={activeTab}
               onTabChange={handleTabChange}
-              checkedCount={checkedWordIds.length}
-              totalWords={dayData.words.length}
               srsDueCount={srsDueCount}
               wrongWordCount={wrongWordCount}
             />

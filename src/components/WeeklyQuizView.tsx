@@ -3,7 +3,6 @@ import {
   QUIZ_TYPE_LABELS,
   type AccuracyLogMap,
   type DayData,
-  type JlptLevel,
   type QuizResultItem,
   type SrsStateMap,
   type WeeklyIndex,
@@ -12,12 +11,6 @@ import {
   type WeeklyQuizMode,
   type WeeklyQuizResultRecord,
 } from '../types/study';
-import {
-  buildWeeklyNotebookLmMarkdown,
-  buildWeeklyOneLineSyncText,
-  copyTextToClipboard,
-  summarizeByQuizType,
-} from '../utils/notebookLm';
 import { buildRecentWrongQuiz } from '../utils/recentWrongQuiz';
 import { shuffleArray } from '../utils/shuffle';
 import { getTodayDateString } from '../utils/storage';
@@ -59,7 +52,6 @@ function formatSourceDaysRange(sourceDays: number[]): string {
 }
 
 interface WeeklyQuizViewProps {
-  level: JlptLevel;
   weeklyIndex: WeeklyIndex | null;
   weeklyData: WeeklyQuizData | null;
   isLoadingWeek: boolean;
@@ -68,11 +60,9 @@ interface WeeklyQuizViewProps {
   srsState: SrsStateMap;
   recentDays: DayData[];
   onCompleteWeeklyQuiz: (record: WeeklyQuizResultRecord) => void;
-  onGoToStats: () => void;
 }
 
 export function WeeklyQuizView({
-  level,
   weeklyIndex,
   weeklyData,
   isLoadingWeek,
@@ -81,7 +71,6 @@ export function WeeklyQuizView({
   srsState,
   recentDays,
   onCompleteWeeklyQuiz,
-  onGoToStats,
 }: WeeklyQuizViewProps) {
   const [mode, setMode] = useState<WeeklyQuizMode>(() =>
     weeklyData || (weeklyIndex && weeklyIndex.weeks.length > 0)
@@ -96,7 +85,7 @@ export function WeeklyQuizView({
         accuracyLog,
         srsState,
         recentDays,
-        maxQuestions: 10,
+        maxQuestions: 5,
       }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [recentQuizSeed, recentDays]
@@ -112,11 +101,6 @@ export function WeeklyQuizView({
   );
   const [isGraded, setIsGraded] = useState(false);
   const [warningMsg, setWarningMsg] = useState('');
-  const [showHistoryPanel, setShowHistoryPanel] = useState(false);
-  const [copyStatus, setCopyStatus] = useState('');
-  const [latestMarkdown, setLatestMarkdown] = useState('');
-  const [latestSyncText, setLatestSyncText] = useState('');
-  const [latestResults, setLatestResults] = useState<QuizResultItem[]>([]);
 
   useEffect(() => {
     const items = activeData?.quizzes ?? [];
@@ -124,11 +108,6 @@ export function WeeklyQuizView({
     setSelectedIndices(items.map(() => null));
     setIsGraded(false);
     setWarningMsg('');
-    setShowHistoryPanel(false);
-    setCopyStatus('');
-    setLatestMarkdown('');
-    setLatestSyncText('');
-    setLatestResults([]);
   }, [mode, activeData]);
 
   const answeredCount = useMemo(
@@ -143,24 +122,6 @@ export function WeeklyQuizView({
       return picked !== null && q.shuffledOptions[picked]?.isCorrect;
     }).length;
   }, [isGraded, questions, selectedIndices]);
-
-  const latestTypeRows = useMemo(
-    () => summarizeByQuizType(latestResults),
-    [latestResults]
-  );
-
-  const latestMissedWords = useMemo(
-    () => latestResults.filter((item) => !item.isCorrect),
-    [latestResults]
-  );
-
-  const sortedHistory = useMemo(() => {
-    return Object.values(accuracyLog).sort((a, b) => {
-      const rateA = a.attempts > 0 ? a.correct / a.attempts : 0;
-      const rateB = b.attempts > 0 ? b.correct / b.attempts : 0;
-      return rateA - rateB;
-    });
-  }, [accuracyLog]);
 
   const sortedWeeks = useMemo(() => {
     return [...(weeklyIndex?.weeks ?? [])].sort((a, b) =>
@@ -214,26 +175,6 @@ export function WeeklyQuizView({
 
     const today = getTodayDateString();
     const score = resultItems.filter((item) => item.isCorrect).length;
-    const quizMap = new Map(activeData.quizzes.map((q) => [q.id, q]));
-
-    const markdown = buildWeeklyNotebookLmMarkdown({
-      level,
-      weekId: activeData.week_id,
-      dateString: today,
-      sourceDays: activeData.source_days,
-      title: activeData.title,
-      results: resultItems,
-      quizMap,
-    });
-    const syncLine = buildWeeklyOneLineSyncText({
-      dateString: today,
-      title: activeData.title,
-      results: resultItems,
-    });
-
-    setLatestResults(resultItems);
-    setLatestMarkdown(markdown);
-    setLatestSyncText(syncLine);
 
     onCompleteWeeklyQuiz({
       weekId: activeData.week_id,
@@ -246,29 +187,8 @@ export function WeeklyQuizView({
       items: resultItems,
     });
 
-    setCopyStatus('위 "NotebookLM 학습실 복사" 버튼을 눌러 주간 복습 결과를 복사하세요.');
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [activeData, level, mode, onCompleteWeeklyQuiz, questions, selectedIndices]);
-
-  const handleCopyMarkdown = useCallback(async () => {
-    if (!latestMarkdown) return;
-    const ok = await copyTextToClipboard(latestMarkdown);
-    setCopyStatus(
-      ok
-        ? 'NotebookLM 학습실용 주간 복습 Markdown이 복사되었습니다!'
-        : '자동 복사가 차단되었습니다. 아래 동기화 박스를 길게 눌러 복사해 주세요.'
-    );
-  }, [latestMarkdown]);
-
-  const handleCopySyncLine = useCallback(async () => {
-    if (!latestSyncText) return;
-    const ok = await copyTextToClipboard(latestSyncText);
-    setCopyStatus(
-      ok
-        ? '한 줄 정답률 동기화 문구가 복사되었습니다!'
-        : '자동 복사가 차단되었습니다. 위 박스의 문구를 길게 눌러 복사해 주세요.'
-    );
-  }, [latestSyncText]);
+  }, [activeData, mode, onCompleteWeeklyQuiz, questions, selectedIndices]);
 
   const handleRetry = useCallback(() => {
     if (!activeData) return;
@@ -276,11 +196,6 @@ export function WeeklyQuizView({
     setSelectedIndices(activeData.quizzes.map(() => null));
     setIsGraded(false);
     setWarningMsg('');
-    setShowHistoryPanel(false);
-    setCopyStatus('');
-    setLatestMarkdown('');
-    setLatestSyncText('');
-    setLatestResults([]);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [activeData]);
 
@@ -379,7 +294,7 @@ export function WeeklyQuizView({
                 내 최근 오답 집중 복습 ({questions.length}문항)
               </p>
               <p className="m-0 text-[0.75rem] text-[var(--text-sub)] keep-all">
-                로컬 오답 · SRS · 최근 7일 학습 단어에서 자동 구성
+                오답 · SRS · 최근 7일 학습 단어에서 자동 구성
               </p>
             </div>
             <button
@@ -406,123 +321,11 @@ export function WeeklyQuizView({
           {isGraded && (
             <div
               id="weekly-score-banner"
-              className="mb-4 overflow-hidden rounded-2xl bg-[#1e293b] p-4 text-center text-white shadow-[0_4px_12px_rgba(15,23,42,0.12)]"
+              className="mb-4 overflow-hidden rounded-2xl bg-[#1e293b] p-5 text-center text-white shadow-[0_4px_12px_rgba(15,23,42,0.12)]"
             >
-              <div className="mb-1 text-[1.45rem] font-bold">
+              <div className="text-[1.5rem] font-bold">
                 {correctCount} / {questions.length} 정답 ({scorePct}%)
               </div>
-              <p className="mt-0 mb-2.5 text-[0.82rem] opacity-90 keep-all">
-                {activeData.week_id} · {formatSourceDaysRange(activeData.source_days)} · 누적 통계에 저장되었습니다.
-              </p>
-
-              <div className="mb-2.5 grid grid-cols-5 gap-1">
-                {latestTypeRows.map((row) => (
-                  <div
-                    key={row.type}
-                    className="rounded-lg bg-white/10 px-1 py-1.5 text-center"
-                  >
-                    <div className="text-[0.62rem] opacity-80 whitespace-nowrap">
-                      {row.label}
-                    </div>
-                    <div className="text-[0.76rem] font-bold">
-                      {row.attempts > 0 ? `${row.correct}/${row.attempts}` : '-'}
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              {latestMissedWords.length > 0 && (
-                <div className="mb-2.5 rounded-[10px] bg-red-500/20 px-3 py-2 text-left text-[0.8rem]">
-                  <strong className="text-red-200">
-                    오답 단어 ({latestMissedWords.length}):
-                  </strong>{' '}
-                  <span className="wrap-safe">
-                    {latestMissedWords
-                      .map((item) => `${item.targetWord}(${item.targetReading})`)
-                      .join(', ')}
-                  </span>
-                </div>
-              )}
-
-              <div className="rounded-[10px] bg-white/10 p-2.5 text-left text-[0.78rem] leading-[1.5] wrap-safe">
-                {latestSyncText}
-              </div>
-
-              <div className="mt-2.5 flex flex-col gap-2">
-                <button
-                  type="button"
-                  onClick={handleCopyMarkdown}
-                  className="min-h-[44px] w-full rounded-[10px] bg-[#38bdf8] px-3 py-2.5 text-[0.88rem] font-bold text-[#0f172a] transition-opacity hover:opacity-95"
-                >
-                  NotebookLM 학습실 복사
-                </button>
-                <div className="grid grid-cols-2 gap-2">
-                  <button
-                    type="button"
-                    onClick={handleCopySyncLine}
-                    className="min-h-[44px] rounded-[10px] border border-white/30 bg-transparent px-2.5 py-2 text-[0.8rem] font-bold text-white"
-                  >
-                    한 줄 동기화 복사
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setShowHistoryPanel((prev) => !prev)}
-                    aria-expanded={showHistoryPanel}
-                    className="min-h-[44px] rounded-[10px] border border-white/30 bg-transparent px-2.5 py-2 text-[0.8rem] font-bold text-white"
-                  >
-                    누적 정답률 {showHistoryPanel ? '숨기기' : '보기'}
-                  </button>
-                </div>
-              </div>
-
-              {copyStatus && (
-                <div
-                  role="status"
-                  className="mt-2 text-[0.78rem] font-medium text-[#86efac] keep-all"
-                >
-                  {copyStatus}
-                </div>
-              )}
-
-              {showHistoryPanel && (
-                <div className="mt-2.5 max-h-[220px] overflow-y-auto rounded-[10px] bg-white p-2.5 text-left text-[0.8rem] text-[var(--text-main)]">
-                  {sortedHistory.map((item) => {
-                    const rate =
-                      item.attempts > 0
-                        ? Math.round((item.correct / item.attempts) * 1000) / 10
-                        : 0;
-                    return (
-                      <div
-                        key={item.word}
-                        className="flex items-center justify-between gap-2 border-b border-[var(--border)] py-1.5 last:border-b-0"
-                      >
-                        <span className="min-w-0 flex-1 wrap-safe">
-                          <strong>
-                            {item.word}({item.reading})
-                          </strong>{' '}
-                          {item.meaning}
-                        </span>
-                        <span
-                          className={`shrink-0 font-bold ${
-                            rate < 80
-                              ? 'text-[var(--wrong-text)]'
-                              : 'text-[var(--correct-text)]'
-                          }`}
-                        >
-                          {item.correct}/{item.attempts} ({rate.toFixed(1)}%)
-                        </span>
-                      </div>
-                    );
-                  })}
-                  <button
-                    type="button"
-                    onClick={onGoToStats}
-                    className="mt-2 min-h-[44px] w-full rounded-lg bg-[var(--primary-light)] text-[0.8rem] font-bold text-[var(--primary)]"
-                  >
-                    통계 탭에서 자세히 보기
-                  </button>
-                </div>
-              )}
             </div>
           )}
 

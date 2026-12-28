@@ -7,7 +7,7 @@
       "file": "data/n3/day-042.json",
       "theme": "전철·교통 이용",
       "wordCount": 10,
-      "quizCount": 10
+      "quizCount": 5
     },
     {
       "day": 43,
@@ -15,7 +15,7 @@
       "file": "data/n3/day-043.json",
       "theme": "비즈니스 기획 및 업무 소통",
       "wordCount": 10,
-      "quizCount": 10
+      "quizCount": 5
     }
   ],
   "studiedWords": [
@@ -187,7 +187,7 @@
     "発表",
     "交渉",
     "承認",
-    "指摘",
-    "把握"
+    "スケジュール",
+    "うっかり"
   ]
 }

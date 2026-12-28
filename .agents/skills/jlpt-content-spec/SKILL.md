@@ -6,19 +6,20 @@ description: JLPT N3 일일 10단어 데이터, 5유형 퀴즈 JSON 스키마, G
 ## Daily JSON Schema (`public/data/{n5,n4,n3,n2,n1}/day-NNN.json`)
 - `day`: number (e.g., 42)
 - `date`: string (`YYYY-MM-DD`)
-- `words`: exactly 10 items
-  - `id`, `kanji`, `reading` (hiragana only), `meaning_ko`
-  - `shinjitai_note`: string (신자체 특징·부수·어원 설명, 한국어 발음 표기 금지)
-  - `kanji_details`: array (단어의 각 고유 한자별 구성 원리 — 가나·반복부호 `々` 제외)
+- `words`: exactly 10 items (레벨별 한자 단어 + 카타카나/히라가나 필수 단어 조합)
+  - `id`, `kanji`, `ruby` (순수 가나 단어는 `kanji`와 동일, 후리가나 없음), `reading` (한자 단어는 히라가나 전용, 가나 단어는 히라가나/카타카나), `meaning_ko`
+  - `shinjitai_note`: string (한자 포함 단어만 작성 — 신자체 특징·부수·어원 설명, 일본어 한글 발음 표기 금지 / 순수 가나 단어는 `""`)
+  - `kanji_details`: array (한자 포함 단어의 각 고유 한자별 구성 원리 — 가나·반복부호 `々` 제외 / 순수 가나 단어는 `[]`)
     - `char`: string (단일 한자)
     - `hun_eum`: string (한국어 한자 훈음, 예: `배울 학`)
     - `radical`: string (부수, 예: `子(아들 자)`)
     - `formation`: `'상형자' | '지사자' | '회의자' | '형성자'` (육서 구성 원리)
     - `breakdown`: string (의부/성부·자원 분해 설명, 일본어 한글 발음 표기 금지)
     - `shinjitai?`: string (신자체/구자체 비교, 해당 시 기재)
-  - `example`: `{ jp_ruby: string, ko: string }` (`jp_ruby`는 `漢[かん]字[じ]` 형태 마크업 사용 후 `RubyText`에서 파싱)
-- `quizzes`: 5 types (`kanji_reading`, `kanji_writing`, `context_usage`, `synonym`, `grammar_usage`), each with:
+  - `example`: `{ jp_ruby: string, ko: string }` (`jp_ruby`는 `漢[かん]字[じ]` 형태 마크업 사용 후 `RubyText`에서 파싱; 모든 보조 어휘·문법도 해당 JLPT 레벨 난이도 준수)
+- `quizzes`: exactly 5 items (5대 유형 `kanji_reading`, `kanji_writing`, `context_usage`, `synonym`, `grammar_usage` 각 1문항씩; `kanji_reading`/`kanji_writing`은 한자 포함 단어 대상), each with:
   - `id`, `type`, `prompt_ruby`, `choices` (4 items), `answer_index`, `explanation_ko`
+- 퀴즈 채점 시 Supabase DB에 정답률·유형별 통계·현재 Day·오답 SRS가 자동 저장되며, 상단 배너는 `{correct}/{total} 정답 ({pct}%)`만 간결히 표시합니다.
 
 ## NotebookLM Export Template
 - Header: `# JLPT {LEVEL} Day {day} 학습 및 퀴즈 결과 ({date})`

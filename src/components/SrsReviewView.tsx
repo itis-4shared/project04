@@ -118,7 +118,9 @@ export function SrsReviewView({
             </div>
             <p className="mt-2 mb-0 text-[0.8rem] text-[var(--text-sub)] keep-all">
               {isRevealed
-                ? `${activeCard.reading} · ${activeCard.meaning}`
+                ? activeCard.reading !== activeCard.word
+                  ? `${activeCard.reading} · ${activeCard.meaning}`
+                  : activeCard.meaning
                 : '읽기와 뜻을 떠올린 뒤 아래 버튼을 눌러 확인하세요.'}
             </p>
           </div>
@@ -135,7 +137,9 @@ export function SrsReviewView({
             <div className="mt-3.5">
               <div className="rounded-xl border border-[#dbeafe] bg-[#eff6ff]/70 p-3.5">
                 <div className="text-[0.96rem] font-bold text-[var(--text-main)]">
-                  {activeCard.word} ({activeCard.reading}) — {activeCard.meaning}
+                  {activeCard.word}
+                  {activeCard.reading !== activeCard.word ? ` (${activeCard.reading})` : ''} —{' '}
+                  {activeCard.meaning}
                 </div>
                 {activeCard.shinjitaiNote && (
                   <p className="mt-2 mb-0 text-[0.82rem] leading-[1.6] text-[#334155] keep-all">
@@ -252,9 +256,11 @@ export function SrsReviewView({
                         <span className="text-[0.96rem] font-bold text-[var(--text-main)]">
                           {card.word}
                         </span>
-                        <span className="text-[0.78rem] text-[var(--text-sub)]">
-                          ({card.reading})
-                        </span>
+                        {card.reading !== card.word && (
+                          <span className="text-[0.78rem] text-[var(--text-sub)]">
+                            ({card.reading})
+                          </span>
+                        )}
                         <span className="text-[0.82rem] text-[#334155] keep-all">
                           {card.meaning}
                         </span>

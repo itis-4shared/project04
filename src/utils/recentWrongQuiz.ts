@@ -132,8 +132,11 @@ export function buildRecentWrongQuiz(params: {
     return b.lastDate.localeCompare(a.lastDate);
   });
 
+  const hasKanjiRe = /[\u4E00-\u9FFF\u3400-\u4DBF]/;
   const allReadings = Array.from(candidateMap.values()).map((c) => c.reading);
-  const selected = sortedCandidates.slice(0, maxQuestions);
+  const selected = sortedCandidates
+    .filter((cand) => dayQuizMap.has(cand.word) || hasKanjiRe.test(cand.word))
+    .slice(0, maxQuestions);
 
   const quizzes: WeeklyQuizItem[] = selected.map((cand, idx) => {
     const existing = dayQuizMap.get(cand.word);

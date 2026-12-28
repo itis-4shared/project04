@@ -1,18 +1,11 @@
 import { useCallback, useMemo, useState } from 'react';
 import {
   QUIZ_TYPE_LABELS,
-  type AccuracyLogMap,
   type DayData,
-  type JlptLevel,
   type QuizItem,
   type QuizResultItem,
   type QuizResultRecord,
 } from '../types/study';
-import {
-  buildNotebookLmMarkdown,
-  buildOneLineSyncText,
-  copyTextToClipboard,
-} from '../utils/notebookLm';
 import { shuffleArray } from '../utils/shuffle';
 import { getTodayDateString } from '../utils/storage';
 import { RubyText } from './RubyText';
@@ -45,20 +38,11 @@ function buildShuffledQuiz(quizzes: QuizItem[]): ShuffledQuizQuestion[] {
 }
 
 interface QuizViewProps {
-  level: JlptLevel;
   dayData: DayData;
-  accuracyLog: AccuracyLogMap;
   onCompleteQuiz: (record: QuizResultRecord) => void;
-  onGoToStats: () => void;
 }
 
-export function QuizView({
-  level,
-  dayData,
-  accuracyLog,
-  onCompleteQuiz,
-  onGoToStats,
-}: QuizViewProps) {
+export function QuizView({ dayData, onCompleteQuiz }: QuizViewProps) {
   const [questions, setQuestions] = useState<ShuffledQuizQuestion[]>(() =>
     buildShuffledQuiz(dayData.quizzes)
   );
@@ -67,11 +51,6 @@ export function QuizView({
   );
   const [isGraded, setIsGraded] = useState(false);
   const [warningMsg, setWarningMsg] = useState('');
-  const [showHistoryPanel, setShowHistoryPanel] = useState(false);
-  const [copyStatus, setCopyStatus] = useState('');
-  const [latestMarkdown, setLatestMarkdown] = useState('');
-  const [latestSyncText, setLatestSyncText] = useState('');
-  const [latestMissedWords, setLatestMissedWords] = useState<QuizResultItem[]>([]);
 
   const answeredCount = useMemo(
     () => selectedIndices.filter((v) => v !== null).length,
@@ -85,14 +64,6 @@ export function QuizView({
       return picked !== null && q.shuffledOptions[picked]?.isCorrect;
     }).length;
   }, [isGraded, questions, selectedIndices]);
-
-  const sortedHistory = useMemo(() => {
-    return Object.values(accuracyLog).sort((a, b) => {
-      const rateA = a.attempts > 0 ? a.correct / a.attempts : 0;
-      const rateB = b.attempts > 0 ? b.correct / b.attempts : 0;
-      return rateA - rateB;
-    });
-  }, [accuracyLog]);
 
   const handleSelectOption = useCallback(
     (qIdx: number, oIdx: number) => {
@@ -138,13 +109,6 @@ export function QuizView({
 
     const today = getTodayDateString();
     const score = resultItems.filter((item) => item.isCorrect).length;
-    const missed = resultItems.filter((item) => !item.isCorrect);
-
-    const markdown = buildNotebookLmMarkdown(dayData, resultItems, today, level);
-    const syncLine = buildOneLineSyncText(dayData, resultItems, today);
-    setLatestMarkdown(markdown);
-    setLatestSyncText(syncLine);
-    setLatestMissedWords(missed);
 
     const record: QuizResultRecord = {
       day: dayData.day,
@@ -159,40 +123,14 @@ export function QuizView({
     };
 
     onCompleteQuiz(record);
-    setCopyStatus('위 "NotebookLM 학습실 복사" 버튼을 눌러 학습 결과를 복사하세요.');
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [dayData, level, onCompleteQuiz, questions, selectedIndices]);
-
-  const handleCopyMarkdown = useCallback(async () => {
-    if (!latestMarkdown) return;
-    const ok = await copyTextToClipboard(latestMarkdown);
-    setCopyStatus(
-      ok
-        ? 'NotebookLM 학습실용 Markdown이 클립보드에 복사되었습니다!'
-        : '자동 복사가 차단되었습니다. 아래 동기화 박스를 길게 눌러 복사해 주세요.'
-    );
-  }, [latestMarkdown]);
-
-  const handleCopySyncLine = useCallback(async () => {
-    if (!latestSyncText) return;
-    const ok = await copyTextToClipboard(latestSyncText);
-    setCopyStatus(
-      ok
-        ? '한 줄 정답률 동기화 문구가 복사되었습니다!'
-        : '자동 복사가 차단되었습니다. 위 박스의 문구를 길게 눌러 복사해 주세요.'
-    );
-  }, [latestSyncText]);
+  }, [dayData.day, onCompleteQuiz, questions, selectedIndices]);
 
   const handleRetry = useCallback(() => {
     setQuestions(buildShuffledQuiz(dayData.quizzes));
     setSelectedIndices(dayData.quizzes.map(() => null));
     setIsGraded(false);
     setWarningMsg('');
-    setShowHistoryPanel(false);
-    setCopyStatus('');
-    setLatestMarkdown('');
-    setLatestSyncText('');
-    setLatestMissedWords([]);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [dayData.quizzes]);
 
@@ -215,104 +153,11 @@ export function QuizView({
       {isGraded && (
         <div
           id="score-banner"
-          className="mb-4 overflow-hidden rounded-2xl bg-[#1e293b] p-4 text-center text-white shadow-[0_4px_12px_rgba(15,23,42,0.12)]"
+          className="mb-4 overflow-hidden rounded-2xl bg-[#1e293b] p-5 text-center text-white shadow-[0_4px_12px_rgba(15,23,42,0.12)]"
         >
-          <div className="mb-1 text-[1.5rem] font-bold">
+          <div className="text-[1.5rem] font-bold">
             {correctCount} / {questions.length} 정답 ({scorePct}%)
           </div>
-          <p className="mt-0 mb-2.5 text-[0.85rem] opacity-90">
-            로컬 정답률 기록에 자동 저장되었습니다. 아래로 내려가며 복기해 보세요.
-          </p>
-
-          {latestMissedWords.length > 0 && (
-            <div className="mb-2.5 rounded-[10px] bg-red-500/20 px-3 py-2 text-left text-[0.8rem]">
-              <strong className="text-red-200">오답 단어 ({latestMissedWords.length}):</strong>{' '}
-              <span className="wrap-safe">
-                {latestMissedWords
-                  .map((item) => `${item.targetWord}(${item.targetReading})`)
-                  .join(', ')}
-              </span>
-            </div>
-          )}
-
-          <div className="rounded-[10px] bg-white/10 p-2.5 text-left text-[0.78rem] leading-[1.5] wrap-safe">
-            {latestSyncText}
-          </div>
-
-          <div className="mt-2.5 flex flex-col gap-2">
-            <button
-              type="button"
-              onClick={handleCopyMarkdown}
-              className="min-h-[44px] w-full rounded-[10px] bg-[#38bdf8] px-3 py-2.5 text-[0.88rem] font-bold text-[#0f172a] transition-opacity hover:opacity-95"
-            >
-              NotebookLM 학습실 복사
-            </button>
-            <div className="grid grid-cols-2 gap-2">
-              <button
-                type="button"
-                onClick={handleCopySyncLine}
-                className="min-h-[44px] rounded-[10px] border border-white/30 bg-transparent px-2.5 py-2 text-[0.8rem] font-bold text-white"
-              >
-                한 줄 동기화 복사
-              </button>
-              <button
-                type="button"
-                onClick={() => setShowHistoryPanel((prev) => !prev)}
-                aria-expanded={showHistoryPanel}
-                className="min-h-[44px] rounded-[10px] border border-white/30 bg-transparent px-2.5 py-2 text-[0.8rem] font-bold text-white"
-              >
-                누적 정답률 {showHistoryPanel ? '숨기기' : '보기'}
-              </button>
-            </div>
-          </div>
-
-          {copyStatus && (
-            <div role="status" className="mt-2 text-[0.78rem] font-medium text-[#86efac] wrap-safe">
-              {copyStatus}
-            </div>
-          )}
-
-          {showHistoryPanel && (
-            <div className="mt-2.5 max-h-[220px] overflow-y-auto rounded-[10px] bg-white p-2.5 text-left text-[0.8rem] text-[var(--text-main)]">
-              {sortedHistory.length === 0 ? (
-                <div>아직 누적 기록이 없습니다.</div>
-              ) : (
-                sortedHistory.map((item) => {
-                  const rate =
-                    item.attempts > 0
-                      ? Math.round((item.correct / item.attempts) * 1000) / 10
-                      : 0;
-                  return (
-                    <div
-                      key={item.word}
-                      className="flex items-center justify-between gap-2 border-b border-[var(--border)] py-1.5 last:border-b-0"
-                    >
-                      <span className="min-w-0 flex-1 wrap-safe">
-                        <strong>
-                          {item.word}({item.reading})
-                        </strong>{' '}
-                        {item.meaning}
-                      </span>
-                      <span
-                        className={`shrink-0 font-bold ${
-                          rate < 80 ? 'text-[var(--wrong-text)]' : 'text-[var(--correct-text)]'
-                        }`}
-                      >
-                        {item.correct}/{item.attempts} ({rate.toFixed(1)}%)
-                      </span>
-                    </div>
-                  );
-                })
-              )}
-              <button
-                type="button"
-                onClick={onGoToStats}
-                className="mt-2 min-h-[44px] w-full rounded-lg bg-[var(--primary-light)] text-[0.8rem] font-bold text-[var(--primary)]"
-              >
-                오답·정답률 탭에서 자세히 보기
-              </button>
-            </div>
-          )}
         </div>
       )}
 

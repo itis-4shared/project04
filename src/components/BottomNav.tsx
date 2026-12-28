@@ -3,8 +3,6 @@ import type { ActiveTab } from '../types/study';
 interface BottomNavProps {
   activeTab: ActiveTab;
   onTabChange: (tab: ActiveTab) => void;
-  checkedCount: number;
-  totalWords: number;
   srsDueCount: number;
   wrongWordCount: number;
 }
@@ -12,8 +10,6 @@ interface BottomNavProps {
 export function BottomNav({
   activeTab,
   onTabChange,
-  checkedCount,
-  totalWords,
   srsDueCount,
   wrongWordCount,
 }: BottomNavProps) {
@@ -29,7 +25,6 @@ export function BottomNav({
       id: 'study',
       label: '단어',
       ariaLabel: '오늘의 단어',
-      badge: `${checkedCount}/${totalWords}`,
       icon: (
         <svg
           aria-hidden="true"
