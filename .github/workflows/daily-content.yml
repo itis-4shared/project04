@@ -54,11 +54,11 @@ jobs:
 
       - name: Generate daily JLPT JSON per active level
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 || secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
           if [ -z "${GEMINI_API_KEY}" ]; then
-            echo "::error::GEMINI_API_KEY 시크릿이 비어 있습니다. GitHub 저장소 Settings → Secrets and variables → Actions → Repository secrets에 GEMINI_API_KEY가 등록되어 있는지 확인해 주세요. (Environment secrets가 아닌 Repository secrets에 등록해야 합니다.)"
+            echo "::error::GEMINI_API_KEY_2 시크릿이 비어 있습니다. GitHub 저장소 Settings → Secrets and variables → Actions → Repository secrets에 GEMINI_API_KEY_2가 등록되어 있는지 확인해 주세요. (Environment secrets가 아닌 Repository secrets에 등록해야 합니다.)"
             exit 1
           fi
           for LVL in ${{ steps.levels.outputs.list }}; do
