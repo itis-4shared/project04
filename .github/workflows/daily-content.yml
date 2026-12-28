@@ -2,8 +2,8 @@ name: Generate Daily JLPT Content
 
 on:
   schedule:
-    # 매일 한국시간(KST, UTC+9) 오전 6시 30분 = UTC 21시 30분
-    - cron: '30 21 * * *'
+    # 매일 한국시간(KST, UTC+9) 오전 5시 45분 = UTC 20시 45분 (GitHub 큐 지연 감안 시 오전 6시 전후 완료 목표)
+    - cron: '45 20 * * *'
   workflow_dispatch:
     inputs:
       force:
@@ -57,6 +57,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
+          if [ -z "${GEMINI_API_KEY}" ]; then
+            echo "::error::GEMINI_API_KEY 시크릿이 비어 있습니다. GitHub 저장소 Settings → Secrets and variables → Actions → Repository secrets에 GEMINI_API_KEY가 등록되어 있는지 확인해 주세요. (Environment secrets가 아닌 Repository secrets에 등록해야 합니다.)"
+            exit 1
+          fi
           for LVL in ${{ steps.levels.outputs.list }}; do
             echo "=== Generating daily content for ${LVL} ==="
             if [ "${{ inputs.force }}" = "true" ]; then
