@@ -1,0 +1,14 @@
+{
+  "latestDay": 1,
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-28",
+      "file": "data/n5/day-001.json",
+      "theme": "기초 일상과 학교 생활",
+      "wordCount": 10,
+      "quizCount": 10
+    }
+  ],
+  "studiedWords": ["学校", "先生", "電車", "天気", "時間", "友達", "家族", "買い物", "食べ物", "飲み物"]
+}

@@ -1,0 +1,91 @@
+name: Generate Weekly JLPT Quiz
+
+on:
+  schedule:
+    # 매주 일요일 한국시간(KST, UTC+9) 오전 6시 30분 = 토요일 UTC 21시 30분
+    - cron: '30 21 * * 6'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '이미 이번 주차 데이터가 있어도 강제로 다시 생성'
+        required: false
+        default: false
+        type: boolean
+      levels:
+        description: '수동 생성할 레벨 목록 (예: N5,N3 / 비우면 Supabase active_levels 조회)'
+        required: false
+        default: ''
+        type: string
+
+env:
+  TZ: Asia/Seoul
+
+permissions:
+  contents: write
+
+jobs:
+  generate-weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Resolve active JLPT levels
+        id: levels
+        env:
+          INPUT_LEVELS: ${{ inputs.levels }}
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          RESOLVED=$(node scripts/resolve_active_levels.mjs)
+          echo "Target levels: ${RESOLVED}"
+          echo "list=${RESOLVED}" >> "$GITHUB_OUTPUT"
+
+      - name: Generate weekly JLPT quiz JSON per active level
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          for LVL in ${{ steps.levels.outputs.list }}; do
+            echo "=== Generating weekly quiz for ${LVL} ==="
+            if [ "${{ inputs.force }}" = "true" ]; then
+              node scripts/generate_weekly.mjs --level "${LVL}" --force
+            else
+              node scripts/generate_weekly.mjs --level "${LVL}"
+            fi
+          done
+
+      - name: Commit and push weekly quiz content
+        run: |
+          if [ -z "$(git status --porcelain public/data/)" ]; then
+            echo "No new weekly quiz changes to commit."
+            exit 0
+          fi
+
+          for LVL in ${{ steps.levels.outputs.list }}; do
+            LOWER=$(echo "${LVL}" | tr '[:upper:]' '[:lower:]')
+            W_IDX_FILE="public/data/${LOWER}/weekly/index.json"
+            if [ -f "${W_IDX_FILE}" ]; then
+              LATEST_WEEK=$(node -e "const fs=require('fs'); console.log(JSON.parse(fs.readFileSync('${W_IDX_FILE}','utf8')).latestWeekId || '');")
+              if [ -n "${LATEST_WEEK}" ]; then
+                node scripts/generate_weekly.mjs --level "${LVL}" --validate-only "public/data/${LOWER}/weekly/week-${LATEST_WEEK}.json"
+              fi
+            fi
+          done
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          git commit -m "chore(content): add weekly JLPT quiz (${{ steps.levels.outputs.list }})"
+          git push origin main

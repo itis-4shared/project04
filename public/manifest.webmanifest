@@ -1,0 +1,19 @@
+{
+  "name": "JLPT 일일 학습 PWA",
+  "short_name": "JLPT 학습",
+  "description": "JLPT N5~N1 일일 10단어 학습, 5유형 실전 퀴즈, SRS 복습 및 사용자별 동기화 PWA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf9ed",
+  "theme_color": "#fdf9ed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

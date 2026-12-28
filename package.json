@@ -1,0 +1,31 @@
+{
+  "name": "jlpt-multi-daily-pwa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "generate:daily": "node scripts/generate_daily.mjs",
+    "validate:data": "node scripts/generate_daily.mjs --level N3 --validate-only public/data/n3/day-042.json",
+    "generate:weekly": "node scripts/generate_weekly.mjs",
+    "validate:weekly": "node scripts/generate_weekly.mjs --level N3 --validate-only public/data/n3/weekly/week-2026-W52.json"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "kuromoji": "^0.1.2",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

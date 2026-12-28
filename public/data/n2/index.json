@@ -1,0 +1,14 @@
+{
+  "latestDay": 1,
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-28",
+      "file": "data/n2/day-001.json",
+      "theme": "비즈니스 분석과 전략 소통",
+      "wordCount": 10,
+      "quizCount": 10
+    }
+  ],
+  "studiedWords": ["把握", "検討", "確保", "推進", "削減", "対応", "見直す", "指摘", "促進", "網羅"]
+}

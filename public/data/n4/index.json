@@ -1,0 +1,14 @@
+{
+  "latestDay": 1,
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-28",
+      "file": "data/n4/day-001.json",
+      "theme": "일상 준비와 여행·외출",
+      "wordCount": 10,
+      "quizCount": 10
+    }
+  ],
+  "studiedWords": ["出発", "案内", "準備", "予約", "連絡", "経験", "約束", "交通", "安全", "習慣"]
+}

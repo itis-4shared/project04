@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-sub: #64748b;
+  --border: #e2e8f0;
+  --primary: #2563eb;
+  --primary-light: #eff6ff;
+  --correct-bg: #ecfdf5;
+  --correct-border: #10b981;
+  --correct-text: #065f46;
+  --wrong-bg: #fef2f2;
+  --wrong-border: #ef4444;
+  --wrong-text: #991b1b;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: var(--bg);
+  color: var(--text-main);
+  font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+    sans-serif;
+  line-height: 1.6;
+}
+
+.font-jp-serif {
+  font-family: 'Noto Serif JP', 'Noto Sans JP', serif;
+}
+
+.ruby-line {
+  line-height: 2.2;
+}
+
+.quiz-underline {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+  font-weight: 700;
+}
+
+ruby {
+  ruby-align: center;
+}
+
+rt {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 0.62em;
+  color: #475569;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.wrap-safe {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.keep-all {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}

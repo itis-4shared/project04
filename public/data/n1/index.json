@@ -1,0 +1,14 @@
+{
+  "latestDay": 1,
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-28",
+      "file": "data/n1/day-001.json",
+      "theme": "논설·사회 담론 고급 어휘",
+      "wordCount": 10,
+      "quizCount": 10
+    }
+  ],
+  "studiedWords": ["顕著", "懸念", "抜本", "妥当", "齟齬", "払拭", "刷新", "示唆", "踏襲", "喚起"]
+}
