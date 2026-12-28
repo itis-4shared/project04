@@ -9,6 +9,13 @@ description: JLPT N3 일일 10단어 데이터, 5유형 퀴즈 JSON 스키마, G
 - `words`: exactly 10 items
   - `id`, `kanji`, `reading` (hiragana only), `meaning_ko`
   - `shinjitai_note`: string (신자체 특징·부수·어원 설명, 한국어 발음 표기 금지)
+  - `kanji_details`: array (단어의 각 고유 한자별 구성 원리 — 가나·반복부호 `々` 제외)
+    - `char`: string (단일 한자)
+    - `hun_eum`: string (한국어 한자 훈음, 예: `배울 학`)
+    - `radical`: string (부수, 예: `子(아들 자)`)
+    - `formation`: `'상형자' | '지사자' | '회의자' | '형성자'` (육서 구성 원리)
+    - `breakdown`: string (의부/성부·자원 분해 설명, 일본어 한글 발음 표기 금지)
+    - `shinjitai?`: string (신자체/구자체 비교, 해당 시 기재)
   - `example`: `{ jp_ruby: string, ko: string }` (`jp_ruby`는 `漢[かん]字[じ]` 형태 마크업 사용 후 `RubyText`에서 파싱)
 - `quizzes`: 5 types (`kanji_reading`, `kanji_writing`, `context_usage`, `synonym`, `grammar_usage`), each with:
   - `id`, `type`, `prompt_ruby`, `choices` (4 items), `answer_index`, `explanation_ko`

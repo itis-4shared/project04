@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
+import { AdminMembersView } from './components/AdminMembersView';
 import { AuthView } from './components/AuthView';
 import { BottomNav } from './components/BottomNav';
 import { Header } from './components/Header';
@@ -67,8 +68,11 @@ export default function App() {
   const [profileLoading, setProfileLoading] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
   const [showLevelPicker, setShowLevelPicker] = useState(false);
+  const [showAdminPanel, setShowAdminPanel] = useState(false);
   const [isSavingLevel, setIsSavingLevel] = useState(false);
   const [levelError, setLevelError] = useState<string | null>(null);
+
+  const isAdmin = session?.user?.app_metadata?.role === 'admin';
 
   const [activeTab, setActiveTab] = useState<ActiveTab>('study');
   const [contentIndex, setContentIndex] = useState<ContentIndex | null>(null);
@@ -135,6 +139,7 @@ export default function App() {
           setProfile(null);
           setProfileError(null);
           setShowLevelPicker(false);
+          setShowAdminPanel(false);
           resetStudyState();
         }
       }
@@ -551,10 +556,18 @@ export default function App() {
         </div>
       </div>
     );
+  } else if (isAdmin && showAdminPanel) {
+    body = (
+      <AdminMembersView
+        onClose={() => setShowAdminPanel(false)}
+        onLogout={handleLogout}
+      />
+    );
   } else if (!profile.jlptLevel || showLevelPicker) {
     body = (
       <LevelSelectView
         username={profile.username}
+        isAdmin={isAdmin}
         currentLevel={profile.jlptLevel}
         progressByLevel={profile.progressByLevel}
         isSaving={isSavingLevel}
@@ -568,6 +581,7 @@ export default function App() {
               }
             : undefined
         }
+        onOpenAdmin={() => setShowAdminPanel(true)}
         onLogout={handleLogout}
       />
     );
@@ -600,6 +614,7 @@ export default function App() {
           <>
             <Header
               username={profile.username}
+              isAdmin={isAdmin}
               level={profile.jlptLevel}
               day={dayData.day}
               date={dayData.date}
@@ -610,6 +625,7 @@ export default function App() {
                 setLevelError(null);
                 setShowLevelPicker(true);
               }}
+              onOpenAdmin={() => setShowAdminPanel(true)}
               onLogout={handleLogout}
             />
 

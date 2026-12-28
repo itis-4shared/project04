@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import {
   isSupabaseConfigured,
   normalizeUsername,
@@ -6,6 +6,8 @@ import {
   usernameToAuthEmail,
   validateUsername,
 } from '../lib/supabase';
+import type { SignupCapacity } from '../types/study';
+import { fetchSignupCapacity } from '../utils/supabaseStorage';
 
 interface AuthViewProps {
   onAuthenticated: () => void;
@@ -15,6 +17,16 @@ type AuthMode = 'login' | 'signup';
 
 function mapAuthError(message: string, mode: AuthMode): { kind: 'error' | 'info'; text: string } {
   const lower = message.toLowerCase();
+  if (
+    lower.includes('signup_capacity_full') ||
+    lower.includes('최대 회원 수') ||
+    lower.includes('database error saving new user')
+  ) {
+    return {
+      kind: 'error',
+      text: '현재 초기 베타 정원(최대 5명)이 마감되어 신규 가입할 수 없습니다.',
+    };
+  }
   if (lower.includes('already registered') || lower.includes('user already exists')) {
     return { kind: 'error', text: '이미 사용 중인 아이디입니다. 다른 아이디를 입력해 주세요.' };
   }
@@ -48,13 +60,28 @@ export function AuthView({ onAuthenticated }: AuthViewProps) {
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [capacity, setCapacity] = useState<SignupCapacity | null>(null);
   const [notice, setNotice] = useState<{ kind: 'error' | 'info'; text: string } | null>(null);
+
+  const refreshCapacity = useCallback(async () => {
+    const info = await fetchSignupCapacity();
+    if (info) setCapacity(info);
+  }, []);
+
+  useEffect(() => {
+    refreshCapacity();
+  }, [refreshCapacity]);
 
   const handleModeSwitch = (nextMode: AuthMode) => {
     setMode(nextMode);
     setNotice(null);
     setConfirmPassword('');
+    if (nextMode === 'signup') {
+      refreshCapacity();
+    }
   };
+
+  const isSignupClosed = mode === 'signup' && Boolean(capacity?.is_full);
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -64,6 +91,14 @@ export function AuthView({ onAuthenticated }: AuthViewProps) {
       setNotice({
         kind: 'error',
         text: 'Supabase 환경 변수(VITE_SUPABASE_URL / VITE_SUPABASE_PUBLISHABLE_KEY)가 설정되어 있지 않습니다.',
+      });
+      return;
+    }
+
+    if (mode === 'signup' && capacity?.is_full) {
+      setNotice({
+        kind: 'error',
+        text: `현재 초기 베타 정원(최대 ${capacity.max_users}명)이 마감되어 신규 가입할 수 없습니다.`,
       });
       return;
     }
@@ -100,6 +135,7 @@ export function AuthView({ onAuthenticated }: AuthViewProps) {
 
         if (error) {
           setNotice(mapAuthError(error.message, 'signup'));
+          refreshCapacity();
           return;
         }
 
@@ -181,6 +217,21 @@ export function AuthView({ onAuthenticated }: AuthViewProps) {
           </button>
         </div>
 
+        {mode === 'signup' && capacity && (
+          <div
+            role="status"
+            className={`mb-3 rounded-xl border px-3.5 py-2.5 text-center text-[0.8rem] font-bold keep-all ${
+              capacity.is_full
+                ? 'border-[var(--wrong-border)] bg-[var(--wrong-bg)] text-[var(--wrong-text)]'
+                : 'border-[#bfdbfe] bg-[var(--primary-light)] text-[var(--primary)]'
+            }`}
+          >
+            {capacity.is_full
+              ? `현재 초기 베타 정원(최대 ${capacity.max_users}명)이 마감되어 신규 가입할 수 없습니다.`
+              : `초기 베타 정원: ${capacity.current_users} / ${capacity.max_users}명`}
+          </div>
+        )}
+
         <form onSubmit={handleSubmit} className="flex flex-col gap-3">
           <div>
             <label
@@ -256,15 +307,17 @@ export function AuthView({ onAuthenticated }: AuthViewProps) {
 
           <button
             type="submit"
-            disabled={isSubmitting}
-            className="mt-1 min-h-[48px] w-full rounded-xl bg-[var(--primary)] px-4 py-3 text-[0.96rem] font-bold text-white shadow-sm transition-opacity hover:opacity-95 disabled:opacity-60"
+            disabled={isSubmitting || isSignupClosed}
+            className="mt-1 min-h-[48px] w-full rounded-xl bg-[var(--primary)] px-4 py-3 text-[0.96rem] font-bold text-white shadow-sm transition-opacity hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-50"
           >
             {isSubmitting
               ? mode === 'signup'
                 ? '가입 처리 중...'
                 : '로그인 중...'
               : mode === 'signup'
-                ? '아이디로 바로 시작하기'
+                ? isSignupClosed
+                  ? '베타 정원 마감'
+                  : '아이디로 바로 시작하기'
                 : '로그인'}
           </button>
         </form>

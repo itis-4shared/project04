@@ -1,6 +1,13 @@
-import type { SrsStateMap, WordItem } from '../types/study';
+import type { KanjiFormation, SrsStateMap, WordItem } from '../types/study';
 import { RubyText } from './RubyText';
 import { SpeakButton } from './SpeakButton';
+
+const FORMATION_BADGE_STYLES: Record<KanjiFormation, string> = {
+  형성자: 'border-[#bfdbfe] bg-[#eff6ff] text-[#1d4ed8]',
+  회의자: 'border-[#a7f3d0] bg-[#ecfdf5] text-[#047857]',
+  상형자: 'border-[#fed7aa] bg-[#fff7ed] text-[#c2410c]',
+  지사자: 'border-[#ddd6fe] bg-[#f5f3ff] text-[#6d28d9]',
+};
 
 interface WordStudyViewProps {
   words: WordItem[];
@@ -121,11 +128,51 @@ export function WordStudyView({
 
               <div className="mt-3 rounded-xl border border-[var(--border)] bg-[#f8fafc] p-3">
                 <p className="m-0 mb-1 text-[0.74rem] font-bold text-[var(--text-sub)]">
-                  신자체 · 어원 포인트
+                  신자체 · 한자 구성 원리
                 </p>
                 <p className="m-0 text-[0.84rem] leading-[1.65] text-[#334155] keep-all">
                   {word.shinjitai_note}
                 </p>
+
+                {word.kanji_details && word.kanji_details.length > 0 && (
+                  <div className="mt-2.5 flex flex-col gap-2">
+                    {word.kanji_details.map((detail) => (
+                      <div
+                        key={`${word.id}-${detail.char}`}
+                        className="flex min-w-0 items-start gap-2.5 rounded-xl border border-[var(--border)] bg-white p-2.5"
+                      >
+                        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[var(--border)] bg-[#f8fafc] font-jp-serif text-[1.45rem] font-bold leading-none text-[var(--text-main)]">
+                          {detail.char}
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <span className="text-[0.84rem] font-bold text-[var(--text-main)]">
+                              {detail.hun_eum}
+                            </span>
+                            <span
+                              className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[0.68rem] font-bold ${
+                                FORMATION_BADGE_STYLES[detail.formation]
+                              }`}
+                            >
+                              {detail.formation}
+                            </span>
+                            <span className="inline-flex items-center rounded-full border border-[var(--border)] bg-[#f1f5f9] px-2 py-0.5 text-[0.68rem] font-medium text-[#334155]">
+                              부수: {detail.radical}
+                            </span>
+                            {detail.shinjitai && (
+                              <span className="inline-flex items-center rounded-full border border-[#fde68a] bg-[#fffbeb] px-2 py-0.5 text-[0.68rem] font-bold text-[#92400e]">
+                                {detail.shinjitai}
+                              </span>
+                            )}
+                          </div>
+                          <p className="mt-1 mb-0 text-[0.8rem] leading-[1.55] text-[#475569] keep-all">
+                            {detail.breakdown}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
 
               <div className="mt-2.5 rounded-xl border border-[#dbeafe] bg-[#eff6ff]/70 p-3">

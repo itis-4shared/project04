@@ -3,9 +3,11 @@ import {
   JLPT_LEVELS,
   type AccuracyLogEntry,
   type AccuracyLogMap,
+  type AdminMemberOverview,
   type JlptLevel,
   type QuizResultItem,
   type QuizResultRecord,
+  type SignupCapacity,
   type SrsCardState,
   type SrsStateMap,
   type TypeAccuracyMap,
@@ -762,4 +764,36 @@ export async function hydrateUserLevelStorage(
 
 export function clearActiveSyncContext(): void {
   activeSyncContext = null;
+}
+
+/**
+ * Fetches current/max signup capacity from Supabase (zero-PII public RPC).
+ */
+export async function fetchSignupCapacity(): Promise<SignupCapacity | null> {
+  if (!supabase) return null;
+  const { data, error } = await supabase.rpc('get_signup_capacity');
+  if (error || !data || typeof data !== 'object') {
+    if (error) console.warn('[get_signup_capacity]', error.message);
+    return null;
+  }
+  const parsed = data as Partial<SignupCapacity>;
+  return {
+    current_users: Number(parsed.current_users) || 0,
+    max_users: Number(parsed.max_users) || 5,
+    is_full: Boolean(parsed.is_full),
+  };
+}
+
+/**
+ * Fetches member overview rows for admin accounts (`app_metadata.role = 'admin'`).
+ */
+export async function fetchAdminMemberOverview(): Promise<AdminMemberOverview[]> {
+  if (!supabase) {
+    throw new Error('Supabase 연결 설정이 되어 있지 않습니다.');
+  }
+  const { data, error } = await supabase.rpc('get_admin_member_overview');
+  if (error) {
+    throw error;
+  }
+  return Array.isArray(data) ? (data as AdminMemberOverview[]) : [];
 }

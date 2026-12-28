@@ -42,6 +42,27 @@ export interface UserProfile {
   showFurigana: boolean;
 }
 
+export interface SignupCapacity {
+  current_users: number;
+  max_users: number;
+  is_full: boolean;
+}
+
+export interface AdminMemberOverview {
+  user_id: string;
+  username: string;
+  is_admin: boolean;
+  jlpt_level: JlptLevel | null;
+  current_day: number;
+  progress_by_level: Partial<Record<JlptLevel, number>>;
+  studied_word_count: number;
+  srs_card_count: number;
+  quiz_count: number;
+  last_study_at: string | null;
+  created_at: string;
+  last_sign_in_at: string | null;
+}
+
 export type QuizType =
   | 'kanji_reading'
   | 'kanji_writing'
@@ -78,6 +99,17 @@ export interface WordExample {
   ko: string;
 }
 
+export type KanjiFormation = '상형자' | '지사자' | '회의자' | '형성자';
+
+export interface KanjiDetail {
+  char: string;
+  hun_eum: string;
+  radical: string;
+  formation: KanjiFormation;
+  breakdown: string;
+  shinjitai?: string;
+}
+
 export interface WordItem {
   id: string;
   kanji: string;
@@ -85,6 +117,7 @@ export interface WordItem {
   reading: string;
   meaning_ko: string;
   shinjitai_note: string;
+  kanji_details?: KanjiDetail[];
   example: WordExample;
 }
 

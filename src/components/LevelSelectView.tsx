@@ -2,23 +2,27 @@ import { JLPT_LEVELS, JLPT_LEVEL_INFO, type JlptLevel } from '../types/study';
 
 interface LevelSelectViewProps {
   username: string;
+  isAdmin?: boolean;
   currentLevel: JlptLevel | null;
   progressByLevel: Partial<Record<JlptLevel, number>>;
   isSaving: boolean;
   errorMessage?: string | null;
   onSelectLevel: (level: JlptLevel) => void;
   onCancel?: () => void;
+  onOpenAdmin?: () => void;
   onLogout: () => void;
 }
 
 export function LevelSelectView({
   username,
+  isAdmin = false,
   currentLevel,
   progressByLevel,
   isSaving,
   errorMessage,
   onSelectLevel,
   onCancel,
+  onOpenAdmin,
   onLogout,
 }: LevelSelectViewProps) {
   const isOnboarding = currentLevel === null;
@@ -30,14 +34,26 @@ export function LevelSelectView({
           <span className="inline-flex items-center rounded-full bg-[var(--primary-light)] px-2.5 py-1 text-[0.76rem] font-bold text-[var(--primary)]">
             @{username}
           </span>
-          <button
-            type="button"
-            onClick={onLogout}
-            disabled={isSaving}
-            className="min-h-[44px] rounded-xl border border-[var(--border)] bg-[#f8fafc] px-3 text-[0.8rem] font-bold text-[var(--text-sub)] hover:bg-[#f1f5f9]"
-          >
-            로그아웃
-          </button>
+          <div className="flex items-center gap-1.5">
+            {isAdmin && onOpenAdmin && (
+              <button
+                type="button"
+                onClick={onOpenAdmin}
+                disabled={isSaving}
+                className="min-h-[44px] rounded-xl border border-[#fde68a] bg-[#fffbeb] px-3 text-[0.8rem] font-bold text-[#92400e] hover:bg-[#fef3c7]"
+              >
+                회원 현황
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={onLogout}
+              disabled={isSaving}
+              className="min-h-[44px] rounded-xl border border-[var(--border)] bg-[#f8fafc] px-3 text-[0.8rem] font-bold text-[var(--text-sub)] hover:bg-[#f1f5f9]"
+            >
+              로그아웃
+            </button>
+          </div>
         </div>
 
         <h1 className="m-0 text-[1.22rem] font-bold text-[var(--text-main)] keep-all">

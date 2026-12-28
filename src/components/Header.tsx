@@ -2,6 +2,7 @@ import type { DayIndexEntry, JlptLevel } from '../types/study';
 
 interface HeaderProps {
   username: string;
+  isAdmin?: boolean;
   level: JlptLevel;
   day: number;
   date: string;
@@ -9,11 +10,13 @@ interface HeaderProps {
   availableDays: DayIndexEntry[];
   onSelectDay: (day: number) => void;
   onOpenLevelPicker: () => void;
+  onOpenAdmin?: () => void;
   onLogout: () => void;
 }
 
 export function Header({
   username,
+  isAdmin = false,
   level,
   day,
   date,
@@ -21,6 +24,7 @@ export function Header({
   availableDays,
   onSelectDay,
   onOpenLevelPicker,
+  onOpenAdmin,
   onLogout,
 }: HeaderProps) {
   const hasMultipleDays = availableDays.length > 1;
@@ -44,13 +48,24 @@ export function Header({
           </button>
         </div>
 
-        <button
-          type="button"
-          onClick={onLogout}
-          className="min-h-[44px] shrink-0 rounded-xl border border-[var(--border)] bg-[#f8fafc] px-2.5 text-[0.76rem] font-bold text-[var(--text-sub)] hover:bg-[#f1f5f9]"
-        >
-          로그아웃
-        </button>
+        <div className="flex shrink-0 items-center gap-1.5">
+          {isAdmin && onOpenAdmin && (
+            <button
+              type="button"
+              onClick={onOpenAdmin}
+              className="min-h-[44px] shrink-0 rounded-xl border border-[#fde68a] bg-[#fffbeb] px-2.5 text-[0.76rem] font-bold text-[#92400e] hover:bg-[#fef3c7]"
+            >
+              회원 현황
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={onLogout}
+            className="min-h-[44px] shrink-0 rounded-xl border border-[var(--border)] bg-[#f8fafc] px-2.5 text-[0.76rem] font-bold text-[var(--text-sub)] hover:bg-[#f1f5f9]"
+          >
+            로그아웃
+          </button>
+        </div>
       </div>
 
       <div className="rounded-2xl border border-[var(--border)] bg-[var(--card-bg)] px-4 py-4 text-center shadow-[0_2px_8px_rgba(15,23,42,0.04)]">
