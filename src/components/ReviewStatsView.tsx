@@ -44,11 +44,16 @@ export function ReviewStatsView({
     return Object.values(accuracyLog)
       .map((entry) => ({
         ...entry,
-        rate: entry.attempts > 0 ? (entry.correct / entry.attempts) * 100 : 0,
+        rate: entry.attempts > 0 ? (entry.correct / entry.attempts) * 100 : -1,
       }))
       .sort((a, b) => {
-        if (a.rate !== b.rate) return a.rate - b.rate;
-        if (b.wrong !== a.wrong) return b.wrong - a.wrong;
+        const aTested = a.attempts > 0;
+        const bTested = b.attempts > 0;
+        if (aTested !== bTested) return aTested ? -1 : 1;
+        if (aTested && bTested) {
+          if (a.rate !== b.rate) return a.rate - b.rate;
+          if (b.wrong !== a.wrong) return b.wrong - a.wrong;
+        }
         return a.word.localeCompare(b.word, 'ja');
       });
   }, [accuracyLog]);
@@ -281,9 +286,11 @@ export function ReviewStatsView({
           </div>
         ) : (
           visibleEntries.map((item) => {
-            const rateStr = item.rate.toFixed(1);
-            const badgeStyle =
-              item.rate < 80
+            const isTested = item.attempts > 0;
+            const rateLabel = isTested ? `${item.rate.toFixed(1)}%` : '학습 완료';
+            const badgeStyle = !isTested
+              ? 'border-[var(--border)] bg-[#f8fafc] text-[var(--text-sub)]'
+              : item.rate < 80
                 ? 'border-[#fecaca] bg-[var(--wrong-bg)] text-[var(--wrong-text)]'
                 : item.rate < 100
                   ? 'border-[#fde68a] bg-[#fffbeb] text-[#92400e]'
@@ -313,15 +320,21 @@ export function ReviewStatsView({
                   <span
                     className={`shrink-0 rounded-full border px-2.5 py-0.5 text-[0.76rem] font-bold ${badgeStyle}`}
                   >
-                    {rateStr}%
+                    {rateLabel}
                   </span>
                 </div>
 
                 <div className="mt-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[0.78rem] text-[var(--text-sub)]">
                   <span>
-                    정답 <strong className="text-[var(--correct-text)]">{item.correct}</strong> /
-                    시도 <strong>{item.attempts}</strong> (오답{' '}
-                    <strong className="text-[var(--wrong-text)]">{item.wrong}</strong>)
+                    {isTested ? (
+                      <>
+                        정답 <strong className="text-[var(--correct-text)]">{item.correct}</strong> /
+                        시도 <strong>{item.attempts}</strong> (오답{' '}
+                        <strong className="text-[var(--wrong-text)]">{item.wrong}</strong>)
+                      </>
+                    ) : (
+                      <span>미응시 · 남은 단어로 새 5문제에서 점검 가능</span>
+                    )}
                   </span>
                   <span>최근: {item.lastDate}</span>
                 </div>

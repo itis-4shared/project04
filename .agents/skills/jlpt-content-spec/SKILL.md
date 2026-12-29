@@ -3,13 +3,17 @@ name: jlpt-content-spec
 description: JLPT N3 일일 10단어 데이터, 5유형 퀴즈 JSON 스키마, Gemini 생성 프롬프트 또는 NotebookLM 내보내기 포맷을 작성하거나 수정할 때 사용합니다.
 ---
 
+## Shared Kanji Dictionary (`public/data/kanji-dict.json`)
+- 공용 상용한자 사전 (`Record<string, KanjiDetail>`).
+- 신규 Item-Bank 회차(`day-NNN.json`)는 한자 상세를 중복 저장하지 않고 클라이언트(`src/utils/kanjiDict.ts`)가 `kanji-dict.json`에서 자동 매핑합니다. (기존 회차의 인라인 `kanji_details`도 하위 호환 유지)
+
 ## Daily JSON Schema (`public/data/{n5,n4,n3,n2,n1}/day-NNN.json`)
 - `day`: number (e.g., 42)
 - `date`: string (`YYYY-MM-DD`)
 - `words`: exactly 10 items (레벨별 한자 단어 + 카타카나/히라가나 필수 단어 조합)
   - `id`, `kanji`, `ruby` (순수 가나 단어는 `kanji`와 동일, 후리가나 없음), `reading` (한자 단어는 히라가나 전용, 가나 단어는 히라가나/카타카나), `meaning_ko`
   - `shinjitai_note`: string (한자 포함 단어만 작성 — 신자체 특징·부수·어원 설명, 일본어 한글 발음 표기 금지 / 순수 가나 단어는 `""`)
-  - `kanji_details`: array (한자 포함 단어의 각 고유 한자별 구성 원리 — 가나·반복부호 `々` 제외 / 순수 가나 단어는 `[]`)
+  - `kanji_details?`: array (옵션 — 생략 시 `public/data/kanji-dict.json`에서 자동 매핑. 인라인 작성 시 한자 포함 단어의 각 고유 한자별 구성 원리, 가나·반복부호 `々` 제외 / 순수 가나 단어는 `[]`)
     - `char`: string (단일 한자)
     - `hun_eum`: string (한국어 한자 훈음, 예: `배울 학`)
     - `radical`: string (부수, 예: `子(아들 자)`)
@@ -17,9 +21,11 @@ description: JLPT N3 일일 10단어 데이터, 5유형 퀴즈 JSON 스키마, G
     - `breakdown`: string (의부/성부·자원 분해 설명, 일본어 한글 발음 표기 금지)
     - `shinjitai?`: string (신자체/구자체 비교, 해당 시 기재)
   - `example`: `{ jp_ruby: string, ko: string }` (`jp_ruby`는 `漢[かん]字[じ]` 형태 마크업 사용 후 `RubyText`에서 파싱; 모든 보조 어휘·문법도 해당 JLPT 레벨 난이도 준수)
-- `quizzes`: exactly 5 items (5대 유형 `kanji_reading`, `kanji_writing`, `context_usage`, `synonym`, `grammar_usage` 각 1문항씩; `kanji_reading`/`kanji_writing`은 한자 포함 단어 대상), each with:
-  - `id`, `type`, `prompt_ruby`, `choices` (4 items), `answer_index`, `explanation_ko`
-- 퀴즈 채점 시 Supabase DB에 정답률·유형별 통계·현재 Day·오답 SRS가 자동 저장되며, 상단 배너는 `{correct}/{total} 정답 ({pct}%)`만 간결히 표시합니다.
+- `quizzes`: 5 items (레거시 회차: 5대 유형 각 1문항) **또는** 10 items (Item-Bank 회차: 단어별 1문항씩 총 10문항, 5대 유형 각 2문항씩)
+  - 클라이언트는 `src/utils/dailyQuizSelector.ts`로 매 세션 5문항(5대 유형 각 1문항)을 미출제·미응시·오답 우선 추출합니다.
+  - `kanji_reading`/`kanji_writing`은 한자 포함 단어 대상.
+  - each with: `id`, `type`, `prompt_ruby`, `choices` (4 items), `answer_index`, `explanation_ko`
+- 퀴즈 채점 시 해당 Day 10단어 전체가 `user_word_stats`에 누적 등록되며(출제 5단어는 정답률 갱신, 미출제 5단어는 `attempts: 0`), 유형별 통계·현재 Day·오답 SRS가 자동 저장됩니다. 상단 배너는 `{correct}/{total} 정답 ({pct}%)`만 간결히 표시합니다.
 
 ## NotebookLM Export Template
 - Header: `# JLPT {LEVEL} Day {day} 학습 및 퀴즈 결과 ({date})`

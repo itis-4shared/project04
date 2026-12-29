@@ -102,14 +102,42 @@ export function saveAccuracyLog(log: AccuracyLogMap): void {
 
 export function recordQuizToAccuracyLog(
   dayOrLabel: number | string,
-  items: QuizResultItem[]
+  items: QuizResultItem[],
+  allDayWords?: WordItem[]
 ): AccuracyLogMap {
   const log = loadAccuracyLog();
   const today = getTodayDateString();
   const label =
     typeof dayOrLabel === 'number' ? `Day ${dayOrLabel} 복습 퀴즈` : dayOrLabel;
+  const studyLabel =
+    typeof dayOrLabel === 'number' ? `Day ${dayOrLabel} 학습` : dayOrLabel;
   const dedupeToken =
     typeof dayOrLabel === 'number' ? `Day ${dayOrLabel}` : dayOrLabel;
+
+  // Register every word from the Day (including non-quizzed words with attempts: 0)
+  if (Array.isArray(allDayWords) && allDayWords.length > 0) {
+    for (const w of allDayWords) {
+      const key = w.kanji;
+      if (!log[key]) {
+        log[key] = {
+          word: w.kanji,
+          reading: w.reading,
+          meaning: w.meaning_ko,
+          attempts: 0,
+          correct: 0,
+          wrong: 0,
+          lastDate: today,
+          note: studyLabel,
+        };
+      } else {
+        const existingNote = log[key].note ?? '';
+        if (!existingNote.includes(dedupeToken)) {
+          log[key].note = existingNote ? `${existingNote} · ${studyLabel}` : studyLabel;
+        }
+        log[key].lastDate = today;
+      }
+    }
+  }
 
   for (const item of items) {
     const key = item.targetWord;

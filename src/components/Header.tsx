@@ -28,7 +28,13 @@ export function Header({
   onLogout,
 }: HeaderProps) {
   const hasMultipleDays = availableDays.length > 1;
-  const sortedDays = [...availableDays].sort((a, b) => b.day - a.day);
+  const sortedAsc = [...availableDays].sort((a, b) => a.day - b.day);
+  const currentIdx = sortedAsc.findIndex((entry) => entry.day === day);
+  const prevDay = currentIdx > 0 ? sortedAsc[currentIdx - 1].day : null;
+  const nextDay =
+    currentIdx !== -1 && currentIdx < sortedAsc.length - 1
+      ? sortedAsc[currentIdx + 1].day
+      : null;
 
   return (
     <header className="mb-4">
@@ -69,22 +75,42 @@ export function Header({
       </div>
 
       <div className="rounded-2xl border border-[var(--border)] bg-[var(--card-bg)] px-4 py-4 text-center shadow-[0_2px_8px_rgba(15,23,42,0.04)]">
-        <div className="mb-1.5 flex items-center justify-center gap-2">
+        <div className="mb-1.5 flex items-center justify-center gap-1.5">
           {hasMultipleDays ? (
-            <label className="inline-flex items-center gap-1.5">
-              <span className="sr-only">학습 회차 선택</span>
-              <select
-                value={day}
-                onChange={(e) => onSelectDay(Number(e.target.value))}
-                className="min-h-[44px] rounded-xl border border-[var(--primary)] bg-[var(--primary-light)] px-3 text-[0.84rem] font-bold text-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
+            <>
+              <button
+                type="button"
+                disabled={prevDay === null}
+                onClick={() => prevDay !== null && onSelectDay(prevDay)}
+                aria-label={prevDay !== null ? `이전 회차 Day ${prevDay}` : '이전 회차 없음'}
+                className="min-h-[44px] shrink-0 rounded-xl border border-[var(--border)] bg-[#f8fafc] px-2.5 text-[0.78rem] font-bold text-[var(--text-main)] transition-colors hover:bg-[#f1f5f9] disabled:cursor-not-allowed disabled:opacity-40"
               >
-                {sortedDays.map((entry) => (
-                  <option key={entry.day} value={entry.day}>
-                    Day {entry.day} ({entry.date})
-                  </option>
-                ))}
-              </select>
-            </label>
+                ◀ 이전
+              </button>
+              <label className="inline-flex min-w-0 flex-1 items-center justify-center">
+                <span className="sr-only">학습 회차 선택</span>
+                <select
+                  value={day}
+                  onChange={(e) => onSelectDay(Number(e.target.value))}
+                  className="min-h-[44px] w-full max-w-[210px] rounded-xl border border-[var(--primary)] bg-[var(--primary-light)] px-2.5 text-[0.82rem] font-bold text-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
+                >
+                  {sortedAsc.map((entry) => (
+                    <option key={entry.day} value={entry.day}>
+                      Day {entry.day} ({entry.date})
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <button
+                type="button"
+                disabled={nextDay === null}
+                onClick={() => nextDay !== null && onSelectDay(nextDay)}
+                aria-label={nextDay !== null ? `다음 회차 Day ${nextDay}` : '다음 회차 없음'}
+                className="min-h-[44px] shrink-0 rounded-xl border border-[var(--border)] bg-[#f8fafc] px-2.5 text-[0.78rem] font-bold text-[var(--text-main)] transition-colors hover:bg-[#f1f5f9] disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                다음 ▶
+              </button>
+            </>
           ) : (
             <>
               <span className="inline-flex shrink-0 items-center rounded-full bg-[var(--primary)] px-2.5 py-0.5 text-xs font-bold text-white">

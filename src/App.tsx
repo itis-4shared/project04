@@ -32,6 +32,7 @@ import type {
   WeeklyQuizResultRecord,
   WordItem,
 } from './types/study';
+import { attachKanjiDetailsToDay, loadKanjiDict } from './utils/kanjiDict';
 import { getLocalToday, isCardDue } from './utils/srs';
 import {
   applySrsReview,
@@ -179,11 +180,15 @@ export default function App() {
 
   const loadDayByEntry = useCallback(async (filePath: string) => {
     const base = import.meta.env.BASE_URL;
-    const dayRes = await fetch(`${base}${filePath}`);
+    const [dayRes, kanjiDict] = await Promise.all([
+      fetch(`${base}${filePath}`),
+      loadKanjiDict(),
+    ]);
     if (!dayRes.ok) {
       throw new Error(`회차 데이터를 불러오지 못했습니다. (HTTP ${dayRes.status})`);
     }
-    return (await dayRes.json()) as DayData;
+    const rawDay = (await dayRes.json()) as DayData;
+    return attachKanjiDetailsToDay(rawDay, kanjiDict);
   }, []);
 
   const loadWeekByEntry = useCallback(async (filePath: string) => {
@@ -238,8 +243,11 @@ export default function App() {
 
         const loadedDay = await loadDayByEntry(targetEntry.file);
 
-        // Preload up to 7 recent days for "내 최근 오답 복습"
-        const recentEntries = sortedAsc.slice(-7);
+        // Preload up to 10 studied/recent days for dynamic review & "내 최근 오답 복습"
+        const upToDay = Math.max(loadedDay.day, hydratedProfile.currentDay || 1);
+        const studiedWindow = sortedAsc.filter((d) => d.day <= upToDay).slice(-10);
+        const recentEntries =
+          studiedWindow.length > 0 ? studiedWindow : sortedAsc.slice(0, 10);
         const recentResults = await Promise.allSettled(
           recentEntries.map((entry) =>
             entry.day === loadedDay.day
@@ -346,6 +354,14 @@ export default function App() {
         setLoadError(null);
         const loadedDay = await loadDayByEntry(entry.file);
         setDayData(loadedDay);
+        setRecentDaysData((prev) => {
+          const map = new Map<number, DayData>();
+          for (const d of prev) map.set(d.day, d);
+          map.set(loadedDay.day, loadedDay);
+          return Array.from(map.values())
+            .sort((a, b) => a.day - b.day)
+            .slice(-10);
+        });
         if (activeUserId && activeLevel) {
           updateUserCurrentDay(activeUserId, activeLevel, targetDay);
           setProfile((prev) =>
@@ -427,9 +443,19 @@ export default function App() {
     setSrsState(updated);
   }, []);
 
+  const nextAvailableDay = useMemo(() => {
+    if (!contentIndex?.days?.length || !dayData) return null;
+    const sortedAsc = [...contentIndex.days].sort((a, b) => a.day - b.day);
+    return sortedAsc.find((d) => d.day > dayData.day)?.day ?? null;
+  }, [contentIndex?.days, dayData]);
+
   const handleCompleteQuiz = useCallback(
     (record: QuizResultRecord) => {
-      const updatedLog = recordQuizToAccuracyLog(record.day, record.items);
+      const updatedLog = recordQuizToAccuracyLog(
+        record.day,
+        record.items,
+        dayData?.words
+      );
       const updatedType = recordQuizToTypeAccuracy(record.items);
       setAccuracyLog(updatedLog);
       setTypeAccuracy(updatedType);
@@ -483,9 +509,17 @@ export default function App() {
     setLatestResult(loadQuizHistory()[0] ?? null);
   }, []);
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }, [activeTab]);
+
   const handleTabChange = useCallback((tab: ActiveTab) => {
     setActiveTab(tab);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
   }, []);
 
   let body: React.ReactNode;
@@ -624,7 +658,7 @@ export default function App() {
               {activeTab === 'study' && (
                 <WordStudyView
                   words={dayData.words}
-                  quizCount={dayData.quizzes.length}
+                  quizCount={Math.min(5, dayData.quizzes.length)}
                   showFurigana={showFurigana}
                   onToggleFurigana={handleToggleFurigana}
                   onStartQuiz={() => handleTabChange('quiz')}
@@ -635,6 +669,12 @@ export default function App() {
                 <QuizView
                   key={`${profile.jlptLevel}-${dayData.day}`}
                   dayData={dayData}
+                  accuracyLog={accuracyLog}
+                  nextDay={nextAvailableDay}
+                  onAdvanceNextDay={async (targetDay) => {
+                    await handleSelectDay(targetDay);
+                    handleTabChange('study');
+                  }}
                   onCompleteQuiz={handleCompleteQuiz}
                 />
               )}

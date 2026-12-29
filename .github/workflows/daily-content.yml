@@ -1,9 +1,6 @@
 name: Generate Daily JLPT Content
 
 on:
-  schedule:
-    # 매일 한국시간(KST, UTC+9) 오전 5시 45분 = UTC 20시 45분 (GitHub 큐 지연 감안 시 오전 6시 전후 완료 목표)
-    - cron: '45 20 * * *'
   workflow_dispatch:
     inputs:
       force:

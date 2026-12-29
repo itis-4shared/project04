@@ -640,7 +640,52 @@ export function detectKoreanPronunciation(value, fieldPath = 'root') {
 }
 
 /**
- * Validates a daily JLPT N3 JSON payload against the project schema and rules.
+ * Validates a single KanjiDetail object (shared by inline word.kanji_details and kanji-dict.json).
+ */
+export function validateKanjiDetail(detail, dPrefix = 'kanji_detail') {
+  const errors = [];
+  if (!detail || typeof detail !== 'object' || Array.isArray(detail)) {
+    return [`${dPrefix}: 객체가 아닙니다.`];
+  }
+  if (typeof detail.char !== 'string' || !SINGLE_KANJI_CHAR_RE.test(detail.char)) {
+    errors.push(
+      `${dPrefix}.char는 단일 한자여야 합니다. (현재: ${String(detail.char)})`
+    );
+  }
+  if (typeof detail.hun_eum !== 'string' || !detail.hun_eum.trim()) {
+    errors.push(`${dPrefix}.hun_eum이 비어 있습니다.`);
+  } else {
+    errors.push(...detectKoreanPronunciation(detail.hun_eum, `${dPrefix}.hun_eum`));
+  }
+  if (typeof detail.radical !== 'string' || !detail.radical.trim()) {
+    errors.push(`${dPrefix}.radical이 비어 있습니다.`);
+  } else {
+    errors.push(...detectKoreanPronunciation(detail.radical, `${dPrefix}.radical`));
+  }
+  if (!VALID_KANJI_FORMATIONS.includes(detail.formation)) {
+    errors.push(
+      `${dPrefix}.formation은 ${VALID_KANJI_FORMATIONS.join('/')} 중 하나여야 합니다. (현재: ${String(detail.formation)})`
+    );
+  }
+  if (typeof detail.breakdown !== 'string' || !detail.breakdown.trim()) {
+    errors.push(`${dPrefix}.breakdown이 비어 있습니다.`);
+  } else {
+    errors.push(...detectKoreanPronunciation(detail.breakdown, `${dPrefix}.breakdown`));
+  }
+  if (detail.shinjitai !== undefined) {
+    if (typeof detail.shinjitai !== 'string') {
+      errors.push(`${dPrefix}.shinjitai는 문자열이어야 합니다.`);
+    } else {
+      errors.push(...detectKoreanPronunciation(detail.shinjitai, `${dPrefix}.shinjitai`));
+    }
+  }
+  return errors;
+}
+
+/**
+ * Validates a daily JLPT JSON payload against the project schema and rules.
+ * Supports both legacy 5-question Days and 10-question Item-Bank Days, as well as
+ * shared `kanjiDict` lookups when inline `word.kanji_details` is omitted.
  */
 export function validateDayData(
   data,
@@ -650,6 +695,8 @@ export function validateDayData(
     studiedWords = [],
     allowSelfWords = new Set(),
     requireKanjiDetails = true,
+    expectedQuizCount = null,
+    kanjiDict = null,
   } = {}
 ) {
   const errors = [];
@@ -801,54 +848,16 @@ export function validateDayData(
               : []
           )
         );
-        if (!Array.isArray(word.kanji_details)) {
-          errors.push(`${prefix}.kanji_details는 배열이어야 합니다.`);
-        } else {
+        if (Array.isArray(word.kanji_details) && word.kanji_details.length > 0) {
           const detailByChar = new Map();
           word.kanji_details.forEach((detail, dIdx) => {
             const dPrefix = `${prefix}.kanji_details[${dIdx}]`;
-            if (!detail || typeof detail !== 'object' || Array.isArray(detail)) {
-              errors.push(`${dPrefix}: 객체가 아닙니다.`);
-              return;
-            }
-            if (typeof detail.char !== 'string' || !SINGLE_KANJI_CHAR_RE.test(detail.char)) {
-              errors.push(
-                `${dPrefix}.char는 단일 한자여야 합니다. (현재: ${String(detail.char)})`
-              );
-            } else if (detailByChar.has(detail.char)) {
-              errors.push(`${dPrefix}.char 중복: ${detail.char}`);
-            } else {
-              detailByChar.set(detail.char, detail);
-            }
-            if (typeof detail.hun_eum !== 'string' || !detail.hun_eum.trim()) {
-              errors.push(`${dPrefix}.hun_eum이 비어 있습니다.`);
-            } else {
-              errors.push(...detectKoreanPronunciation(detail.hun_eum, `${dPrefix}.hun_eum`));
-            }
-            if (typeof detail.radical !== 'string' || !detail.radical.trim()) {
-              errors.push(`${dPrefix}.radical이 비어 있습니다.`);
-            } else {
-              errors.push(...detectKoreanPronunciation(detail.radical, `${dPrefix}.radical`));
-            }
-            if (!VALID_KANJI_FORMATIONS.includes(detail.formation)) {
-              errors.push(
-                `${dPrefix}.formation은 ${VALID_KANJI_FORMATIONS.join('/')} 중 하나여야 합니다. (현재: ${String(detail.formation)})`
-              );
-            }
-            if (typeof detail.breakdown !== 'string' || !detail.breakdown.trim()) {
-              errors.push(`${dPrefix}.breakdown이 비어 있습니다.`);
-            } else {
-              errors.push(
-                ...detectKoreanPronunciation(detail.breakdown, `${dPrefix}.breakdown`)
-              );
-            }
-            if (detail.shinjitai !== undefined) {
-              if (typeof detail.shinjitai !== 'string') {
-                errors.push(`${dPrefix}.shinjitai는 문자열이어야 합니다.`);
+            errors.push(...validateKanjiDetail(detail, dPrefix));
+            if (detail && typeof detail === 'object' && typeof detail.char === 'string') {
+              if (detailByChar.has(detail.char)) {
+                errors.push(`${dPrefix}.char 중복: ${detail.char}`);
               } else {
-                errors.push(
-                  ...detectKoreanPronunciation(detail.shinjitai, `${dPrefix}.shinjitai`)
-                );
+                detailByChar.set(detail.char, detail);
               }
             }
           });
@@ -857,6 +866,17 @@ export function validateDayData(
               errors.push(`${prefix}.kanji_details에 한자 '${ch}' 항목이 누락되었습니다.`);
             }
           }
+        } else if (kanjiDict && typeof kanjiDict === 'object' && !Array.isArray(kanjiDict)) {
+          for (const ch of expectedKanjiChars) {
+            const shared = kanjiDict[ch];
+            if (!shared) {
+              errors.push(`${prefix}.kanjiDict['${ch}'] 공용 한자 사전에 항목이 누락되었습니다.`);
+            } else {
+              errors.push(...validateKanjiDetail(shared, `${prefix}.kanjiDict['${ch}']`));
+            }
+          }
+        } else if (requireKanjiDetails) {
+          errors.push(`${prefix}.kanji_details가 누락되었으며 공용 한자 사전 참조도 없습니다.`);
         }
       }
 
@@ -888,28 +908,42 @@ export function validateDayData(
     });
   }
 
+  const targetQuizCount =
+    expectedQuizCount !== null
+      ? expectedQuizCount
+      : Array.isArray(data.quizzes) && data.quizzes.length === 10
+        ? 10
+        : 5;
+  const minKanjiWords = targetQuizCount === 10 ? 4 : 2;
+  const expectedPerType = targetQuizCount / REQUIRED_QUIZ_TYPES.length;
+
   if (Array.isArray(data.words)) {
     const kanjiWordCount = data.words.filter(
       (w) => w && typeof w.kanji === 'string' && HAS_KANJI_RE.test(w.kanji)
     ).length;
-    if (kanjiWordCount < 2) {
+    if (kanjiWordCount < minKanjiWords) {
       errors.push(
-        `한자 읽기·표기 퀴즈 출제를 위해 한자가 포함된 단어가 최소 2개 이상 필요합니다. (현재: ${kanjiWordCount})`
+        `한자 읽기·표기 퀴즈 출제를 위해 한자가 포함된 단어가 최소 ${minKanjiWords}개 이상 필요합니다. (현재: ${kanjiWordCount})`
       );
     }
   }
 
   // Validate quizzes
-  if (!Array.isArray(data.quizzes) || data.quizzes.length !== 5) {
+  if (!Array.isArray(data.quizzes) || data.quizzes.length !== targetQuizCount) {
     errors.push(
-      `quizzes는 정확히 5문항이어야 합니다. (현재: ${
-        Array.isArray(data.quizzes) ? data.quizzes.length : 'not-array'
-      })`
+      expectedQuizCount !== null
+        ? `quizzes는 정확히 ${targetQuizCount}문항이어야 합니다. (현재: ${
+            Array.isArray(data.quizzes) ? data.quizzes.length : 'not-array'
+          })`
+        : `quizzes는 정확히 5문항 또는 10문항이어야 합니다. (현재: ${
+            Array.isArray(data.quizzes) ? data.quizzes.length : 'not-array'
+          })`
     );
   }
 
   const typeCounts = Object.fromEntries(REQUIRED_QUIZ_TYPES.map((t) => [t, 0]));
   const seenQuizIds = new Set();
+  const seenQuizWordIds = new Set();
 
   if (Array.isArray(data.quizzes)) {
     data.quizzes.forEach((quiz, idx) => {
@@ -937,6 +971,13 @@ export function validateDayData(
       if (!refWord) {
         errors.push(`${prefix}.word_id(${String(quiz.word_id)})가 words에 존재하지 않습니다.`);
       } else {
+        if (targetQuizCount === 10) {
+          if (seenQuizWordIds.has(quiz.word_id)) {
+            errors.push(`${prefix}.word_id 중복(10문항 풀은 단어당 1문항씩 출제): ${quiz.word_id}`);
+          } else {
+            seenQuizWordIds.add(quiz.word_id);
+          }
+        }
         if (quiz.targetWord !== refWord.kanji) {
           errors.push(
             `${prefix}.targetWord(${String(quiz.targetWord)})가 word.kanji(${refWord.kanji})와 불일치합니다.`
@@ -1106,9 +1147,9 @@ export function validateDayData(
   }
 
   for (const type of REQUIRED_QUIZ_TYPES) {
-    if (typeCounts[type] !== 1) {
+    if (typeCounts[type] !== expectedPerType) {
       errors.push(
-        `퀴즈 유형 ${type}는 정확히 1문항이어야 합니다. (현재: ${typeCounts[type]})`
+        `퀴즈 유형 ${type}는 정확히 ${expectedPerType}문항이어야 합니다. (현재: ${typeCounts[type]})`
       );
     }
   }

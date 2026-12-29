@@ -11,7 +11,10 @@
     "generate:daily": "node scripts/generate_daily.mjs",
     "validate:data": "node scripts/generate_daily.mjs --level N3 --validate-only public/data/n3/day-042.json",
     "generate:weekly": "node scripts/generate_weekly.mjs",
-    "validate:weekly": "node scripts/generate_weekly.mjs --level N3 --validate-only public/data/n3/weekly/week-2026-W52.json"
+    "validate:weekly": "node scripts/generate_weekly.mjs --level N3 --validate-only public/data/n3/weekly/week-2026-W52.json",
+    "bank:prepare": "node scripts/prepare_master_lists.mjs",
+    "bank:build": "node scripts/build_bank.mjs",
+    "bank:validate": "node scripts/build_bank.mjs --validate-all"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.121.0",

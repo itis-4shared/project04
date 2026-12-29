@@ -1,13 +1,15 @@
 import { useCallback, useMemo, useState } from 'react';
 import {
   QUIZ_TYPE_LABELS,
+  type AccuracyLogMap,
   type DayData,
   type QuizItem,
   type QuizResultItem,
   type QuizResultRecord,
 } from '../types/study';
+import { selectDailyQuizSet } from '../utils/dailyQuizSelector';
 import { shuffleArray } from '../utils/shuffle';
-import { getTodayDateString } from '../utils/storage';
+import { getTodayDateString, loadAccuracyLog } from '../utils/storage';
 import { RubyText } from './RubyText';
 import { SpeakButton } from './SpeakButton';
 
@@ -39,15 +41,28 @@ function buildShuffledQuiz(quizzes: QuizItem[]): ShuffledQuizQuestion[] {
 
 interface QuizViewProps {
   dayData: DayData;
+  accuracyLog: AccuracyLogMap;
+  nextDay?: number | null;
+  onAdvanceNextDay?: (day: number) => void;
   onCompleteQuiz: (record: QuizResultRecord) => void;
 }
 
-export function QuizView({ dayData, onCompleteQuiz }: QuizViewProps) {
+export function QuizView({
+  dayData,
+  accuracyLog,
+  nextDay = null,
+  onAdvanceNextDay,
+  onCompleteQuiz,
+}: QuizViewProps) {
+  const hasPool = dayData.quizzes.length > 5;
   const [questions, setQuestions] = useState<ShuffledQuizQuestion[]>(() =>
-    buildShuffledQuiz(dayData.quizzes)
+    buildShuffledQuiz(selectDailyQuizSet(dayData, accuracyLog))
+  );
+  const [seenQuizIds, setSeenQuizIds] = useState<Set<number>>(
+    () => new Set(questions.map((q) => q.id))
   );
   const [selectedIndices, setSelectedIndices] = useState<Array<number | null>>(() =>
-    dayData.quizzes.map(() => null)
+    questions.map(() => null)
   );
   const [isGraded, setIsGraded] = useState(false);
   const [warningMsg, setWarningMsg] = useState('');
@@ -82,7 +97,7 @@ export function QuizView({ dayData, onCompleteQuiz }: QuizViewProps) {
     const firstUnanswered = selectedIndices.findIndex((idx) => idx === null);
     if (firstUnanswered !== -1) {
       setWarningMsg(
-        `아직 풀지 않은 문항이 있습니다. (Q${questions[firstUnanswered].id}부터 확인해 주세요.)`
+        `아직 풀지 않은 문항이 있습니다. (Q${firstUnanswered + 1}부터 확인해 주세요.)`
       );
       return;
     }
@@ -126,13 +141,30 @@ export function QuizView({ dayData, onCompleteQuiz }: QuizViewProps) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [dayData.day, onCompleteQuiz, questions, selectedIndices]);
 
-  const handleRetry = useCallback(() => {
-    setQuestions(buildShuffledQuiz(dayData.quizzes));
-    setSelectedIndices(dayData.quizzes.map(() => null));
+  const handleRetrySame = useCallback(() => {
+    setQuestions((prev) => buildShuffledQuiz(prev));
+    setSelectedIndices((prev) => prev.map(() => null));
     setIsGraded(false);
     setWarningMsg('');
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [dayData.quizzes]);
+  }, []);
+
+  const handleNextPoolSet = useCallback(() => {
+    const latestLog = loadAccuracyLog();
+    const shouldResetSeen = seenQuizIds.size >= dayData.quizzes.length;
+    const exclude = shouldResetSeen ? new Set<number>() : seenQuizIds;
+    const picked = selectDailyQuizSet(dayData, latestLog, exclude);
+    const nextSeen = shouldResetSeen
+      ? new Set(picked.map((q) => q.id))
+      : new Set([...seenQuizIds, ...picked.map((q) => q.id)]);
+
+    setQuestions(buildShuffledQuiz(picked));
+    setSeenQuizIds(nextSeen);
+    setSelectedIndices(picked.map(() => null));
+    setIsGraded(false);
+    setWarningMsg('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [dayData, seenQuizIds]);
 
   const scorePct =
     questions.length > 0 ? Math.round((correctCount / questions.length) * 100) : 0;
@@ -174,7 +206,7 @@ export function QuizView({ dayData, onCompleteQuiz }: QuizViewProps) {
             >
               <div className="mb-2.5 flex flex-wrap items-center gap-2">
                 <span className="inline-flex shrink-0 items-center justify-center rounded-full bg-[var(--primary)] px-2.5 py-0.5 text-[0.78rem] font-bold text-white">
-                  Q{q.id}
+                  Q{qIdx + 1}
                 </span>
                 <span className="rounded-full bg-[var(--primary-light)] px-2.5 py-0.5 text-[0.78rem] font-bold text-[var(--primary)]">
                   {QUIZ_TYPE_LABELS[q.type]}
@@ -299,13 +331,33 @@ export function QuizView({ dayData, onCompleteQuiz }: QuizViewProps) {
             채점 및 결과 기록
           </button>
         ) : (
-          <button
-            type="button"
-            onClick={handleRetry}
-            className="min-h-[48px] w-full rounded-[14px] bg-[#e2e8f0] px-4 py-3.5 text-[1rem] font-bold text-[var(--text-main)] transition-colors hover:bg-[#cbd5e1]"
-          >
-            선지 다시 섞어 풀기
-          </button>
+          <>
+            {nextDay !== null && onAdvanceNextDay && (
+              <button
+                type="button"
+                onClick={() => onAdvanceNextDay(nextDay)}
+                className="min-h-[48px] w-full rounded-[14px] bg-[var(--primary)] px-4 py-3.5 text-[0.98rem] font-bold text-white shadow-sm transition-opacity hover:opacity-95"
+              >
+                다음 회차 (Day {nextDay}) 학습하기 →
+              </button>
+            )}
+            {hasPool && (
+              <button
+                type="button"
+                onClick={handleNextPoolSet}
+                className="min-h-[48px] w-full rounded-[14px] border border-[var(--primary)] bg-[var(--primary-light)] px-4 py-3.5 text-[0.96rem] font-bold text-[var(--primary)] transition-colors hover:bg-[#dbeafe]"
+              >
+                남은 단어로 새 5문제 풀기
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={handleRetrySame}
+              className="min-h-[48px] w-full rounded-[14px] bg-[#e2e8f0] px-4 py-3.5 text-[0.96rem] font-bold text-[var(--text-main)] transition-colors hover:bg-[#cbd5e1]"
+            >
+              같은 문제 선지 섞어 다시 풀기
+            </button>
+          </>
         )}
       </div>
     </section>

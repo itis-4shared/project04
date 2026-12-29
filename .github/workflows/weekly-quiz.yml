@@ -1,9 +1,6 @@
 name: Generate Weekly JLPT Quiz
 
 on:
-  schedule:
-    # 매주 일요일 한국시간(KST, UTC+9) 오전 5시 45분 = 토요일 UTC 20시 45분 (GitHub 큐 지연 감안 시 오전 6시 전후 완료 목표)
-    - cron: '45 20 * * 6'
   workflow_dispatch:
     inputs:
       force:

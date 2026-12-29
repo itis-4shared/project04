@@ -79,16 +79,21 @@ export function WeeklyQuizView({
   );
   const [recentQuizSeed, setRecentQuizSeed] = useState(0);
 
+  const totalVerifiedPool = useMemo(
+    () => recentDays.reduce((sum, d) => sum + d.quizzes.length, 0),
+    [recentDays]
+  );
+
   const recentWrongData = useMemo(
     () =>
       buildRecentWrongQuiz({
         accuracyLog,
         srsState,
         recentDays,
-        maxQuestions: 5,
+        maxQuestions: totalVerifiedPool >= 10 ? 10 : 5,
       }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [recentQuizSeed, recentDays]
+    [recentQuizSeed, recentDays, totalVerifiedPool]
   );
 
   const activeData = mode === 'official' ? weeklyData : recentWrongData;
@@ -148,7 +153,7 @@ export function WeeklyQuizView({
     const firstUnanswered = selectedIndices.findIndex((idx) => idx === null);
     if (firstUnanswered !== -1) {
       setWarningMsg(
-        `아직 풀지 않은 문항이 있습니다. (Q${questions[firstUnanswered].id}부터 확인해 주세요.)`
+        `아직 풀지 않은 문항이 있습니다. (Q${firstUnanswered + 1}부터 확인해 주세요.)`
       );
       return;
     }
@@ -342,7 +347,7 @@ export function WeeklyQuizView({
                 >
                   <div className="mb-2.5 flex flex-wrap items-center gap-2">
                     <span className="inline-flex shrink-0 items-center justify-center rounded-full bg-[var(--primary)] px-2.5 py-0.5 text-[0.78rem] font-bold text-white">
-                      Q{q.id}
+                      Q{qIdx + 1}
                     </span>
                     <span className="rounded-full bg-[var(--primary-light)] px-2.5 py-0.5 text-[0.78rem] font-bold text-[var(--primary)]">
                       {QUIZ_TYPE_LABELS[q.type]}
