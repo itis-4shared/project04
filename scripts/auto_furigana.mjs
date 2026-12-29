@@ -203,3 +203,25 @@ export async function autoAnnotateJapanese(text, { protectUnderline = false } = 
   }
   return out.join('');
 }
+
+/**
+ * Converts Japanese text (possibly mixing Kanji/Katakana/Hiragana) into pure Hiragana
+ * using kuromoji readings. Leaves already-hiragana tokens untouched.
+ */
+export async function toPureHiragana(text) {
+  if (typeof text !== 'string' || !text) return text;
+  const tokenizer = await getTokenizer();
+  const tokens = tokenizer.tokenize(text);
+  return tokens
+    .map((tok) => {
+      const surf = tok.surface_form ?? '';
+      const rawReading =
+        tok.reading && tok.reading !== '*'
+          ? tok.reading
+          : tok.pronunciation && tok.pronunciation !== '*'
+            ? tok.pronunciation
+            : surf;
+      return katakanaToHiragana(rawReading);
+    })
+    .join('');
+}

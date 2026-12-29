@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { alignSurfaceAndReading, autoAnnotateJapanese } from './auto_furigana.mjs';
+import { alignSurfaceAndReading, autoAnnotateJapanese, toPureHiragana } from './auto_furigana.mjs';
 
 const ROOT_DIR = process.cwd();
 const VALID_LEVELS = new Set(['N5', 'N4', 'N3', 'N2', 'N1']);
@@ -401,6 +401,17 @@ export async function normalizeDayData(
           quiz.prompt_ruby = await autoAnnotateJapanese(withKnown, {
             protectUnderline: true,
           });
+          if (Array.isArray(quiz.choices)) {
+            const fixedChoices = [];
+            for (const c of quiz.choices) {
+              if (typeof c === 'string' && HAS_KANJI_RE.test(c)) {
+                fixedChoices.push(await toPureHiragana(stripRubyAndTags(c).trim()));
+              } else {
+                fixedChoices.push(c);
+              }
+            }
+            quiz.choices = fixedChoices;
+          }
         } else if (quiz.type === 'kanji_writing') {
           if (Array.isArray(quiz.choices)) {
             quiz.choices = quiz.choices.map((c) =>
@@ -452,6 +463,17 @@ export async function normalizeDayData(
           quiz.prompt_ruby = await autoAnnotateJapanese(withKnown, {
             protectUnderline: true,
           });
+          if (Array.isArray(quiz.choices)) {
+            const fixedChoices = [];
+            for (const c of quiz.choices) {
+              if (typeof c === 'string' && HAS_KANJI_RE.test(c)) {
+                fixedChoices.push(await toPureHiragana(stripRubyAndTags(c).trim()));
+              } else {
+                fixedChoices.push(c);
+              }
+            }
+            quiz.choices = fixedChoices;
+          }
         } else {
           const withKnownPrompt = annotatePreservingUnderlineTags(
             quiz.prompt_ruby,

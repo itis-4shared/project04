@@ -448,10 +448,10 @@ ${specLines.join('\n')}
 1. 순수 JSON 객체 하나만 반환합니다. \`kanji_details\` 필드는 공용 한자 사전에 따로 저장하므로 출력에 포함하지 마세요.
 2. **한글 발음 표기 절대 금지**: 일본어 발음을 한글로 적지 마세요(예: "아리가또", "타베루" 금지). 특히 카타카나 외래어 뒤에 한글 외래어를 바로 괄호로 붙이는 패턴(예: \`アルバイト(아르바이트)\`)도 금지합니다. 대신 \`'아르바이트'를 뜻하는 アルバイト\`처럼 자연스럽게 풀어 쓰세요.
 3. **후리가나 표기 규칙**:
-   - 한자 포함 단어는 모든 한자에 \`漢[かん]字[じ]\` 형식으로 후리가나를 붙이고, \`ruby\`의 오쿠리가나는 \`kanji\`와 정확히 일치시키세요.
+   - 한자 포함 단어는 모든 한자에 \`漢[かん]字[じ]\` 형식으로 후리가나를 붙이고, \`ruby\`의 오쿠리가나는 \`kanji\`와 정확히 일치시키며, **\`shinjitai_note\`를 한자 단어마다 절대 비우지 말고 한국어로 간결히 작성하세요**.
    - 순수 카타카나·히라가나 단어는 \`ruby\`를 \`kanji\`와 똑같이 적고(\`[...]\` 금지), \`shinjitai_note\`는 빈 문자열 \`""\`로 둡니다.
-   - \`example.jp_ruby\`와 \`prompt_ruby\`의 모든 한자(밑줄 예외 제외)에 후리가나를 붙이고 한글을 넣지 마세요.
-   - \`kanji_reading\`: \`prompt_ruby\`의 \`<u>한자</u>\` 안에 후리가나 금지. \`choices\`는 서로 다른 순수 히라가나 4개.
+   - \`example.jp_ruby\`와 \`prompt_ruby\`의 모든 한자(밑줄 예외 제외)에 후리가나를 붙이고 한글을 넣지 마세요. (중국어 간체자 혼입 금지!)
+   - \`kanji_reading\`: \`prompt_ruby\`의 \`<u>한자</u>\` 안에 후리가나 금지. \`choices\` 4개는 **100% 순수 히라가나만 사용**하세요(예: \`おんなの人\`처럼 한자를 절대 섞지 말고 \`おんなのひと\`로 작성).
    - \`kanji_writing\`: \`prompt_ruby\`의 \`<u>순수히라가나</u>\` 사용. \`choices\`는 서로 다른 한자 4개(후리가나 없음).
    - \`context_usage\`: \`（　　）\` 빈칸 문맥 규정. \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
    - \`synonym\`: \`<u>...</u>\` 유의어/바꿔쓰기. \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
@@ -607,11 +607,15 @@ async function main() {
   let stoppedForTimeBudget = false;
   let generatedDays = 0;
   let addedKanji = 0;
+  let consecutiveFailures = 0;
   const completedSummary = [];
+  const skippedBatches = [];
 
   try {
     for (const level of args.levels) {
-      if (generatedDays >= args.maxDays || stoppedForTimeBudget) break;
+      if (generatedDays >= args.maxDays || stoppedForTimeBudget || consecutiveFailures >= 3) {
+        break;
+      }
 
       const levelLower = level.toLowerCase();
       const dataDir = path.join(PUBLIC_DATA_DIR, levelLower);
@@ -634,6 +638,12 @@ async function main() {
       let cursor = 0;
 
       while (cursor + 10 <= pending.length && generatedDays < args.maxDays) {
+        if (consecutiveFailures >= 3) {
+          console.warn(
+            '\n[FAILURE GUARD STOP] Reached 3 consecutive skipped batches — stopping cleanly so saved checkpoints are preserved.'
+          );
+          break;
+        }
         if (Date.now() - startedAtMs >= maxDurationMs) {
           console.warn(
             `\n[TIME BUDGET STOP] Reached max-minutes (${args.maxMinutes}m) — stopping cleanly so checkpoints can be committed.`
@@ -694,7 +704,12 @@ async function main() {
             console.warn(`  [Step A] Validation retry ${attempt}/3 (${errs.length} error(s)): ${errs[0]}`);
           }
           if (!kanjiValid) {
-            throw new Error(`[${level}] Failed to validate kanji details for Day ${nextDay}.`);
+            console.warn(
+              `  [SKIPPED] [${level}] Failed to validate kanji details for candidate Day ${nextDay} (${batchWords.map((w) => w.kanji).join(', ')}). Continuing...`
+            );
+            skippedBatches.push(`${level}: ${batchWords.map((w) => w.kanji).join('/')}`);
+            consecutiveFailures += 1;
+            continue;
           }
         }
 
@@ -795,7 +810,12 @@ async function main() {
         }
 
         if (!validDay) {
-          throw new Error(`[${level}] Failed to validate Day ${nextDay} after 4 attempts.`);
+          console.warn(
+            `  [SKIPPED] [${level}] Failed to validate candidate Day ${nextDay} after 4 attempts (${batchWords.map((w) => w.kanji).join(', ')}). Leaving words un-added for future retry.`
+          );
+          skippedBatches.push(`${level}: ${batchWords.map((w) => w.kanji).join('/')}`);
+          consecutiveFailures += 1;
+          continue;
         }
 
         await fs.mkdir(dataDir, { recursive: true });
@@ -820,6 +840,7 @@ async function main() {
         await fs.writeFile(indexPath, `${JSON.stringify(indexData, null, 2)}\n`, 'utf8');
 
         generatedDays += 1;
+        consecutiveFailures = 0;
         completedSummary.push(`${level} Day ${nextDay}`);
         console.log(`  Checkpoint saved: public/${relativeFile}`);
       }
@@ -838,6 +859,9 @@ async function main() {
   console.log(`\nBuild complete! Generated ${generatedDays} Day(s), added ${addedKanji} Kanji.`);
   if (completedSummary.length > 0) {
     console.log(`Checkpoints: ${completedSummary.join(', ')}`);
+  }
+  if (skippedBatches.length > 0) {
+    console.warn(`Skipped batches (${skippedBatches.length}): ${skippedBatches.join(' | ')}`);
   }
 }
 

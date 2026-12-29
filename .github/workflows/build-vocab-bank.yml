@@ -9,7 +9,7 @@ on:
         default: 'N5,N4,N3,N2,N1'
         type: string
       max_days:
-        description: '이번 실행에서 생성할 최대 Day 수 (0 또는 비우면 쿼터 소진 시까지)'
+        description: '이번 실행에서 생성할 최대 Day 수 (0 또는 비우면 쿼터/시간 예산 소진 시까지)'
         required: false
         default: '0'
         type: string
@@ -39,7 +39,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build pre-verified JLPT vocab Item-Bank
+      - name: Build, validate, and checkpoint every 10 Days
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 || secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -50,25 +50,57 @@ jobs:
             echo "::error::GEMINI_API_KEY_2 시크릿이 비어 있습니다. GitHub 저장소 Settings → Secrets and variables → Actions → Repository secrets에 GEMINI_API_KEY_2가 등록되어 있는지 확인해 주세요."
             exit 1
           fi
-          LEVELS_ARG="${INPUT_LEVELS:-N5,N4,N3,N2,N1}"
-          if [ -n "${INPUT_MAX_DAYS}" ] && [ "${INPUT_MAX_DAYS}" != "0" ]; then
-            node scripts/build_bank.mjs --levels "${LEVELS_ARG}" --max-days "${INPUT_MAX_DAYS}" --max-minutes 95
-          else
-            node scripts/build_bank.mjs --levels "${LEVELS_ARG}" --max-minutes 95
-          fi
-
-      - name: Validate entire static bank
-        run: node scripts/build_bank.mjs --validate-all
-
-      - name: Commit and push vocab bank checkpoints
-        run: |
-          if [ -z "$(git status --porcelain public/data/)" ]; then
-            echo "No new vocab bank changes to commit."
-            exit 0
-          fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/
-          git commit -m "chore(bank): build pre-verified JLPT vocab bank checkpoints"
-          git push origin main
+
+          LEVELS_ARG="${INPUT_LEVELS:-N5,N4,N3,N2,N1}"
+          TARGET_TOTAL="${INPUT_MAX_DAYS:-0}"
+          CHUNK_SIZE=10
+          BUDGET_MINUTES=95
+          START_EPOCH=$(date +%s)
+          BUILT_SO_FAR=0
+          ITER=0
+
+          while true; do
+            ITER=$((ITER + 1))
+            NOW_EPOCH=$(date +%s)
+            ELAPSED_MIN=$(( (NOW_EPOCH - START_EPOCH) / 60 ))
+            REM_MIN=$(( BUDGET_MINUTES - ELAPSED_MIN ))
+
+            if [ "${REM_MIN}" -le 2 ]; then
+              echo "Reached ${BUDGET_MINUTES}m time budget. Stopping cleanly."
+              break
+            fi
+
+            THIS_CHUNK="${CHUNK_SIZE}"
+            if [ "${TARGET_TOTAL}" -gt 0 ]; then
+              LEFT=$(( TARGET_TOTAL - BUILT_SO_FAR ))
+              if [ "${LEFT}" -le 0 ]; then
+                echo "Reached target max_days (${TARGET_TOTAL})."
+                break
+              fi
+              if [ "${LEFT}" -lt "${THIS_CHUNK}" ]; then
+                THIS_CHUNK="${LEFT}"
+              fi
+            fi
+
+            echo "=== Batch #${ITER}: up to ${THIS_CHUNK} Day(s), ${REM_MIN}m remaining ==="
+            node scripts/build_bank.mjs --levels "${LEVELS_ARG}" --max-days "${THIS_CHUNK}" --max-minutes "${REM_MIN}" || true
+
+            if [ -z "$(git status --porcelain public/data/)" ]; then
+              echo "No new checkpoints produced in batch #${ITER} (quota exhausted or complete)."
+              break
+            fi
+
+            echo "=== Validating & committing batch #${ITER} ==="
+            node scripts/build_bank.mjs --validate-all
+            git add public/data/
+            git commit -m "chore(bank): checkpoint JLPT vocab bank (batch ${ITER})"
+            git push origin main
+
+            BUILT_SO_FAR=$((BUILT_SO_FAR + THIS_CHUNK))
+          done
+
+          echo "=== Final validation check ==="
+          node scripts/build_bank.mjs --validate-all
