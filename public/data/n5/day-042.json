@@ -1,0 +1,380 @@
+{
+  "day": 42,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 42 복습 퀴즈",
+  "theme": "생활 기초 동사와 명사",
+  "words": [
+    {
+      "id": "day042-w01",
+      "kanji": "なる",
+      "ruby": "なる",
+      "reading": "なる",
+      "meaning_ko": "되다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あしたは 土曜日[どようび]に <u>なる</u>。",
+        "ko": "내일은 토요일이 된다."
+      }
+    },
+    {
+      "id": "day042-w02",
+      "kanji": "飛ぶ",
+      "ruby": "飛[と]ぶ",
+      "reading": "とぶ",
+      "meaning_ko": "날다, 뛰다",
+      "shinjitai_note": "飛(비)는 JLPT N5 필수 한자입니다.",
+      "example": {
+        "jp_ruby": "そらに 鳥[とり]が <u>飛[と]ぶ</u>。",
+        "ko": "하늘에 새가 난다."
+      }
+    },
+    {
+      "id": "day042-w03",
+      "kanji": "止まる",
+      "ruby": "止[と]まる",
+      "reading": "とまる",
+      "meaning_ko": "멈추다, 서다",
+      "shinjitai_note": "止(지)는 JLPT N5 필수 한자입니다.",
+      "example": {
+        "jp_ruby": "くるまが そこで <u>止[と]まる</u>。",
+        "ko": "차가 거기서 멈춘다."
+      }
+    },
+    {
+      "id": "day042-w04",
+      "kanji": "土曜日",
+      "ruby": "土曜日[どようび]",
+      "reading": "どようび",
+      "meaning_ko": "토요일",
+      "shinjitai_note": "土(토), 曜(요), 日(일)은 요일 표현에 자주 쓰이는 필수 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>土曜日[どようび]</u>に えいがを 見[み]る。",
+        "ko": "토요일에 영화를 본다."
+      }
+    },
+    {
+      "id": "day042-w05",
+      "kanji": "鳥",
+      "ruby": "鳥[とり]",
+      "reading": "とり",
+      "meaning_ko": "새",
+      "shinjitai_note": "鳥(조)는 동물 관련 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "きに 小[ちい]さい <u>鳥[とり]</u>が いる。",
+        "ko": "나무에 작은 새가 있다."
+      }
+    },
+    {
+      "id": "day042-w06",
+      "kanji": "鶏肉",
+      "ruby": "鶏肉[とりにく]",
+      "reading": "とりにく",
+      "meaning_ko": "닭고기",
+      "shinjitai_note": "鶏(계), 肉(육)은 식재료 관련 한자입니다.",
+      "example": {
+        "jp_ruby": "きょうは <u>鶏肉[とりにく]</u>を たべる。",
+        "ko": "오늘은 닭고기를 먹는다."
+      }
+    },
+    {
+      "id": "day042-w07",
+      "kanji": "撮る",
+      "ruby": "撮[と]る",
+      "reading": "とる",
+      "meaning_ko": "(사진 등을) 찍다",
+      "shinjitai_note": "撮(촬영할 촬)은 N5 수준의 사진 찍기 표현에 쓰입니다.",
+      "example": {
+        "jp_ruby": "しゃしんを <u>撮[と]る</u>。",
+        "ko": "사진을 찍는다."
+      }
+    },
+    {
+      "id": "day042-w08",
+      "kanji": "取る",
+      "ruby": "取[と]る",
+      "reading": "とる",
+      "meaning_ko": "(물건 등을) 잡다, 집다, 취하다",
+      "shinjitai_note": "取(취)는 물건을 집거나 얻을 때 쓰는 기본 한자입니다.",
+      "example": {
+        "jp_ruby": "ペンを <u>取[と]る</u>。",
+        "ko": "펜을 집는다."
+      }
+    },
+    {
+      "id": "day042-w09",
+      "kanji": "ニュース",
+      "ruby": "ニュース",
+      "reading": "ニュース",
+      "meaning_ko": "뉴스",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいにち <u>ニュース</u>を 見[み]る。",
+        "ko": "매일 뉴스를 본다."
+      }
+    },
+    {
+      "id": "day042-w10",
+      "kanji": "ネクタイ",
+      "ruby": "ネクタイ",
+      "reading": "ネクタイ",
+      "meaning_ko": "넥타이",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あたらしい <u>ネクタイ</u>を かう。",
+        "ko": "새 넥타이를 산다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day042-w01",
+      "targetWord": "なる",
+      "targetReading": "なる",
+      "targetMeaning": "되다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "あしたは 土曜日[どようび]に <u>なる</u>。",
+      "translation_ko": "내일은 토요일이 된다.",
+      "choices": [
+        "かわる",
+        "いく",
+        "みる",
+        "かう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「なる」는 상태나 시간이 변화하여 '되다'라는 의미를 나타내며, 변화를 뜻하는 「かわる(바뀌다)」가 가장 가까운 의미로 쓰일 수 있습니다.",
+      "choice_details_ko": [
+        "1. かわる는 '바뀌다, 변하다'라는 뜻으로 유사한 변화의 뉘앙스를 가집니다.",
+        "2. いく는 '가다'라는 뜻입니다.",
+        "3. みる는 '보다'라는 뜻입니다.",
+        "4. かう는 '사다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day042-w02",
+      "targetWord": "飛ぶ",
+      "targetReading": "とぶ",
+      "targetMeaning": "날다, 뛰다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "そらに 鳥[とり]が <u>飛ぶ</u>。",
+      "translation_ko": "하늘에 새가 난다.",
+      "choices": [
+        "とぶ",
+        "はいる",
+        "のる",
+        "きる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「飛ぶ」는 공중을 날거나 위로 뛰어오를 때 쓰며, 히라가나로 「とぶ」라고 읽습니다.",
+      "choice_details_ko": [
+        "1. とぶ는 '날다, 뛰다'라는 뜻의 「飛ぶ」에 해당합니다.",
+        "2. はいる는 '들어가다(入る)'라는 뜻입니다.",
+        "3. のる는 '타다(乗る)'라는 뜻입니다.",
+        "4. きる는 '자르다(切る)' 또는 '입다(着る)'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day042-w03",
+      "targetWord": "止まる",
+      "targetReading": "とまる",
+      "targetMeaning": "멈추다, 서다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "くるまが そこで <u>止まる</u>。",
+      "translation_ko": "차가 거기서 멈춘다.",
+      "choices": [
+        "とまる",
+        "はじまる",
+        "おわる",
+        "まがる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「止まる」는 움직임이 멈추어 서는 것을 뜻하며 「とまる」로 읽습니다.",
+      "choice_details_ko": [
+        "1. とまる는 '멈추다'라는 뜻의 「止まる」입니다.",
+        "2. はじまる는 '시작되다(始まる)'라는 뜻입니다.",
+        "3. おわる는 '끝나다(終わる)'라는 뜻입니다.",
+        "4. まがる는 '구부러지다, 돌다(曲がる)'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day042-w04",
+      "targetWord": "土曜日",
+      "targetReading": "どようび",
+      "targetMeaning": "토요일",
+      "instruction_ko": "밑줄 친 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>どようび</u>に えいがを 見[み]る。",
+      "translation_ko": "토요일에 영화를 본다.",
+      "choices": [
+        "どようび",
+        "にちようび",
+        "げつようび",
+        "きんようび"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「どようび」는 한자로 「土曜日」라고 씁니다.",
+      "choice_details_ko": [
+        "1. 土曜日(どようび)는 토요일을 의미합니다.",
+        "2. 日曜日(にちようび)는 일요일을 의미합니다.",
+        "3. 月曜日(げつようび)는 월요일을 의미합니다.",
+        "4. 金曜日(きんようび)는 금요일을 의미합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day042-w05",
+      "targetWord": "鳥",
+      "targetReading": "とり",
+      "targetMeaning": "새",
+      "instruction_ko": "밑줄 친 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "きに 小[ちい]さい <u>とり</u>が いる。",
+      "translation_ko": "나무에 작은 새가 있다.",
+      "choices": [
+        "とり",
+        "さかな",
+        "にく",
+        "うま"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "하늘을 나는 동물이자 '새'를 뜻하는 말은 한자로 「鳥」라고 씁니다.",
+      "choice_details_ko": [
+        "1. 鳥(とり)는 새를 의미합니다.",
+        "2. 魚(さかな)는 물고기를 의미합니다.",
+        "3. 肉(にく)는 고기를 의미합니다.",
+        "4. 馬(うま)는 말을 의미합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day042-w06",
+      "targetWord": "鶏肉",
+      "targetReading": "とりにく",
+      "targetMeaning": "닭고기",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きょうは ごはんの ために （　　）を かう。",
+      "translation_ko": "오늘은 식사를 위해 닭고기를 산다.",
+      "choices": [
+        "鶏肉[とりにく]",
+        "水[みず]",
+        "本[ほん]",
+        "机[つくえ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "식사(밥)를 위해 살 수 있는 식재료로는 닭고기를 뜻하는 「鶏肉[とりにく]」가 알맞습니다.",
+      "choice_details_ko": [
+        "1. 鶏肉[とりにく]는 식재료인 닭고기입니다.",
+        "2. 水[みず]는 물입니다.",
+        "3. 本[ほん]은 책입니다.",
+        "4. 机[つくえ]는 책상입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day042-w07",
+      "targetWord": "撮る",
+      "targetReading": "とる",
+      "targetMeaning": "(사진 등을) 찍다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "カメラで しゃしんを （　　）。",
+      "translation_ko": "카메라로 사진을 찍는다.",
+      "choices": [
+        "撮[と]る",
+        "のむ",
+        "いく",
+        "かく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사진(しゃしん)을 대상으로 할 때는 '찍다'라는 뜻의 「撮[と]る」를 사용합니다.",
+      "choice_details_ko": [
+        "1. 撮[と]る는 사진이나 동영상을 찍을 때 씁니다.",
+        "2. のむ는 마시다라는 뜻입니다.",
+        "3. いく는 가다라는 뜻입니다.",
+        "4. かく는 쓰다 또는 그리다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day042-w08",
+      "targetWord": "取る",
+      "targetReading": "とる",
+      "targetMeaning": "(물건 등을) 잡다, 집다, 취하다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "うえの ものを <u>取[と]る</u>。",
+      "translation_ko": "위에 있는 물건을 집어 든다.",
+      "choices": [
+        "もつ",
+        "みる",
+        "きく",
+        "あう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「取[と]る」는 물건을 집거나 손에 쥐는 동작을 뜻하므로 「もつ(가지다, 들다)」와 유사한 의미로 쓰입니다.",
+      "choice_details_ko": [
+        "1. もつ는 손에 쥐거나 가지고 있는 상태를 뜻하여 가깝습니다.",
+        "2. みる는 '보다'라는 뜻입니다.",
+        "3. きく는 '듣다' 또는 '묻다'라는 뜻입니다.",
+        "4. あう는 '만나다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day042-w09",
+      "targetWord": "ニュース",
+      "targetReading": "ニュース",
+      "targetMeaning": "뉴스",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 ニュース 】",
+      "translation_ko": "제시어가 올바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "テレビで <u>ニュース</u>を 見[み]る。",
+        "<u>ニュース</u>を おいしく たべる。",
+        "きょうの <u>ニュース</u>は とても おおきい。",
+        "この <u>ニュース</u>は つめたい。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「ニュース(뉴스)」는 방송이나 매체를 통해 시청하는 정보이므로 「テレビで ニュースを見る(텔레비전으로 뉴스를 보다)」가 올바른 표현입니다.",
+      "choice_details_ko": [
+        "1. 텔레비전으로 뉴스를 보는 것은 자연스러운 표현입니다.",
+        "2. 뉴스는 음식이나 음료가 아니므로 '맛있게 먹는다'와 어울리지 않습니다.",
+        "3. 뉴스의 양이나 크기가 크다고 표현하기보다 내용의 유무를 다룹니다.",
+        "4. 뉴스는 온도가 있는 실물 물질이 아니므로 '차갑다'와 쓰이지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day042-w10",
+      "targetWord": "ネクタイ",
+      "targetReading": "ネクタイ",
+      "targetMeaning": "넥타이",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 ネクタイ 】",
+      "translation_ko": "제시어가 올바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "あたらしい <u>ネクタイ</u>を かう。",
+        "<u>ネクタイ</u>を のむ。",
+        "この <u>ネクタイ</u>は とても はやい。",
+        "<u>ネクタイ</u>を よむ。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「ネクタイ(넥타이)」는 의류 소품이므로 '사는(かう)' 동작과 함께 쓰이는 것이 올바릅니다.",
+      "choice_details_ko": [
+        "1. 새로운 넥타이를 산다는 표현은 의류 품목에 알맞습니다.",
+        "2. 넥타이는 마시는 것이 아닙니다.",
+        "3. 넥타이는 속도가 빠르거나 느린 성질의 대상이 아닙니다.",
+        "4. 넥타이는 책이나 글자가 아니므로 읽을 수 없습니다."
+      ]
+    }
+  ]
+}

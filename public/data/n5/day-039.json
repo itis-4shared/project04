@@ -1,0 +1,380 @@
+{
+  "day": 39,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 39 복습 퀴즈",
+  "theme": "기초 명사 및 형용사",
+  "words": [
+    {
+      "id": "day039-w01",
+      "kanji": "大人",
+      "ruby": "大[おお]人[とん]",
+      "reading": "おとな",
+      "meaning_ko": "어른",
+      "shinjitai_note": "일본 신자체에서 大와 人 모두 한국 한자와 동일하게 쓰입니다.",
+      "example": {
+        "jp_ruby": "あそこに大[おお]人[とん]がいます。",
+        "ko": "저기에 어른이 있습니다."
+      }
+    },
+    {
+      "id": "day039-w02",
+      "kanji": "黄色",
+      "ruby": "黄[き]色[いろ]",
+      "reading": "きいろ",
+      "meaning_ko": "노란색",
+      "shinjitai_note": "일본 신자체에서 黃이 黄으로 약자로 쓰입니다.",
+      "example": {
+        "jp_ruby": "この花[はな]は黄[き]色[いろ]です。",
+        "ko": "이 꽃은 노란색입니다."
+      }
+    },
+    {
+      "id": "day039-w03",
+      "kanji": "黄色い",
+      "ruby": "黄[き]色[いろ]い",
+      "reading": "きいろい",
+      "meaning_ko": "노랗다",
+      "shinjitai_note": "일본 신자체에서 黄(황)과 色(색)이 사용됩니다.",
+      "example": {
+        "jp_ruby": "黄[き]色[いろ]いバナナを食[た]べます。",
+        "ko": "노란 바나나를 먹습니다."
+      }
+    },
+    {
+      "id": "day039-w04",
+      "kanji": "消える",
+      "ruby": "消[き]える",
+      "reading": "きえる",
+      "meaning_ko": "사라지다, 꺼지다",
+      "shinjitai_note": "일본 신자체에서 消(소) 자가 사용됩니다.",
+      "example": {
+        "jp_ruby": "電[でん]気[き]が消[き]えました。",
+        "ko": "불이 꺼졌습니다."
+      }
+    },
+    {
+      "id": "day039-w05",
+      "kanji": "聞く",
+      "ruby": "聞[き]く",
+      "reading": "きく",
+      "meaning_ko": "듣다, 묻다",
+      "shinjitai_note": "일본 신자체에서 聞(문) 자가 사용됩니다.",
+      "example": {
+        "jp_ruby": "音楽[おんがく]を聞[き]きます。",
+        "ko": "음악을 듣습니다."
+      }
+    },
+    {
+      "id": "day039-w06",
+      "kanji": "北",
+      "ruby": "北[きた]",
+      "reading": "きた",
+      "meaning_ko": "북쪽",
+      "shinjitai_note": "일본 신자체에서 北(북) 자가 사용됩니다.",
+      "example": {
+        "jp_ruby": "北[きた]に行[い]きます。",
+        "ko": "북쪽으로 갑니다."
+      }
+    },
+    {
+      "id": "day039-w07",
+      "kanji": "汚い",
+      "ruby": "汚[きたな]い",
+      "reading": "きたない",
+      "meaning_ko": "더럽다",
+      "shinjitai_note": "일본 신자체에서 汚(오) 자가 사용됩니다.",
+      "example": {
+        "jp_ruby": "部屋[へや]が汚[きたな]いです。",
+        "ko": "방이 더럽습니다."
+      }
+    },
+    {
+      "id": "day039-w08",
+      "kanji": "喫茶店",
+      "ruby": "喫茶店[きっさてん]",
+      "reading": "きっさてん",
+      "meaning_ko": "다방, 찻집",
+      "shinjitai_note": "일본 신자체에서 喫, 茶, 店 자가 사용됩니다.",
+      "example": {
+        "jp_ruby": "喫茶店[きっさてん]でお茶[ちゃ]を飲[の]みます。",
+        "ko": "찻집에서 차를 마십니다."
+      }
+    },
+    {
+      "id": "day039-w09",
+      "kanji": "これ",
+      "ruby": "これ",
+      "reading": "これ",
+      "meaning_ko": "이것",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "これは本[ほん]です。",
+        "ko": "이것은 책입니다."
+      }
+    },
+    {
+      "id": "day039-w10",
+      "kanji": "こんな",
+      "ruby": "こんな",
+      "reading": "こんな",
+      "meaning_ko": "이러한, 이런",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "こんな本[ほん]を読[よ]みます。",
+        "ko": "이런 책을 읽습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day039-w01",
+      "targetWord": "大人",
+      "targetReading": "おとな",
+      "targetMeaning": "어른",
+      "instruction_ko": "밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "あそこに<u>大人</u>がいます。",
+      "translation_ko": "저기에 어른이 있습니다.",
+      "choices": [
+        "こども",
+        "おとな",
+        "せんせい",
+        "がくせい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘大人’은 ‘어른’을 뜻하며 ‘おとな’라고 읽습니다.",
+      "choice_details_ko": [
+        "아이를 뜻합니다.",
+        "정답입니다. 어른을 뜻합니다.",
+        "선생님을 뜻합니다.",
+        "학생을 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day039-w02",
+      "targetWord": "黄色",
+      "targetReading": "きいろ",
+      "targetMeaning": "노란색",
+      "instruction_ko": "밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "この花[はな]は<u>黄色</u>です。",
+      "translation_ko": "이 꽃은 노란색입니다.",
+      "choices": [
+        "あおいろ",
+        "あかいろ",
+        "きいろ",
+        "しろいろ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘黄色’는 ‘노란색’을 뜻하며 ‘きいろ’라고 읽습니다.",
+      "choice_details_ko": [
+        "파란색을 뜻합니다.",
+        "빨간색을 뜻합니다.",
+        "정답입니다. 노란색을 뜻합니다.",
+        "하얀색을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day039-w03",
+      "targetWord": "黄色い",
+      "targetReading": "きいろい",
+      "targetMeaning": "노랗다",
+      "instruction_ko": "밑줄 친 히라가나의 한자 표기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>きいろい</u>バナナを食[た]べます。",
+      "translation_ko": "노란 바나나를 먹습니다.",
+      "choices": [
+        "あおい",
+        "しろい",
+        "きいろい",
+        "くろい"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘노랗다’를 뜻하는 단어는 ‘黄色い’입니다.",
+      "choice_details_ko": [
+        "푸르다를 뜻합니다.",
+        "희다를 뜻합니다.",
+        "정답입니다. 노랗다를 뜻합니다.",
+        "까맣다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day039-w04",
+      "targetWord": "消える",
+      "targetReading": "きえる",
+      "targetMeaning": "사라지다, 꺼지다",
+      "instruction_ko": "밑줄 친 히라가나의 한자 표기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "電[でん]気[き]が<u>きえる</u>。",
+      "translation_ko": "전등이 꺼지다.",
+      "choices": [
+        "きれる",
+        "きえる",
+        "かえる",
+        "くる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘꺼지다, 사라지다’를 뜻하는 단어는 ‘消える’입니다.",
+      "choice_details_ko": [
+        "끊어지다를 뜻합니다.",
+        "정답입니다. 꺼지다, 사라지다를 뜻합니다.",
+        "돌아가다를 뜻합니다.",
+        "오다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day039-w05",
+      "targetWord": "聞く",
+      "targetReading": "きく",
+      "targetMeaning": "듣다, 묻다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ラジオを（　　）ます。",
+      "translation_ko": "라디오를 듣습니다.",
+      "choices": [
+        "見[み]る",
+        "聞[き]く",
+        "読[よ]む",
+        "書[か]く"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "라디오 등의 소리를 대상로 할 때는 ‘듣다’를 뜻하는 ‘聞く’를 사용합니다.",
+      "choice_details_ko": [
+        "보다를 뜻합니다.",
+        "정답입니다. 듣다를 뜻합니다.",
+        "읽다를 뜻합니다.",
+        "쓰다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day039-w06",
+      "targetWord": "北",
+      "targetReading": "きた",
+      "targetMeaning": "북쪽",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　）に行[い]きます。",
+      "translation_ko": "북쪽으로 갑니다.",
+      "choices": [
+        "南[みなみ]",
+        "東[ひがし]",
+        "西[にし]",
+        "北[きた]"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "제시된 한국어 뜻 ‘북쪽’에 해당하는 한자는 ‘北’입니다.",
+      "choice_details_ko": [
+        "남쪽을 뜻합니다.",
+        "동쪽을 뜻합니다.",
+        "서쪽을 뜻합니다.",
+        "정답입니다. 북쪽을 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day039-w07",
+      "targetWord": "汚い",
+      "targetReading": "きたない",
+      "targetMeaning": "더럽다",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "この部屋[へや]は<u>汚[きたな]い</u>です。",
+      "translation_ko": "이 방은 더럽습니다.",
+      "choices": [
+        "きれいだ",
+        "きたない",
+        "あたらしい",
+        "ふるい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘汚い’는 ‘더럽다’라는 뜻으로 본문 문장과 일치합니다.",
+      "choice_details_ko": [
+        "깨끗하다를 뜻합니다.",
+        "정답입니다. 더럽다를 뜻합니다.",
+        "새롭다를 뜻합니다.",
+        "낡다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day039-w08",
+      "targetWord": "喫茶店",
+      "targetReading": "きっさてん",
+      "targetMeaning": "다방, 찻집",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>喫茶店[きっさてん]</u>でコーヒーを飲[の]みます。",
+      "translation_ko": "찻집에서 커피를 마십니다.",
+      "choices": [
+        "学校[がっこう]",
+        "病院[びょういん]",
+        "喫茶店[きっさてん]",
+        "銀行[ぎんこう]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘喫茶店’은 ‘찻집, 다방’을 뜻합니다.",
+      "choice_details_ko": [
+        "학교를 뜻합니다.",
+        "병원을 뜻합니다.",
+        "정답입니다. 찻집을 뜻합니다.",
+        "은행을 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day039-w09",
+      "targetWord": "これ",
+      "targetReading": "これ",
+      "targetMeaning": "이것",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>これ</u> 】",
+      "translation_ko": "이것",
+      "choices": [
+        "<u>これ</u>は私[わたし]の本[ほん]です。",
+        "<u>これ</u>本[ほん]はきれいです。",
+        "<u>これ</u>人[ひと]は学生[がくせい]です。",
+        "<u>これ</u>車[くるま]は大[おお]きいです。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘これ’는 단독으로 쓰여 명사 역할을 하는 지시대명사로, ‘これは’ 형태로 바르게 사용되었습니다.",
+      "choice_details_ko": [
+        "정답입니다. ‘これは’ 형태로 바르게 쓰였습니다.",
+        "명사 바로 앞에서 수식할 때는 ‘この’를 써야 합니다.",
+        "사람을 지칭할 때는 ‘この’ 또는 ‘その’를 써야 합니다.",
+        "명사 바로 앞에서 수식할 때는 ‘この’를 써야 합니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day039-w10",
+      "targetWord": "こんな",
+      "targetReading": "こんな",
+      "targetMeaning": "이러한, 이런",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>こんな</u> 】",
+      "translation_ko": "이런",
+      "choices": [
+        "<u>こんな</u>はペンです。",
+        "<u>こんな</u>本[ほん]を読[よ]みます。",
+        "<u>こんな</u>行[い]きます。",
+        "<u>こんな</u>おいしいです。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘こんな’는 연체사이므로 뒤에 명사(本)를 수식하는 형태로 바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "단독 명사 자리에는 ‘これ’를 써야 합니다.",
+        "정답입니다. 명사(本)를 수식하는 형태로 바르게 쓰였습니다.",
+        "동사 바로 앞에서 수식할 수 없습니다.",
+        "형용사 바로 앞에서 수식할 수 없습니다."
+      ]
+    }
+  ]
+}
