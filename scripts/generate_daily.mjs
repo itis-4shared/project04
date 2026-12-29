@@ -1347,7 +1347,7 @@ ${studiedWords.join(', ')}
 }
 
 const RETRIABLE_HTTP_STATUSES = new Set([429, 500, 502, 503, 504]);
-const DEFAULT_FALLBACK_MODELS = ['gemini-3.5-flash', 'gemini-2.5-flash-lite'];
+const DEFAULT_FALLBACK_MODELS = ['gemini-3.5-flash'];
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));

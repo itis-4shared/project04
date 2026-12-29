@@ -281,7 +281,7 @@ async function callGeminiQuotaAware({
     )}:generateContent`;
 
     let modelHit429 = false;
-    for (let tryIdx = 1; tryIdx <= 3; tryIdx++) {
+    for (let tryIdx = 1; tryIdx <= 4; tryIdx++) {
       let response;
       try {
         response = await fetch(url, {
@@ -302,8 +302,8 @@ async function callGeminiQuotaAware({
       } catch (netErr) {
         allHit429 = false;
         lastError = netErr instanceof Error ? netErr : new Error(String(netErr));
-        if (tryIdx < 3) {
-          const waitMs = 8000 * 2 ** (tryIdx - 1);
+        if (tryIdx < 4) {
+          const waitMs = 6000 * 2 ** (tryIdx - 1);
           console.warn(
             `  Network error on ${currentModel} (${lastError.message}) — waiting ${waitMs / 1000}s...`
           );
@@ -325,10 +325,10 @@ async function callGeminiQuotaAware({
             console.warn(`  Daily quota exhausted on ${currentModel} — trying next fallback model.`);
             break;
           }
-          if (tryIdx < 3) {
-            const waitMs = 8000 * 2 ** (tryIdx - 1);
+          if (tryIdx < 4) {
+            const waitMs = 6000 * 2 ** (tryIdx - 1);
             console.warn(
-              `  HTTP 429 on ${currentModel} — waiting ${waitMs / 1000}s before retry (${tryIdx}/3)...`
+              `  HTTP 429 on ${currentModel} — waiting ${waitMs / 1000}s before retry (${tryIdx}/4)...`
             );
             await sleep(waitMs);
             continue;
@@ -344,10 +344,10 @@ async function callGeminiQuotaAware({
         }
 
         if (RETRIABLE_HTTP_STATUSES.has(response.status)) {
-          if (tryIdx < 3) {
-            const waitMs = 8000 * 2 ** (tryIdx - 1);
+          if (tryIdx < 4) {
+            const waitMs = 6000 * 2 ** (tryIdx - 1);
             console.warn(
-              `  HTTP ${response.status} on ${currentModel} — waiting ${waitMs / 1000}s before retry (${tryIdx}/3)...`
+              `  HTTP ${response.status} on ${currentModel} — waiting ${waitMs / 1000}s before retry (${tryIdx}/4)...`
             );
             await sleep(waitMs);
             continue;
@@ -450,7 +450,8 @@ ${specLines.join('\n')}
 3. **후리가나 표기 규칙**:
    - 한자 포함 단어는 모든 한자에 \`漢[かん]字[じ]\` 형식으로 후리가나를 붙이고, \`ruby\`의 오쿠리가나는 \`kanji\`와 정확히 일치시키며, **\`shinjitai_note\`를 한자 단어마다 절대 비우지 말고 한국어로 간결히 작성하세요**.
    - 순수 카타카나·히라가나 단어는 \`ruby\`를 \`kanji\`와 똑같이 적고(\`[...]\` 금지), \`shinjitai_note\`는 빈 문자열 \`""\`로 둡니다.
-   - \`example.jp_ruby\`와 \`prompt_ruby\`의 모든 한자(밑줄 예외 제외)에 후리가나를 붙이고 한글을 넣지 마세요. (중국어 간체자 혼입 금지!)
+   - \`example.jp_ruby\`, \`prompt_ruby\`, \`choices\`에는 **한글(가~힣, ㄱ~ㅎ)을 단 1글자도 넣지 마세요**. (중국어 간체자 혼입 금지! 한국어는 \`ko\`, \`meaning_ko\`, \`shinjitai_note\`, \`instruction_ko\`, \`translation_ko\`, \`explanation_ko\`, \`choice_details_ko\`에만 작성)
+   - 모든 문항의 4개 \`choices\`는 **반드시 서로 다른 4개의 값**이어야 합니다(중복 보기 절대 금지!).
    - \`kanji_reading\`: \`prompt_ruby\`의 \`<u>한자</u>\` 안에 후리가나 금지. \`choices\` 4개는 **100% 순수 히라가나만 사용**하세요(예: \`おんなの人\`처럼 한자를 절대 섞지 말고 \`おんなのひと\`로 작성).
    - \`kanji_writing\`: \`prompt_ruby\`의 \`<u>순수히라가나</u>\` 사용. \`choices\`는 서로 다른 한자 4개(후리가나 없음).
    - \`context_usage\`: \`（　　）\` 빈칸 문맥 규정. \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
@@ -613,7 +614,7 @@ async function main() {
 
   try {
     for (const level of args.levels) {
-      if (generatedDays >= args.maxDays || stoppedForTimeBudget || consecutiveFailures >= 3) {
+      if (generatedDays >= args.maxDays || stoppedForTimeBudget || consecutiveFailures >= 6) {
         break;
       }
 
@@ -638,9 +639,9 @@ async function main() {
       let cursor = 0;
 
       while (cursor + 10 <= pending.length && generatedDays < args.maxDays) {
-        if (consecutiveFailures >= 3) {
+        if (consecutiveFailures >= 6) {
           console.warn(
-            '\n[FAILURE GUARD STOP] Reached 3 consecutive skipped batches — stopping cleanly so saved checkpoints are preserved.'
+            '\n[FAILURE GUARD STOP] Reached 6 consecutive skipped batches — stopping cleanly so saved checkpoints are preserved.'
           );
           break;
         }
@@ -726,8 +727,8 @@ async function main() {
         let previousCandidate = null;
         let validDay = null;
 
-        for (let attempt = 1; attempt <= 4; attempt++) {
-          console.log(`  [Step B] Attempt ${attempt}/4 for ${level} Day ${nextDay}...`);
+        for (let attempt = 1; attempt <= 6; attempt++) {
+          console.log(`  [Step B] Attempt ${attempt}/6 for ${level} Day ${nextDay}...`);
           let candidate;
           try {
             candidate = await callGeminiQuotaAware({
@@ -811,7 +812,7 @@ async function main() {
 
         if (!validDay) {
           console.warn(
-            `  [SKIPPED] [${level}] Failed to validate candidate Day ${nextDay} after 4 attempts (${batchWords.map((w) => w.kanji).join(', ')}). Leaving words un-added for future retry.`
+            `  [SKIPPED] [${level}] Failed to validate candidate Day ${nextDay} after 6 attempts (${batchWords.map((w) => w.kanji).join(', ')}). Leaving words un-added for future retry.`
           );
           skippedBatches.push(`${level}: ${batchWords.map((w) => w.kanji).join('/')}`);
           consecutiveFailures += 1;
