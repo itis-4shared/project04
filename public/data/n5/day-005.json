@@ -1,0 +1,380 @@
+{
+  "day": 5,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 5 필수 어휘 및 퀴즈",
+  "theme": "일상 생활과 기초 동작",
+  "words": [
+    {
+      "id": "day005-w01",
+      "kanji": "遊ぶ",
+      "ruby": "遊[あそ]ぶ",
+      "reading": "あそぶ",
+      "meaning_ko": "놀다, 놀러 가다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "まいにち 友[とも]だちと 公園[こうえん]で <u>遊[あそ]ぶ</u>。",
+        "ko": "매일 친구와 공원에서 논다."
+      }
+    },
+    {
+      "id": "day005-w02",
+      "kanji": "暖かい",
+      "ruby": "暖[あたた]かい",
+      "reading": "あたたかい",
+      "meaning_ko": "따뜻하다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうは とても <u>暖[あたた]かい</u> です。",
+        "ko": "오늘은 아주 따뜻합니다."
+      }
+    },
+    {
+      "id": "day005-w03",
+      "kanji": "頭",
+      "ruby": "頭[あたま]",
+      "reading": "あたま",
+      "meaning_ko": "머리",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>頭[あたま]</u>が 痛[いた]い です。",
+        "ko": "머리가 아픕니다."
+      }
+    },
+    {
+      "id": "day005-w04",
+      "kanji": "新しい",
+      "ruby": "新[あたら]しい",
+      "reading": "あたらしい",
+      "meaning_ko": "새롭다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "あれは <u>新[あたら]しい</u> 車[くるま] です。",
+        "ko": "저것은 새로운 자동차입니다."
+      }
+    },
+    {
+      "id": "day005-w05",
+      "kanji": "厚い",
+      "ruby": "厚[あつ]い",
+      "reading": "あつい",
+      "meaning_ko": "두껍다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この 本[ほん]は とても <u>厚[あつ]い</u> です。",
+        "ko": "이 책은 아주 두껍습니다."
+      }
+    },
+    {
+      "id": "day005-w06",
+      "kanji": "暑い",
+      "ruby": "暑[あつ]い",
+      "reading": "あつい",
+      "meaning_ko": "(날씨가) 덥다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "なつは とても <u>暑[あつ]い</u> です。",
+        "ko": "여름은 아주 덥습니다."
+      }
+    },
+    {
+      "id": "day005-w07",
+      "kanji": "熱い",
+      "ruby": "熱[あつ]い",
+      "reading": "あつい",
+      "meaning_ko": "(사물이) 뜨겁다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "コーヒーが <u>熱[あつ]い</u> です。",
+        "ko": "커피가 뜨겁습니다."
+      }
+    },
+    {
+      "id": "day005-w08",
+      "kanji": "アパート",
+      "ruby": "アパート",
+      "reading": "アパート",
+      "meaning_ko": "아파트",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "わたしは 小[ちい]さい <u>アパート</u>に 住[す]んで います。",
+        "ko": "나는 작은 아파트에 살고 있습니다."
+      }
+    },
+    {
+      "id": "day005-w09",
+      "kanji": "あびる",
+      "ruby": "あびる",
+      "reading": "あびる",
+      "meaning_ko": "(샤워 등을) 하다, 뒤집어쓰다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいあさ シャワーを <u>あびる</u>。",
+        "ko": "매아침 샤워를 한다."
+      }
+    },
+    {
+      "id": "day005-w10",
+      "kanji": "あまり",
+      "ruby": "あまり",
+      "reading": "あまり",
+      "meaning_ko": "별로, 그다지 (부정 표현과 함께 사용)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうは <u>あまり</u> 寒[さむ]くない です。",
+        "ko": "오늘은 별로 춥지 않습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day005-w01",
+      "targetWord": "遊ぶ",
+      "targetReading": "あそぶ",
+      "targetMeaning": "놀다, 놀러 가다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "きょうは 友[とも]だちと <u>遊ぶ</u>。",
+      "translation_ko": "오늘은 친구와 논다.",
+      "choices": [
+        "はたらく",
+        "あそぶ",
+        "よむ",
+        "かく"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "遊ぶ는 놀다를 뜻하며, 올바른 읽기는 あそぶ입니다.",
+      "choice_details_ko": [
+        "1. 일하다(働く)",
+        "2. 놀다(遊ぶ) - 정답",
+        "3. 읽다(読む)",
+        "4. 쓰다(書く)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day005-w02",
+      "targetWord": "暖かい",
+      "targetReading": "あたたかい",
+      "targetMeaning": "따뜻하다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "はるは <u>暖かい</u> きせつ です。",
+      "translation_ko": "봄은 따뜻한 계절입니다.",
+      "choices": [
+        "つめたい",
+        "あたたかい",
+        "すずしい",
+        "さむい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "暖かい는 따뜻하다를 뜻하며, あたたかい로 읽습니다.",
+      "choice_details_ko": [
+        "1. 차갑다(冷たい)",
+        "2. 따뜻하다(暖かい) - 정답",
+        "3. 시원하다(涼しい)",
+        "4. 춥다(寒い)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day005-w03",
+      "targetWord": "頭",
+      "targetReading": "あたま",
+      "targetMeaning": "머리",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>あたま</u>が いい 人[ひと] です。",
+      "translation_ko": "머리가 좋은 사람입니다.",
+      "choices": [
+        "あし",
+        "て",
+        "あたま",
+        "め"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "あたま는 한자로 '頭'라고 씁니다.",
+      "choice_details_ko": [
+        "1. 발(足)",
+        "2. 손(手)",
+        "3. 머리(頭) - 정답",
+        "4. 눈(目)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day005-w04",
+      "targetWord": "新しい",
+      "targetReading": "あたらしい",
+      "targetMeaning": "새롭다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>あたらしい</u> かばんを かいました。",
+      "translation_ko": "새로운 가방을 샀습니다.",
+      "choices": [
+        "ふるい",
+        "あたらしい",
+        "たかい",
+        "やすい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "あたらしい는 '新しい'로 씁니다.",
+      "choice_details_ko": [
+        "1. 오래되다(古い)",
+        "2. 새롭다(新しい) - 정답",
+        "3. 비싸다(高い)",
+        "4. 싸다(安い)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day005-w05",
+      "targetWord": "厚い",
+      "targetReading": "あつい",
+      "targetMeaning": "두껍다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "この じしょは <u>（　　）</u> です。",
+      "translation_ko": "이 사전은 두껍습니다.",
+      "choices": [
+        "<u>厚[あつ]い</u>",
+        "<u>暑[あつ]い</u>",
+        "<u>熱[あつ]い</u>",
+        "<u>新[あたら]しい</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사전처럼 책의 두께를 나타낼 때는 '厚い'를 사용합니다.",
+      "choice_details_ko": [
+        "1. 두껍다(厚い) - 정답",
+        "2. 덥다(暑い)",
+        "3. 뜨겁다(熱い)",
+        "4. 새롭다(新しい)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day005-w06",
+      "targetWord": "暑い",
+      "targetReading": "あつい",
+      "targetMeaning": "(날씨가) 덥다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "きょうは とても <u>（　　）</u> ですね。",
+      "translation_ko": "오늘은 아주 덥네요.",
+      "choices": [
+        "<u>厚[あつ]い</u>",
+        "<u>暑[あつ]い</u>",
+        "<u>熱[あつ]い</u>",
+        "<u>暖[あたた]かい</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "날씨가 더울 때는 '暑い'를 사용합니다.",
+      "choice_details_ko": [
+        "1. 두껍다(厚い)",
+        "2. 덥다(暑い) - 정답",
+        "3. 뜨겁다(熱い)",
+        "4. 따뜻하다(暖かい)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day005-w07",
+      "targetWord": "熱い",
+      "targetReading": "あつい",
+      "targetMeaning": "(사물이) 뜨겁다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "おゆが <u><u>熱[あつ]い</u></u> です。",
+      "translation_ko": "온수가 뜨겁습니다.",
+      "choices": [
+        "おんせんが <u><u>熱[あつ]い</u></u> です。",
+        "ほんが <u><u>厚[あつ]い</u></u> です。",
+        "てん気[き]が <u><u>暑[あつ]い</u></u> です。",
+        "コートが <u><u>新[あたら]しい</u></u> です。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물이나 사물의 온도인 '熱い'는 온천의 뜨거움을 나타내는 문장과 의미가 통합니다.",
+      "choice_details_ko": [
+        "1. 온천이 뜨겁다(熱い) - 정답",
+        "2. 책이 두껍다(厚い)",
+        "3. 날씨가 덥다(暑い)",
+        "4. 코트가 새롭다(新しい)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day005-w08",
+      "targetWord": "アパート",
+      "targetReading": "アパート",
+      "targetMeaning": "아파트",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "ここでは <u><u>アパート</u></u>を かりて います。",
+      "translation_ko": "여기서는 아파트를 빌리고 있습니다.",
+      "choices": [
+        "ここでは <u><u>いえ</u></u>を かりて います。",
+        "ここでは <u><u>くるま</u></u>を かりて います。",
+        "ここでは <u><u>ほん</u></u>を かりて います。",
+        "ここでは <u><u>えき</u></u>を つかってい ます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "アパート는 거주 공간인 집(いえ)의 일종입니다.",
+      "choice_details_ko": [
+        "1. 집(いえ)을 빌리고 있습니다 - 정답",
+        "2. 차를 빌리고 있습니다",
+        "3. 책을 빌리고 있습니다",
+        "4. 역을 사용하고 있습니다"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day005-w09",
+      "targetWord": "あびる",
+      "targetReading": "あびる",
+      "targetMeaning": "(샤워 등을) 하다, 뒤집어쓰다",
+      "instruction_ko": "제시된 단어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あびる</u> 】",
+      "translation_ko": "제시어: 샤워하다 / 뒤집어쓰다",
+      "choices": [
+        "まいあさ シャワーを <u>あびる</u>。",
+        "ジュースを <u>あびる</u>。",
+        "ごはんを <u>あびる</u>。",
+        "えいがを <u>あびる</u>。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "아비루(あびる)는 주로 샤워나 물을 뒤집어쓸 때 사용합니다.",
+      "choice_details_ko": [
+        "1. 매아침 샤워를 한다 - 정답",
+        "2. 주스를 마신다(마시는 것은 のむ)",
+        "3. 밥을 먹는다(먹는 것은 たべる)",
+        "4. 영화를 본다(보는 것은 みる)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day005-w10",
+      "targetWord": "あまり",
+      "targetReading": "あまり",
+      "targetMeaning": "별로, 그다지 (부정 표현과 함께 사용)",
+      "instruction_ko": "제시된 단어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あまり</u> 】",
+      "translation_ko": "제시어: 별로, 그다지",
+      "choices": [
+        "きょうは <u>あまり</u> じかんが ありません。",
+        "きょうは <u>あまり</u> じかんが あります。",
+        "きょうは <u>あまり</u> べんきょうしました。",
+        "きょうは <u>あまり</u> たべました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "あまり는 주로 뒤에 부정 표현(ありません 등)과 함께 쓰여 '별로'라는 뜻을 나타냅니다.",
+      "choice_details_ko": [
+        "1. 오늘은 별로 시간이 없습니다 - 정답",
+        "2. 긍정형과 함께 쓸 수 없습니다",
+        "3. 과거 긍정형과 어울리지 않습니다",
+        "4. 과거 긍정형과 어울리지 않습니다"
+      ]
+    }
+  ]
+}

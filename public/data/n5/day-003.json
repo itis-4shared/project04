@@ -1,0 +1,380 @@
+{
+  "day": 3,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 3 핵심 어휘 및 퀴즈",
+  "theme": "기초 명사 및 형용사",
+  "words": [
+    {
+      "id": "day003-w01",
+      "kanji": "会う",
+      "ruby": "会[あ]う",
+      "reading": "あう",
+      "meaning_ko": "만나다",
+      "shinjitai_note": "일본 신자체에서 '会'는 정자체 '會'의 간략형입니다.",
+      "example": {
+        "jp_ruby": "きょう ともだち に 会[あ]う。",
+        "ko": "오늘 친구를 만납니다."
+      }
+    },
+    {
+      "id": "day003-w02",
+      "kanji": "青",
+      "ruby": "青[あお]",
+      "reading": "あお",
+      "meaning_ko": "파랑, 파란색",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "この うえんは 青[あお] です。",
+        "ko": "이 공원은 파란색입니다."
+      }
+    },
+    {
+      "id": "day003-w03",
+      "kanji": "青い",
+      "ruby": "青[あお]い",
+      "reading": "あおい",
+      "meaning_ko": "파랗다",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "そら が 青[あお]い です。",
+        "ko": "하늘이 파랗습니다."
+      }
+    },
+    {
+      "id": "day003-w04",
+      "kanji": "赤",
+      "ruby": "赤[あか]",
+      "reading": "あか",
+      "meaning_ko": "빨강, 빨간색",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "りんご は 赤[あか] です。",
+        "ko": "사과는 빨간색입니다."
+      }
+    },
+    {
+      "id": "day003-w05",
+      "kanji": "赤い",
+      "ruby": "赤[あか]い",
+      "reading": "あかい",
+      "meaning_ko": "빨갛다",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "赤[あか]い ペン を かう。",
+        "ko": "빨간 펜을 산다."
+      }
+    },
+    {
+      "id": "day003-w06",
+      "kanji": "明るい",
+      "ruby": "明[あか]るい",
+      "reading": "あかるい",
+      "meaning_ko": "밝다",
+      "shinjitai_note": "일본 신자체에서 '明'은 '日'과 '月'의 조합으로 이루어져 있습니다.",
+      "example": {
+        "jp_ruby": "この へや は 明[あか]るい です。",
+        "ko": "이 방은 밝습니다."
+      }
+    },
+    {
+      "id": "day003-w07",
+      "kanji": "秋",
+      "ruby": "秋[あき]",
+      "reading": "あき",
+      "meaning_ko": "가을",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "秋[あき] は すずしい です。",
+        "ko": "가을은 선선합니다."
+      }
+    },
+    {
+      "id": "day003-w08",
+      "kanji": "あさって",
+      "ruby": "あさって",
+      "reading": "あさって",
+      "meaning_ko": "모레",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あさって は ともだち に 会[あ]う。",
+        "ko": "모레는 친구를 만난다."
+      }
+    },
+    {
+      "id": "day003-w09",
+      "kanji": "あそこ",
+      "ruby": "あそこ",
+      "reading": "あそこ",
+      "meaning_ko": "저기, 저곳",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あそこ に くるま が ある。",
+        "ko": "저기에 차가 있다."
+      }
+    },
+    {
+      "id": "day003-w10",
+      "kanji": "あちら",
+      "ruby": "あちら",
+      "reading": "あちら",
+      "meaning_ko": "저쪽, 저기",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あちら は きょうしつ です。",
+        "ko": "저쪽은 교실입니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day003-w01",
+      "targetWord": "会う",
+      "targetReading": "あう",
+      "targetMeaning": "만나다",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽는 법을 고르세요.",
+      "prompt_ruby": "きょう ともだち に <u>会う</u>。",
+      "translation_ko": "오늘 친구를 만난다.",
+      "choices": [
+        "あう",
+        "いく",
+        "みる",
+        "かう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "会う는 '만나다'라는 뜻이며, 읽을 때는 'あう'라고 합니다.",
+      "choice_details_ko": [
+        "정답: あう (만나다)",
+        "오답: いく (가다)",
+        "오답: みる (보다)",
+        "오답: かう (사다)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day003-w02",
+      "targetWord": "青",
+      "targetReading": "あお",
+      "targetMeaning": "파랑, 파란색",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽는 법을 고르세요.",
+      "prompt_ruby": "この うえんは <u>青</u> です。",
+      "translation_ko": "이 공원은 파란색입니다.",
+      "choices": [
+        "あか",
+        "あお",
+        "あき",
+        "しろ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "青는 '파랑'을 의미하며 'あお'라고 읽습니다.",
+      "choice_details_ko": [
+        "오답: あか (빨강)",
+        "정답: あお (파랑)",
+        "오답: あき (가을)",
+        "오답: しろ (하양)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day003-w03",
+      "targetWord": "青い",
+      "targetReading": "あおい",
+      "targetMeaning": "파랗다",
+      "instruction_ko": "다음 밑줄 친 히라가나에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "そら が <u>あおい</u> です。",
+      "translation_ko": "하늘이 파랗습니다.",
+      "choices": [
+        "あかい",
+        "あおい",
+        "あかるい",
+        "あきい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'파랗다'를 뜻하는 'あおい'의 올바른 한자 표기는 青い입니다.",
+      "choice_details_ko": [
+        "오답: 赤い (빨갛다)",
+        "정답: 青い (파랗다)",
+        "오답: 明るい (밝다)",
+        "오답: 존재하지 않는 표기"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day003-w04",
+      "targetWord": "赤",
+      "targetReading": "あか",
+      "targetMeaning": "빨강, 빨간색",
+      "instruction_ko": "다음 밑줄 친 히라가나에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "りんご は <u>あか</u> です。",
+      "translation_ko": "사과는 빨간색입니다.",
+      "choices": [
+        "あお",
+        "あか",
+        "あき",
+        "あきら"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'빨강'을 뜻하는 'あか'의 올바른 한자 표기는 赤입니다.",
+      "choice_details_ko": [
+        "오답: 青 (파랑)",
+        "정답: 赤 (빨강)",
+        "오답: 秋 (가을)",
+        "오답: 明 (밝을 명)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day003-w05",
+      "targetWord": "赤い",
+      "targetReading": "あかい",
+      "targetMeaning": "빨갛다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　） ペン を かう。",
+      "translation_ko": "빨간 펜을 산다.",
+      "choices": [
+        "赤[あか]い",
+        "青[あお]い",
+        "明[あか]るい",
+        "大[おお]き[おおき]い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "펜의 색상을 나타내는 '빨간'은 赤い(あかい)를 사용합니다.",
+      "choice_details_ko": [
+        "정답: 赤い (빨갛다)",
+        "오답: 青い (파랗다)",
+        "오답: 明るい (밝다)",
+        "오답: 大きい (크다)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day003-w06",
+      "targetWord": "明るい",
+      "targetReading": "あかるい",
+      "targetMeaning": "밝다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この へや は （　　） です。",
+      "translation_ko": "이 방은 밝습니다.",
+      "choices": [
+        "赤[あか]い",
+        "青[あお]い",
+        "明[あか]るい",
+        "秋[あき]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "방의 분위기나 조도가 '밝다'를 표현할 때는 明るい를 씁니다.",
+      "choice_details_ko": [
+        "오답: 赤い (빨갛다)",
+        "오답: 青い (파랗다)",
+        "정답: 明るい (밝다)",
+        "오답: 秋 (가을)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day003-w07",
+      "targetWord": "秋",
+      "targetReading": "あき",
+      "targetMeaning": "가을",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>秋[あき]</u> は すずしい です。",
+      "translation_ko": "가을은 선선합니다.",
+      "choices": [
+        "秋[あき]の きせつ",
+        "春[はる]",
+        "夏[なつ]",
+        "冬[ふゆ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "秋는 '가을'을 뜻하므로 '가을의 계절'이라는 뜻을 가진 '秋の きせつ'가 가장 적절한 유의 표현입니다.",
+      "choice_details_ko": [
+        "정답: 秋の きせつ (가을의 계절)",
+        "오답: 春 (봄)",
+        "오답: 夏 (여름)",
+        "오답: 冬 (겨울)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day003-w08",
+      "targetWord": "あさって",
+      "targetReading": "あさって",
+      "targetMeaning": "모레",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>あさって</u> は ともだち に 会[あ]う。",
+      "translation_ko": "모레는 친구를 만난다.",
+      "choices": [
+        "きょう",
+        "あした",
+        "きのう",
+        "あした の つぎ の ひ"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "あさって는 '모레', 즉 '내일의 다음 날'을 의미합니다.",
+      "choice_details_ko": [
+        "오답: きょう (오늘)",
+        "오답: あした (내일)",
+        "오답: きのう (어제)",
+        "정답: あした の つぎ の ひ (내일의 다음 날)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day003-w09",
+      "targetWord": "あそこ",
+      "targetReading": "あそこ",
+      "targetMeaning": "저기, 저곳",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あそこ</u> 】",
+      "translation_ko": "올바른 예문을 고르세요.",
+      "choices": [
+        "<u>あそこ</u> は くるま が ある。",
+        "<u>あそこ</u> に くるま が ある。",
+        "<u>あそこ</u> を くるま が ある。",
+        "<u>あそこ</u> の くるま が ある。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "장소를 나타내는 명사 뒤에는 존재를 나타내는 동사(ある/いる)와 함께 조사 'に'를 사용하여 'あそこ に くるま が ある(저기에 차가 있다)'라고 표현합니다.",
+      "choice_details_ko": [
+        "오답: は를 사용하면 어색합니다.",
+        "정답: あそこ に くるま が ある (저기에 차가 있다)",
+        "오답: を를 쓰지 않습니다.",
+        "오답: の를 쓰지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day003-w10",
+      "targetWord": "あちら",
+      "targetReading": "あちら",
+      "targetMeaning": "저쪽, 저기",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あちら</u> 】",
+      "translation_ko": "올바른 예문을 고르세요.",
+      "choices": [
+        "<u>あちら</u> は きょうしつ です。",
+        "<u>あちら</u> に きょうしつ です。",
+        "<u>あちら</u> を きょうしつ です。",
+        "<u>あちら</u> が きょうしつ に ある。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "지시 대명사 あちら가 주어로 쓰일 때는 'あちら は きょうしつ です(저쪽은 교실입니다)'와 같이 조사 'は'를 사용하는 것이 올바릅니다.",
+      "choice_details_ko": [
+        "정답: あちら は きょうしつ です (저쪽은 교실입니다)",
+        "오답: に는 보통 장소 뒤에 붙어 존재를 나타낼 때 씁니다.",
+        "오답: を는 명사 서술문에서 쓰이지 않습니다.",
+        "오답: 문형이 어색합니다."
+      ]
+    }
+  ]
+}

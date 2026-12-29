@@ -1,0 +1,380 @@
+{
+  "day": 9,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 9 복습 퀴즈",
+  "theme": "일상 생활과 기초 표현",
+  "words": [
+    {
+      "id": "day009-w01",
+      "kanji": "犬",
+      "ruby": "犬[いぬ]",
+      "reading": "いぬ",
+      "meaning_ko": "개",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일한 형태입니다.",
+      "example": {
+        "jp_ruby": "いえのまえに犬[いぬ]がいます。",
+        "ko": "집 앞에 개가 있습니다."
+      }
+    },
+    {
+      "id": "day009-w02",
+      "kanji": "今",
+      "ruby": "今[いま]",
+      "reading": "いま",
+      "meaning_ko": "지금",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일한 형태입니다.",
+      "example": {
+        "jp_ruby": "今[いま]は何[なん]時[じ]ですか。",
+        "ko": "지금은 몇 시입니까?"
+      }
+    },
+    {
+      "id": "day009-w03",
+      "kanji": "意味",
+      "ruby": "意[い]味[み]",
+      "reading": "いみ",
+      "meaning_ko": "의미",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일한 형태입니다.",
+      "example": {
+        "jp_ruby": "このことばの意味[いみ]を教[おし]えてください。",
+        "ko": "이 단어의 의미를 가르쳐 주세요."
+      }
+    },
+    {
+      "id": "day009-w04",
+      "kanji": "妹",
+      "ruby": "妹[いもうと]",
+      "reading": "いもうと",
+      "meaning_ko": "여동생",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일한 형태입니다.",
+      "example": {
+        "jp_ruby": "私[わたし]には妹[いもうと]が二人[ふたり]います。",
+        "ko": "저에게는 여동생이 두 명 있습니다."
+      }
+    },
+    {
+      "id": "day009-w05",
+      "kanji": "嫌",
+      "ruby": "嫌[いや]",
+      "reading": "いや",
+      "meaning_ko": "싫음, 질색",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일한 형태입니다.",
+      "example": {
+        "jp_ruby": "やさいは嫌[いや]です。",
+        "ko": "채소는 싫습니다."
+      }
+    },
+    {
+      "id": "day009-w06",
+      "kanji": "入口",
+      "ruby": "入[い]口[ぐち]",
+      "reading": "いりぐち",
+      "meaning_ko": "입구",
+      "shinjitai_note": "입(入)과 구(口)를 조합한 N5 기초 한자어입니다.",
+      "example": {
+        "jp_ruby": "えきの入口[いりぐち]であいましょう。",
+        "ko": "역 입구에서 만납시다."
+      }
+    },
+    {
+      "id": "day009-w07",
+      "kanji": "要る",
+      "ruby": "要[い]る",
+      "reading": "いる",
+      "meaning_ko": "필요하다",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일한 형태입니다.",
+      "example": {
+        "jp_ruby": "この本[ほん]は要[い]りますか。",
+        "ko": "이 책은 필요합니까?"
+      }
+    },
+    {
+      "id": "day009-w08",
+      "kanji": "いただきます",
+      "ruby": "いただきます",
+      "reading": "いただきます",
+      "meaning_ko": "잘 먹겠습니다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ごはんのまえに「いただきます」と言[い]います。",
+        "ko": "식사 전에 '잘 먹겠습니다'라고 말합니다."
+      }
+    },
+    {
+      "id": "day009-w09",
+      "kanji": "いちばん",
+      "ruby": "いちばん",
+      "reading": "いちばん",
+      "meaning_ko": "가장, 제일",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "りんごがいちばんすきです。",
+        "ko": "사과를 가장 좋아합니다."
+      }
+    },
+    {
+      "id": "day009-w10",
+      "kanji": "いつ",
+      "ruby": "いつ",
+      "reading": "いつ",
+      "meaning_ko": "언제",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "いつ日本[にほん]へ行[い]きますか。",
+        "ko": "언제 일본에 갑니까?"
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day009-w01",
+      "targetWord": "犬",
+      "targetReading": "いぬ",
+      "targetMeaning": "개",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "いえのまえに <u>犬</u> がいます。",
+      "translation_ko": "집 앞에 개가 있습니다.",
+      "choices": [
+        "ねこ",
+        "いぬ",
+        "とり",
+        "うさぎ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "犬는 'いぬ'라고 읽으며 '개'를 뜻합니다.",
+      "choice_details_ko": [
+        "ねこ는 고양이를 뜻합니다.",
+        "いぬ는 개를 뜻하는 정답입니다.",
+        "とり는 새를 뜻합니다.",
+        "うさぎ는 토끼를 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day009-w02",
+      "targetWord": "今",
+      "targetReading": "いま",
+      "targetMeaning": "지금",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>今</u> は何[なん]時[じ]ですか。",
+      "translation_ko": "지금은 몇 시입니까?",
+      "choices": [
+        "きのう",
+        "あした",
+        "いま",
+        "きょう"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "今은 'いま'라고 읽으며 '지금'을 뜻합니다.",
+      "choice_details_ko": [
+        "きのう는 어제를 뜻합니다.",
+        "あした는 내일을 뜻합니다.",
+        "いま는 지금을 뜻하는 정답입니다.",
+        "きょう는 오늘을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day009-w03",
+      "targetWord": "意味",
+      "targetReading": "いみ",
+      "targetMeaning": "의미",
+      "instruction_ko": "밑줄 친 단어에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "このことばの <u>いみ</u> を教[おし]えてください。",
+      "translation_ko": "이 단어의 의미를 가르쳐 주세요.",
+      "choices": [
+        "いみ",
+        "しゅみ",
+        "いけん",
+        "ちゅうい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "의미는 한자로 '意味'라고 씁니다.",
+      "choice_details_ko": [
+        "意味는 '의미'를 뜻하는 정답입니다.",
+        "趣味는 '취미'를 뜻합니다.",
+        "意見은 '의견'을 뜻합니다.",
+        "注意는 '주의'를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day009-w04",
+      "targetWord": "妹",
+      "targetReading": "いもうと",
+      "targetMeaning": "여동생",
+      "instruction_ko": "밑줄 친 단어에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "私[わたし]には <u>いもうと</u> が二人[ふたり]います。",
+      "translation_ko": "저에게는 여동생이 두 명 있습니다.",
+      "choices": [
+        "あね",
+        "あに",
+        "おとうと",
+        "いもうと"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "여동생은 한자로 '妹'라고 씁니다.",
+      "choice_details_ko": [
+        "姉는 언니를 뜻합니다.",
+        "兄는 형을 뜻합니다.",
+        "弟는 남동생을 뜻합니다.",
+        "妹는 여동생을 뜻하는 정답입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day009-w05",
+      "targetWord": "嫌",
+      "targetReading": "いや",
+      "targetMeaning": "싫음, 질색",
+      "instruction_ko": "문맥에 알맞은 말을 고르세요.",
+      "prompt_ruby": "さむいのは（　　）です。",
+      "translation_ko": "추운 것은 싫습니다.",
+      "choices": [
+        "嫌[いや]",
+        "元[げん]気[き]",
+        "好[す]き",
+        "大[だい]切[せつ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "추운 것이 싫다는 의미이므로 嫌[いや]가 적절합니다.",
+      "choice_details_ko": [
+        "嫌[いや]는 싫음을 뜻하는 정답입니다.",
+        "元[げん]気[き]는 건강을 뜻합니다.",
+        "好[す]き는 좋아함을 뜻합니다.",
+        "大[だい]切[せつ]는 소중함을 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day009-w06",
+      "targetWord": "入口",
+      "targetReading": "いりぐち",
+      "targetMeaning": "입구",
+      "instruction_ko": "문맥에 알맞은 말을 고르세요.",
+      "prompt_ruby": "あの（　　）から入[はい]ってください。",
+      "translation_ko": "저쪽 입구로 들어가 주세요.",
+      "choices": [
+        "出[で]口[ぐち]",
+        "入口[いりぐち]",
+        "窓[まど]",
+        "机[つくえ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "안으로 들어가는 장소이므로 入口[いりぐち]가 정답입니다.",
+      "choice_details_ko": [
+        "出[で]口[ぐち]는 출구를 뜻합니다.",
+        "入口[いりぐち]는 입구를 뜻하는 정답입니다.",
+        "窓[まど]는 창문을 뜻합니다.",
+        "机[つくえ]는 책상을 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day009-w07",
+      "targetWord": "要る",
+      "targetReading": "いる",
+      "targetMeaning": "필요하다",
+      "instruction_ko": "밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "このペンが <u>必要[ひつよう]だ</u>。",
+      "translation_ko": "이 펜이 필요하다.",
+      "choices": [
+        "要[い]る",
+        "知[し]る",
+        "帰[かえ]る",
+        "切[き]る"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "必要[ひつよう]だ(필요하다)는 要[い]る(필요하다)와 의미가 같습니다.",
+      "choice_details_ko": [
+        "要[い]る는 필요하다를 뜻하는 정답입니다.",
+        "知[し]る는 알다를 뜻합니다.",
+        "帰[かえ]る는 돌아가다를 뜻합니다.",
+        "切[き]る는 자르다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day009-w08",
+      "targetWord": "いただきます",
+      "targetReading": "いただきます",
+      "targetMeaning": "잘 먹겠습니다",
+      "instruction_ko": "밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "ごはんを食[た]べるまえに <u>ごちそうさまのまえのあいさつ</u> をする。",
+      "translation_ko": "밥을 먹기 전에 식사 전 인사를 한다.",
+      "choices": [
+        "さようなら",
+        "いただきます",
+        "こんにちは",
+        "おやすみ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "식사 전에 하는 인사는 いただきます입니다.",
+      "choice_details_ko": [
+        "さようなら는 헤어질 때 인사입니다.",
+        "いただきます는 식사 전 인사로 정답입니다.",
+        "こんにちは는 낮 인사를 뜻합니다.",
+        "おやすみ는 잘 때 인사입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day009-w09",
+      "targetWord": "いちばん",
+      "targetReading": "いちばん",
+      "targetMeaning": "가장, 제일",
+      "instruction_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【いちばん】",
+      "translation_ko": "가장, 제일",
+      "choices": [
+        "りんごがいちばんすきです。",
+        "いちばんごぜん九時[くじ]です。",
+        "いちばんがくせいに行[い]きます。",
+        "これはいちばんのみものですか。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "いちばん은 정도가 가장 심함을 나타낼 때 사용합니다.",
+      "choice_details_ko": [
+        "사과를 가장 좋아한다는 의미로 바르게 쓰였습니다.",
+        "시간 앞에いちばん을 쓰는 것은 부자연스럽습니다.",
+        "학생에게 간다는 문맥에 맞지 않습니다.",
+        "음료수 종류를 묻는 표현으로 어색합니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day009-w10",
+      "targetWord": "いつ",
+      "targetReading": "いつ",
+      "targetMeaning": "언제",
+      "instruction_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【いつ】",
+      "translation_ko": "언제",
+      "choices": [
+        "いつ日本[にほん]へ行[い]きますか。",
+        "いつがくせいがいますか。",
+        "いつりんごを十個[じっこ]買[か]いますか。",
+        "いつえきはどこですか。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "いつ는 시점을 물어볼 때 쓰는 의문사로 일본에 가는 시기를 묻는 문장에 알맞습니다.",
+      "choice_details_ko": [
+        "일본에 언제 가는지 묻는 바른 문장입니다.",
+        "학생이 존재하는 시기를 묻는 문장으로는 어색합니다.",
+        "개수를 물을 때는 'いくつ'를 써야 합니다.",
+        "시점과 장소를 동시에 묻는 부자연스러운 문장입니다."
+      ]
+    }
+  ]
+}

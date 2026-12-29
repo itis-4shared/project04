@@ -1,0 +1,380 @@
+{
+  "day": 7,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 7 복습 퀴즈",
+  "theme": "기초 동사 및 생활 어휘",
+  "words": [
+    {
+      "id": "day007-w01",
+      "kanji": "洗う",
+      "ruby": "洗[あら]う",
+      "reading": "あらう",
+      "meaning_ko": "씻다",
+      "shinjitai_note": "일본 신자체에서 '洗' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "てを洗[あら]います。",
+        "ko": "손을 씻습니다."
+      }
+    },
+    {
+      "id": "day007-w02",
+      "kanji": "歩く",
+      "ruby": "歩[ある]く",
+      "reading": "あるく",
+      "meaning_ko": "걷다",
+      "shinjitai_note": "일본 신자체에서 '歩' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "まいにち歩[ある]きます。",
+        "ko": "매일 걷습니다."
+      }
+    },
+    {
+      "id": "day007-w03",
+      "kanji": "言う",
+      "ruby": "言[い]う",
+      "reading": "いう",
+      "meaning_ko": "말하다",
+      "shinjitai_note": "일본 신자체에서 '言' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "なにも言[い]いません。",
+        "ko": "아무것도 말하지 않습니다."
+      }
+    },
+    {
+      "id": "day007-w04",
+      "kanji": "家",
+      "ruby": "家[いえ]",
+      "reading": "いえ",
+      "meaning_ko": "집",
+      "shinjitai_note": "일본 신자체에서 '家' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "ここが私[わたし]の家[いえ]です。",
+        "ko": "여기가 나의 집입니다."
+      }
+    },
+    {
+      "id": "day007-w05",
+      "kanji": "行く",
+      "ruby": "行[い]く",
+      "reading": "いく",
+      "meaning_ko": "가다",
+      "shinjitai_note": "일본 신자체에서 '行' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "がっこうへ行[い]きます。",
+        "ko": "학교에 갑니다."
+      }
+    },
+    {
+      "id": "day007-w06",
+      "kanji": "池",
+      "ruby": "池[いけ]",
+      "reading": "いけ",
+      "meaning_ko": "연못",
+      "shinjitai_note": "일본 신자체에서 '池' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "池[いけ]にさかながいます。",
+        "ko": "연못에 물고기가 있습니다."
+      }
+    },
+    {
+      "id": "day007-w07",
+      "kanji": "医者",
+      "ruby": "医者[いしゃ]",
+      "reading": "いしゃ",
+      "meaning_ko": "의사",
+      "shinjitai_note": "일본 신자체에서 '医'와 '者' 자는 한국 한자와 동일한 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "父[ちち]は医者[いしゃ]です。",
+        "ko": "아버지는 의사입니다."
+      }
+    },
+    {
+      "id": "day007-w08",
+      "kanji": "いい",
+      "ruby": "いい",
+      "reading": "いい",
+      "meaning_ko": "좋다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうはいい天気[てんき]です。",
+        "ko": "오늘은 좋은 날씨입니다."
+      }
+    },
+    {
+      "id": "day007-w09",
+      "kanji": "いいえ",
+      "ruby": "いいえ",
+      "reading": "いいえ",
+      "meaning_ko": "아니오",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "「学生[がくせい]ですか。」「いいえ、ちがいます。」",
+        "ko": "\"학생입니까?\" \"아니오, 아닙니다.\""
+      }
+    },
+    {
+      "id": "day007-w10",
+      "kanji": "いかが",
+      "ruby": "いかが",
+      "reading": "いかが",
+      "meaning_ko": "어떻습니까",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "お茶[ちゃ]はいかがですか。",
+        "ko": "차는 어떠십니까?"
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day007-w01",
+      "targetWord": "洗う",
+      "targetReading": "あらう",
+      "targetMeaning": "씻다",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "りんはくを <u>洗</u>います。",
+      "translation_ko": "그릇을 씻습니다.",
+      "choices": [
+        "あらう",
+        "あるく",
+        "いう",
+        "いく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "洗う는 'あらう'라고 읽으며 '씻다'라는 뜻입니다.",
+      "choice_details_ko": [
+        "정답입니다. あらう는 씻다입니다.",
+        "오답입니다. あるく는 걷다입니다.",
+        "오답입니다. いう는 말하다입니다.",
+        "오답입니다. いく는 가다입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day007-w02",
+      "targetWord": "歩く",
+      "targetReading": "あるく",
+      "targetMeaning": "걷다",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "こうえんを <u>歩</u>きます。",
+      "translation_ko": "공원을 걷습니다.",
+      "choices": [
+        "あらう",
+        "あるく",
+        "いう",
+        "いく"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "歩く는 'あるく'라고 읽으며 '걷다'라는 뜻입니다.",
+      "choice_details_ko": [
+        "오답입니다. あらう는 씻다입니다.",
+        "정답입니다. あるく는 걷다입니다.",
+        "오답입니다. いう는 말하다입니다.",
+        "오답입니다. いく는 가다입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day007-w03",
+      "targetWord": "言う",
+      "targetReading": "いう",
+      "targetMeaning": "말하다",
+      "instruction_ko": "밑줄 친 히라가나의 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "ほんとうの事[こと]を <u>いう</u>。",
+      "translation_ko": "사실을 말한다.",
+      "choices": [
+        "あらう",
+        "あるく",
+        "いう",
+        "いく"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "'말하다'라는 뜻의 いう는 한자로 '言う'라고 씁니다.",
+      "choice_details_ko": [
+        "오답입니다. 洗う는 아라우(씻다)입니다.",
+        "오답입니다. 歩く는 아루쿠(걷다)입니다.",
+        "정답입니다. 言う는 이우(말하다)입니다.",
+        "오답입니다. 行く는 이쿠(가다)입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day007-w04",
+      "targetWord": "家",
+      "targetReading": "いえ",
+      "targetMeaning": "집",
+      "instruction_ko": "밑줄 친 히라가나의 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "きょうは <u>いえ</u>に います。",
+      "translation_ko": "오늘은 집에 있습니다.",
+      "choices": [
+        "いえ",
+        "いけ",
+        "い",
+        "くだり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'집'을 뜻하는 いえ는 한자로 '家'라고 씁니다.",
+      "choice_details_ko": [
+        "정답입니다. 家는 이에(집)입니다.",
+        "오답입니다. 池는 이케(연못)입니다.",
+        "오답입니다. 医는 이(의사 등의 부수 글자)입니다.",
+        "오답입니다. 行은 이쿠(가다)의 한자입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day007-w05",
+      "targetWord": "行く",
+      "targetReading": "いく",
+      "targetMeaning": "가다",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "あした、えきへ（　　）ます。",
+      "translation_ko": "내일 역에 갑니다.",
+      "choices": [
+        "行[い]き",
+        "言[い]い",
+        "歩[ある]き",
+        "洗[あら]い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "역에 '간다'는 의미이므로 行く의 습니다형인 '行きます'가 되도록 '行き'가 들어갑니다.",
+      "choice_details_ko": [
+        "정답입니다. 行きます는 갑니다라는 뜻입니다.",
+        "오답입니다. 言います는 말합니다라는 뜻입니다.",
+        "오답입니다. 歩きます는 걷습니다라는 뜻입니다.",
+        "오답입니다. 洗います는 씻습니다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day007-w06",
+      "targetWord": "池",
+      "targetReading": "いけ",
+      "targetMeaning": "연못",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "こうえんの（　　）に きれいに な 水[みず]が あります。",
+      "translation_ko": "공원의 연못에 예쁜 물이 있습니다.",
+      "choices": [
+        "家[いえ]",
+        "池[いけ]",
+        "医者[いしゃ]",
+        "学校[がっこう]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "공원 안에 물이 고여 있는 곳은 '연못(池)'이 알맞습니다.",
+      "choice_details_ko": [
+        "오답입니다. 家는 집입니다.",
+        "정답입니다. 池는 연못입니다.",
+        "오답입니다. 医者は 의사입니다.",
+        "오답입니다. 学校는 학교입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day007-w07",
+      "targetWord": "医者",
+      "targetReading": "いしゃ",
+      "targetMeaning": "의사",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "わたしは <u>医者[いしゃ]</u>[いしゃ] です。",
+      "translation_ko": "나는 의사입니다.",
+      "choices": [
+        "先生[せんせい]",
+        "学生[がくせい]",
+        "会社員[かいしゃいん]",
+        "銀行員[ぎんこういん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "医者(의사)는 직업을 나타내는 표현 중 사람을 가르치거나 전문직인 선생님(先生)과 의미상 통하는 면이 있으며, 보기 중 가장 가까운 인물 관련 명사입니다.",
+      "choice_details_ko": [
+        "정답입니다. 여기서는 직업을 나타내는 존칭 및 전문직 표현으로 가장 적절합니다.",
+        "오답입니다. 学生는 학생입니다.",
+        "오답입니다. 会社員은 회사원입니다.",
+        "오답입니다. 銀行員은 은행원입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day007-w08",
+      "targetWord": "いい",
+      "targetReading": "いい",
+      "targetMeaning": "좋다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "この本[ほん]は <u>いい</u> です。",
+      "translation_ko": "이 책은 좋다.",
+      "choices": [
+        "おおきい",
+        "すき",
+        "わるい",
+        "たかい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "いい(좋다)는 마음에 든다는 의미의 'すき(좋아함)'와 유사한 맥락으로 사용될 수 있습니다.",
+      "choice_details_ko": [
+        "오답입니다. おおきい는 크다입니다.",
+        "정답입니다. すき는 좋다, 좋아하다입니다.",
+        "오답입니다. わるい는 나쁘다입니다.",
+        "오답입니다. たかい는 높다, 비싸다입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day007-w09",
+      "targetWord": "いいえ",
+      "targetReading": "いいえ",
+      "targetMeaning": "아니오",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>いいえ</u> 】",
+      "translation_ko": "아니오",
+      "choices": [
+        "「先生[せんせい]ですか。」「<u>いいえ</u>、ちがいます。」",
+        "<u>いいえ</u> ごはんを たべます。",
+        "あした <u>いいえ</u> へ 行[い]きます。",
+        "<u>いいえ</u> 水[みず]を のみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "いいえ는 질문에 대한 부정의 대답으로 사용되므로 첫 번째 예문이 올바릅니다.",
+      "choice_details_ko": [
+        "정답입니다. 질문에 대해 아니오라고 부정하는 올바른 대답입니다.",
+        "오답입니다. 밥을 먹는다는 문장에 いいえ는 어울리지 않습니다.",
+        "오답입니다. 집에 간다는 문장에 いいえ는 잘못되었습니다.",
+        "오답입니다. 물을 마신다는 문장에 いいえ는 잘못되었습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day007-w10",
+      "targetWord": "いかが",
+      "targetReading": "いかが",
+      "targetMeaning": "어떻습니까",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>いかが</u> 】",
+      "translation_ko": "어떻습니까",
+      "choices": [
+        "きょうは <u>いかが</u> 天気[てんき] です。",
+        "コーヒーは <u>いかが</u> ですか。",
+        "<u>いかが</u> りんごを かいます。",
+        "まいにち <u>いかが</u> 歩[ある]きます。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "いかが는 '어떻습니까'라는 뜻으로 권유나 상태를 물을 때 '~ですか'와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "오답입니다. 날씨를 물을 때는 どんな(어떤)를 사용합니다.",
+        "정답입니다. 커피는 어떠십니까?라는 권유의 올바른 표현입니다.",
+        "오답입니다. 사과를 산다는 문장에 어울리지 않습니다.",
+        "오답입니다. 걷는다는 행동에 어울리지 않습니다."
+      ]
+    }
+  ]
+}

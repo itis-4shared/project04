@@ -1,0 +1,380 @@
+{
+  "day": 8,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 8 복습 퀴즈",
+  "theme": "일상 생활과 기본 질문",
+  "words": [
+    {
+      "id": "day008-w01",
+      "kanji": "忙しい",
+      "ruby": "忙[いそが]しい",
+      "reading": "いそがしい",
+      "meaning_ko": "바쁘다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうは 忙[いそが]しいです。",
+        "ko": "오늘은 바쁩니다."
+      }
+    },
+    {
+      "id": "day008-w02",
+      "kanji": "痛い",
+      "ruby": "痛[いた]い",
+      "reading": "いたい",
+      "meaning_ko": "아프다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "あたまが 痛[いた]いです。",
+        "ko": "머리가 아픕니다."
+      }
+    },
+    {
+      "id": "day008-w03",
+      "kanji": "一",
+      "ruby": "一[いち]",
+      "reading": "いち",
+      "meaning_ko": "1, 하나",
+      "shinjitai_note": "가장 기본적인 숫자 한자입니다.",
+      "example": {
+        "jp_ruby": "りんごを 一[いち]つ かいます。",
+        "ko": "사과를 한 개 삽니다."
+      }
+    },
+    {
+      "id": "day008-w04",
+      "kanji": "一日",
+      "ruby": "一日[いちにち]",
+      "reading": "いちにち",
+      "meaning_ko": "하루, 1일",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "一日[いちにち]が やすみです。",
+        "ko": "하루가 쉽니다."
+      }
+    },
+    {
+      "id": "day008-w05",
+      "kanji": "五日",
+      "ruby": "五日[いつか]",
+      "reading": "いつか",
+      "meaning_ko": "5일, 닷새",
+      "shinjitai_note": "날짜를 읽는 특수 독음 단어입니다.",
+      "example": {
+        "jp_ruby": "五日[いつか]に いきます。",
+        "ko": "5일에 갑니다."
+      }
+    },
+    {
+      "id": "day008-w06",
+      "kanji": "一緒",
+      "ruby": "一緒[いっしょ]",
+      "reading": "いっしょ",
+      "meaning_ko": "함께, 같이",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "いっしょに えきへ いきます。",
+        "ko": "함께 역으로 갑니다."
+      }
+    },
+    {
+      "id": "day008-w07",
+      "kanji": "五つ",
+      "ruby": "五[いつ]つ",
+      "reading": "いつつ",
+      "meaning_ko": "5개",
+      "shinjitai_note": "고유어 수사 표현입니다.",
+      "example": {
+        "jp_ruby": "みかんを 五[いつ]つ たべます。",
+        "ko": "귤을 다섯 개 먹습니다."
+      }
+    },
+    {
+      "id": "day008-w08",
+      "kanji": "いくつ",
+      "ruby": "いくつ",
+      "reading": "いくつ",
+      "meaning_ko": "몇 개, 몇 살",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "りんごを いくつ かいますか。",
+        "ko": "사과를 몇 개 삽니까?"
+      }
+    },
+    {
+      "id": "day008-w09",
+      "kanji": "いくら",
+      "ruby": "いくら",
+      "reading": "いくら",
+      "meaning_ko": "얼마",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "これは いくらですか。",
+        "ko": "이것은 얼마입니까?"
+      }
+    },
+    {
+      "id": "day008-w10",
+      "kanji": "いす",
+      "ruby": "いす",
+      "reading": "いす",
+      "meaning_ko": "의자",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "いすに すわります。",
+        "ko": "의자에 앉습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day008-w01",
+      "targetWord": "忙しい",
+      "targetReading": "いそがしい",
+      "targetMeaning": "바쁘다",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "きょうは <u>忙しい</u>です。",
+      "translation_ko": "오늘은 바쁩니다.",
+      "choices": [
+        "さむい",
+        "いそがしい",
+        "あたらしい",
+        "たのしい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "忙しい는 바쁘다는 뜻의 형용사이며 이소가지이로 읽습니다.",
+      "choice_details_ko": [
+        "1번의 さむい는 춥다는 뜻입니다.",
+        "2번의 いそがしい는 바쁘다는 뜻의 정답입니다.",
+        "3번의 あたらしい는 새롭다는 뜻입니다.",
+        "4번의 たのしい는 즐겁다는 뜻입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day008-w02",
+      "targetWord": "痛い",
+      "targetReading": "いたい",
+      "targetMeaning": "아프다",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "あたまが <u>痛い</u>です。",
+      "translation_ko": "머리가 아픕니다.",
+      "choices": [
+        "いたい",
+        "きたない",
+        "ひろい",
+        "せまい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "痛い는 아프다는 뜻이며 이타이로 읽습니다.",
+      "choice_details_ko": [
+        "1번의 いたい는 아프다는 뜻의 정답입니다.",
+        "2번의 きたない는 더럽다는 뜻입니다.",
+        "3번의 ひろい는 넓다는 뜻입니다.",
+        "4번의 せまい는 좁다는 뜻입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day008-w03",
+      "targetWord": "一",
+      "targetReading": "いち",
+      "targetMeaning": "1, 하나",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "りんごを <u>いち</u>つ かいます。",
+      "translation_ko": "사과를 한 개 삽니다.",
+      "choices": [
+        "に",
+        "いち",
+        "さん",
+        "よん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "숫자 1은 한자로 一로 씁니다.",
+      "choice_details_ko": [
+        "1번의 二는 2를 뜻합니다.",
+        "2번의 一은 1을 뜻하는 정답입니다.",
+        "3번의 三은 3을 뜻합니다.",
+        "4번의 四는 4를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day008-w04",
+      "targetWord": "一日",
+      "targetReading": "いちにち",
+      "targetMeaning": "하루, 1일",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>いちにち</u>が やすみです。",
+      "translation_ko": "하루가 쉽니다.",
+      "choices": [
+        "ににち",
+        "いちにち",
+        "ごにち",
+        "じゅうにち"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "하루 또는 1일은 한자로 一日로 씁니다.",
+      "choice_details_ko": [
+        "1번의 二日는 이틀을 뜻합니다.",
+        "2번의 一日는 하루를 뜻하는 정답입니다.",
+        "3번의 五日는 5일을 뜻합니다.",
+        "4번의 十日는 10일을 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day008-w05",
+      "targetWord": "五日",
+      "targetReading": "いつか",
+      "targetMeaning": "5일, 닷새",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "きょうは 1月[つき]（　　）です。",
+      "translation_ko": "오늘은 1월 5일입니다.",
+      "choices": [
+        "一[ついたち]",
+        "五日[いつか]",
+        "三日[みっか]",
+        "十日[とおか]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "1월 5일은 五日(いつか)라고 읽고 씁니다.",
+      "choice_details_ko": [
+        "1번의 ついたち는 1일을 뜻합니다.",
+        "2번의 いつか는 5일을 뜻하는 정답입니다.",
+        "3번의 みっか는 3일을 뜻합니다.",
+        "4번의 とおか는 10일을 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day008-w06",
+      "targetWord": "一緒",
+      "targetReading": "いっしょ",
+      "targetMeaning": "함께, 같이",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "ともだちと （　　） がっこうへ いきます。",
+      "translation_ko": "친구와 함께 학교에 갑니다.",
+      "choices": [
+        "一緒[いっしょ]",
+        "何[なん]",
+        "幾[いく]つ",
+        "幾[いく]ら"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "친구와 함께 갈 때는 一緒(いっしょ)를 씁니다.",
+      "choice_details_ko": [
+        "1번의 いっしょ는 함께라는 뜻의 정답입니다.",
+        "2번의 なん은 무엇을 뜻합니다.",
+        "3번의 いくつ는 몇 개를 뜻합니다.",
+        "4번의 いくら는 얼마를 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day008-w07",
+      "targetWord": "五つ",
+      "targetReading": "いつつ",
+      "targetMeaning": "5개",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "みかんを <u>五[いつ]つ</u> かいました。",
+      "translation_ko": "귤을 5개 샀습니다.",
+      "choices": [
+        "三[みっ]つ",
+        "四[よっ]つ",
+        "五[いつ]つ",
+        "六[むっ]つ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "五つ는 5개를 뜻하므로 같은 의미인 五つ가 정답입니다.",
+      "choice_details_ko": [
+        "1번의 みっつ는 3개를 뜻합니다.",
+        "2번의 よっつ는 4개를 뜻합니다.",
+        "3번의 いつつ는 5개를 뜻하는 정답입니다.",
+        "4번의 むっつ는 6개를 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day008-w08",
+      "targetWord": "いくつ",
+      "targetReading": "いくつ",
+      "targetMeaning": "몇 개, 몇 살",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "りんごを <u>いくつ</u> ほしいですか。",
+      "translation_ko": "사과를 몇 개 원합니까?",
+      "choices": [
+        "いくつ",
+        "いくら",
+        "だれ",
+        "どこ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "몇 개를 묻는 표현은 いくつ입니다.",
+      "choice_details_ko": [
+        "1번의 いくつ는 몇 개를 뜻하는 정답입니다.",
+        "2번의 いくら는 얼마를 뜻합니다.",
+        "3번의 だれ는 누구를 뜻합니다.",
+        "4번의 どこ는 어디를 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day008-w09",
+      "targetWord": "いくら",
+      "targetReading": "いくら",
+      "targetMeaning": "얼마",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>いくら</u> 】",
+      "translation_ko": "가격이나 비용을 물어볼 때 쓰는 올바른 예문을 고르세요.",
+      "choices": [
+        "きょうは <u>いくら</u> がっこうへ いきますか。",
+        "この ペンは <u>いくら</u> ですか。",
+        "<u>いくら</u> りんごを たべますか。",
+        "あした <u>いくら</u> ともだちと あいますか。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "물건의 가격을 물어볼 때 いくらですか를 사용합니다.",
+      "choice_details_ko": [
+        "1번은 학교에 가는 수단이나 방식을 물을 때 부적절합니다.",
+        "2번은 가격을 묻는 올바른 문장이므로 정답입니다.",
+        "3번은 사과의 개수를 물어볼 때 いくつ를 써야 하므로 틀렸습니다.",
+        "4번은 친구와 만나는 시각이나 인원을 물을 때 いくら가 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day008-w10",
+      "targetWord": "いす",
+      "targetReading": "いす",
+      "targetMeaning": "의자",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>いす</u> 】",
+      "translation_ko": "명사 いす가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "<u>いす</u>を おいしく たべます。",
+        "<u>いす</u>に すわります。",
+        "<u>いす</u>を きれいに よみます。",
+        "<u>いす</u>で にほんへ いきます。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "의자에는 앉는 것이므로 いすに すわります가 올바릅니다.",
+      "choice_details_ko": [
+        "1번은 의자를 먹을 수 없으므로 틀렸습니다.",
+        "2번은 의자에 앉는다는 올바른 문장이므로 정답입니다.",
+        "3번은 의자를 읽는다는 표현이 성립하지 않습니다.",
+        "4번은 의자를 타고 일본에 갈 수 없으므로 틀렸습니다."
+      ]
+    }
+  ]
+}

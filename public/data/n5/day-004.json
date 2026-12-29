@@ -1,0 +1,380 @@
+{
+  "day": 4,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 4 마스터 어휘 및 퀴즈",
+  "theme": "기초 일상 생활",
+  "words": [
+    {
+      "id": "day004-w01",
+      "kanji": "開く",
+      "ruby": "開[あ]く",
+      "reading": "あく",
+      "meaning_ko": "열리다",
+      "shinjitai_note": "신자체이며 門 부수에 속합니다.",
+      "example": {
+        "jp_ruby": "ドアが開[あ]く。",
+        "ko": "문이 열린다."
+      }
+    },
+    {
+      "id": "day004-w02",
+      "kanji": "開ける",
+      "ruby": "開[あ]ける",
+      "reading": "あける",
+      "meaning_ko": "열다",
+      "shinjitai_note": "타동사로 문이나 창문을 열 때 사용합니다.",
+      "example": {
+        "jp_ruby": "窓[まど]を開[あ]ける。",
+        "ko": "창문을 연다."
+      }
+    },
+    {
+      "id": "day004-w03",
+      "kanji": "上げる",
+      "ruby": "上[あ]げる",
+      "reading": "あげる",
+      "meaning_ko": "올리다, 주다",
+      "shinjitai_note": "상위 개념의 동작을 나타내는 기초 동사입니다.",
+      "example": {
+        "jp_ruby": "手[て]を上[あ]げる。",
+        "ko": "손을 올린다."
+      }
+    },
+    {
+      "id": "day004-w04",
+      "kanji": "朝",
+      "ruby": "朝[あさ]",
+      "reading": "あさ",
+      "meaning_ko": "아침",
+      "shinjitai_note": "시간을 나타내는 명사입니다.",
+      "example": {
+        "jp_ruby": "朝[あさ]ごはんを食[た]べる。",
+        "ko": "아침밥을 먹는다."
+      }
+    },
+    {
+      "id": "day004-w05",
+      "kanji": "朝ごはん",
+      "ruby": "朝[あさ]ごはん",
+      "reading": "あさごはん",
+      "meaning_ko": "아침밥",
+      "shinjitai_note": "한자와 히라가나가 결합된 복합 명사입니다.",
+      "example": {
+        "jp_ruby": "毎[まい]日[にち]朝[あさ]ごはんを食[た]べる。",
+        "ko": "매일 아침밥을 먹는다."
+      }
+    },
+    {
+      "id": "day004-w06",
+      "kanji": "足",
+      "ruby": "足[あし]",
+      "reading": "あし",
+      "meaning_ko": "발, 다리",
+      "shinjitai_note": "신체 부위를 나타내는 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "足[あし]が痛[いた]い。",
+        "ko": "발이 아프다."
+      }
+    },
+    {
+      "id": "day004-w07",
+      "kanji": "明日",
+      "ruby": "明日[あした]",
+      "reading": "あした",
+      "meaning_ko": "내일",
+      "shinjitai_note": "관용적으로 자주 쓰이는 시점 명사입니다.",
+      "example": {
+        "jp_ruby": "明日[あした]学校[がっこう]に行[い]く。",
+        "ko": "내일 학교에 간다."
+      }
+    },
+    {
+      "id": "day004-w08",
+      "kanji": "あっち",
+      "ruby": "あっち",
+      "reading": "あっち",
+      "meaning_ko": "저쪽",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "トイレはあっちです。",
+        "ko": "화장실은 저쪽입니다."
+      }
+    },
+    {
+      "id": "day004-w09",
+      "kanji": "あなた",
+      "ruby": "あなた",
+      "reading": "あなた",
+      "meaning_ko": "당신",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あなたは学生[がくせい]ですか。",
+        "ko": "당신은 학생입니까?"
+      }
+    },
+    {
+      "id": "day004-w10",
+      "kanji": "あの",
+      "ruby": "あの",
+      "reading": "あの",
+      "meaning_ko": "저, 저기 (저 ~)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あの人[ひと]は誰[だれ]ですか。",
+        "ko": "저 사람은 누구입니까?"
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day004-w01",
+      "targetWord": "開く",
+      "targetReading": "あく",
+      "targetMeaning": "열리다",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "ドアが<u>開</u>く。",
+      "translation_ko": "문이 열린다.",
+      "choices": [
+        "あく",
+        "しまる",
+        "あける",
+        "しめる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "開く는 자동사로 '열리다'를 뜻하며 'あく'라고 읽습니다.",
+      "choice_details_ko": [
+        "1.あく: 열리다 (정답)",
+        "2.しまる: 닫히다",
+        "3.あける: 열다",
+        "4.しめる: 닫다"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day004-w02",
+      "targetWord": "開ける",
+      "targetReading": "あける",
+      "targetMeaning": "열다",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "窓[まど]を<u>開</u>ける。",
+      "translation_ko": "창문을 연다.",
+      "choices": [
+        "しめる",
+        "あける",
+        "あく",
+        "しまる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "開ける는 타동사로 '열다'를 뜻하며 'あける'라고 읽습니다.",
+      "choice_details_ko": [
+        "1.しめる: 닫다",
+        "2.あける: 열다 (정답)",
+        "3.あく: 열리다",
+        "4.しまる: 닫히다"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day004-w03",
+      "targetWord": "上げる",
+      "targetReading": "あげる",
+      "targetMeaning": "올리다, 주다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "手[て]を<u>あげる</u>。",
+      "translation_ko": "손을 올린다.",
+      "choices": [
+        "さげる",
+        "あげる",
+        "あける",
+        "しめる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "위로 향하게 하거나 들어 올리는 동작은 '上げる'라고 씁니다.",
+      "choice_details_ko": [
+        "1.下げる: 내리다",
+        "2.上げる: 올리다 (정답)",
+        "3.開ける: 열다",
+        "4.閉める: 닫다"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day004-w04",
+      "targetWord": "朝",
+      "targetReading": "あさ",
+      "targetMeaning": "아침",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>あさ</u>ごはんを食[た]べる。",
+      "translation_ko": "아침밥을 먹는다.",
+      "choices": [
+        "ひる",
+        "よる",
+        "あさ",
+        "ゆう"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "하루의 시작인 '아침'은 한자로 '朝'라고 씁니다.",
+      "choice_details_ko": [
+        "1.昼: 낮",
+        "2.夜: 밤",
+        "3.朝: 아침 (정답)",
+        "4.夕: 저녁"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day004-w05",
+      "targetWord": "朝ごはん",
+      "targetReading": "あさごはん",
+      "targetMeaning": "아침밥",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "毎[まい]日[にち]（　　）を食[た]べる。",
+      "translation_ko": "매일 아침밥을 먹는다.",
+      "choices": [
+        "朝[あさ]ごはん",
+        "晩[ばん]ごはん",
+        "昼[ひる]ごはん",
+        "水[みず]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "매일 먹는 식사 중 '먹는다(食[た]べる)'와 아침에 해당하는 단어는 '朝[あさ]ごはん'입니다.",
+      "choice_details_ko": [
+        "1.朝[あさ]ごはん: 아침밥 (정답)",
+        "2.晩[ばん]ごはん: 저녁밥",
+        "3.昼[ひる]ごはん: 점심밥",
+        "4.水[みず]: 물"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day004-w06",
+      "targetWord": "足",
+      "targetReading": "あし",
+      "targetMeaning": "발, 다리",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　）が痛[いた]い。",
+      "translation_ko": "발이 아프다.",
+      "choices": [
+        "手[て]",
+        "足[あし]",
+        "目[め]",
+        "耳[みみ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "아프다(痛[いた]い)와 어울리는 신체 부위로 걷거나 서는 데 쓰는 '足[あし]'가 정답입니다.",
+      "choice_details_ko": [
+        "1.手[て]: 손",
+        "2.足[あし]: 발 (정답)",
+        "3.目[め]: 눈",
+        "4.耳[みみ]: 귀"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day004-w07",
+      "targetWord": "明日",
+      "targetReading": "あした",
+      "targetMeaning": "내일",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>明日[あした]</u>、学校[がっこう]に行[い]く。",
+      "translation_ko": "내일, 학교에 간다.",
+      "choices": [
+        "今日[きょう]",
+        "昨日[きのう]",
+        "明日[あした]",
+        "毎[まい]日[にち]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "오늘의 바로 다음 날을 뜻하는 말은 '明日[あした]'입니다.",
+      "choice_details_ko": [
+        "1.今日[きょう]: 오늘",
+        "2.昨日[きのう]: 어제",
+        "3.明日[あした]: 내일 (정답)",
+        "4.毎[まい]日[にち]: 매일"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day004-w08",
+      "targetWord": "あっち",
+      "targetReading": "あっち",
+      "targetMeaning": "저쪽",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "トイレは<u>あっち</u>です。",
+      "translation_ko": "화장실은 저쪽입니다.",
+      "choices": [
+        "ここ",
+        "そこ",
+        "あっち",
+        "どこ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "말하는 이와 듣는 이로부터 먼 곳을 가리키는 지시어는 'あっち'입니다.",
+      "choice_details_ko": [
+        "1.ここ: 여기",
+        "2.そこ: 거기",
+        "3.あっち: 저쪽 (정답)",
+        "4.どこ: 어디"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day004-w09",
+      "targetWord": "あなた",
+      "targetReading": "あなた",
+      "targetMeaning": "당신",
+      "instruction_ko": "제시된 단어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あなた</u> 】",
+      "translation_ko": "제시어: 당신",
+      "choices": [
+        "<u>あなた</u>は学生[がくせい]ですか。",
+        "<u>あなた</u>はりんごを食[た]べる。",
+        "<u>あなた</u>へ行[い]きます。",
+        "<u>あなた</u>を読[よ]む。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'あなた'는 2인칭 대명사로 '당신은 학생입니까?'라는 문장에서 올바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "1.당신은 학생입니까? (정답)",
+        "2.사과를 먹는다 (주어로 부자연스러움)",
+        "3.당신에 갑니다 (조사 오류)",
+        "4.당신을 읽는다 (대상 오류)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day004-w10",
+      "targetWord": "あの",
+      "targetReading": "あの",
+      "targetMeaning": "저, 저기 (저 ~)",
+      "instruction_ko": "제시된 단어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あの</u> 】",
+      "translation_ko": "제시어: 저(~)",
+      "choices": [
+        "<u>あの</u>人[ひと]は誰[だれ]ですか。",
+        "<u>あの</u>は本[ほん]です。",
+        "<u>あの</u>に行[い]く。",
+        "<u>あの</u>を食[た]べます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'あの'는 연체사로 뒤에 명사를 수식하여 '저 사람'과 같이 쓰입니다.",
+      "choice_details_ko": [
+        "1.저 사람은 누구입니까? (정답)",
+        "2.저 책입니다 (명사 수식 누락 오류)",
+        "3.저에 간다 (장소 명사 수식 오류)",
+        "4.저를 먹습니다 (단독 대명사처럼 사용 불가)"
+      ]
+    }
+  ]
+}
