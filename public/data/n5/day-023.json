@@ -1,0 +1,380 @@
+{
+  "day": 23,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 23 복습 퀴즈",
+  "theme": "생활과 주변 물건",
+  "words": [
+    {
+      "id": "day023-w01",
+      "kanji": "金曜日",
+      "ruby": "金[きん]曜[よう]日[び]",
+      "reading": "きんようび",
+      "meaning_ko": "금요일",
+      "shinjitai_note": "일본 신자체에서 '曜日'는 한국 한자와 동일하게 씁니다.",
+      "example": {
+        "jp_ruby": "きょうは金[きん]曜[よう]日[び]です。",
+        "ko": "오늘은 금요일입니다."
+      }
+    },
+    {
+      "id": "day023-w02",
+      "kanji": "薬",
+      "ruby": "薬[くすり]",
+      "reading": "くすり",
+      "meaning_ko": "약",
+      "shinjitai_note": "한국의 '藥'을 간략하게 변형한 일본 신자체 글자입니다.",
+      "example": {
+        "jp_ruby": "まいにち薬[くすり]をのみます。",
+        "ko": "매일 약을 먹습니다."
+      }
+    },
+    {
+      "id": "day023-w03",
+      "kanji": "果物",
+      "ruby": "果[くだ]物[もの]",
+      "reading": "くだもの",
+      "meaning_ko": "과일",
+      "shinjitai_note": "기본 한자 '果'와 '物'의 조합으로 이루어진 단어입니다.",
+      "example": {
+        "jp_ruby": "くだものがすきです。",
+        "ko": "과일을 좋아합니다."
+      }
+    },
+    {
+      "id": "day023-w04",
+      "kanji": "口",
+      "ruby": "口[くち]",
+      "reading": "くち",
+      "meaning_ko": "입",
+      "shinjitai_note": "상형문자에서 유래한 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "口[くち]をあけます。",
+        "ko": "입을 벌립니다."
+      }
+    },
+    {
+      "id": "day023-w05",
+      "kanji": "靴",
+      "ruby": "靴[くつ]",
+      "reading": "くつ",
+      "meaning_ko": "구두, 신발",
+      "shinjitai_note": "오른쪽에 '化'가 들어가는 일본 신자체 표기입니다.",
+      "example": {
+        "jp_ruby": "あたらしい靴[くつ]をかいました。",
+        "ko": "새 신발을 샀습니다."
+      }
+    },
+    {
+      "id": "day023-w06",
+      "kanji": "靴下",
+      "ruby": "靴[くつ]下[した]",
+      "reading": "くつした",
+      "meaning_ko": "양말",
+      "shinjitai_note": "'靴'와 '下'가 합쳐진 단어입니다.",
+      "example": {
+        "jp_ruby": "しろい靴[くつ]下[した]をはきます。",
+        "ko": "하얀 양말을 신습니다."
+      }
+    },
+    {
+      "id": "day023-w07",
+      "kanji": "国",
+      "ruby": "国[くに]",
+      "reading": "くに",
+      "meaning_ko": "나라, 고향",
+      "shinjitai_note": "한국의 '國'자를 간략하게 쓴 일본 신자체입니다.",
+      "example": {
+        "jp_ruby": "わたしは日本[にほん]の国[くに]に行[い]きます。",
+        "ko": "나는 일본 나라에 갑니다."
+      }
+    },
+    {
+      "id": "day023-w08",
+      "kanji": "シャワー",
+      "ruby": "シャワー",
+      "reading": "シャワー",
+      "meaning_ko": "샤워",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あさはシャワーをあびます。",
+        "ko": "아침에는 샤워를 합니다."
+      }
+    },
+    {
+      "id": "day023-w09",
+      "kanji": "しょうゆ",
+      "ruby": "しょうゆ",
+      "reading": "しょうゆ",
+      "meaning_ko": "간장",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "しょうゆをください。",
+        "ko": "간장을 주세요."
+      }
+    },
+    {
+      "id": "day023-w10",
+      "kanji": "スカート",
+      "ruby": "スカート",
+      "reading": "スカート",
+      "meaning_ko": "스커트, 치마",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あおいはスカートをかいます。",
+        "ko": "파란색 스커트를 삽니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day023-w01",
+      "targetWord": "金曜日",
+      "targetReading": "きんようび",
+      "targetMeaning": "금요일",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "あしたは <u>金曜日</u> です。",
+      "translation_ko": "내일은 금요일입니다.",
+      "choices": [
+        "げつようび",
+        "すいようび",
+        "きんようび",
+        "どようび"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "金曜日(きんようび)는 '금요일'을 뜻합니다.",
+      "choice_details_ko": [
+        "1. げつようび는 월요일입니다.",
+        "2. すいようび는 수요일입니다.",
+        "3. きんようび는 금요일입니다.",
+        "4. どようび는 토요일입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day023-w02",
+      "targetWord": "薬",
+      "targetReading": "くすり",
+      "targetMeaning": "약",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "これは <u>薬</u> です。",
+      "translation_ko": "이것은 약입니다.",
+      "choices": [
+        "にく",
+        "くすり",
+        "くるま",
+        "くだもの"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "薬(くすり)는 '약'을 뜻하는 N5 명사입니다.",
+      "choice_details_ko": [
+        "1. にく는 고기를 뜻합니다.",
+        "2. くす리는 약을 뜻합니다.",
+        "3. くる마는 차를 뜻합니다.",
+        "4. くだものは과일을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day023-w03",
+      "targetWord": "果物",
+      "targetReading": "くだもの",
+      "targetMeaning": "과일",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "おいしい <u>くだもの</u> をたべます。",
+      "translation_ko": "맛있는 과일을 먹습니다.",
+      "choices": [
+        "くだもの",
+        "たてもの",
+        "にもつ",
+        "どうぶつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'과일'은 한자로 '果物'라고 씁니다.",
+      "choice_details_ko": [
+        "0. 果物(くだもの): 과일",
+        "1. 建物(たてもの): 건물",
+        "2. 荷物(にもつ): 짐",
+        "3. 動物(どうぶつ): 동물"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day023-w04",
+      "targetWord": "口",
+      "targetReading": "くち",
+      "targetMeaning": "입",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>くち</u> をあけてください。",
+      "translation_ko": "입을 벌려 주세요.",
+      "choices": [
+        "め",
+        "みみ",
+        "て",
+        "くち"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "'입'은 한자로 '口'라고 씁니다.",
+      "choice_details_ko": [
+        "0. 目(め): 눈",
+        "1. 耳(みみ): 귀",
+        "2. 手(て): 손",
+        "3. 口(くち): 입"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day023-w05",
+      "targetWord": "靴",
+      "targetReading": "くつ",
+      "targetMeaning": "구두, 신발",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "げんかんに 新[あたら]しい <u>（　　）</u> を おきます。",
+      "translation_ko": "현관에 새로운 신발을 놓습니다.",
+      "choices": [
+        "靴[くつ]",
+        "帽子[ぼうし]",
+        "眼鏡[めがね]",
+        "服[ふく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "현관(げんかん)에 놓는 물건이자 신는 것은 靴(くつ, 신발)입니다.",
+      "choice_details_ko": [
+        "0. 靴(くつ): 신발",
+        "1. 帽子(ぼうし): 모자",
+        "2. 眼鏡(めがね): 안경",
+        "3. 服(ふく): 옷"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day023-w06",
+      "targetWord": "靴下",
+      "targetReading": "くつした",
+      "targetMeaning": "양말",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "さむいから、 <u>（　　）</u> を はきます。",
+      "translation_ko": "추우니까 양말을 신습니다.",
+      "choices": [
+        "靴[くつ]下[した]",
+        "手[て]袋[ぶくろ]",
+        "ネクタイ",
+        "コート"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "발에 신는 것은 靴下(くつした, 양말)입니다.",
+      "choice_details_ko": [
+        "0. 靴下(くつした): 양말",
+        "1. 手袋(てぶくろ): 장갑",
+        "2. ネクタイ: 넥타이",
+        "3. コート: 코트"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day023-w07",
+      "targetWord": "国",
+      "targetReading": "くに",
+      "targetMeaning": "나라, 고향",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "わたしは 外[がい]国[こく] から 来[き]た。 <u>国[くに]</u> に 帰[か]ります。",
+      "translation_ko": "나는 외국에서 왔다. 고향(나라)으로 돌아간다.",
+      "choices": [
+        "町[まち]",
+        "家[いえ]",
+        "ふるさと",
+        "部屋[へや]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "여기서 '国(くに)'은 자신이 태어난 고향이나 나라를 뜻하므로 'ふるさと'와 의미가 통합니다.",
+      "choice_details_ko": [
+        "0. 町(まち): 마을, 시내",
+        "1. 家(いえ): 집",
+        "2. ふるさと: 고향",
+        "3. 部屋(へや): 방"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day023-w08",
+      "targetWord": "シャワー",
+      "targetReading": "シャワー",
+      "targetMeaning": "샤워",
+      "instruction_ko": "밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "まいにち <u>シャワー</u> を あびます。",
+      "translation_ko": "매일 샤워를 합니다.",
+      "choices": [
+        "おふろ",
+        "ごはん",
+        "てがみ",
+        "じかん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "욕실에서 물을 끼얹으며 씻는 행동과 관련된 유의한 표현은 おふろ(목욕)입니다.",
+      "choice_details_ko": [
+        "0. おふろ: 목욕, 욕조",
+        "1. ごはん: 밥",
+        "2. てがみ: 편지",
+        "3. じかん: 시간"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day023-w09",
+      "targetWord": "しょうゆ",
+      "targetReading": "しょうゆ",
+      "targetMeaning": "간장",
+      "instruction_ko": "제시된 단어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【しょうゆ】",
+      "translation_ko": "제시어: 간장",
+      "choices": [
+        "すしに <u>しょうゆ</u> を つけます。",
+        "<u>しょうゆ</u> を きれいに きます。",
+        "あかい <u>しょうゆ</u> を かいます。",
+        "おいしい <u>しょうゆ</u> を よみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "간장(しょうゆ)은 초밥(すし) 등에 찍어 먹는 조미료이므로 'つめます'와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "0. 초밥에 간장을 찍습니다. (올바름)",
+        "1. 간장을 깨끗이 입습니다/착용합니다. (오류)",
+        "2. 빨간 간장을 삽니다. (의미상 오류)",
+        "3. 맛있는 간장을 읽습니다. (오류)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day023-w10",
+      "targetWord": "スカート",
+      "targetReading": "スカート",
+      "targetMeaning": "스커트, 치마",
+      "instruction_ko": "제시된 단어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【スカート】",
+      "translation_ko": "제시어: 스커트",
+      "choices": [
+        "あたらしい <u>スカート</u> を はきます。",
+        "きれいな <u>スカート</u> を のみます。",
+        "くるまの <u>スカート</u> です。",
+        "おいしい <u>スカート</u> を たべます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "스커트(スカート)는 하의이므로 입다(はく)라는 동사와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "0. 새로운 스커트를 입습니다. (올바름)",
+        "1. 예쁜 스커트를 마십니다. (오류)",
+        "2. 자동차의 스커트입니다. (부자연스러움)",
+        "3. 맛있는 스커트를 먹습니다. (오류)"
+      ]
+    }
+  ]
+}

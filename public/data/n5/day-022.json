@@ -1,0 +1,380 @@
+{
+  "day": 22,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 22 복습 퀴즈",
+  "theme": "일상 생활과 기초 어휘",
+  "words": [
+    {
+      "id": "day022-w01",
+      "kanji": "教室",
+      "ruby": "教[きょう]室[しつ]",
+      "reading": "きょうしつ",
+      "meaning_ko": "교실",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "教[きょう]室[しつ]に 生[せい]徒[と]が います。",
+        "ko": "교실에 학생들이 있습니다."
+      }
+    },
+    {
+      "id": "day022-w02",
+      "kanji": "兄弟",
+      "ruby": "兄[きょう]弟[だい]",
+      "reading": "きょうだい",
+      "meaning_ko": "(겸양어) 형제, 자매",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "私[わたし]は 兄[きょう]弟[だい]が 二[ふた]人[り] います。",
+        "ko": "저는 형제가 두 명 있습니다."
+      }
+    },
+    {
+      "id": "day022-w03",
+      "kanji": "去年",
+      "ruby": "去[きょ]年[ねん]",
+      "reading": "きょねん",
+      "meaning_ko": "작년",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "去[きょ]年[ねん] 日本[にほん]へ 行[い]きました。",
+        "ko": "작년에 일본에 갔습니다."
+      }
+    },
+    {
+      "id": "day022-w04",
+      "kanji": "嫌い",
+      "ruby": "嫌[きら]い",
+      "reading": "きらい",
+      "meaning_ko": "싫어함",
+      "shinjitai_note": "일본 신자체 '嫌'를 사용합니다.",
+      "example": {
+        "jp_ruby": "野[や]菜[さい]が 嫌[きら]いです。",
+        "ko": "채소를 싫어합니다."
+      }
+    },
+    {
+      "id": "day022-w05",
+      "kanji": "切る",
+      "ruby": "切[き]る",
+      "reading": "きる",
+      "meaning_ko": "자르다",
+      "shinjitai_note": "일본 신자체 '切'를 사용합니다.",
+      "example": {
+        "jp_ruby": "ハサミで 紙[かみ]を 切[き]ります。",
+        "ko": "가위로 종이를 자릅니다."
+      }
+    },
+    {
+      "id": "day022-w06",
+      "kanji": "着る",
+      "ruby": "着[き]る",
+      "reading": "きる",
+      "meaning_ko": "입다",
+      "shinjitai_note": "일본 신자체 '着'를 사용합니다.",
+      "example": {
+        "jp_ruby": "あたたかい コートを 着[き]ます。",
+        "ko": "따뜻한 코트를 입습니다."
+      }
+    },
+    {
+      "id": "day022-w07",
+      "kanji": "銀行",
+      "ruby": "銀[ぎん]行[こう]",
+      "reading": "ぎんこう",
+      "meaning_ko": "은행",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "銀[ぎん]行[こう]で お金[かね]を おろします。",
+        "ko": "은행에서 돈을 찾습니다."
+      }
+    },
+    {
+      "id": "day022-w08",
+      "kanji": "しかし",
+      "ruby": "しかし",
+      "reading": "しかし",
+      "meaning_ko": "그러나, 그렇지만",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "天[てん]気[き]が よいです。しかし、寒[さむ]いです。",
+        "ko": "날씨가 좋습니다. 그렇지만 춥습니다."
+      }
+    },
+    {
+      "id": "day022-w09",
+      "kanji": "じゃ",
+      "ruby": "じゃ",
+      "reading": "じゃ",
+      "meaning_ko": "그럼, 자",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "じゃ、また 明[あした]。",
+        "ko": "그럼, 내일 또 봐요."
+      }
+    },
+    {
+      "id": "day022-w10",
+      "kanji": "シャツ",
+      "ruby": "シャツ",
+      "reading": "シャツ",
+      "meaning_ko": "셔츠",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "白[しろ]い シャツを 気[き]に入[い]っています。",
+        "ko": "하얀 셔츠를 마음에 들어 합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day022-w01",
+      "targetWord": "教室",
+      "targetReading": "きょうしつ",
+      "targetMeaning": "교실",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>教室</u>に 入[はい]ります。",
+      "translation_ko": "교실에 들어갑니다.",
+      "choices": [
+        "きょうしつ",
+        "きょうだい",
+        "きょねん",
+        "きらい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘教室’는 ‘きょうしつ’라고 읽으며 교실을 뜻합니다.",
+      "choice_details_ko": [
+        "정답: きょうしつ",
+        "오답: 兄弟(きょうだい)의 읽기입니다.",
+        "오답: 去年(きょねん)의 읽기입니다.",
+        "오답: 嫌い(きらい)의 읽기입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day022-w02",
+      "targetWord": "兄弟",
+      "targetReading": "きょうだい",
+      "targetMeaning": "(겸양어) 형제, 자매",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "私[わたし]には <u>兄弟</u>が います。",
+      "translation_ko": "저에게는 형제가 있습니다.",
+      "choices": [
+        "きょうしつ",
+        "きょうだい",
+        "きょねん",
+        "きらい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘兄弟’는 ‘きょうだい’라고 읽으며 형제나 자매를 뜻합니다.",
+      "choice_details_ko": [
+        "오답: 教室(きょうしつ)의 읽기입니다.",
+        "정답: きょうだい",
+        "오답: 去年(きょねん)의 읽기입니다.",
+        "오답: 嫌い(きらい)의 읽기입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day022-w03",
+      "targetWord": "去年",
+      "targetReading": "きょねん",
+      "targetMeaning": "작년",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>きょねん</u> 日本[にほん]に 来[き]ました。",
+      "translation_ko": "작년에 일본에 왔습니다.",
+      "choices": [
+        "きょねん",
+        "きょうしつ",
+        "きょうだい",
+        "ぎんこう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘きょねん’은 한자로 ‘去年’이라고 씁니다.",
+      "choice_details_ko": [
+        "정답: 去年",
+        "오답: 教室(きょうしつ)",
+        "오답: 兄弟(きょうだい)",
+        "오답: 銀行(ぎんこう)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day022-w04",
+      "targetWord": "嫌い",
+      "targetReading": "きらい",
+      "targetMeaning": "싫어함",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자로 알맞은 것을 고르세요.",
+      "prompt_ruby": "魚[さかな]が <u>きらい</u>です。",
+      "translation_ko": "생선을 싫어합니다.",
+      "choices": [
+        "きょねん",
+        "きらい",
+        "きる",
+        "かう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘きらい’는 한자로 ‘嫌い’라고 씁니다.",
+      "choice_details_ko": [
+        "오답: 去年(きょねん)",
+        "정답: 嫌[きら]い",
+        "오답: 切る(きる)",
+        "오답: 買う(かう)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day022-w05",
+      "targetWord": "切る",
+      "targetReading": "きる",
+      "targetMeaning": "자르다",
+      "instruction_ko": "다음 문장의 빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ハサミで 紙[かみ]を （　　）ます。",
+      "translation_ko": "가위로 종이를 자릅니다.",
+      "choices": [
+        "切[き]る",
+        "着[き]る",
+        "行[い]く",
+        "買[か]う"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "종이를 가위로 ‘자르다’는 의미이므로 ‘切る(きる)’가 알맞습니다.",
+      "choice_details_ko": [
+        "정답: 切[き]る (자르다)",
+        "오답: 着[き]る (입다)",
+        "오답: 行[い]く (가다)",
+        "오답: 買[か]う (사다)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day022-w06",
+      "targetWord": "着る",
+      "targetReading": "きる",
+      "targetMeaning": "입다",
+      "instruction_ko": "다음 문장의 빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "あたたかい セーターを （　　）ます。",
+      "translation_ko": "따뜻한 스웨터를 입습니다.",
+      "choices": [
+        "切[き]る",
+        "着[き]る",
+        "見[み]る",
+        "飲[の]む"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "옷을 ‘입다’는 의미이므로 ‘着る(きる)’가 알맞습니다.",
+      "choice_details_ko": [
+        "오답: 切[き]る (자르다)",
+        "정답: 着[き]る (입다)",
+        "오답: 見[み]る (보다)",
+        "오답: 飲[の]む (마시다)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day022-w07",
+      "targetWord": "銀行",
+      "targetReading": "ぎんこう",
+      "targetMeaning": "은행",
+      "instruction_ko": "다음 밑줄 친 표현과 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "まいにち <u>銀[ぎん]行[こう]</u>へ 行[い]きます。",
+      "translation_ko": "매일 은행에 갑니다.",
+      "choices": [
+        "教[きょう]室[しつ]",
+        "おふろ",
+        "お金[かね]を おくるところ",
+        "コンビニ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘銀行(ぎんこう)’는 돈을 다루는 곳으로 ‘お金をおくるところ(돈을 보내거나 다루는 곳)’와 통합니다.",
+      "choice_details_ko": [
+        "오답: 교실(教室)",
+        "오답: 목욕탕(おふろ)",
+        "정답: 돈을 다루는 곳(お金を おくるところ)",
+        "오답: 편의점(コンビニ)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day022-w08",
+      "targetWord": "しかし",
+      "targetReading": "しかし",
+      "targetMeaning": "그러나, 그렇지만",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "雨[あめ]です。<u>しかし</u>、出[で]かけます。",
+      "translation_ko": "비가 옵니다. 그렇지만 외출합니다.",
+      "choices": [
+        "そして",
+        "けれども",
+        "だから",
+        "それから"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘しかし’는 역접을 나타내는 접속사로 ‘けれども’와 뜻이 가장 가깝습니다.",
+      "choice_details_ko": [
+        "오답: 그리고(そして)",
+        "정답: ~이지만, 그렇지만(けれども)",
+        "오답: 그러므로, 그래서(だから)",
+        "오답: 그리고 나서(それから)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day022-w09",
+      "targetWord": "じゃ",
+      "targetReading": "じゃ",
+      "targetMeaning": "그럼, 자",
+      "instruction_ko": "다음 중 【 <u>じゃ</u> 】가 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>じゃ</u> 】",
+      "translation_ko": "【 그럼/자 】",
+      "choices": [
+        "<u>じゃ</u>、また あした 会[あ]いましょう。",
+        "これは <u>じゃ</u> です。",
+        "りんは <u>じゃ</u> が すきです。",
+        "<u>じゃ</u> で 本[ほん]を 読[よ]みます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘じゃ’는 대화를 매끄럽게 잇거나 헤어질 때 ‘그럼, 자’의 의미로 ‘じゃ、また あした(그럼, 내일 또 봐요)’와 같이 쓰입니다.",
+      "choice_details_ko": [
+        "정답: じゃ、また あした 会いましょう (그럼, 내일 또 만나요)",
+        "오답: 명사 자리에 잘못 사용되었습니다.",
+        "오답: 과일이나 명칭 자리에 잘못 사용되었습니다.",
+        "오답: 도구 조사 등으로 잘못 사용되었습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day022-w10",
+      "targetWord": "シャツ",
+      "targetReading": "シャツ",
+      "targetMeaning": "셔츠",
+      "instruction_ko": "다음 중 【 <u>シャツ</u> 】가 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>シャツ</u> 】",
+      "translation_ko": "【 셔츠 】",
+      "choices": [
+        "あおい <u>シャツ</u> を 着[き]ます。",
+        "<u>シャツ</u> を たべます。",
+        "<u>シャツ</u> を よみます。",
+        "<u>シャツ</u> を のみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘シャツ’는 의류이므로 ‘着る(입다)’와 함께 ‘シャツを着ます(셔츠를 입습니다)’로 쓰는 것이 올바릅니다.",
+      "choice_details_ko": [
+        "정답: あおい シャツ を 着ます (파란 셔츠를 입습니다)",
+        "오답: 셔츠를 먹지 않습니다.",
+        "오답: 셔츠를 읽지 않습니다.",
+        "오답: 셔츠를 마시지 않습니다."
+      ]
+    }
+  ]
+}

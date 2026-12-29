@@ -1,0 +1,380 @@
+{
+  "day": 24,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 24 복습 퀴즈",
+  "theme": "날씨와 일상 생활",
+  "words": [
+    {
+      "id": "day024-w01",
+      "kanji": "曇り",
+      "ruby": "曇[くも]り",
+      "reading": "くもり",
+      "meaning_ko": "흐림",
+      "shinjitai_note": "일본 신자체에서 '曇'은 전통 한자 형태를 그대로 유지하고 있습니다.",
+      "example": {
+        "jp_ruby": "きょうは曇[くも]りです。",
+        "ko": "오늘은 흐립니다."
+      }
+    },
+    {
+      "id": "day024-w02",
+      "kanji": "曇る",
+      "ruby": "曇[くも]る",
+      "reading": "くもる",
+      "meaning_ko": "흐려지다, 구름이 끼다",
+      "shinjitai_note": "일본 신자체에서 '曇'은 한국 한자 '曇'과 동일합니다.",
+      "example": {
+        "jp_ruby": "そらが曇[くも]ってきました。",
+        "ko": "하늘이 흐려지기 시작했습니다."
+      }
+    },
+    {
+      "id": "day024-w03",
+      "kanji": "暗い",
+      "ruby": "暗[くら]い",
+      "reading": "くらい",
+      "meaning_ko": "어둡다",
+      "shinjitai_note": "일본 신자체에서 '暗'은 표준 한자 형태를 유지합니다.",
+      "example": {
+        "jp_ruby": "へやのなかは暗[くら]いです。",
+        "ko": "방 안은 어둡습니다."
+      }
+    },
+    {
+      "id": "day024-w04",
+      "kanji": "来る",
+      "ruby": "来[く]る",
+      "reading": "くる",
+      "meaning_ko": "오다",
+      "shinjitai_note": "일본 신자체에서 '来'는 획순이 간소화된 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "ともだちが家[いえ]に来[く]る。",
+        "ko": "친구가 집에 온다."
+      }
+    },
+    {
+      "id": "day024-w05",
+      "kanji": "車",
+      "ruby": "車[くるま]",
+      "reading": "くるま",
+      "meaning_ko": "자동차, 차",
+      "shinjitai_note": "일본 신자체에서 '車'는 표준 한자 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "あかい車[くるま]を買[か]いました。",
+        "ko": "빨간 자동차를 샀습니다."
+      }
+    },
+    {
+      "id": "day024-w06",
+      "kanji": "黒",
+      "ruby": "黒[くろ]",
+      "reading": "くろ",
+      "meaning_ko": "검은색, 검정",
+      "shinjitai_note": "일본 신자체에서 '黒'는 한국 한자 '黑'의 약자 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "かばんは黒[くろ]です。",
+        "ko": "가방은 검은색입니다."
+      }
+    },
+    {
+      "id": "day024-w07",
+      "kanji": "黒い",
+      "ruby": "黒[くろ]い",
+      "reading": "くろい",
+      "meaning_ko": "검다, 까맣다",
+      "shinjitai_note": "일본 신자체에서 '黒'는 간략화된 형태입니다.",
+      "example": {
+        "jp_ruby": "黒[くろ]いぬこがいます。",
+        "ko": "검은 고양이가 있습니다."
+      }
+    },
+    {
+      "id": "day024-w08",
+      "kanji": "すぐ",
+      "ruby": "すぐ",
+      "reading": "すぐ",
+      "meaning_ko": "금방, 곧, 바로",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "すぐに行[い]きます。",
+        "ko": "금방 갑니다."
+      }
+    },
+    {
+      "id": "day024-w09",
+      "kanji": "すぐに",
+      "ruby": "すぐに",
+      "reading": "すぐに",
+      "meaning_ko": "곧바로, 즉시",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "すぐにへやを出[で]ました。",
+        "ko": "곧바로 방을 나왔습니다."
+      }
+    },
+    {
+      "id": "day024-w10",
+      "kanji": "ストーブ",
+      "ruby": "ストーブ",
+      "reading": "ストーブ",
+      "meaning_ko": "난로, 히터",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "さむいからストーブをつけます。",
+        "ko": "추우니까 난로를 켭니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day024-w01",
+      "targetWord": "曇り",
+      "targetReading": "くもり",
+      "targetMeaning": "흐림",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "きょうのてんきは <u>曇り</u> です。",
+      "translation_ko": "오늘 날씨는 흐림입니다.",
+      "choices": [
+        "くもり",
+        "あめ",
+        "はれ",
+        "ゆき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "曇り는 'くもり'라고 읽으며 '흐림'을 뜻합니다.",
+      "choice_details_ko": [
+        "정답입니다. くもり는 흐림입니다.",
+        "오답입니다. あめ는 비입니다.",
+        "오답입니다. はれ는 맑음입니다.",
+        "오답입니다. ゆき는 눈입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day024-w02",
+      "targetWord": "曇る",
+      "targetReading": "くもる",
+      "targetMeaning": "흐려지다, 구름이 끼다",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "そらが <u>曇る</u>.",
+      "translation_ko": "하늘이 흐려진다.",
+      "choices": [
+        "ひかる",
+        "くもる",
+        "かおる",
+        "なおる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "曇る는 'くもる'라고 읽으며 날씨가 흐려짐을 뜻합니다.",
+      "choice_details_ko": [
+        "오답입니다. ひかる는 빛나다입니다.",
+        "정답입니다. くもる는 흐려지다입니다.",
+        "오답입니다. かおる는 향기롭다입니다.",
+        "오답입니다. なおる는 낫다, 고쳐지다입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day024-w03",
+      "targetWord": "暗い",
+      "targetReading": "くらい",
+      "targetMeaning": "어둡다",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "へやの中[なか]が <u>くらい</u> です。",
+      "translation_ko": "방 안이 어둡습니다.",
+      "choices": [
+        "くろい",
+        "くらい",
+        "しろい",
+        "あかい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'어둡다'를 뜻하는 くらい의 한자는 暗い입니다.",
+      "choice_details_ko": [
+        "오답입니다. 黒い(くろい)는 검다입니다.",
+        "정답입니다. 暗い(くらい)는 어둡다입니다.",
+        "오답입니다. 白い(しろい)는 하얗다입니다.",
+        "오답입니다. 赤い(あかい)는 빨갛다입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day024-w04",
+      "targetWord": "来る",
+      "targetReading": "くる",
+      "targetMeaning": "오다",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "あした学校[がっこう]へ <u>くる</u> 人[ひと]。",
+      "translation_ko": "내일 학교에 오는 사람.",
+      "choices": [
+        "かえる",
+        "くる",
+        "いく",
+        "みる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'오다'를 뜻하는 くる의 한자는 来る입니다.",
+      "choice_details_ko": [
+        "오답입니다. 帰る(かえる)는 돌아가다입니다.",
+        "정답입니다. 来る(くる)는 오다입니다.",
+        "오답입니다. 行く(いく)는 가다입니다.",
+        "오답입니다. 見る(みる)는 보다입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day024-w05",
+      "targetWord": "車",
+      "targetReading": "くるま",
+      "targetMeaning": "자동차, 차",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "道[みち]に <u>車[くるま]</u> が たくさん あります。",
+      "translation_ko": "길에 자동차가 많이 있습니다.",
+      "choices": [
+        "<u>車[くるま]</u>",
+        "<u>本[ほん]</u>",
+        "<u>机[つくえ]</u>",
+        "<u>椅子[いす]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "길(道)에 많이 있는 것은 자동차(車)가 자연스럽습니다.",
+      "choice_details_ko": [
+        "정답입니다. 車는 자동차입니다.",
+        "오답입니다. 本은 책입니다.",
+        "오답입니다. 机는 책상입니다.",
+        "오답입니다. 椅子는 의자입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day024-w06",
+      "targetWord": "黒",
+      "targetReading": "くろ",
+      "targetMeaning": "검은색, 검정",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "このかばんのいろは <u>黒[くろ]</u> です。",
+      "translation_ko": "이 가방의 색은 검은색입니다.",
+      "choices": [
+        "<u>黒[くろ]</u>",
+        "<u>白[しろ]</u>",
+        "<u>赤[あか]</u>",
+        "<u>青[あお]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "가방의 색상을 나타내는 명사 黒(검은색)가 알맞습니다.",
+      "choice_details_ko": [
+        "정답입니다. 黒는 검은색입니다.",
+        "오답입니다. 白는 흰색입니다.",
+        "오답입니다. 赤는 빨간색입니다.",
+        "오답입니다. 青는 파란색입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day024-w07",
+      "targetWord": "黒い",
+      "targetReading": "くろい",
+      "targetMeaning": "검다, 까맣다",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "あれは <u>黒[くろ]い</u> いぬです。",
+      "translation_ko": "저것은 검은 개입니다.",
+      "choices": [
+        "<u>白[しろ]い</u>",
+        "<u>黒[くろ]い</u>",
+        "<u>青[あお]い</u>",
+        "<u>赤[あか]い</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "黒い(검다)와 의미가 같은 표현은 黒い입니다.",
+      "choice_details_ko": [
+        "오답입니다. 白い는 하얗다입니다.",
+        "정답입니다. 黒い는 검다입니다.",
+        "오답입니다. 青い는 파랗다입니다.",
+        "오답입니다. 赤い는 빨갛다입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day024-w08",
+      "targetWord": "すぐ",
+      "targetReading": "すぐ",
+      "targetMeaning": "금방, 곧, 바로",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": " <u>すぐ</u> に 行[い]きます。",
+      "translation_ko": "금방 갑니다.",
+      "choices": [
+        "<u>あとで</u>",
+        "<u>すぐに</u>",
+        "<u>ときどき</u>",
+        "<u>いつも</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "すぐ는 바로, 곧이라는 뜻으로 すぐに와 의미가 거의 같습니다.",
+      "choice_details_ko": [
+        "오답입니다. あとで는 나중에입니다.",
+        "정답입니다. すぐに는 곧바로, 즉시로 すぐ와 통합니다.",
+        "오답입니다. ときどき는 가끔입니다.",
+        "오답입니다. いつも는 언제나입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day024-w09",
+      "targetWord": "すぐに",
+      "targetReading": "すぐに",
+      "targetMeaning": "곧바로, 즉시",
+      "instruction_ko": "제시된 부사의 쓰임이 가장 바른 문장을 고르세요.",
+      "prompt_ruby": "【 <u>すぐに</u> 】",
+      "translation_ko": "제시어: 곧바로",
+      "choices": [
+        "あした <u>すぐに</u> かえります。",
+        "きのう <u>すぐに</u> べんきょうしました。",
+        "いまから <u>すぐに</u> いきます。",
+        "まいにち <u>すぐに</u> テレビをみます。"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "すぐに(곧바로, 즉시)는 지금부터 바로 행동할 때 잘 어울립니다.",
+      "choice_details_ko": [
+        "오답입니다. 내일이라는 미래 시점과는 어울리지 않습니다.",
+        "오답입니다. 어제라는 과거 완료 시점과 바로 쓰기에는 어색합니다.",
+        "정답입니다. 지금부터 바로 이동한다는 의미로 すぐに의 쓰임이 자연스럽습니다.",
+        "오답입니다. 매일이라는 반복 동작에는 잘 쓰이지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day024-w10",
+      "targetWord": "ストーブ",
+      "targetReading": "ストーブ",
+      "targetMeaning": "난로, 히터",
+      "instruction_ko": "제시된 외래어의 쓰임이 가장 바른 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ストーブ</u> 】",
+      "translation_ko": "제시어: 난로",
+      "choices": [
+        "さむいので <u>ストーブ</u> をつけます。",
+        "あついので <u>ストーブ</u> をのみます。",
+        "おなかが すいたので <u>ストーブ</u> をたべます。",
+        "くらいので <u>ストーブ</u> をよみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "스트브(ストーブ)는 난방 기구이므로 켜는(つける) 동사와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "정답입니다. 추워서 난로를 켠다는 문맥으로 올바릅니다.",
+        "오답입니다. 난로는 마시는 것이 아닙니다.",
+        "오답입니다. 난로는 먹는 음식이 아닙니다.",
+        "오답입니다. 난로는 읽는 책이 아닙니다."
+      ]
+    }
+  ]
+}

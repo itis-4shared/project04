@@ -1,0 +1,380 @@
+{
+  "day": 20,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 20 필수 어휘 및 퀴즈",
+  "theme": "기초 생활 표현과 학교·일상 생활",
+  "words": [
+    {
+      "id": "day020-w01",
+      "kanji": "辛い",
+      "ruby": "辛[から]い",
+      "reading": "からい",
+      "meaning_ko": "맵다",
+      "shinjitai_note": "일본 신자체에서 '辛'은 한국 한자와 동일하게 쓰입니다.",
+      "example": {
+        "jp_ruby": "このカレーは辛[から]いですが、おいしいです。",
+        "ko": "이 카레는 맵지만 맛있습니다."
+      }
+    },
+    {
+      "id": "day020-w02",
+      "kanji": "体",
+      "ruby": "体[からだ]",
+      "reading": "からだ",
+      "meaning_ko": "몸",
+      "shinjitai_note": "정체자 '體'의 신자체 형태입니다.",
+      "example": {
+        "jp_ruby": "まいにち体[からだ]をうごかします。",
+        "ko": "매일 몸을 움직입니다."
+      }
+    },
+    {
+      "id": "day020-w03",
+      "kanji": "借りる",
+      "ruby": "借[か]りる",
+      "reading": "かりる",
+      "meaning_ko": "빌리다",
+      "shinjitai_note": "일본 신자체에서 '借'는 한국 한자와 동일하게 쓰입니다.",
+      "example": {
+        "jp_ruby": "としょかんで本[ほん]を借[か]ります。",
+        "ko": "도서관에서 책을 빌립니다."
+      }
+    },
+    {
+      "id": "day020-w04",
+      "kanji": "軽い",
+      "ruby": "軽[かる]い",
+      "reading": "かるい",
+      "meaning_ko": "가볍다",
+      "shinjitai_note": "일본 신자체에서 '軽'는 정체자 '輕'의 간략화된 형태입니다.",
+      "example": {
+        "jp_ruby": "このカバンは軽[かる]いです。",
+        "ko": "이 가방은 가볍습니다."
+      }
+    },
+    {
+      "id": "day020-w05",
+      "kanji": "川",
+      "ruby": "川[かわ]",
+      "reading": "かわ",
+      "meaning_ko": "강",
+      "shinjitai_note": "일본 신자체에서 '川'는 한국 한자와 동일하게 쓰입니다.",
+      "example": {
+        "jp_ruby": "川[かわ]のまわりに木[き]がたくさんあります。",
+        "ko": "강 주변에 나무가 많이 있습니다."
+      }
+    },
+    {
+      "id": "day020-w06",
+      "kanji": "漢字",
+      "ruby": "漢字[かんじ]",
+      "reading": "かんじ",
+      "meaning_ko": "한자",
+      "shinjitai_note": "일본 신자체에서 '漢'과 '字'는 한국 한자와 동일하게 쓰입니다.",
+      "example": {
+        "jp_ruby": "毎日[まいにち]漢字[かんじ]を十[じゅう]個[こ]おぼえます。",
+        "ko": "매일 한자를 열 개 외웁니다."
+      }
+    },
+    {
+      "id": "day020-w07",
+      "kanji": "木",
+      "ruby": "木[き]",
+      "reading": "き",
+      "meaning_ko": "나무",
+      "shinjitai_note": "일본 신자체에서 '木'는 한국 한자와 동일하게 쓰입니다.",
+      "example": {
+        "jp_ruby": "庭[にわ]に木[き]が一本[いっぽん]あります。",
+        "ko": "마당에 나무가 한 그루 있습니다."
+      }
+    },
+    {
+      "id": "day020-w08",
+      "kanji": "この",
+      "ruby": "この",
+      "reading": "この",
+      "meaning_ko": "이(관형사)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "この本[ほん]は私[わたし]のです。",
+        "ko": "이 책은 제 것입니다."
+      }
+    },
+    {
+      "id": "day020-w09",
+      "kanji": "コピーする",
+      "ruby": "コピーする",
+      "reading": "コピーする",
+      "meaning_ko": "복사하다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "この書類[しょるい]をコピーしてください。",
+        "ko": "이 서류를 복사해 주세요."
+      }
+    },
+    {
+      "id": "day020-w10",
+      "kanji": "ごめんなさい",
+      "ruby": "ごめんなさい",
+      "reading": "ごめんなさい",
+      "meaning_ko": "죄송합니다, 미안합니다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "おそくなって、ごめんなさい。",
+        "ko": "늦어서 죄송합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day020-w01",
+      "targetWord": "辛い",
+      "targetReading": "からい",
+      "targetMeaning": "맵다",
+      "instruction_ko": "밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "このラーメンはとても<u>辛い</u>です。",
+      "translation_ko": "이 라면은 아주 맵습니다.",
+      "choices": [
+        "せまい",
+        "からい",
+        "くらい",
+        "やすい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "辛[から]い는 '맵다'라는 뜻의 N5 형용사로, 'からい'라고 읽습니다.",
+      "choice_details_ko": [
+        "せまい는 '좁다'라는 뜻입니다.",
+        "からい능 '맵다'라는 뜻으로 정답입니다.",
+        "くらい는 '어둡다'라는 뜻입니다.",
+        "やすい는 '싸다' 또는 '쉽다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day020-w02",
+      "targetWord": "体",
+      "targetReading": "からだ",
+      "targetMeaning": "몸",
+      "instruction_ko": "밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>体</u>のために、スポーツをします。",
+      "translation_ko": "건강(몸)을 위해서 운동을 합니다.",
+      "choices": [
+        "かお",
+        "こころ",
+        "からだ",
+        "あたま"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "体는 '몸'을 뜻하며 'からだ'라고 읽습니다.",
+      "choice_details_ko": [
+        "かお는 '얼굴'입니다.",
+        "こころ는 '마음'입니다.",
+        "からだ는 '몸'으로 정답입니다.",
+        "あたま는 '머리'입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day020-w03",
+      "targetWord": "借りる",
+      "targetReading": "かりる",
+      "targetMeaning": "빌리다",
+      "instruction_ko": "밑줄 친 히라가나와 의미가 같은 한자 표기를 고르세요.",
+      "prompt_ruby": "としょかんで本[ほん]を<u>かりる</u>。",
+      "translation_ko": "도서관에서 책을 빌린다.",
+      "choices": [
+        "かえる",
+        "かりる",
+        "ちがう",
+        "しる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'빌리다'라는 뜻의 'かりる'는 한자로 '借りる'라고 씁니다.",
+      "choice_details_ko": [
+        "帰る는 '돌아가다'라는 뜻입니다.",
+        "借りる는 '빌리다'라는 뜻으로 정답입니다.",
+        "違う는 '다르다'라는 뜻입니다.",
+        "知る는 '알다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day020-w04",
+      "targetWord": "軽い",
+      "targetReading": "かるい",
+      "targetMeaning": "가볍다",
+      "instruction_ko": "밑줄 친 히라가나와 의미가 같은 한자 표기를 고르세요.",
+      "prompt_ruby": "このノートは<u>かるい</u>です。",
+      "translation_ko": "이 노트는 가볍습니다.",
+      "choices": [
+        "くらい",
+        "ながい",
+        "かるい",
+        "ふるい"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "'가볍다'를 뜻하는 'かるい'는 한자로 '軽い'라고 씁니다.",
+      "choice_details_ko": [
+        "暗い는 '어둡다'라는 뜻입니다.",
+        "長い는 '길다'라는 뜻입니다.",
+        "軽い는 '가볍다'라는 뜻으로 정답입니다.",
+        "古い는 '낡다, 오래되다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day020-w05",
+      "targetWord": "川",
+      "targetReading": "かわ",
+      "targetMeaning": "강",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　）で魚[さかな]を見[み]ました。",
+      "translation_ko": "강에서 물고기를 보았습니다.",
+      "choices": [
+        "川[かわ]",
+        "山[やま]",
+        "雨[あめ]",
+        "海[うみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물고기가 있는 곳으로 강을 뜻하는 川[かわ]가 가장 자연스럽습니다.",
+      "choice_details_ko": [
+        "川[かわ]는 '강'으로 정답입니다.",
+        "山[やま]은 '산'입니다.",
+        "雨[あめ]는 '비'입니다.",
+        "海[うみ]는 보통 물고기뿐만 아니라 바다 그 자체를 넓게 가리킵니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day020-w06",
+      "targetWord": "漢字",
+      "targetReading": "かんじ",
+      "targetMeaning": "한자",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この（　　）の書[か]き方[かた]を教[おし]えてください。",
+      "translation_ko": "이 한자의 쓰는 법을 가르쳐 주세요.",
+      "choices": [
+        "日本[にほん]",
+        "漢字[かんじ]",
+        "写真[しゃしん]",
+        "切手[きって]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "쓰는 법을 배우는 대상이므로 漢字[かんじ]('한자')가 알맞습니다.",
+      "choice_details_ko": [
+        "日本[にほん]은 '일본'입니다.",
+        "漢字[かんじ]는 '한자'로 정답입니다.",
+        "写真[しゃしん]은 '사진'입니다.",
+        "切手[きって]는 '우표'입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day020-w07",
+      "targetWord": "木",
+      "targetReading": "き",
+      "targetMeaning": "나무",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "庭[にわ]に大[おお]きな<u>木[き]</u>があります。",
+      "translation_ko": "마당에 큰 나무가 있습니다.",
+      "choices": [
+        "花[はな]",
+        "草[くさ]",
+        "木[き]",
+        "鳥[とり]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "木[き]는 '나무'를 뜻하며, 같은 의미의 단어는 3번입니다.",
+      "choice_details_ko": [
+        "花[はな]는 '꽃'입니다.",
+        "草[くさ]는 '풀'입니다.",
+        "木[き]는 '나무'로 정답입니다.",
+        "鳥[とり]는 '새'입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day020-w08",
+      "targetWord": "この",
+      "targetReading": "この",
+      "targetMeaning": "이(관형사)",
+      "instruction_ko": "밑줄 친 표현과 쓰임이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>この</u>本[ほん]は私[わたし]の辞書[じしょ]です。",
+      "translation_ko": "이 책은 나의 사전입니다.",
+      "choices": [
+        "その",
+        "なに",
+        "だれ",
+        "どこ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'이~'를 뜻하는 지시 관형사 'この'와 같은 품사 및 계열의 단어는 'その'입니다.",
+      "choice_details_ko": [
+        "その는 '그'라는 뜻의 지시 관형사로 정답입니다.",
+        "なに는 '무엇'을 뜻하는 대명사입니다.",
+        "だれ는 '누구'를 뜻하는 대명사입니다.",
+        "どこ는 '어디'를 뜻하는 대명사입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day020-w09",
+      "targetWord": "コピーする",
+      "targetReading": "コピーする",
+      "targetMeaning": "복사하다",
+      "instruction_ko": "제시된 단어가 문맥과 문법에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>コピーする</u> 】",
+      "translation_ko": "복사하다",
+      "choices": [
+        "この紙[かみ]をコピーしてください。",
+        "ジュースをコピーします。",
+        "あした、東京[とうきょう]へコピーします。",
+        "新[あたら]しい[あたらしい]靴[くつ]をコピーします。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "종이나 서류 등을 복사할 때 'コピーする'를 사용하므로 1번 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "종이를 복사해 달라는 뜻으로 올바른 용법입니다.",
+        "주스는 마시는 것이므로 틀렸습니다.",
+        "도쿄에는 이동하는 것이므로 틀렸습니다.",
+        "신발은 사는 것이므로 틀렸습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day020-w10",
+      "targetWord": "ごめんなさい",
+      "targetReading": "ごめんなさい",
+      "targetMeaning": "죄송합니다, 미안합니다",
+      "instruction_ko": "제시된 단어가 문맥과 문법에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ごめんなさい</u> 】",
+      "translation_ko": "죄송합니다",
+      "choices": [
+        "おなかがいたいので、ごめんなさい。",
+        "プレゼントをありがとう。ごめんなさい。",
+        "じかんにおくれて、ごめんなさい。",
+        "おいしいごはんを食[た]べて、ごめんなさい。"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "'ごめんなさい'는 사과할 때 쓰는 표현이므로, 시간에 늦어서 사과하는 3번 문장이 알맞습니다.",
+      "choice_details_ko": [
+        "배가 아플 때는 'いたいです' 등을 씁니다.",
+        "선물을 받았을 때는 '감사합니다'를 씁니다.",
+        "시간에 늦어 사과하는 올바른 표현입니다.",
+        "맛있는 밥을 먹은 것은 사과할 일이 아닙니다."
+      ]
+    }
+  ]
+}

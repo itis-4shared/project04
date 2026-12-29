@@ -1,0 +1,380 @@
+{
+  "day": 25,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 25 핵심 어휘",
+  "theme": "생활과 일상",
+  "words": [
+    {
+      "id": "day025-w01",
+      "kanji": "警官",
+      "ruby": "警[けい]官[かん]",
+      "reading": "けいかん",
+      "meaning_ko": "경관, 경찰관",
+      "shinjitai_note": "일본 신자체에서 警와 官 모두 표준 한자 형태를 유지합니다.",
+      "example": {
+        "jp_ruby": "<u>警官[けいかん]</u>に 道[みち]を 聞[き]きます。",
+        "ko": "경찰관에게 길을 묻습니다."
+      }
+    },
+    {
+      "id": "day025-w02",
+      "kanji": "今朝",
+      "ruby": "今[け]朝[さ]",
+      "reading": "けさ",
+      "meaning_ko": "오늘 아침",
+      "shinjitai_note": "今과 朝로 구성된 단어로 일본 신자체 변화가 없습니다.",
+      "example": {
+        "jp_ruby": "<u>今朝[けさ]</u>は ごはんを 食[た]べました。",
+        "ko": "오늘 아침은 밥을 먹었습니다."
+      }
+    },
+    {
+      "id": "day025-w03",
+      "kanji": "消す",
+      "ruby": "消[け]す",
+      "reading": "けす",
+      "meaning_ko": "지우다, 끄다",
+      "shinjitai_note": "消자는 일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "1[いち]日[び]の[の] 終[お]わりに 電灯[でんとう]を <u>消[け]す</u>。",
+        "ko": "하루의 끝에 전등을 끈다."
+      }
+    },
+    {
+      "id": "day025-w04",
+      "kanji": "結構",
+      "ruby": "結[けっ]構[こう]",
+      "reading": "けっこう",
+      "meaning_ko": "꽤, 훌륭함, 괜찮음",
+      "shinjitai_note": "結와 構 모두 신자체에서 기본 형태를 유지합니다.",
+      "example": {
+        "jp_ruby": "この りんごは <u>結[けっ]構[こう]</u> おいしいです。",
+        "ko": "이 사과는 꽤 맛있습니다."
+      }
+    },
+    {
+      "id": "day025-w05",
+      "kanji": "結婚",
+      "ruby": "結[けっ]婚[こん]",
+      "reading": "けっこん",
+      "meaning_ko": "결혼",
+      "shinjitai_note": "結와 婚으로 이루어진 단어로 표준 신자체를 사용합니다.",
+      "example": {
+        "jp_ruby": "来年[らいねん] <u>結[けっ]婚[こん]</u>します。",
+        "ko": "내년에 결혼합니다."
+      }
+    },
+    {
+      "id": "day025-w06",
+      "kanji": "月曜日",
+      "ruby": "月[げつ]曜[よう]日[び]",
+      "reading": "げつようび",
+      "meaning_ko": "월요일",
+      "shinjitai_note": "요일을 나타내는 기본 한자 조합입니다.",
+      "example": {
+        "jp_ruby": "<u>月[げつ]曜[よう]日[び]</u>から 学校[がっこう]に 行[い]きます。",
+        "ko": "월요일부터 학교에 갑니다."
+      }
+    },
+    {
+      "id": "day025-w07",
+      "kanji": "玄関",
+      "ruby": "玄[げん]関[かん]",
+      "reading": "げんかん",
+      "meaning_ko": "현관",
+      "shinjitai_note": "玄과 関으로 구성되며 関은 간이화된 신자체입니다.",
+      "example": {
+        "jp_ruby": "<u>玄[げん]関[かん]</u>に くつが あります。",
+        "ko": "현관에 신발이 있습니다."
+      }
+    },
+    {
+      "id": "day025-w08",
+      "kanji": "スプーン",
+      "ruby": "スプーン",
+      "reading": "スプーン",
+      "meaning_ko": "스푼, 숟가락",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>スプーン</u>で スープを 飲[の]みます。",
+        "ko": "스푼으로 수프를 마십니다."
+      }
+    },
+    {
+      "id": "day025-w09",
+      "kanji": "スポーツ",
+      "ruby": "スポーツ",
+      "reading": "スポーツ",
+      "meaning_ko": "스포츠, 운동",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいにち <u>スポーツ</u>を します。",
+        "ko": "매일 운동을 합니다."
+      }
+    },
+    {
+      "id": "day025-w10",
+      "kanji": "ズボン",
+      "ruby": "ズボン",
+      "reading": "ズボン",
+      "meaning_ko": "바지",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あたらしい <u>ズボン</u>を かいました。",
+        "ko": "새로운 바지를 샀습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day025-w01",
+      "targetWord": "警官",
+      "targetReading": "けいかん",
+      "targetMeaning": "경관, 경찰관",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "まちなかに <u>警官</u>が います。",
+      "translation_ko": "시내에 경찰관이 있습니다.",
+      "choices": [
+        "けいかん",
+        "げいかん",
+        "けっかん",
+        "けかん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "警官은 'けいかん'이라고 읽습니다.",
+      "choice_details_ko": [
+        "정답입니다. 警官(けいかん)은 경찰관을 뜻합니다.",
+        "탁음 오류입니다.",
+        "촉음 오류입니다.",
+        "장음 오류입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day025-w02",
+      "targetWord": "今朝",
+      "targetReading": "けさ",
+      "targetMeaning": "오늘 아침",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>今朝</u>は さむいです。",
+      "translation_ko": "오늘 아침은 춥습니다.",
+      "choices": [
+        "こんあさ",
+        "きょうあさ",
+        "けさ",
+        "こさ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "今朝는 특별히 'けさ'라고 읽는 관용 읽기 단어입니다.",
+      "choice_details_ko": [
+        "음독 조합 오류입니다.",
+        "훈독 조합 오류입니다.",
+        "정답입니다. 今朝(けさ)는 오늘 아침을 뜻합니다.",
+        "글자 생략 오류입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day025-w03",
+      "targetWord": "消す",
+      "targetReading": "けす",
+      "targetMeaning": "지우다, 끄다",
+      "instruction_ko": "다음 밑줄 친 히라가나에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "テレビを <u>けす</u>。",
+      "translation_ko": "텔레비전을 끈다.",
+      "choices": [
+        "けす",
+        "かく",
+        "きる",
+        "かえる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "전원이나 불을 끄는 동사는 '消す'입니다.",
+      "choice_details_ko": [
+        "정답입니다. 消す(けす)는 끄거나 지우는 것을 뜻합니다.",
+        "書く(かく)는 쓰다를 뜻합니다.",
+        "切る(きる)는 자르다를 뜻합니다.",
+        "帰る(かえる)는 돌아가다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day025-w04",
+      "targetWord": "結構",
+      "targetReading": "けっこう",
+      "targetMeaning": "꽤, 훌륭함, 괜찮음",
+      "instruction_ko": "다음 밑줄 친 히라가나에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "この えいがは <u>けっこう</u> おもしろいです。",
+      "translation_ko": "이 영화는 꽤 재미있습니다.",
+      "choices": [
+        "けっこう",
+        "けっこん",
+        "けっしん",
+        "けんがく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'꽤, 상당히'라는 의미의 부사 및 '훌륭함'을 나타내는 단어는 '結構'입니다.",
+      "choice_details_ko": [
+        "정답입니다. 結構(けっこう)는 꽤, 충분함 등을 뜻합니다.",
+        "結婚(けっこん)은 결혼을 뜻합니다.",
+        "決心(けっしん)은 결심을 뜻합니다.",
+        "見学(けんがく)은 견학을 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day025-w05",
+      "targetWord": "結婚",
+      "targetReading": "けっこん",
+      "targetMeaning": "결혼",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "あには 来月[らいげつ] <u>（　　）</u>を します。",
+      "translation_ko": "형(오빠)은 다음 달에 결혼을 합니다.",
+      "choices": [
+        "結[けっ]婚[こん]",
+        "散[さん]歩[ぽ]",
+        "勉[べん]強[きょう]",
+        "食[しょく]事[じ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "来月(다음 달)에 ~을/를 합니다와 어울리는 표현은 '結婚(결혼)'입니다.",
+      "choice_details_ko": [
+        "정답입니다. 結婚(けっこん)을 합니다.",
+        "散歩(산책)는 산책을 하다입니다.",
+        "勉強(공부)는 공부를 하다입니다.",
+        "食事(식사)는 식사를 하다입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day025-w06",
+      "targetWord": "月曜日",
+      "targetReading": "げつようび",
+      "targetMeaning": "월요일",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きょうは 日[にち]曜日[ようび]です。あしたは <u>（　　）</u>です。",
+      "translation_ko": "오늘은 일요일입니다. 내일은 월요일입니다.",
+      "choices": [
+        "月[げつ]曜[よう]日[び]",
+        "水[すい]曜[よう]日[び]",
+        "金[きん]曜[よう]日[び]",
+        "土[ど]曜[よう]日[び]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일요일(日曜日) 다음 날은 월요일(月曜日)입니다.",
+      "choice_details_ko": [
+        "정답입니다. 月曜日(げつようび)는 월요일입니다.",
+        "水曜日(수요일)는 오답입니다.",
+        "金曜日(금요일)는 오답입니다.",
+        "土曜日(토요일)는 오답입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day025-w07",
+      "targetWord": "玄関",
+      "targetReading": "げんかん",
+      "targetMeaning": "현관",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "家[いえ]の <u>入[い]り口[ぐち]</u>に くつを ならべます。",
+      "translation_ko": "집의 출입구에 신발을 진열합니다.",
+      "choices": [
+        "玄[げん]関[かん]",
+        "教[きょう]室[しつ]",
+        "台[だい]所[どころ]",
+        "庭[にわ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "집의 '入り口(입구)'이자 신발을 신고 벗는 곳은 '玄関(현관)'입니다.",
+      "choice_details_ko": [
+        "정답입니다. 入り口는 玄関(げんかん)과 뜻이 통합니다.",
+        "教室(교실)은 학습 공간입니다.",
+        "台所(부엌)는 조리 공간입니다.",
+        "庭(마당)은 야외 공간입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day025-w08",
+      "targetWord": "スプーン",
+      "targetReading": "スプーン",
+      "targetMeaning": "스푼, 숟가락",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>さじ</u>で カレーを 食[た]べます。",
+      "translation_ko": "숟가락으로 카레를 먹습니다.",
+      "choices": [
+        "スプーン",
+        "フォーク",
+        "ナイフ",
+        "コップ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일본어 'さじ(숟가락)'는 외래어 'スプーン'과 같은 의미입니다.",
+      "choice_details_ko": [
+        "정답입니다. スプーン은 숟가락을 뜻합니다.",
+        "フォーク는 포크를 뜻합니다.",
+        "ナイフ는 나이프를 뜻합니다.",
+        "コップ는 컵을 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day025-w09",
+      "targetWord": "スポーツ",
+      "targetReading": "スポーツ",
+      "targetMeaning": "스포츠, 운동",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>スポーツ</u> 】",
+      "translation_ko": "제시어: 스포츠",
+      "choices": [
+        "わたしは <u>スポーツ</u>が すきです。",
+        "<u>スポーツ</u>を たべます。",
+        "<u>スポーツ</u>を よみます。",
+        "<u>スポーツ</u>を ききます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "운동이나 스포츠는 좋아한다는 표현(すきです)과 잘 어울립니다.",
+      "choice_details_ko": [
+        "정답입니다. スポーツが すきです(스포츠를 좋아합니다)는 올바른 표현입니다.",
+        "운동을 먹을 수는 없으므로 오답입니다.",
+        "운동을 읽을 수는 없으므로 오답입니다.",
+        "운동을 귀로 듣는 것이 아니므로 오답입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day025-w10",
+      "targetWord": "ズボン",
+      "targetReading": "ズボン",
+      "targetMeaning": "바지",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ズボン</u> 】",
+      "translation_ko": "제시어: 바지",
+      "choices": [
+        "くろい <u>ズボン</u>を はきます。",
+        "<u>ズボン</u>を のみます。",
+        "<u>ズボン</u>を かきます。",
+        "<u>ズボン</u>を あらいます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "바지 등의 하의를 입을 때는 동사 'はく'를 사용합니다.",
+      "choice_details_ko": [
+        "정답입니다. ズボンを はきます(바지를 입습니다)는 올바른 표현입니다.",
+        "바지를 마실 수는 없으므로 오답입니다.",
+        "바지를 그림 그리듯 쓸 수는 없으므로 오답입니다.",
+        "빨래하다(あらいます)도 가능하지만 기본 착용 동사는 はきます가 가장 대표적입니다."
+      ]
+    }
+  ]
+}

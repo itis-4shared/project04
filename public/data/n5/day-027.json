@@ -1,0 +1,380 @@
+{
+  "day": 27,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 27 복습 퀴즈",
+  "theme": "시간과 일상 생활",
+  "words": [
+    {
+      "id": "day027-w01",
+      "kanji": "午後",
+      "ruby": "午後[ごご]",
+      "reading": "ごご",
+      "meaning_ko": "오후",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>午後[ごご]</u>に じかんが あります。",
+        "ko": "오후에 시간이 있습니다."
+      }
+    },
+    {
+      "id": "day027-w02",
+      "kanji": "九日",
+      "ruby": "九日[ここのか]",
+      "reading": "ここのか",
+      "meaning_ko": "9일, 아홉째 날",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "こんどの 休[やす]み[やす]みは <u>九日[ここのか]</u>です。",
+        "ko": "이번 휴일은 9일입니다."
+      }
+    },
+    {
+      "id": "day027-w03",
+      "kanji": "九つ",
+      "ruby": "九[ここの]つ",
+      "reading": "ここのつ",
+      "meaning_ko": "아홉 개",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "リンゴが <u>九[ここの]つ</u> あります。",
+        "ko": "사과가 아홉 개 있습니다."
+      }
+    },
+    {
+      "id": "day027-w04",
+      "kanji": "午前",
+      "ruby": "午前[ごぜん]",
+      "reading": "ごぜん",
+      "meaning_ko": "오전",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>午前[ごぜん]</u>に 本[ほん]を よみます。",
+        "ko": "오전에 책을 읽습니다."
+      }
+    },
+    {
+      "id": "day027-w05",
+      "kanji": "答える",
+      "ruby": "答[こた]える",
+      "reading": "こたえる",
+      "meaning_ko": "대답하다",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "しつもんについに <u>答[こた]える</u>。",
+        "ko": "질문에 대답하다."
+      }
+    },
+    {
+      "id": "day027-w06",
+      "kanji": "今年",
+      "ruby": "今年[ことし]",
+      "reading": "ことし",
+      "meaning_ko": "올해",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>今年[ことし]</u>は 日本[にほん]へ いきます。",
+        "ko": "올해는 일본에 갑니다."
+      }
+    },
+    {
+      "id": "day027-w07",
+      "kanji": "言葉",
+      "ruby": "言葉[ことば]",
+      "reading": "ことば",
+      "meaning_ko": "단어, 말",
+      "shinjitai_note": "현대 일본어 신자체 및 한자 표기와 동일합니다.",
+      "example": {
+        "jp_ruby": "あたらしい <u>言葉[ことば]</u>を ならいます。",
+        "ko": "새로운 단어를 배웁니다."
+      }
+    },
+    {
+      "id": "day027-w08",
+      "kanji": "セーター",
+      "ruby": "セーター",
+      "reading": "セーター",
+      "meaning_ko": "스웨터",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あたらしい セーターを かいます。",
+        "ko": "새 스웨터를 삽니다."
+      }
+    },
+    {
+      "id": "day027-w09",
+      "kanji": "せっけん",
+      "ruby": "せっけん",
+      "reading": "せっけん",
+      "meaning_ko": "비누",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "せっけんで 手[て]を あ洗[あら]います。",
+        "ko": "비누로 손을 씻습니다."
+      }
+    },
+    {
+      "id": "day027-w10",
+      "kanji": "ゼロ",
+      "ruby": "ゼロ",
+      "reading": "ゼロ",
+      "meaning_ko": "영, 제로",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "この かずは ゼロです。",
+        "ko": "이 수는 영입니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day027-w01",
+      "targetWord": "午後",
+      "targetReading": "ごご",
+      "targetMeaning": "오후",
+      "instruction_ko": "다음 밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>午後</u>に じかんが あります。",
+      "translation_ko": "오후에 시간이 있습니다.",
+      "choices": [
+        "ごぜん",
+        "ごご",
+        "ことし",
+        "ここのか"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「午後」는 낮 12시 이후를 뜻하며 「ごご」라고 읽습니다.",
+      "choice_details_ko": [
+        "오전(ごぜん)을 뜻합니다.",
+        "정답입니다. 오후를 뜻하는 「ごご」입니다.",
+        "올해(ことし)를 뜻합니다.",
+        "9일(ここのか)을 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day027-w02",
+      "targetWord": "九日",
+      "targetReading": "ここのか",
+      "targetMeaning": "9일, 아홉째 날",
+      "instruction_ko": "다음 밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "こんどの 休[やす]み[やす]みは <u>九日</u>です。",
+      "translation_ko": "이번 휴일은 9일입니다.",
+      "choices": [
+        "なのか",
+        "とおか",
+        "ここのか",
+        "みっか"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "「九日」은 날짜를 셀 때 「ここのか」라고 읽습니다.",
+      "choice_details_ko": [
+        "7일(なのか)을 뜻합니다.",
+        "10일(とおか)을 뜻합니다.",
+        "정답입니다. 9일을 뜻하는 「ここのか」입니다.",
+        "3일(みっか)을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day027-w03",
+      "targetWord": "九つ",
+      "targetReading": "ここのつ",
+      "targetMeaning": "아홉 개",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "リンゴが <u>ここのつ</u> あります。",
+      "translation_ko": "사과가 아홉 개 있습니다.",
+      "choices": [
+        "ここのつ",
+        "ななつ",
+        "やっつ",
+        "じゅうつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "수량 9개를 뜻하는 순우리말 수는 「九つ(ここのつ)」로 씁니다.",
+      "choice_details_ko": [
+        "정답입니다. '아홉 개'를 뜻하는 九つ입니다.",
+        "일곱 개(ななつ)를 뜻합니다.",
+        "여덟 개(やっつ)를 뜻합니다.",
+        "열 개(とお)의 잘못된 표기 혹은 존재하지 않는 형태입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day027-w04",
+      "targetWord": "午前",
+      "targetReading": "ごぜん",
+      "targetMeaning": "오전",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>ごぜん</u>に 本[ほん]を よみます。",
+      "translation_ko": "오전에 책을 읽습니다.",
+      "choices": [
+        "ごご",
+        "ごぜん",
+        "ことし",
+        "きょう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "자정부터 정오까지의 시간인 '오전'은 「午前(ごぜん)」이라고 씁니다.",
+      "choice_details_ko": [
+        "오후(ごご)를 뜻합니다.",
+        "정답입니다. 오전을 뜻하는 午前입니다.",
+        "올해(ことし)를 뜻합니다.",
+        "오늘(きょう)을 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day027-w05",
+      "targetWord": "答える",
+      "targetReading": "こたえる",
+      "targetMeaning": "대답하다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "しつもんについに <u>答[こた]える</u>。",
+      "translation_ko": "질문에 대답하다.",
+      "choices": [
+        "<u>答[こた]える</u>",
+        "<u>行[い]く</u>",
+        "<u>見[み]る</u>",
+        "<u>買[か]う</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "질문(しつもん)에 대응하는 행동은 '대답하다'인 「答[こた]える」가 적절합니다.",
+      "choice_details_ko": [
+        "정답입니다. 질문에 대답하다는 의미입니다.",
+        "가다라는 뜻의 行く입니다.",
+        "보다라는 뜻의 見る입니다.",
+        "사다라는 뜻의 買う입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day027-w06",
+      "targetWord": "今年",
+      "targetReading": "ことし",
+      "targetMeaning": "올해",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "<u>今年[ことし]</u>は 日本[にほん]へ いきます。",
+      "translation_ko": "올해는 일본에 갑니다.",
+      "choices": [
+        "<u>今年[ことし]</u>",
+        "<u>明日[あした]</u>",
+        "<u>昨日[きのう]</u>",
+        "<u>毎朝[まいあさ]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일본에 간다는 미래의 시점과 호응하며 '올해'를 뜻하는 「今年[ことし]」가 정답입니다.",
+      "choice_details_ko": [
+        "정답입니다. 올해를 뜻하는 今年입니다.",
+        "내일을 뜻하는 明日입니다.",
+        "어제를 뜻하는 昨日입니다.",
+        "매일 아침을 뜻하는 毎朝입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day027-w07",
+      "targetWord": "言葉",
+      "targetReading": "ことば",
+      "targetMeaning": "단어, 말",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "あたらしい <u>言葉[ことば]</u>を ならいます。",
+      "translation_ko": "새로운 단어를 배웁니다.",
+      "choices": [
+        "<u>単語[たんご]</u>",
+        "<u>時間[じかん]</u>",
+        "<u>学校[がっこう]</u>",
+        "<u>先生[せんせい]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「言葉(말, 단어)」는 「単語(단어)」와 유사한 의미로 쓰입니다.",
+      "choice_details_ko": [
+        "정답입니다. 단어를 뜻하는 単語입니다.",
+        "시간을 뜻하는 時間입니다.",
+        "학교를 뜻하는 学校입니다.",
+        "선생님을 뜻하는 先生입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day027-w08",
+      "targetWord": "セーター",
+      "targetReading": "セーター",
+      "targetMeaning": "스웨터",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "あたらしい セーターを かいます。",
+      "translation_ko": "새 스웨터를 삽니다.",
+      "choices": [
+        "<u>服[ふく]</u>",
+        "<u>本[ほん]</u>",
+        "<u>車[くるま]</u>",
+        "<u>魚[さかな]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "セーター(스웨터)는 의류의 일종이므로 「服(옷)」의 범주에 포함됩니다.",
+      "choice_details_ko": [
+        "정답입니다. 옷을 뜻하는 服입니다.",
+        "책을 뜻하는 本입니다.",
+        "자동차를 뜻하는 車입니다.",
+        "생선을 뜻하는 魚입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day027-w09",
+      "targetWord": "せっけん",
+      "targetReading": "せっけん",
+      "targetMeaning": "비누",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>せっけん</u> 】",
+      "translation_ko": "비누",
+      "choices": [
+        "せっけんで 手[て]を 洗[あら]います。",
+        "せっけんは たべもの です。",
+        "せっけんで 本[ほん]を よみます。",
+        "せっけんで えいがを みます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「せっけん(비누)」은 손을 씻을 때 사용하므로 「手[て]を 洗[あら]います」와 함께 쓰는 것이 바릅니다.",
+      "choice_details_ko": [
+        "정답입니다. 비누로 손을 씻는 올바른 용법입니다.",
+        "비누는 먹을 것이라는 잘못된 문장입니다.",
+        "비누로 책을 읽는다는 어색한 문장입니다.",
+        "비누로 영화를 본다는 어색한 문장입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day027-w10",
+      "targetWord": "ゼロ",
+      "targetReading": "ゼロ",
+      "targetMeaning": "영, 제로",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ゼロ</u> 】",
+      "translation_ko": "영, 제로",
+      "choices": [
+        "この かずは ゼロです。",
+        "ゼロは おいしい です。",
+        "ゼロを かいます。",
+        "ゼロに いきます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「ゼロ(제로, 영)」는 숫자이므로 「この かずは ゼロです(이 수는 영입니다)」와 같이 쓰는 것이 맞습니다.",
+      "choice_details_ko": [
+        "정답입니다. 숫자가 영임을 나타내는 올바른 문장입니다.",
+        "영이 맛있다는 잘못된 문장입니다.",
+        "영을 산다는 어색한 표현입니다.",
+        "영에 간다는 어색한 표현입니다."
+      ]
+    }
+  ]
+}
