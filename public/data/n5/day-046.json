@@ -1,0 +1,380 @@
+{
+  "day": 46,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 46 복습 퀴즈",
+  "theme": "일상 생활과 물건",
+  "words": [
+    {
+      "id": "day046-w01",
+      "kanji": "ハンカチ",
+      "ruby": "ハンカチ",
+      "reading": "ハンカチ",
+      "meaning_ko": "손수건",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ハンカチで かおを ふきます。",
+        "ko": "손수건으로 얼굴을 닦습니다."
+      }
+    },
+    {
+      "id": "day046-w02",
+      "kanji": "温い",
+      "ruby": "温[ぬる]い",
+      "reading": "ぬるい",
+      "meaning_ko": "미지근하다",
+      "shinjitai_note": "일본 신자체로 일반 한자 温(따뜻할 온)을 사용합니다.",
+      "example": {
+        "jp_ruby": "この おふろは 温[ぬる]い です。",
+        "ko": "이 목욕물은 미지근합니다."
+      }
+    },
+    {
+      "id": "day046-w03",
+      "kanji": "猫",
+      "ruby": "猫[ねこ]",
+      "reading": "ねこ",
+      "meaning_ko": "고양이",
+      "shinjitai_note": "일본 신자체로 犭 부수와 苗이 결합된 형태입니다.",
+      "example": {
+        "jp_ruby": "いえに 猫[ねこ]が います。",
+        "ko": "집에 고양이가 있습니다."
+      }
+    },
+    {
+      "id": "day046-w04",
+      "kanji": "寝る",
+      "ruby": "寝[ね]る",
+      "reading": "ねる",
+      "meaning_ko": "자다, 잠자리에 들다",
+      "shinjitai_note": "일본 신자체로 집 宀 아래에 장화 寑의 간략형이 쓰입니다.",
+      "example": {
+        "jp_ruby": "まいにち よる じゅうじに 寝[ね]ます。",
+        "ko": "매일 밤 10시에 잡니다."
+      }
+    },
+    {
+      "id": "day046-w05",
+      "kanji": "登る",
+      "ruby": "登[のぼ]る",
+      "reading": "のぼる",
+      "meaning_ko": "오르다, 등산하다",
+      "shinjitai_note": "일본 신자체로 산을 오르는 모양을 나타내는 登를 사용합니다.",
+      "example": {
+        "jp_ruby": "あした やまに 登[のぼ]ります。",
+        "ko": "내일 산에 오릅니다."
+      }
+    },
+    {
+      "id": "day046-w06",
+      "kanji": "飲み物",
+      "ruby": "飲[の]み物[もの]",
+      "reading": "のみもの",
+      "meaning_ko": "마실 것, 음료",
+      "shinjitai_note": "동사 飲む의 명사형에 물건을 뜻하는 物가 결합된 형태입니다.",
+      "example": {
+        "jp_ruby": "冷[つめ]たい 飲[の]み物[もの]を お願[ねが]いします。",
+        "ko": "차가운 음료를 부탁합니다."
+      }
+    },
+    {
+      "id": "day046-w07",
+      "kanji": "飲む",
+      "ruby": "飲[の]む",
+      "reading": "のむ",
+      "meaning_ko": "마시다",
+      "shinjitai_note": "일본 신자체로 입 口와 하품 欠의 조합입니다.",
+      "example": {
+        "jp_ruby": "まいにち みずを 飲[の]みます。",
+        "ko": "매일 물을 마십니다."
+      }
+    },
+    {
+      "id": "day046-w08",
+      "kanji": "乗る",
+      "ruby": "乗[の]る",
+      "reading": "のる",
+      "meaning_ko": "타다",
+      "shinjitai_note": "일본 신자체로 탈 승(乗)의 간략형을 사용합니다.",
+      "example": {
+        "jp_ruby": "まいにち バスに 乗[の]ります。",
+        "ko": "매일 버스를 탑니다."
+      }
+    },
+    {
+      "id": "day046-w09",
+      "kanji": "フィルム",
+      "ruby": "フィルム",
+      "reading": "フィルム",
+      "meaning_ko": "필름",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "カメラに フィルムを いれます。",
+        "ko": "카메라에 필름을 넣습니다."
+      }
+    },
+    {
+      "id": "day046-w10",
+      "kanji": "プール",
+      "ruby": "プール",
+      "reading": "プール",
+      "meaning_ko": "수영장",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうは プールで およぎます。",
+        "ko": "오늘은 수영장에서 헤엄칩니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day046-w01",
+      "targetWord": "ハンカチ",
+      "targetReading": "ハンカチ",
+      "targetMeaning": "손수건",
+      "instruction_ko": "밑줄 친 부분과 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "かおを ふく <u>ハンカチ</u>を かいました。",
+      "translation_ko": "얼굴을 닦는 손수건을 샀습니다.",
+      "choices": [
+        "てあらい",
+        "ぬの",
+        "かみ",
+        "かばん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "ハンカチ는 손수건을 뜻하며, 보기 중 천이나 옷감을 뜻하는 ぬの가 가장 가까운 맥락의 유의 개념으로 쓰입니다.",
+      "choice_details_ko": [
+        "てあらい는 손씻기를 뜻합니다.",
+        "ぬの는 천, 헝겊을 뜻하여 손수건과 재질상 유의 관계에 가까운 기초 어휘입니다.",
+        "かみ는 종이를 뜻합니다.",
+        "かばん은 가방을 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day046-w02",
+      "targetWord": "温い",
+      "targetReading": "ぬるい",
+      "targetMeaning": "미지근하다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 바른 것을 고르세요.",
+      "prompt_ruby": "おふろの おゆが <u>温い</u> です。",
+      "translation_ko": "목욕탕의 온수가 미지근합니다.",
+      "choices": [
+        "あつい",
+        "さむい",
+        "ぬるい",
+        "つめたい"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "温い는 미지근하다는 뜻의 ぬるい로 읽습니다.",
+      "choice_details_ko": [
+        "あつい는 뜨겁거나 덥다는 뜻입니다.",
+        "さむい는 춥다는 뜻입니다.",
+        "ぬるい는 온수가 미지근함을 뜻하는 정답입니다.",
+        "つめたい는 차갑다는 뜻입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day046-w03",
+      "targetWord": "猫",
+      "targetReading": "ねこ",
+      "targetMeaning": "고양이",
+      "instruction_ko": "밑줄 친 한자의 읽기로 바른 것을 고르세요.",
+      "prompt_ruby": "へやに <u>猫</u>が います。",
+      "translation_ko": "방에 고양이가 있습니다.",
+      "choices": [
+        "いぬ",
+        "ねこ",
+        "とり",
+        "うさぎ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "猫는 고양이를 뜻하며 ねこ라고 읽습니다.",
+      "choice_details_ko": [
+        "いぬ는 개를 뜻합니다.",
+        "ねこ는 고양이를 뜻하는 정답입니다.",
+        "とり는 새를 뜻합니다.",
+        "うさぎ는 토기를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day046-w04",
+      "targetWord": "寝る",
+      "targetReading": "ねる",
+      "targetMeaning": "자다, 잠자리에 들다",
+      "instruction_ko": "밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "まいにち よる 十[じゅう]時[じ]に <u>ねる</u>。",
+      "translation_ko": "매일 밤 10시에 잔다.",
+      "choices": [
+        "みる",
+        "たべる",
+        "ねる",
+        "のむ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "자다, 잠자리에 들다는 의미의 ねる는 한자로 寝る라고 씁니다.",
+      "choice_details_ko": [
+        "見る는 보다를 뜻합니다.",
+        "食べる는 먹다를 뜻합니다.",
+        "寝る는 자다를 뜻하는 정답입니다.",
+        "飲む는 마시다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day046-w05",
+      "targetWord": "登る",
+      "targetReading": "のぼる",
+      "targetMeaning": "오르다, 등산하다",
+      "instruction_ko": "밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "きょうは たかい 山[やま]に <u>のぼる</u>。",
+      "translation_ko": "오늘은 높은 산에 오른다.",
+      "choices": [
+        "のる",
+        "のぼる",
+        "はいる",
+        "でる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "산이나 계단을 오르다는 뜻의 のぼる는 한자로 登る라고 씁니다.",
+      "choice_details_ko": [
+        "乗る는 타다를 뜻합니다.",
+        "登る는 오르다를 뜻하는 정답입니다.",
+        "入る는 들어가다를 뜻합니다.",
+        "出る는 나가다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day046-w06",
+      "targetWord": "飲み物",
+      "targetReading": "のみもの",
+      "targetMeaning": "마실 것, 음료",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "しょくじの とき、つめたい <u>（　　）</u>を かいました。",
+      "translation_ko": "식사할 때, 차가운 마실 것을 샀습니다.",
+      "choices": [
+        "<u>飲[の]み物[もの]</u>",
+        "<u>食[た]べ物[もの]</u>",
+        "<u>果[くだ]物[もの]</u>",
+        "<u>荷[に]物[もの]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시원한 음료나 마실 것을 뜻하는 飲み物가 문맥상 알맞습니다.",
+      "choice_details_ko": [
+        "飲[の]み物[もの]는 마실 것을 뜻하는 정답입니다.",
+        "食[た]べ物[もの]는 먹을 것을 뜻합니다.",
+        "果[くだ]物[もの]는 과일을 뜻합니다.",
+        "荷[に]物[もの]는 짐을 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day046-w07",
+      "targetWord": "飲む",
+      "targetReading": "のむ",
+      "targetMeaning": "마시다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "まいにち あさ みずを <u>（　　）</u>ます。",
+      "translation_ko": "매일 아침 물을 마십니다.",
+      "choices": [
+        "<u>食[た]べ</u>",
+        "<u>飲[の]み</u>",
+        "<u>見[み]</u>",
+        "<u>行[い]き</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "물을 마신다는 표현이므로 飲む의 마스형인 飲み가 들어갑니다.",
+      "choice_details_ko": [
+        "食[た]べ는 먹다의 마스형입니다.",
+        "飲[の]み는 마시다의 마스형으로 정답입니다.",
+        "見[み]는 보다의 마스형입니다.",
+        "行[い]き는 가다의 마스형입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day046-w08",
+      "targetWord": "乗る",
+      "targetReading": "のる",
+      "targetMeaning": "타다",
+      "instruction_ko": "밑줄 친 부분과 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "まいにち バスに <u>乗[の]る</u>。",
+      "translation_ko": "매일 버스를 탄다.",
+      "choices": [
+        "<u>入[はい]る</u>",
+        "<u>使[つか]う</u>",
+        "<u>入[い]れる</u>",
+        "<u>乗[の]る</u>"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "탈 것에 올라타는 동작을 뜻하는 乗る는 자기 자신과 동일한 표현이나 이동 수단 이용 의미의 바꿔쓰기로 적합합니다.",
+      "choice_details_ko": [
+        "入[はい]る는 들어가다를 뜻합니다.",
+        "使[つか]う는 사용하다를 뜻합니다.",
+        "入[い]れる는 넣다를 뜻합니다.",
+        "乗[の]る는 타다를 뜻하는 정답입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day046-w09",
+      "targetWord": "フィルム",
+      "targetReading": "フィルム",
+      "targetMeaning": "필름",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 フィルム 】",
+      "translation_ko": "제시된 단어의 올바른 예문 찾기",
+      "choices": [
+        "カメラに <u>フィルム</u>を いれます。",
+        "<u>フィルム</u>を たべます。",
+        "あかい <u>フィルム</u>を よみます。",
+        "<u>フィルム</u>で みずを のみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "필름은 카메라에 넣는 것이므로 첫 번째 문장이 자연스럽습니다.",
+      "choice_details_ko": [
+        "카메라에 필름을 넣는다는 올바른 문맥이므로 정답입니다.",
+        "필름을 먹는다는 것은 어색합니다.",
+        "필름을 읽는다는 것은 어색합니다.",
+        "필름으로 물을 마신다는 것은 어색합니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day046-w10",
+      "targetWord": "プール",
+      "targetReading": "プール",
+      "targetMeaning": "수영장",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 プール 】",
+      "translation_ko": "제시된 단어의 올바른 예문 찾기",
+      "choices": [
+        "きょうは <u>プール</u>で およぎます。",
+        "<u>プール</u>を かきます。",
+        "つくえの うえに <u>プール</u>が あります。",
+        "<u>プール</u>を よみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "수영장에서는 수영을 하므로 およぎます가 연결된 첫 번째 문장이 정답입니다.",
+      "choice_details_ko": [
+        "수영장에서 헤엄친다는 올바른 문맥이므로 정답입니다.",
+        "수영장을 그리다는 어색합니다.",
+        "책상 위에 수영장이 있다는 것은 어색합니다.",
+        "수영장을 읽는다는 것은 어색합니다."
+      ]
+    }
+  ]
+}

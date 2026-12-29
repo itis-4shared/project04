@@ -1,0 +1,380 @@
+{
+  "day": 43,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 43 복습 퀴즈",
+  "theme": "생활과 일상 도구",
+  "words": [
+    {
+      "id": "day043-w01",
+      "kanji": "ナイフ",
+      "ruby": "ナイフ",
+      "reading": "ナイフ",
+      "meaning_ko": "나이프, 칼",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "パンをナイフで切[き]ります。",
+        "ko": "빵을 나이프(칼)로 자릅니다."
+      }
+    },
+    {
+      "id": "day043-w02",
+      "kanji": "十日",
+      "ruby": "十[とお]日[か]",
+      "reading": "とおか",
+      "meaning_ko": "열흘, 10일",
+      "shinjitai_note": "일본어 고유어 날짜 표기로, 10일을 뜻합니다.",
+      "example": {
+        "jp_ruby": "きょうは十[とお]日[か]です。",
+        "ko": "오늘은 10일입니다."
+      }
+    },
+    {
+      "id": "day043-w03",
+      "kanji": "時々",
+      "ruby": "時[とき]々[どき]",
+      "reading": "ときどき",
+      "meaning_ko": "가끔, 때때로",
+      "shinjitai_note": "같은 한자를 반복하여 복수나 반복을 나타내는 踊り字(오도리자)가 사용되었습니다.",
+      "example": {
+        "jp_ruby": "時[とき]々[どき]えいがをみます。",
+        "ko": "가끔 영화를 봅니다."
+      }
+    },
+    {
+      "id": "day043-w04",
+      "kanji": "時計",
+      "ruby": "時[と]計[けい]",
+      "reading": "とけい",
+      "meaning_ko": "시계",
+      "shinjitai_note": "시간을 뜻하는 時와 헤아리다·재다를 뜻하는 計가 결합된 한자어입니다.",
+      "example": {
+        "jp_ruby": "これは新[あたら]しい時[と]計[けい]です。",
+        "ko": "이것은 새로운 시계입니다."
+      }
+    },
+    {
+      "id": "day043-w05",
+      "kanji": "所",
+      "ruby": "所[ところ]",
+      "reading": "ところ",
+      "meaning_ko": "장소, 곳",
+      "shinjitai_note": "장소나 위치를 나타내는 기본적인 N5 명사입니다.",
+      "example": {
+        "jp_ruby": "ここは静[しず]かな所[ところ]です。",
+        "ko": "여기는 조용한 곳입니다."
+      }
+    },
+    {
+      "id": "day043-w06",
+      "kanji": "年",
+      "ruby": "年[とし]",
+      "reading": "とし",
+      "meaning_ko": "나이, 해, 연도",
+      "shinjitai_note": "연도를 셀 때나 사람의 나이를 뜻할 때 쓰이는 한자입니다.",
+      "example": {
+        "jp_ruby": "母[はは]は年[とし]をとっています。",
+        "ko": "어머니는 나이가 드셨습니다."
+      }
+    },
+    {
+      "id": "day043-w07",
+      "kanji": "図書館",
+      "ruby": "図[と]書[しょ]館[かん]",
+      "reading": "としょかん",
+      "meaning_ko": "도서관",
+      "shinjitai_note": "그림 도(図), 글 서(書), 집 관(館)이 합쳐진 공공시설 명칭입니다.",
+      "example": {
+        "jp_ruby": "図[と]書[しょ]館[かん]で本[ほん]をよみます。",
+        "ko": "도서관에서 책을 읽습니다."
+      }
+    },
+    {
+      "id": "day043-w08",
+      "kanji": "隣",
+      "ruby": "隣[となり]",
+      "reading": "となり",
+      "meaning_ko": "이웃, 옆",
+      "shinjitai_note": "공간적으로 바로 옆이나 이웃을 뜻하는 한자입니다.",
+      "example": {
+        "jp_ruby": "隣[となり]の部屋[へや]に友[とも]だちがいます。",
+        "ko": "옆 방에 친구가 있습니다."
+      }
+    },
+    {
+      "id": "day043-w09",
+      "kanji": "なぜ",
+      "ruby": "なぜ",
+      "reading": "なぜ",
+      "meaning_ko": "왜, 어째서",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "なぜ学校[がっこう]へ行[い]きませんか。",
+        "ko": "왜 학교에 가지 않습니까?"
+      }
+    },
+    {
+      "id": "day043-w10",
+      "kanji": "など",
+      "ruby": "など",
+      "reading": "など",
+      "meaning_ko": "등, ~ 등등",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "りんごやみかんなどをかいます。",
+        "ko": "사과나 귤 등을 삽니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day043-w01",
+      "targetWord": "ナイフ",
+      "targetReading": "ナイフ",
+      "targetMeaning": "나이프, 칼",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "パンを<u>ナイフ</u>で切[き]ります。",
+      "translation_ko": "빵을 나이프로 자릅니다.",
+      "choices": [
+        "フォーク",
+        "ほうちょう",
+        "スプーン",
+        "さら"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "나이프는 칼을 뜻하는 ほうちょう와 의미가 가장 가깝습니다. 포크(フォーク), 스푼(スプーン), 접시(さら)는 다른 도구입니다.",
+      "choice_details_ko": [
+        "포크를 뜻합니다.",
+        "칼(식칼)을 뜻하여 ナイフ와 가장 유사합니다.",
+        "숟가락을 뜻합니다.",
+        "접시를 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day043-w02",
+      "targetWord": "十日",
+      "targetReading": "とおか",
+      "targetMeaning": "열흘, 10일",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "きょうは<u>十日</u>です。",
+      "translation_ko": "오늘은 10일입니다.",
+      "choices": [
+        "とのか",
+        "とおか",
+        "じゅうにち",
+        "じゅくにち"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "十日는 날짜를 읽는 특수 읽기로 'とおか'라고 읽습니다.",
+      "choice_details_ko": [
+        "존재하지 않는 잘못된 읽기입니다.",
+        "올바른 읽기입니다.",
+        "일반적인 숫자 조합이지만 날짜 예외 읽기에 해당하지 않습니다.",
+        "잘못된 읽기입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day043-w03",
+      "targetWord": "時々",
+      "targetReading": "ときどき",
+      "targetMeaning": "가끔, 때때로",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>時々</u>えいがをみます。",
+      "translation_ko": "가끔 영화를 봅니다.",
+      "choices": [
+        "じじ",
+        "ときどき",
+        "じとき",
+        "ときじ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "時々는 '가끔'을 뜻하며 'ときどき'라고 읽습니다.",
+      "choice_details_ko": [
+        "음독 조합으로 잘못된 읽기입니다.",
+        "올바른 읽기입니다.",
+        "잘못된 조합입니다.",
+        "잘못된 조합입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day043-w04",
+      "targetWord": "時計",
+      "targetReading": "とけい",
+      "targetMeaning": "시계",
+      "instruction_ko": "밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "これはあたらしいうつくしい<u>とけい</u>です。",
+      "translation_ko": "이것은 새롭고 아름다운 시계입니다.",
+      "choices": [
+        "とけい",
+        "ときしょ",
+        "じこく",
+        "じかん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시계를 뜻하는 단어는 時計(とけい)입니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기(時計)입니다.",
+        "시계가 아닙니다.",
+        "시각을 뜻합니다.",
+        "시간을 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day043-w05",
+      "targetWord": "所",
+      "targetReading": "ところ",
+      "targetMeaning": "장소, 곳",
+      "instruction_ko": "밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "ここはしずかな<u>ところ</u>です。",
+      "translation_ko": "여기는 조용한 곳입니다.",
+      "choices": [
+        "ところ",
+        "と",
+        "き",
+        "ほん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "장소를 뜻하는 단어는 所(ところ)입니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기(所)입니다.",
+        "문을 뜻하는 こ(と)입니다.",
+        "나무를 뜻합니다.",
+        "책을 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day043-w06",
+      "targetWord": "年",
+      "targetReading": "とし",
+      "targetMeaning": "나이, 해, 연도",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "母[はは]は（　　）をとっています。",
+      "translation_ko": "어머니는 나이가 드셨습니다.",
+      "choices": [
+        "年[とし]",
+        "所[ところ]",
+        "隣[となり]",
+        "時計[とけい]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "나이를 먹다라는 표현은 年[とし]をとる를 사용합니다.",
+      "choice_details_ko": [
+        "올바른 어휘입니다.",
+        "장소를 뜻하므로 문맥에 맞지 않습니다.",
+        "이웃을 뜻하므로 문맥에 맞지 않습니다.",
+        "시계를 뜻하므로 문맥에 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day043-w07",
+      "targetWord": "図書館",
+      "targetReading": "としょかん",
+      "targetMeaning": "도서관",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "（　　）で本[ほん]をよみます。",
+      "translation_ko": "도서관에서 책을 읽습니다.",
+      "choices": [
+        "図[と]書[しょ]館[かん]",
+        "時[と]計[けい]",
+        "隣[となり]",
+        "ナイフ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "책을 읽는 장소이므로 図書館[としょかん]이 가장 적절합니다.",
+      "choice_details_ko": [
+        "올바른 어휘입니다.",
+        "시계를 뜻하므로 문맥에 맞지 않습니다.",
+        "옆을 뜻하므로 문맥에 맞지 않습니다.",
+        "나이프를 뜻하므로 문맥에 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day043-w08",
+      "targetWord": "隣",
+      "targetReading": "となり",
+      "targetMeaning": "이웃, 옆",
+      "instruction_ko": "밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>隣[となり]</u>の部屋[へや]に友[とも]だちがいます。",
+      "translation_ko": "옆 방에 친구가 있습니다.",
+      "choices": [
+        "横[よこ]",
+        "中[なか]",
+        "外[そと]",
+        "上[うえ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "隣[となり]는 바로 옆을 뜻하므로 横[よこ]와 유의관계에 있습니다.",
+      "choice_details_ko": [
+        "가로, 옆을 뜻하여 隣와 유사합니다.",
+        "안을 뜻합니다.",
+        "밖을 뜻합니다.",
+        "위를 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day043-w09",
+      "targetWord": "なぜ",
+      "targetReading": "なぜ",
+      "targetMeaning": "왜, 어째서",
+      "instruction_ko": "제시된 단어가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>なぜ</u> 】",
+      "translation_ko": "제시어: 왜",
+      "choices": [
+        "<u>なぜ</u>学校[がっこう]へ行[い]きませんか。",
+        "りんとんは<u>なぜ</u>おいしいです。",
+        "あしたは<u>なぜ</u>いそがしいです。",
+        "これは<u>なぜ</u>ほんとうですか。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "なぜ는 의문문에서 이유를 물을 때 사용합니다(~ませんか).",
+      "choice_details_ko": [
+        "이유를 묻는 의문문에 바르게 사용되었습니다.",
+        "의미상 어울리지 않는 문장입니다.",
+        "상태를 묻는 문맥에 어울리지 않습니다.",
+        "사실 여부를 묻는 문맥에 부자연스럽습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day043-w10",
+      "targetWord": "など",
+      "targetReading": "など",
+      "targetMeaning": "등, ~ 등등",
+      "instruction_ko": "제시된 단어가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>など</u> 】",
+      "translation_ko": "제시어: 등등",
+      "choices": [
+        "りんごやみかん<u>など</u>をかいます。",
+        "きょうは<u>など</u>をたべます。",
+        "あしたは<u>など</u>へ行[い]きます。",
+        "<u>など</u>はとてもきれいです。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "など는 명사 뒤에 붙어 '~ 등' 열거를 나타낼 때 사용합니다.",
+      "choice_details_ko": [
+        "열거하는 명사 뒤에 올바르게 사용되었습니다.",
+        "대명사 자리에 잘못 쓰였습니다.",
+        "장소 명사 자리에 잘못 쓰였습니다.",
+        "주어 자리에 단독으로 올 수 없습니다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "day": 45,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 45 복습 퀴즈",
+  "theme": "도시와 생활",
+  "words": [
+    {
+      "id": "day045-w01",
+      "kanji": "バス",
+      "ruby": "バス",
+      "reading": "バス",
+      "meaning_ko": "버스",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいにち <u>バス</u>で がっこうへ いきます。",
+        "ko": "매일 버스로 학교에 갑니다."
+      }
+    },
+    {
+      "id": "day045-w02",
+      "kanji": "賑やか",
+      "ruby": "賑[にぎ]やか",
+      "reading": "にぎやか",
+      "meaning_ko": "번거롭다, 번화하다, 활기차다",
+      "shinjitai_note": "신자체 賑는 繁의 간략형입니다.",
+      "example": {
+        "jp_ruby": "この まちは いつも <u>賑[にぎ]やか</u>です。",
+        "ko": "이 거리는 언제나 활기찹니다."
+      }
+    },
+    {
+      "id": "day045-w03",
+      "kanji": "肉",
+      "ruby": "肉[にく]",
+      "reading": "にく",
+      "meaning_ko": "고기",
+      "shinjitai_note": "기본 한자 肉입니다.",
+      "example": {
+        "jp_ruby": "きょうは <u>肉[にく]</u>を たべます。",
+        "ko": "오늘은 고기를 먹습니다."
+      }
+    },
+    {
+      "id": "day045-w04",
+      "kanji": "西",
+      "ruby": "西[にし]",
+      "reading": "にし",
+      "meaning_ko": "서쪽",
+      "shinjitai_note": "방위 나타내는 기초 한자 西입니다.",
+      "example": {
+        "jp_ruby": "そらは <u>西[にし]</u>のほうから くもります。",
+        "ko": "하늘은 서쪽 편부터 흐려집니다."
+      }
+    },
+    {
+      "id": "day045-w05",
+      "kanji": "日曜日",
+      "ruby": "日曜日[にちようび]",
+      "reading": "にちようび",
+      "meaning_ko": "일요일",
+      "shinjitai_note": "요일을 나타내는 한자 복합어입니다.",
+      "example": {
+        "jp_ruby": "<u>日曜日[にちようび]</u>は やすみです。",
+        "ko": "일요일은 쉽니다."
+      }
+    },
+    {
+      "id": "day045-w06",
+      "kanji": "荷物",
+      "ruby": "荷物[にもつ]",
+      "reading": "にもつ",
+      "meaning_ko": "짐",
+      "shinjitai_note": "荷와 物를 조합한 기초 한자어입니다.",
+      "example": {
+        "jp_ruby": "<u>荷物[にもつ]</u>を へやに おきます。",
+        "ko": "짐을 방에 둡니다."
+      }
+    },
+    {
+      "id": "day045-w07",
+      "kanji": "庭",
+      "ruby": "庭[にわ]",
+      "reading": "にわ",
+      "meaning_ko": "정원",
+      "shinjitai_note": "집 주위의 공간을 뜻하는 한자 庭입니다.",
+      "example": {
+        "jp_ruby": "<u>庭[にわ]</u>で はなを みます。",
+        "ko": "정원에서 꽃을 봅니다."
+      }
+    },
+    {
+      "id": "day045-w08",
+      "kanji": "脱ぐ",
+      "ruby": "脱[ぬ]ぐ",
+      "reading": "ぬぐ",
+      "meaning_ko": "벗다",
+      "shinjitai_note": "옷이나 신발을 벗을 때 쓰는 동사 脱ぐ입니다.",
+      "example": {
+        "jp_ruby": "へやに 入[はい]るとき くつを <u>脱[ぬ]ぐ</u>ます。",
+        "ko": "방에 들어갈 때 신발을 벗습니다."
+      }
+    },
+    {
+      "id": "day045-w09",
+      "kanji": "バター",
+      "ruby": "バター",
+      "reading": "バター",
+      "meaning_ko": "버터",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "パンに <u>バター</u>を つけます。",
+        "ko": "빵에 버터를 바릅니다."
+      }
+    },
+    {
+      "id": "day045-w10",
+      "kanji": "パン",
+      "ruby": "パン",
+      "reading": "パン",
+      "meaning_ko": "빵",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あさは <u>パン</u>と こーひーです。",
+        "ko": "아침은 빵과 커피입니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day045-w01",
+      "targetWord": "バス",
+      "targetReading": "バス",
+      "targetMeaning": "버스",
+      "instruction_ko": "밑줄 친 부분과 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "まいにち <u>くるま</u>で がっこうへ いきます。",
+      "translation_ko": "매일 차로 학교에 갑니다.",
+      "choices": [
+        "バス",
+        "でんしゃ",
+        "じてんしゃ",
+        "ひこうき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "くるま는 차를 의미하며, 보기 중 대중교통 관련 명사로 쓰인 バス가 정답입니다.",
+      "choice_details_ko": [
+        "버스",
+        "전차",
+        "자전거",
+        "비행기"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day045-w02",
+      "targetWord": "賑やか",
+      "targetReading": "にぎやか",
+      "targetMeaning": "번거롭다, 번화하다, 활기차다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "この まちは いつも <u>賑やか</u>です。",
+      "translation_ko": "이 거리는 언제나 활기찹니다.",
+      "choices": [
+        "しずか",
+        "にぎやか",
+        "ひろい",
+        "きれい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "賑やか는 'にぎやか'라고 읽습니다.",
+      "choice_details_ko": [
+        "조용함",
+        "활기참, 번화함",
+        "넓음",
+        "깨끗함, 예쁨"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day045-w03",
+      "targetWord": "肉",
+      "targetReading": "にく",
+      "targetMeaning": "고기",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "きょうは <u>肉</u>を たべます。",
+      "translation_ko": "오늘은 고기를 먹습니다.",
+      "choices": [
+        "さかな",
+        "やさい",
+        "にく",
+        "たまご"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "肉는 'にく'라고 읽습니다.",
+      "choice_details_ko": [
+        "생선",
+        "채소",
+        "고기",
+        "달걀"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day045-w04",
+      "targetWord": "西",
+      "targetReading": "にし",
+      "targetMeaning": "서쪽",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "そらは <u>にし</u>のほうから くもります。",
+      "translation_ko": "하늘은 서쪽 편부터 흐려집니다.",
+      "choices": [
+        "ひがし",
+        "にし",
+        "みなみ",
+        "きた"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "서쪽을 뜻하는 한자는 西입니다.",
+      "choice_details_ko": [
+        "동쪽 (ひがし)",
+        "서쪽 (にし)",
+        "남쪽 (みなみ)",
+        "북쪽 (きた)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day045-w05",
+      "targetWord": "日曜日",
+      "targetReading": "にちようび",
+      "targetMeaning": "일요일",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>にちようび</u>は やすみです。",
+      "translation_ko": "일요일은 쉽니다.",
+      "choices": [
+        "げつようび",
+        "どようび",
+        "にちようび",
+        "すいようび"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "일요일을 뜻하는 한자는 日曜日입니다.",
+      "choice_details_ko": [
+        "월요일",
+        "토요일",
+        "일요일",
+        "수요일"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day045-w06",
+      "targetWord": "荷物",
+      "targetReading": "にもつ",
+      "targetMeaning": "짐",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　）を へやに おきます。",
+      "translation_ko": "짐을 방에 둡니다.",
+      "choices": [
+        "<u>荷物[にもつ]</u>",
+        "<u>時計[とけい]</u>",
+        "<u>写真[しゃしん]</u>",
+        "<u>手紙[てがみ]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "방에 두는 대상이자 '짐'을 뜻하는 荷物(にもつ)가 문맥상 알맞습니다.",
+      "choice_details_ko": [
+        "짐",
+        "시계",
+        "사진",
+        "편지"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day045-w07",
+      "targetWord": "庭",
+      "targetReading": "にわ",
+      "targetMeaning": "정원",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "<u>庭[にわ]</u>で はなを （　　）。",
+      "translation_ko": "정원에서 꽃을 봅니다.",
+      "choices": [
+        "<u>聞[き]く</u>",
+        "<u>見[み]る</u>",
+        "<u>読[よ]む</u>",
+        "<u>書[か]く</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "꽃은 '보다'라는 동사 見る와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "듣다",
+        "보다",
+        "읽다",
+        "쓰다"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day045-w08",
+      "targetWord": "脱ぐ",
+      "targetReading": "ぬぐ",
+      "targetMeaning": "벗다",
+      "instruction_ko": "밑줄 친 단어와 바꿔 쓸 수 있는 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "へやに 入[はい]るとき くつを <u>脱[ぬ]ぐ</u>ます。",
+      "translation_ko": "방에 들어갈 때 신발을 벗습니다.",
+      "choices": [
+        "<u>着[き]る</u>",
+        "<u>取[と]る</u>",
+        "<u>脱[ぬ]ぐ</u>",
+        "<u>開[あ]ける</u>"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "신발이나 옷을 벗을 때는 脱ぐ를 사용합니다.",
+      "choice_details_ko": [
+        "입다",
+        "잡다, 집다",
+        "벗다",
+        "열다"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day045-w09",
+      "targetWord": "バター",
+      "targetReading": "バター",
+      "targetMeaning": "버터",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>バター</u> 】",
+      "translation_ko": "제시어: 버터",
+      "choices": [
+        "パンに <u>バター</u>を つけます。",
+        "<u>バター</u>を たかく のみます。",
+        "<u>バター</u>を きれいに よみます。",
+        "<u>バター</u>で えを かきます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "빵에 버터를 바른다는 의미의 1번 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "빵에 버터를 바릅니다.",
+        "버터를 높게 마십니다.",
+        "버터를 깨끗이 읽습니다.",
+        "버터로 그림을 그립니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day045-w10",
+      "targetWord": "パン",
+      "targetReading": "パン",
+      "targetMeaning": "빵",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>パン</u> 】",
+      "translation_ko": "제시어: 빵",
+      "choices": [
+        "あさは <u>パン</u>と こーひーです。",
+        "いすに <u>パン</u>を すわります。",
+        "<u>パン</u>を うでに はきます。",
+        "へやで <u>パン</u>を はしります。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "아침으로 빵과 커피를 먹는다는 의미의 1번 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "아침은 빵과 커피입니다.",
+        "의자에 빵을 앉습니다.",
+        "빵을 팔에 신습니다.",
+        "방에서 빵을 달립니다."
+      ]
+    }
+  ]
+}

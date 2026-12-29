@@ -1,0 +1,380 @@
+{
+  "day": 44,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 44 복습 퀴즈",
+  "theme": "일상 생활 및 기본 표현",
+  "words": [
+    {
+      "id": "day044-w01",
+      "kanji": "はく",
+      "ruby": "はく",
+      "reading": "はく",
+      "meaning_ko": "(바지·신발 등을) 입다, 신다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あたらしい くつを はきます。",
+        "ko": "새 신발을 신습니다."
+      }
+    },
+    {
+      "id": "day044-w02",
+      "kanji": "七日",
+      "ruby": "七日[なのか]",
+      "reading": "なのか",
+      "meaning_ko": "7일, 칠일",
+      "shinjitai_note": "'七'은 7, '日'은 날을 뜻하는 한자입니다.",
+      "example": {
+        "jp_ruby": "らいげつの 七日[なのか]に いきます。",
+        "ko": "다음 달 7일에 갑니다."
+      }
+    },
+    {
+      "id": "day044-w03",
+      "kanji": "名前",
+      "ruby": "名前[なまえ]",
+      "reading": "なまえ",
+      "meaning_ko": "이름",
+      "shinjitai_note": "'名'은 이름, '前'은 앞을 뜻하는 한자입니다.",
+      "example": {
+        "jp_ruby": "ここに 名前[なまえ]を かいてください。",
+        "ko": "여기에 이름을 적어 주세요."
+      }
+    },
+    {
+      "id": "day044-w04",
+      "kanji": "習う",
+      "ruby": "習[なら]う",
+      "reading": "ならう",
+      "meaning_ko": "배우다",
+      "shinjitai_note": "'習'은 익힐 습 자입니다.",
+      "example": {
+        "jp_ruby": "まいにち にほんごを 習[なら]います。",
+        "ko": "매일 일본어를 배웁니다."
+      }
+    },
+    {
+      "id": "day044-w05",
+      "kanji": "並ぶ",
+      "ruby": "並[なら]ぶ",
+      "reading": "ならぶ",
+      "meaning_ko": "줄을 서다, 늘어서다",
+      "shinjitai_note": "'並'은 나란히 할 병 자입니다.",
+      "example": {
+        "jp_ruby": "みせの 前[まえ]に 人[ひと]が 並[なら]んでいます。",
+        "ko": "가게 앞에 사람이 줄을 서 있습니다."
+      }
+    },
+    {
+      "id": "day044-w06",
+      "kanji": "並べる",
+      "ruby": "並[なら]べる",
+      "reading": "ならべる",
+      "meaning_ko": "늘어놓다, 진열하다",
+      "shinjitai_note": "'並'은 나란히 할 병 자입니다.",
+      "example": {
+        "jp_ruby": "つくえの 上[うえ]に 本[ほん]を 並[なら]べます。",
+        "ko": "책상 위에 책을 늘어놓습니다."
+      }
+    },
+    {
+      "id": "day044-w07",
+      "kanji": "何",
+      "ruby": "何[なん]",
+      "reading": "なん",
+      "meaning_ko": "무엇, 몇",
+      "shinjitai_note": "'何'은 어찌 하 자입니다.",
+      "example": {
+        "jp_ruby": "いま 何[なん]時[じ]ですか。",
+        "ko": "지금 몇 시입니까?"
+      }
+    },
+    {
+      "id": "day044-w08",
+      "kanji": "二",
+      "ruby": "二[に]",
+      "reading": "に",
+      "meaning_ko": "2, 둘",
+      "shinjitai_note": "'二'는 두 이 자입니다.",
+      "example": {
+        "jp_ruby": "二[に]月[がつ]は さむいです。",
+        "ko": "2월은 춥습니다."
+      }
+    },
+    {
+      "id": "day044-w09",
+      "kanji": "はし",
+      "ruby": "はし",
+      "reading": "はし",
+      "meaning_ko": "젓가락",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "はしで ごはんを たべます。",
+        "ko": "젓가락으로 밥을 먹습니다."
+      }
+    },
+    {
+      "id": "day044-w10",
+      "kanji": "はじめまして",
+      "ruby": "はじめまして",
+      "reading": "はじめまして",
+      "meaning_ko": "처음 뵙겠습니다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "はじめまして。たなかです。",
+        "ko": "처음 뵙겠습니다. 타나카입니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day044-w01",
+      "targetWord": "はく",
+      "targetReading": "はく",
+      "targetMeaning": "(바지·신발 등을) 입다, 신다",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 표현을 고르세요.",
+      "prompt_ruby": "きょうは くろい ズボン[ずぼん]を <u>はきます</u>。",
+      "translation_ko": "오늘은 검은 바지를 입습니다.",
+      "choices": [
+        "下[した]の ふくを 着[き]ます",
+        "上[うえ]の ふくを 着[き]ます",
+        "あたまに 帽子[ぼうし]を かぶります",
+        "手[て]に てぶくろを します"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "바지를 입는 것(はく)은 하의(下[した]の ふく)를 입는(着[き]ます) 것과 의미가 통합니다.",
+      "choice_details_ko": [
+        "하의를 입습니다.",
+        "상의를 입습니다.",
+        "머리에 모자를 씁니다.",
+        "손에 장갑을 낍니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day044-w02",
+      "targetWord": "七日",
+      "targetReading": "なのか",
+      "targetMeaning": "7일, 칠일",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기(히라가나)를 고르세요.",
+      "prompt_ruby": "らいげつの <u>七日</u>に いきます。",
+      "translation_ko": "다음 달 7일에 갑니다.",
+      "choices": [
+        "なのか",
+        "ようか",
+        "むいか",
+        "いつか"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "七日는 'なのか'로 읽습니다.",
+      "choice_details_ko": [
+        "7일 (정답)",
+        "8일 (ようか)",
+        "6일 (むいか)",
+        "5일 (いつか)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day044-w03",
+      "targetWord": "名前",
+      "targetReading": "なまえ",
+      "targetMeaning": "이름",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기(히라가나)를 고르세요.",
+      "prompt_ruby": "ここに <u>名前</u>を かいてください。",
+      "translation_ko": "여기에 이름을 적어 주세요.",
+      "choices": [
+        "なまえ",
+        "めいまえ",
+        "なぜん",
+        "みょうまえ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "名前는 'なまえ'로 읽습니다.",
+      "choice_details_ko": [
+        "이름 (정답)",
+        "오답 (めいまえ)",
+        "오답 (なぜん)",
+        "오답 (みょうまえ)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day044-w04",
+      "targetWord": "習う",
+      "targetReading": "ならう",
+      "targetMeaning": "배우다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "まいにち にほんごを <u>ならいます</u>。",
+      "translation_ko": "매일 일본어를 배웁니다.",
+      "choices": [
+        "ならいます",
+        "つとむいます",
+        "ねりいます",
+        "がくいます"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "배우다(ならう)의 올바른 한자 표기는 '習う'입니다.",
+      "choice_details_ko": [
+        "習います (배웁니다 - 정답)",
+        "잘못된 한자 조합",
+        "잘못된 한자 조합",
+        "잘못된 한자 조합"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day044-w05",
+      "targetWord": "並ぶ",
+      "targetReading": "ならぶ",
+      "targetMeaning": "줄을 서다, 늘어서다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "みせの 前[まえ]に 人[ひと]が <u>ならんで</u>います。",
+      "translation_ko": "가게 앞에 사람이 줄을 서 있습니다.",
+      "choices": [
+        "ならんで",
+        "りつんで",
+        "ならんでいて",
+        "あゆんで"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "줄을 서다(ならぶ)의 올바른 한자 표기는 '並ぶ'입니다.",
+      "choice_details_ko": [
+        "並んで (줄을 서서 - 정답)",
+        "立って (서서)",
+        "列んでいて (변형 형태)",
+        "歩んで (걸어서)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day044-w06",
+      "targetWord": "並べる",
+      "targetReading": "ならべる",
+      "targetMeaning": "늘어놓다, 진열하다",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "つくえの 上[うえ]に 本[ほん]を （　　）ます。",
+      "translation_ko": "책상 위에 책을 늘어놓습니다.",
+      "choices": [
+        "並[なら]べ",
+        "習[なら]い",
+        "並[なら]び",
+        "作[つく]り"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "책상 위에 책을 '늘어놓다'는 타동사인 '並[なら]べる(ならべます)'가 올바릅니다.",
+      "choice_details_ko": [
+        "늘어놓다 (정답)",
+        "배우다",
+        "줄을 서다 (자동사)",
+        "만들다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day044-w07",
+      "targetWord": "何",
+      "targetReading": "なん",
+      "targetMeaning": "무엇, 몇",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "いま （　　）時[じ]ですか。",
+      "translation_ko": "지금 몇 시입니까?",
+      "choices": [
+        "何[なん]",
+        "誰[だれ]",
+        "どこ",
+        "いくつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'몇 시'를 물어볼 때는 '何[なん]時[じ]'를 씁니다.",
+      "choice_details_ko": [
+        "몇 (정답)",
+        "누구",
+        "어디",
+        "몇 개 / 몇 살"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day044-w08",
+      "targetWord": "二",
+      "targetReading": "に",
+      "targetMeaning": "2, 둘",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 표현을 고르세요.",
+      "prompt_ruby": "<u>二[に]時[じ]</u>に あいましょう。",
+      "translation_ko": "2시에 만납시다.",
+      "choices": [
+        "２時[じ]",
+        "１時[じ]",
+        "３時[じ]",
+        "４時[じ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "한자 '二[に]時[じ]'는 아라비아 숫자 '２時[じ]'와 같은 뜻입니다.",
+      "choice_details_ko": [
+        "2시 (정답)",
+        "1시",
+        "3시",
+        "4시"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day044-w09",
+      "targetWord": "はし",
+      "targetReading": "はし",
+      "targetMeaning": "젓가락",
+      "instruction_ko": "제시어 'はし'가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>はし</u> 】",
+      "translation_ko": "【 젓가락 】",
+      "choices": [
+        "はしを あたまに かぶります。",
+        "はしで ごはんを たべます。",
+        "はしを 足[あし]に はきます。",
+        "はしを 体[からだ]に 着[き]ます。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'はし(젓가락)'는 도구를 나타내는 조사 で와 함께 쓰여 'はしで ごはんを たべます(젓가락으로 밥을 먹습니다)'로 쓰는 것이 자연스럽습니다.",
+      "choice_details_ko": [
+        "젓가락을 머리에 씁니다. (부자연스러움)",
+        "젓가락으로 밥을 먹습니다. (정답)",
+        "젓가락을 발에 신습니다. (부자연스러움)",
+        "젓가락을 몸에 입습니다. (부자연스러움)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day044-w10",
+      "targetWord": "はじめまして",
+      "targetReading": "はじめまして",
+      "targetMeaning": "처음 뵙겠습니다",
+      "instruction_ko": "제시어 'はじめまして'가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>はじめまして</u> 】",
+      "translation_ko": "【 처음 뵙겠습니다 】",
+      "choices": [
+        "じゃ、また あした。はじめまして。",
+        "はじめまして。わたしは たなかです。",
+        "ごちそうさまでした。はじめまして。",
+        "おやすみなさい。はじめまして。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'はじめまして(처음 뵙겠습니다)'는 처음 만났을 때 자신을 소개할 때 사용하는 인사말입니다.",
+      "choice_details_ko": [
+        "그럼 내일 또 봐요. 처음 뵙겠습니다. (어색함)",
+        "처음 뵙겠습니다. 저는 타나카입니다. (정답)",
+        "잘 먹었습니다. 처음 뵙겠습니다. (어색함)",
+        "안녕히 주무세요. 처음 뵙겠습니다. (어색함)"
+      ]
+    }
+  ]
+}
