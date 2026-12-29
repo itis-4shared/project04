@@ -1,0 +1,380 @@
+{
+  "day": 29,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 29 복습 퀴즈",
+  "theme": "기초 명사 및 동사 활용",
+  "words": [
+    {
+      "id": "day029-w01",
+      "kanji": "そちら",
+      "ruby": "そちら",
+      "reading": "そちら",
+      "meaning_ko": "그쪽, 그 방향",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "そちらの デスクに もとめます。",
+        "ko": "그쪽 책상에 물어보세요."
+      }
+    },
+    {
+      "id": "day029-w02",
+      "kanji": "魚",
+      "ruby": "魚[さかな]",
+      "reading": "さかな",
+      "meaning_ko": "생선, 물고기",
+      "shinjitai_note": "일본 신자체와 정체자 형태가 같습니다.",
+      "example": {
+        "jp_ruby": "まいにち <u>魚[さかな]</u>を たべます。",
+        "ko": "매일 생선을 먹습니다."
+      }
+    },
+    {
+      "id": "day029-w03",
+      "kanji": "先",
+      "ruby": "先[さき]",
+      "reading": "さき",
+      "meaning_ko": "앞, 먼저, 끝",
+      "shinjitai_note": "일본 신자체와 정체자 형태가 같습니다.",
+      "example": {
+        "jp_ruby": "<u>先[さき]</u>に いって ください。",
+        "ko": "먼저 가 주세요."
+      }
+    },
+    {
+      "id": "day029-w04",
+      "kanji": "咲く",
+      "ruby": "咲[さ]く",
+      "reading": "さく",
+      "meaning_ko": "(꽃이) 피다",
+      "shinjitai_note": "일본 신자체와 정체자 형태가 같습니다.",
+      "example": {
+        "jp_ruby": "はるに <u>花[はな]</u>が <u>咲[さ]く</u>。",
+        "ko": "봄에 꽃이 핀다."
+      }
+    },
+    {
+      "id": "day029-w05",
+      "kanji": "作文",
+      "ruby": "作文[さくぶん]",
+      "reading": "さくぶん",
+      "meaning_ko": "작문",
+      "shinjitai_note": "일본 신자체와 정체자 형태가 같습니다.",
+      "example": {
+        "jp_ruby": "きょうは <u>作文[さくぶん]</u>を かきます。",
+        "ko": "오늘은 작문을 씁니다."
+      }
+    },
+    {
+      "id": "day029-w06",
+      "kanji": "差す",
+      "ruby": "差[さ]す",
+      "reading": "さす",
+      "meaning_ko": "(우산을) 받다, 내밀다",
+      "shinjitai_note": "일본 신자체와 정체자 형태가 같습니다.",
+      "example": {
+        "jp_ruby": "あめが ふって いるので、<u>傘[かさ]</u>を <u>差[さ]す</u>。",
+        "ko": "비가 내리고 있으므로, 우산을 받다."
+      }
+    },
+    {
+      "id": "day029-w07",
+      "kanji": "雑誌",
+      "ruby": "雑誌[ざっし]",
+      "reading": "ざっし",
+      "meaning_ko": "잡지",
+      "shinjitai_note": "誌는 일본 신자체 글자입니다.",
+      "example": {
+        "jp_ruby": "この <u>雑誌[ざっし]</u>を よみます。",
+        "ko": "이 잡지를 읽습니다."
+      }
+    },
+    {
+      "id": "day029-w08",
+      "kanji": "砂糖",
+      "ruby": "砂糖[さとう]",
+      "reading": "さとう",
+      "meaning_ko": "설탕",
+      "shinjitai_note": "糖은 일본 신자체 글자입니다.",
+      "example": {
+        "jp_ruby": "こーひーに <u>砂糖[さとう]</u>を いれます。",
+        "ko": "커피에 설탕을 넣습니다."
+      }
+    },
+    {
+      "id": "day029-w09",
+      "kanji": "そっち",
+      "ruby": "そっち",
+      "reading": "そっち",
+      "meaning_ko": "그쪽 (회화체)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>そっち</u>の ほうを みて ください。",
+        "ko": "그쪽 편을 봐 주세요."
+      }
+    },
+    {
+      "id": "day029-w10",
+      "kanji": "その",
+      "ruby": "その",
+      "reading": "その",
+      "meaning_ko": "그",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>その</u> ほうを みて ください。",
+        "ko": "그쪽을 봐 주세요."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day029-w01",
+      "targetWord": "そちら",
+      "targetReading": "そちら",
+      "targetMeaning": "그쪽, 그 방향",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>そちら</u>は どちらですか。",
+      "translation_ko": "그쪽은 어디입니까?",
+      "choices": [
+        "そっち",
+        "これ",
+        "ここ",
+        "きのう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "そちら는 '그쪽, 그 방향'을 뜻하며 대화체인 そっち와 유의어 관계입니다.",
+      "choice_details_ko": [
+        "そっち: 그쪽 (정답)",
+        "これ: 이것",
+        "ここ: 여기",
+        "きのう: 어제"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day029-w02",
+      "targetWord": "魚",
+      "targetReading": "さかな",
+      "targetMeaning": "생선, 물고기",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "おいしい <u>魚</u>を たべます。",
+      "translation_ko": "맛있는 생선을 먹습니다.",
+      "choices": [
+        "にく",
+        "さかな",
+        "やさい",
+        "たまご"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "魚는 'さかな'라고 읽으며 생선이나 물고기를 뜻합니다.",
+      "choice_details_ko": [
+        "にく: 고기",
+        "さかな: 생선 (정답)",
+        "やさい: 야채",
+        "たまご: 달걀"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day029-w03",
+      "targetWord": "先",
+      "targetReading": "さき",
+      "targetMeaning": "앞, 먼저, 끝",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>先</u>に いきます。",
+      "translation_ko": "먼저 갑니다.",
+      "choices": [
+        "あと",
+        "いま",
+        "さき",
+        "きのう"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "先는 'さき'라고 읽으며 '앞'이나 '먼저'를 뜻합니다.",
+      "choice_details_ko": [
+        "あと: 나중",
+        "いま: 지금",
+        "さき: 먼저, 앞 (정답)",
+        "きのう: 어제"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day029-w04",
+      "targetWord": "咲く",
+      "targetReading": "さく",
+      "targetMeaning": "(꽃이) 피다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "はるに <u>さく</u>が <u>さく</u>。",
+      "translation_ko": "봄에 꽃이 핀다.",
+      "choices": [
+        "なく",
+        "さく",
+        "かく",
+        "きく"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "꽃이 핀다는 뜻의 동사 '사쿠'는 '咲く'로 씁니다.",
+      "choice_details_ko": [
+        "泣く: 울다",
+        "咲く: 피다 (정답)",
+        "書く: 쓰다",
+        "聞く: 듣다"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day029-w05",
+      "targetWord": "作文",
+      "targetReading": "さくぶん",
+      "targetMeaning": "작문",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "きょうは <u>さくぶん</u>を かきます。",
+      "translation_ko": "오늘은 작문을 씁니다.",
+      "choices": [
+        "てがみ",
+        "にっき",
+        "さくぶん",
+        "ざっし"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "작문은 한자로 '作文'이라고 씁니다.",
+      "choice_details_ko": [
+        "手紙: 편지",
+        "日記: 일기",
+        "作文: 작문 (정답)",
+        "雑誌: 잡지"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day029-w06",
+      "targetWord": "差す",
+      "targetReading": "さす",
+      "targetMeaning": "(우산을) 받다, 내밀다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "あめが ふって いますから、<u>傘[かさ]</u>を（　　）ます。",
+      "translation_ko": "비가 내리고 있으므로, 우산을 받습니다.",
+      "choices": [
+        "<u>差[さ]す</u>",
+        "<u>買[か]う</u>",
+        "<u>読[よ]む</u>",
+        "<u>書[か]く</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "우산을 쓸 때는 동사 差す(さす)를 사용합니다.",
+      "choice_details_ko": [
+        "差す: (우산을) 받다 (정답)",
+        "買う: 사다",
+        "読む: 읽다",
+        "書く: 쓰다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day029-w07",
+      "targetWord": "雑誌",
+      "targetReading": "ざっし",
+      "targetMeaning": "잡지",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ほんやで（　　）を かいました。",
+      "translation_ko": "서점에서 잡지를 샀습니다.",
+      "choices": [
+        "<u>魚[さかな]</u>",
+        "<u>砂糖[さとう]</u>",
+        "<u>雑誌[ざっし]</u>",
+        "<u>作文[さくぶん]</u>"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "서점에서 살 수 있는 인쇄물 종류로 '잡지(雑誌)'가 알맞습니다.",
+      "choice_details_ko": [
+        "魚: 생선",
+        "砂糖: 설탕",
+        "雑誌: 잡지 (정답)",
+        "作文: 작문"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day029-w08",
+      "targetWord": "砂糖",
+      "targetReading": "さとう",
+      "targetMeaning": "설탕",
+      "instruction_ko": "밑줄 친 단어와 의미가 통하는 표현으로 바르게 설명된 것을 고르세요.",
+      "prompt_ruby": "こーひーに <u>砂糖[さとう]</u>を いれます。",
+      "translation_ko": "커피에 설탕을 넣습니다.",
+      "choices": [
+        "あまい もの",
+        "つめたい みず",
+        "おいしい りょうり",
+        "あたたかい おちゃ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "설탕(砂糖)은 단맛을 내는 단것(あまい もの)에 해당합니다.",
+      "choice_details_ko": [
+        "あまい もの: 단것 (정답)",
+        "つめたい みず: 찬물",
+        "おいしい りょうり: 맛있는 요리",
+        "あたたかい おちゃ: 따뜻한 차"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day029-w09",
+      "targetWord": "そっち",
+      "targetReading": "そっち",
+      "targetMeaning": "그쪽 (회화체)",
+      "instruction_ko": "제시된 단어가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>そっち</u> 】",
+      "translation_ko": "그쪽",
+      "choices": [
+        "<u>そっち</u>は どこですか。",
+        "<u>そっち</u>はりんごです。",
+        "<u>そっち</u>はきのうです。",
+        "<u>そっち</u>はいぬです。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "そっち는 방향이나 장소를 가리키는 대명사이므로 'そっち(그쪽)は どこですか(어디입니까)?'가 올바릅니다.",
+      "choice_details_ko": [
+        "そっち(그쪽)는 장소·방향을 나타내어 どこ(어디)와 잘 어울립니다. (정답)",
+        "물건(사과)을 가리키는 문장에는 어울리지 않습니다.",
+        "시간(어제)을 가리키는 문장에는 어울리지 않습니다.",
+        "사물(개)을 가리키는 문장에는 어울리지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day029-w10",
+      "targetWord": "その",
+      "targetReading": "その",
+      "targetMeaning": "그",
+      "instruction_ko": "제시된 단어가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>その</u> 】",
+      "translation_ko": "그",
+      "choices": [
+        "<u>その</u> <u>本[ほん]</u>は 私[わたし]のです。",
+        "<u>その</u>は いぬです。",
+        "<u>その</u>は どこですか。",
+        "<u>その</u>は いちねんせいです。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "その는 연체사로 뒤에 반드시 명사가 와야 하므로 'その 本(책)' 형태로 쓰인 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "그(その) 뒤에 명사(本)가 바로 연결되어 올바르게 쓰였습니다. (정답)",
+        "그 뒤에 명사가 없어 문법적으로 틀렸습니다.",
+        "그 뒤에 명사 없이 장소를 묻는 문장에 쓰여 틀렸습니다.",
+        "그 뒤에 명사 없이 학년을 나타내는 문장에 쓰여 틀렸습니다."
+      ]
+    }
+  ]
+}

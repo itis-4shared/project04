@@ -1,0 +1,380 @@
+{
+  "day": 30,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 30 완성 퀴즈",
+  "theme": "일상 생활과 기본 어휘",
+  "words": [
+    {
+      "id": "day030-w01",
+      "kanji": "そば",
+      "ruby": "そば",
+      "reading": "そば",
+      "meaning_ko": "곁, 옆, 근처",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "いすの<u>そば</u>に かばんが あります。",
+        "ko": "의자 곁에 가방이 있습니다."
+      }
+    },
+    {
+      "id": "day030-w02",
+      "kanji": "寒い",
+      "ruby": "寒[さむ]い",
+      "reading": "さむい",
+      "meaning_ko": "춥다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうは とても <u>寒[さむ]い</u>ですね。",
+        "ko": "오늘은 아주 춥네요."
+      }
+    },
+    {
+      "id": "day030-w03",
+      "kanji": "再来年",
+      "ruby": "再来年[さらいねん]",
+      "reading": "さらいねん",
+      "meaning_ko": "내후년",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>再来年[さらいねん]</u>は 日本[にほん]に 行[い]きます。",
+        "ko": "내후년에는 일본에 갑니다."
+      }
+    },
+    {
+      "id": "day030-w04",
+      "kanji": "三",
+      "ruby": "三[さん]",
+      "reading": "さん",
+      "meaning_ko": "3, 삼",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "りんごを <u>三[さん]</u>こ 買[か]いました。",
+        "ko": "사과를 세 개 샀습니다."
+      }
+    },
+    {
+      "id": "day030-w05",
+      "kanji": "散歩",
+      "ruby": "散歩[さんぽ]",
+      "reading": "さんぽ",
+      "meaning_ko": "산책",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "まいにち 朝[あさ]に <u>散歩[さんぽ]</u>を します。",
+        "ko": "매일 아침에 산책을 합니다."
+      }
+    },
+    {
+      "id": "day030-w06",
+      "kanji": "四",
+      "ruby": "四[し]",
+      "reading": "し",
+      "meaning_ko": "4, 사",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この 部屋[へや]の かぎは <u>四[し]</u>ばんです。",
+        "ko": "이 방의 열쇠는 4번입니다."
+      }
+    },
+    {
+      "id": "day030-w07",
+      "kanji": "塩",
+      "ruby": "塩[しお]",
+      "reading": "しお",
+      "meaning_ko": "소금",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "スープに <u>塩[しお]</u>を 少[すこ]し 入[い]れます。",
+        "ko": "수프에 소금을 조금 넣습니다."
+      }
+    },
+    {
+      "id": "day030-w08",
+      "kanji": "辞書",
+      "ruby": "辞書[じしょ]",
+      "reading": "じしょ",
+      "meaning_ko": "사전",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>辞書[じしょ]</u>で ことばを 調[しら]べます。",
+        "ko": "사전으로 단어를 조사합니다."
+      }
+    },
+    {
+      "id": "day030-w09",
+      "kanji": "それ",
+      "ruby": "それ",
+      "reading": "それ",
+      "meaning_ko": "그것",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>それ</u>は 何[なん]ですか。",
+        "ko": "그것은 무엇입니까?"
+      }
+    },
+    {
+      "id": "day030-w10",
+      "kanji": "それから",
+      "ruby": "それから",
+      "reading": "それから",
+      "meaning_ko": "그리고, 그리고 나서",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ごはんを 食[たべ]ました。<u>それから</u>、おちゃを 飲[の]みました。",
+        "ko": "밥을 먹었습니다. 그리고 나서 차를 마셨습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day030-w01",
+      "targetWord": "そば",
+      "targetReading": "そば",
+      "targetMeaning": "곁, 옆, 근처",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "つくえの <u>そば</u>に イスが あります。",
+      "translation_ko": "책상 곁에 의자가 있습니다.",
+      "choices": [
+        "となり",
+        "うえ",
+        "なか",
+        "うしろ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "そば는 '곁, 옆, 근처'를 뜻하며, 선택지 1번의 となり(옆, 이웃)가 가장 가까운 의미입니다. 2번은 위, 3번은 안, 4번은 뒤를 뜻합니다.",
+      "choice_details_ko": [
+        "となり: 옆, 이웃 (정답)",
+        "うえ: 위",
+        "なか: 안, 속",
+        "うしろ: 뒤"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day030-w02",
+      "targetWord": "寒い",
+      "targetReading": "さむい",
+      "targetMeaning": "춥다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "ふゆは とても <u>寒い</u>です。",
+      "translation_ko": "겨울은 아주 춥습니다.",
+      "choices": [
+        "あつい",
+        "さむい",
+        "つめたい",
+        "わかい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "寒い는 '추울 한'자로 날씨가 추울 때 'さむい'라고 읽습니다. 1번 あつい는 덥다/두껍다, 3번 つめたい는 차갑다, 4번 わかい는 젊다는 뜻입니다.",
+      "choice_details_ko": [
+        "あつい: 덥다, 두껍다",
+        "さむい: 춥다 (정답)",
+        "つめたい: 차갑다",
+        "わかい: 젊다"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day030-w03",
+      "targetWord": "再来年",
+      "targetReading": "さらいねん",
+      "targetMeaning": "내후년",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>再来年</u>、日本[にほん]へ 行[い]きます。",
+      "translation_ko": "내후년에 일본으로 갑니다.",
+      "choices": [
+        "きょねん",
+        "らいねん",
+        "さらいねん",
+        "ことし"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "再来年은 '내후년'을 뜻하며 'さらいねん'으로 읽습니다. 1번은 작년, 2번은 내년, 4번은 올해입니다.",
+      "choice_details_ko": [
+        "きょねん: 작년",
+        "らいねん: 내년",
+        "さらいねん: 내후년 (정답)",
+        "ことし: 올해"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day030-w04",
+      "targetWord": "三",
+      "targetReading": "さん",
+      "targetMeaning": "3, 삼",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "ほんを <u>さん</u>さつ かいました。",
+      "translation_ko": "책을 세 권 샀습니다.",
+      "choices": [
+        "いち",
+        "に",
+        "さん",
+        "よん"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "숫자 '3'을 뜻하는 히라가나 'さん'은 한자로 '三'으로 씁니다. 1번은 一(1), 2번은 二(2), 4번은 四(4)입니다.",
+      "choice_details_ko": [
+        "一: 1",
+        "二: 2",
+        "三: 3 (정답)",
+        "四: 4"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day030-w05",
+      "targetWord": "散歩",
+      "targetReading": "さんぽ",
+      "targetMeaning": "산책",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "こうえんで <u>さんぽ</u>を します。",
+      "translation_ko": "공원에서 산책을 합니다.",
+      "choices": [
+        "さんぽ",
+        "しょくじ",
+        "りょこう",
+        "うんどう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'산책'을 뜻하는 散歩[さんぽ]가 정답입니다. 2번 食事는 식사, 3번 旅行은 여행, 4번 運動은 운동입니다.",
+      "choice_details_ko": [
+        "散歩: 산책 (정답)",
+        "食事: 식사",
+        "旅行: 여행",
+        "運動: 운동"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day030-w06",
+      "targetWord": "四",
+      "targetReading": "し",
+      "targetMeaning": "4, 사",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "いすの かずは （　　）です。",
+      "translation_ko": "의자의 수는 4개입니다.",
+      "choices": [
+        "一[いち]",
+        "二[に]",
+        "三[さん]",
+        "四[し]"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "문맥상 숫자 '4'를 나타내는 四[し]가 들어가야 합니다.",
+      "choice_details_ko": [
+        "一[いち]: 1",
+        "二[に]: 2",
+        "三[さん]: 3",
+        "四[し]: 4 (정답)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day030-w07",
+      "targetWord": "塩",
+      "targetReading": "しお",
+      "targetMeaning": "소금",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "りょうりには <u>塩[しお]</u>や さとうを つかいます。",
+      "translation_ko": "요리에는 소금이나 설탕을 씁니다.",
+      "choices": [
+        "塩[しお]",
+        "水[みず]",
+        "お茶[ちゃ]",
+        "果物[くだもの]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사토우(설탕)와 함께 요리에 쓰이는 조미료는 '소금(塩[しお])'입니다.",
+      "choice_details_ko": [
+        "塩[しお]: 소금 (정답)",
+        "水[みず]: 물",
+        "お茶[ちゃ]: 차",
+        "果物[くだもの]: 과일"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day030-w08",
+      "targetWord": "辞書",
+      "targetReading": "じしょ",
+      "targetMeaning": "사전",
+      "instruction_ko": "밑줄 친 단어와 뜻이 같은 것을 고르세요.",
+      "prompt_ruby": "きょうしつに <u>辞書[じしょ]</u>が あります。",
+      "translation_ko": "교실에 사전이 있습니다.",
+      "choices": [
+        "ほん",
+        "ノート",
+        "ペーパー",
+        "たん語[ご]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "辞書[じしょ](사전)는 책의 일종이므로 ほん(책)이 가장 가까운 단어입니다.",
+      "choice_details_ko": [
+        "ほん: 책 (정답)",
+        "ノート: 노트",
+        "ペーパー: 페이퍼, 종이",
+        "たん語[ご]: 단어"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day030-w09",
+      "targetWord": "それ",
+      "targetReading": "それ",
+      "targetMeaning": "그것",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>それ</u> 】",
+      "translation_ko": "제시어 '그것'이 바르게 사용된 예문",
+      "choices": [
+        "<u>それ</u>は わたしの かばんです。",
+        "<u>それ</u>は きのう 行[い]きました。",
+        "<u>それ</u>は あかい りんごですか。",
+        "<u>それ</u>は おおきい いぬが 走[はし]ります。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "それ(그것)는 사물을 가리키는 지시대명사이므로 'それ[は] わたしの かばんです(그것은 나의 가방입니다)'가 올바릅니다.",
+      "choice_details_ko": [
+        "그것은 나의 가방입니다. (정답)",
+        "장소나 시점에 어울리지 않는 주어 구조입니다.",
+        "사과 색상을 묻는 문맥에는 1인칭 대명사나 구체적 명사가 더 자연스럽습니다.",
+        "문장 구조가 부자연스럽습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day030-w10",
+      "targetWord": "それから",
+      "targetReading": "それから",
+      "targetMeaning": "그리고, 그리고 나서",
+      "instruction_ko": "제시된 접속사가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>それから</u> 】",
+      "translation_ko": "제시어 '그리고 나서'가 바르게 사용된 예문",
+      "choices": [
+        "あさごはんを 食[たべ]ました。<u>それから</u>、がっこうへ 行[い]きました。",
+        "<u>それから</u>、あした えいがを 見[み]ます。",
+        "<u>それから</u>、てがみを 書[か]きますか。",
+        "<u>それから</u>、きれいな 花[はな]が 咲[さ]きます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "それから는 앞 행동이 끝난 후 이어서 다음 행동을 할 때 쓰는 접속사입니다. 1번은 아침을 먹고 나서 학교에 간다는 연속 동작으로 올바릅니다.",
+      "choice_details_ko": [
+        "아침밥을 먹었습니다. 그리고 나서 학교에 갔습니다. (정답)",
+        "미래의 단순 예정에는 적절하지 않습니다.",
+        "단순 의문문 도입부로는 어색합니다.",
+        "자연현상의 순차 연결로는 부자연스럽습니다."
+      ]
+    }
+  ]
+}

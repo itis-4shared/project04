@@ -1,0 +1,380 @@
+{
+  "day": 32,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 32 복습 퀴즈",
+  "theme": "학교와 일상 생활 표현",
+  "words": [
+    {
+      "id": "day032-w01",
+      "kanji": "たぶん",
+      "ruby": "たぶん",
+      "reading": "たぶん",
+      "meaning_ko": "아마, 아마도",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あしたはたぶん雨[あめ]です。",
+        "ko": "내일은 아마 비입니다."
+      }
+    },
+    {
+      "id": "day032-w02",
+      "kanji": "授業",
+      "ruby": "授[じゅ]業[ぎょう]",
+      "reading": "じゅぎょう",
+      "meaning_ko": "수업",
+      "shinjitai_note": "수(授)자는 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうの授[じゅ]業[ぎょう]は九[きゅう]時[じ]からはじまります。",
+        "ko": "오늘 수업은 9시에 시작합니다."
+      }
+    },
+    {
+      "id": "day032-w03",
+      "kanji": "宿題",
+      "ruby": "宿[しゅく]題[だい]",
+      "reading": "しゅくだい",
+      "meaning_ko": "숙제",
+      "shinjitai_note": "숙(宿)자와 제(題)자 모두 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "まいにち宿[しゅく]題[だい]をします。",
+        "ko": "매일 숙제를 합니다."
+      }
+    },
+    {
+      "id": "day032-w04",
+      "kanji": "上手",
+      "ruby": "上[じょう]手[ず]",
+      "reading": "じょうず",
+      "meaning_ko": "능숙함, 잘함",
+      "shinjitai_note": "상(上)자와 수(手)자 모두 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "あの人[ひと]は日本[にほん]語[ご]が上[じょう]手[ず]です。",
+        "ko": "저 사람은 일본어를 잘합니다."
+      }
+    },
+    {
+      "id": "day032-w05",
+      "kanji": "丈夫",
+      "ruby": "丈[じょう]夫[ぶ]",
+      "reading": "じょうぶ",
+      "meaning_ko": "튼튼함, 건강함",
+      "shinjitai_note": "장(丈)자와 부(夫)자 모두 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "このカバンはとても丈[じょう]夫[ぶ]です。",
+        "ko": "이 가방은 아주 튼튼합니다."
+      }
+    },
+    {
+      "id": "day032-w06",
+      "kanji": "食堂",
+      "ruby": "食[しょく]堂[どう]",
+      "reading": "しょくどう",
+      "meaning_ko": "식당, 구내식당",
+      "shinjitai_note": "식(食)자와 당(堂)자 모두 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "お昼[ひる]に食[しょく]堂[どう]でごはんを食[た]べます。",
+        "ko": "점심때 식당에서 밥을 먹습니다."
+      }
+    },
+    {
+      "id": "day032-w07",
+      "kanji": "知る",
+      "ruby": "知[し]る",
+      "reading": "しる",
+      "meaning_ko": "알다",
+      "shinjitai_note": "지(知)자는 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "その人[ひと]の名[な]前[まえ]を知[し]りません。",
+        "ko": "그 사람의 이름을 모릅니다."
+      }
+    },
+    {
+      "id": "day032-w08",
+      "kanji": "白",
+      "ruby": "白[しろ]",
+      "reading": "しろ",
+      "meaning_ko": "하양, 흰색",
+      "shinjitai_note": "백(白)자는 일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "白[しろ]いシャツをかいました。",
+        "ko": "하얀 셔츠를 샀습니다."
+      }
+    },
+    {
+      "id": "day032-w09",
+      "kanji": "だんだん",
+      "ruby": "だんだん",
+      "reading": "だんだん",
+      "meaning_ko": "점점, 차차",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "だんだん日本[にほん]語[ご]が分[わ]かるようになりました。",
+        "ko": "점점 일본어를 알게 되었습니다."
+      }
+    },
+    {
+      "id": "day032-w10",
+      "kanji": "ちゃわん",
+      "ruby": "ちゃわん",
+      "reading": "ちゃわん",
+      "meaning_ko": "밥공기, 사발",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ちゃわんをごはんにおきます。",
+        "ko": "밥공기에 밥을 담습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day032-w01",
+      "targetWord": "たぶん",
+      "targetReading": "たぶん",
+      "targetMeaning": "아마, 아마도",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "あしたは<u>たぶん</u>雨[あめ]です。",
+      "translation_ko": "내일은 아마 비입니다.",
+      "choices": [
+        "きっば",
+        "きっと",
+        "ずっと",
+        "もっと"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "たぶん은 아마라는 뜻으로, 확실성이 높은 추측을 나타내는 きっと와 의미가 유사합니다.",
+      "choice_details_ko": [
+        "1. きっば는 올바른 어휘가 아닙니다.",
+        "2. きっと는 꼭, 반드시라는 뜻입니다.",
+        "3. ずっと는 쭉, 계속이라는 뜻입니다.",
+        "4. もっと는 좀 더라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day032-w02",
+      "targetWord": "授業",
+      "targetReading": "じゅぎょう",
+      "targetMeaning": "수업",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "きょうの<u>授業</u>は九[きゅう]時[じ]からはじまります。",
+      "translation_ko": "오늘 수업은 9시에 시작합니다.",
+      "choices": [
+        "しゅぎょう",
+        "じゅきょう",
+        "じゅぎょう",
+        "しゅきょう"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "授業의 올바른 히라가나 읽기는 じゅぎょう입니다.",
+      "choice_details_ko": [
+        "1. しゅぎょう는 틀린 읽기입니다.",
+        "2. じゅきょう는 탁음이 잘못되었습니다.",
+        "3. じゅぎょう가 올바른 읽기입니다.",
+        "4. しゅきょう는 틀린 읽기입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day032-w03",
+      "targetWord": "宿題",
+      "targetReading": "しゅくだい",
+      "targetMeaning": "숙제",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "まいにち<u>宿題</u>をします。",
+      "translation_ko": "매일 숙제를 합니다.",
+      "choices": [
+        "しゅくだい",
+        "じゅくだい",
+        "しゅくたい",
+        "じゅくたい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "宿題는 しゅくだい라고 읽습니다.",
+      "choice_details_ko": [
+        "0. しゅくだい가 올바른 읽기입니다.",
+        "1. じゅくだい로 읽지 않습니다.",
+        "2. しゅくたい는 탁음 처리가 잘못되었습니다.",
+        "3. じゅくたい는 틀린 읽기입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day032-w04",
+      "targetWord": "上手",
+      "targetReading": "じょうず",
+      "targetMeaning": "능숙함, 잘함",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "あの人[ひと]は日本[にほん]語[ご]が<u>じょうず</u>です。",
+      "translation_ko": "저 사람은 일본어를 잘합니다.",
+      "choices": [
+        "じょうず",
+        "うまい",
+        "うえげん",
+        "たけしゅ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "능숙함을 뜻하는 じょうず는 한자로 上手라고 씁니다.",
+      "choice_details_ko": [
+        "0. 上手가 올바른 한자 표기입니다.",
+        "1. 上手い(うまい)는 다른 활용 형태입니다.",
+        "2. 上言은 존재하지 않는 단어 조합입니다.",
+        "3. 丈手는 잘못된 한자 조합입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day032-w05",
+      "targetWord": "丈夫",
+      "targetReading": "じょうぶ",
+      "targetMeaning": "튼튼함, 건강함",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "このカバンはとても<u>じょうぶ</u>です。",
+      "translation_ko": "이 가방은 아주 튼튼합니다.",
+      "choices": [
+        "じょうず",
+        "じょうぶ",
+        "ばおっと",
+        "おさべ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "튼튼함을 뜻하는 じょうぶ는 丈夫라고 씁니다.",
+      "choice_details_ko": [
+        "0. 上手는 조즈(잘함)입니다.",
+        "1. 丈夫가 올바른 한자 표기입니다.",
+        "2. 場夫는 틀린 표기입니다.",
+        "3. 長部は 다른 단어입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day032-w06",
+      "targetWord": "食堂",
+      "targetReading": "しょくどう",
+      "targetMeaning": "식당, 구내식당",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "お昼[ひる]に（　　）でごはんを食[た]べます。",
+      "translation_ko": "점심때 (식당)에서 밥을 먹습니다.",
+      "choices": [
+        "学校[がっこう]",
+        "食[しょく]堂[どう]",
+        "教室[きょうしつ]",
+        "本屋[ほんや]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "밥을 먹는 장소는 식당(食堂, しょくどう)입니다.",
+      "choice_details_ko": [
+        "0. 学校(がっこう)는 학교입니다.",
+        "1. 食堂(しょくどう)가 정답입니다.",
+        "2. 教室(きょうしつ)은 교실입니다.",
+        "3. 本屋(ほんや)는 서점입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day032-w07",
+      "targetWord": "知る",
+      "targetReading": "しる",
+      "targetMeaning": "알다",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "その人[ひと]の名前[なまえ]を（　　）ません。",
+      "translation_ko": "그 사람의 이름을 (알지 못)합니다.",
+      "choices": [
+        "見[み]",
+        "言[い]",
+        "知[し]",
+        "読[よ]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "이름을 알다/모르다는 知る를 사용합니다.",
+      "choice_details_ko": [
+        "0. 見る는 보다입니다.",
+        "1. 言う는 말하다입니다.",
+        "2. 知る가 정답입니다.",
+        "3. 読む는 읽다입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day032-w08",
+      "targetWord": "白",
+      "targetReading": "しろ",
+      "targetMeaning": "하양, 흰색",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 통하는 표현을 고르세요.",
+      "prompt_ruby": "<u>白[しろ]</u>いシャツをかいました。",
+      "translation_ko": "하얀 셔츠를 샀습니다.",
+      "choices": [
+        "黒[くろ]い",
+        "赤[あか]い",
+        "白[しろ]い",
+        "青[あお]い"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "白い는 하얗다는 뜻의 이형용사입니다.",
+      "choice_details_ko": [
+        "0. 黒い는 검은색입니다.",
+        "1. 赤い는 빨간색입니다.",
+        "3. 白い가 원형과 일치합니다.",
+        "3. 青い는 파란색입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day032-w09",
+      "targetWord": "だんだん",
+      "targetReading": "だんだん",
+      "targetMeaning": "점점, 차차",
+      "instruction_ko": "제시어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>だんだん</u> 】",
+      "translation_ko": "점점, 차차",
+      "choices": [
+        "あしたは<u>だんだん</u>雨[あめ]が降[ふ]ります。",
+        "<u>だんだん</u>日本[にほん]語[ご]が分[わ]かるようになりました。",
+        "<u>だんだん</u>りんごを五[ご]つかいました。",
+        "<u>だんだん</u>あしたの朝[あさ]に行[い]きます。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "だんだんは 상태나 정도가 점차 변화할 때 사용하므로, 일본어를 점점 알게 되었다는 문장이 알맞습니다.",
+      "choice_details_ko": [
+        "0. 미래의 단순한 날씨 예보에는 어울리지 않습니다.",
+        "1. 정도의 점진적 변화를 나타내므로 올바릅니다.",
+        "2. 수량을 셀 때는 사용하지 않습니다.",
+        "3. 미래의 특정 시점에 어울리지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day032-w10",
+      "targetWord": "ちゃわん",
+      "targetReading": "ちゃわん",
+      "targetMeaning": "밥공기, 사발",
+      "instruction_ko": "제시어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ちゃわん</u> 】",
+      "translation_ko": "밥공기",
+      "choices": [
+        "<u>ちゃわん</u>で本[ほん]を読[よ]みます。",
+        "<u>ちゃわん</u>をきれいな服[ふく]を着[き]ます。",
+        "<u>ちゃわん</u>をごはんにおきます。",
+        "<u>ちゃわん</u>でジュースを飲[の]みます。"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "ちゃわん은 밥그릇(밥공기)이므로 밥을 담거나 둘 때 사용합니다.",
+      "choice_details_ko": [
+        "0. 책은 밥공기로 읽지 않습니다.",
+        "1. 옷을 입는 도구가 아닙니다.",
+        "2. 밥공기에 밥을 놓는 맥락으로 자연스럽습니다.",
+        "3. 주스는 컵(コップ)으로 마십니다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "day": 33,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 33 복습 퀴즈",
+  "theme": "일상 생활과 기초 행동",
+  "words": [
+    {
+      "id": "day033-w01",
+      "kanji": "ちょうど",
+      "ruby": "ちょうど",
+      "reading": "ちょうど",
+      "meaning_ko": "마침, 정확히",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>ちょうど</u> 十[じゅう]時[じ]です。",
+        "ko": "마침 10시입니다."
+      }
+    },
+    {
+      "id": "day033-w02",
+      "kanji": "白い",
+      "ruby": "白[しろ]い",
+      "reading": "しろい",
+      "meaning_ko": "하얗다, 하얀",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>白[しろ]い</u> 猫[ねこ]が います。",
+        "ko": "하얀 고양이가 있습니다."
+      }
+    },
+    {
+      "id": "day033-w03",
+      "kanji": "新聞",
+      "ruby": "新聞[しんぶん]",
+      "reading": "しんぶん",
+      "meaning_ko": "신문",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "毎[まい]日[にち] <u>新[しん]聞[ぶん]</u>を 読[よ]みます。",
+        "ko": "매일 신문을 읽습니다."
+      }
+    },
+    {
+      "id": "day033-w04",
+      "kanji": "水曜日",
+      "ruby": "水曜[すいよう]日[び]",
+      "reading": "すいようび",
+      "meaning_ko": "수요일",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "明[あ]日[ひ]は <u>水曜[すいよう]日[び]</u>です。",
+        "ko": "내일은 수요일입니다."
+      }
+    },
+    {
+      "id": "day033-w05",
+      "kanji": "吸う",
+      "ruby": "吸[す]う",
+      "reading": "すう",
+      "meaning_ko": "피우다, 마시다, 들이쉬다",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "ここで タバコを <u>吸[す]ってはいけません</u>。",
+        "ko": "여기서 담배를 피우면 안 됩니다."
+      }
+    },
+    {
+      "id": "day033-w06",
+      "kanji": "好き",
+      "ruby": "好[す]き",
+      "reading": "すき",
+      "meaning_ko": "좋아함",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "私[わたし]は リンゴが <u>好[す]き</u>です。",
+        "ko": "나는 사과를 좋아합니다."
+      }
+    },
+    {
+      "id": "day033-w07",
+      "kanji": "少ない",
+      "ruby": "少[すく]ない",
+      "reading": "すくない",
+      "meaning_ko": "적다",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "今[こん]日[にち]は 学[がく]生[せい]が <u>少[すく]ない</u>です。",
+        "ko": "오늘은 학생이 적습니다."
+      }
+    },
+    {
+      "id": "day033-w08",
+      "kanji": "少し",
+      "ruby": "少[すこ]し",
+      "reading": "すこし",
+      "meaning_ko": "조금",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>少[すこ]し</u> 水[みず]を ください。",
+        "ko": "물을 조금 주세요."
+      }
+    },
+    {
+      "id": "day033-w09",
+      "kanji": "ちょっと",
+      "ruby": "ちょっと",
+      "reading": "ちょっと",
+      "meaning_ko": "잠깐, 조금",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>ちょっと</u> 待[ま]って ください。",
+        "ko": "잠깐 기다려 주세요."
+      }
+    },
+    {
+      "id": "day033-w10",
+      "kanji": "つける",
+      "ruby": "つける",
+      "reading": "つける",
+      "meaning_ko": "(불·전등 등을) 켜다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "電[でん]気[き]を <u>つけて</u> ください。",
+        "ko": "전등을 켜 주세요."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day033-w01",
+      "targetWord": "ちょうど",
+      "targetReading": "ちょうど",
+      "targetMeaning": "마침, 정확히",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>ちょうど</u> 十[じゅう]二[に]時[じ]です。",
+      "translation_ko": "마침 12시입니다.",
+      "choices": [
+        "すこし",
+        "ちょうど",
+        "とても",
+        "たくさん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘ちょうど’는 ‘마침, 정확히’라는 뜻으로, 보기 중 같은 의미를 가진 것은 2번입니다.",
+      "choice_details_ko": [
+        "1번 ‘すこし’는 ‘조금’이라는 뜻입니다.",
+        "2번 ‘ちょうど’는 ‘마침, 정확히’라는 뜻으로 정답입니다.",
+        "3번 ‘とても’는 ‘매우, 아주’라는 뜻입니다.",
+        "4번 ‘たくさん’은 ‘많이’라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day033-w02",
+      "targetWord": "白い",
+      "targetReading": "しろい",
+      "targetMeaning": "하얗다, 하얀",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>白い</u> 車[くるま]を 買[か]いました。",
+      "translation_ko": "하얀 차를 샀습니다.",
+      "choices": [
+        "あかい",
+        "くろい",
+        "しろい",
+        "きいろい"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘白い’는 ‘しろい’라고 읽습니다.",
+      "choice_details_ko": [
+        "1번 ‘あかい’는 빨간색을 뜻합니다.",
+        "2번 ‘くろい’는 까만색을 뜻합니다.",
+        "3번 ‘しろい’는 하얀색을 뜻하므로 정답입니다.",
+        "4번 ‘きいろい’는 노란색을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day033-w03",
+      "targetWord": "新聞",
+      "targetReading": "しんぶん",
+      "targetMeaning": "신문",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "朝[あさ] ごはんを 食[た]べながら <u>新聞</u>を 読[よ]みます。",
+      "translation_ko": "아침을 먹으면서 신문을 읽습니다.",
+      "choices": [
+        "てがみ",
+        "ざっし",
+        "しんぶん",
+        "きょうかしょ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘新聞’은 ‘しんぶん’이라고 읽습니다.",
+      "choice_details_ko": [
+        "1번 ‘てがみ’는 편지를 뜻합니다.",
+        "2번 ‘ざっし’는 잡지를 뜻합니다.",
+        "3번 ‘しんぶん’은 신문을 뜻하므로 정답입니다.",
+        "4번 ‘きょうかしょ’는 교과서를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day033-w04",
+      "targetWord": "水曜日",
+      "targetReading": "すいようび",
+      "targetMeaning": "수요일",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "あしたは <u>すいようび</u>です。",
+      "translation_ko": "내일은 수요일입니다.",
+      "choices": [
+        "もくようび",
+        "すいようび",
+        "きんようび",
+        "どようび"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘すいようび’는 한자로 ‘水曜日’라고 씁니다.",
+      "choice_details_ko": [
+        "1번 ‘木曜日’는 목요일을 뜻합니다.",
+        "2번 ‘水曜日’는 수요일을 뜻하므로 정답입니다.",
+        "3번 ‘金曜日’는 금요일을 뜻합니다.",
+        "4번 ‘土曜日’는 토요일을 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day033-w05",
+      "targetWord": "吸う",
+      "targetReading": "すう",
+      "targetMeaning": "피우다, 마시다, 들이쉬다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "ここで タバコを <u>すう</u>人[ひと]は いません。",
+      "translation_ko": "여기서 담배를 피우는 사람은 없습니다.",
+      "choices": [
+        "あるく",
+        "はしる",
+        "すう",
+        "うる"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘すう’는 한자로 ‘吸う’라고 씁니다.",
+      "choice_details_ko": [
+        "1번 ‘歩く’는 걷다라는 뜻입니다.",
+        "2번 ‘走る’는 달리다라는 뜻입니다.",
+        "3번 ‘吸う’는 피우다라는 뜻이므로 정답입니다.",
+        "4번 ‘売る’는 팔다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day033-w06",
+      "targetWord": "好き",
+      "targetReading": "すき",
+      "targetMeaning": "좋아함",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 적절한 단어를 고르세요.",
+      "prompt_ruby": "私[わたし]は 魚[さかな]が （　　）です。",
+      "translation_ko": "나는 생선을 좋아합니다.",
+      "choices": [
+        "<u>好[す]き</u>",
+        "<u>嫌[きら]い</u>",
+        "<u>上手[じょうず]</u>",
+        "<u>下手[へた]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "생선을 좋아하는 대상이므로 ‘好き’가 가장 적절합니다.",
+      "choice_details_ko": [
+        "1번 ‘好き’는 좋아함을 뜻하므로 정답입니다.",
+        "2번 ‘嫌い’는 싫어함을 뜻합니다.",
+        "3번 ‘上手’는 잘함을 뜻합니다.",
+        "4번 ‘下手’는 서투름을 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day033-w07",
+      "targetWord": "少ない",
+      "targetReading": "すくない",
+      "targetMeaning": "적다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 적절한 단어를 고르세요.",
+      "prompt_ruby": "今[こん]週[しゅう]は 仕事[しごと]が （　　）です。",
+      "translation_ko": "이번 주는 일이 적습니다.",
+      "choices": [
+        "<u>多[おお]い</u>",
+        "<u>少[すく]ない</u>",
+        "<u>高[たか]い</u>",
+        "<u>安[やす]い</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "양이 적다는 의미이므로 ‘少ない’가 정답입니다.",
+      "choice_details_ko": [
+        "1번 ‘多い’는 많다라는 뜻입니다.",
+        "2번 ‘少ない’는 적다라는 뜻이므로 정답입니다.",
+        "3번 ‘高い’는 높다나 비싸다라는 뜻입니다.",
+        "4번 ‘安い’는 싸다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day033-w08",
+      "targetWord": "少し",
+      "targetReading": "すこし",
+      "targetMeaning": "조금",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>少[すこ]し</u> 休[やす]みます。",
+      "translation_ko": "조금 쉽니다.",
+      "choices": [
+        "<u>少[すこ]し</u>",
+        "たくさん",
+        "ずっと",
+        "いつも"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘少し’는 ‘조금’이라는 뜻으로 1번의 ‘少し’와 의미가 같습니다.",
+      "choice_details_ko": [
+        "1번 ‘少し’는 조금을 뜻하므로 정답입니다.",
+        "2번 ‘たくさん’은 많이를 뜻합니다.",
+        "3번 ‘ずっと’는 계속이나 쭉을 뜻합니다.",
+        "4번 ‘いつも’는 언제나를 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day033-w09",
+      "targetWord": "ちょっと",
+      "targetReading": "ちょっと",
+      "targetMeaning": "잠깐, 조금",
+      "instruction_ko": "제시어가 문법과 의미에 맞게 올바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>ちょっと</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "<u>ちょっと</u> 待[ま]って ください。",
+        "<u>ちょっと</u> 林[はやし]さんは 本[ほん]を 読[よ]みます。",
+        "<u>ちょっと</u> 毎[まい]日[にち] 日本[にほん]語[ご]を 勉[べん]強[きょう]します。",
+        "<u>ちょっと</u> ラーメンを 三[みっ]つ 食[た]べました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘ちょっと’는 ‘잠깐’이나 ‘조금’이라는 뜻으로, ‘잠깐 기다려 주세요’라는 표현에서 바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "1번 ‘ちょっと 待って ください’는 올바른 표현이므로 정답입니다.",
+        "2번 ‘ちょっと’가 하야시 씨는 책을 읽는다 앞에 쓰여 어색합니다.",
+        "3번 매일 공부한다는 습관 앞에 ‘ちょっと’는 어울리지 않습니다.",
+        "4번 라면을 세 그릇 먹었다는 양과 ‘ちょっと’는 문맥상 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day033-w10",
+      "targetWord": "つける",
+      "targetReading": "つける",
+      "targetMeaning": "(불·전등 등을) 켜다",
+      "instruction_ko": "제시어가 문법과 의미에 맞게 올바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>つける</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "テニスを <u>つけます</u>。",
+        "テレビを <u>つけて</u> ください。",
+        "水[みず]を <u>つけて</u> 飲[の]みます。",
+        "りんごを <u>つけて</u> 食[た]べます。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘つける’는 전등이나 TV 등의 전원을 켤 때 사용하는 동사입니다.",
+      "choice_details_ko": [
+        "1번 테니스는 켬의 대상이 아니므로 적절하지 않습니다.",
+        "2번 ‘テレビをつけてください’는 올바른 표현이므로 정답입니다.",
+        "3번 물은 켬의 대상이 아닙니다.",
+        "4번 사과는 켬의 대상이 아닙니다."
+      ]
+    }
+  ]
+}

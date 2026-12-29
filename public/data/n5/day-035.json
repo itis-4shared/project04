@@ -1,0 +1,380 @@
+{
+  "day": 35,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 35 필수 어휘 및 퀴즈",
+  "theme": "일상생활과 기초 동작",
+  "words": [
+    {
+      "id": "day035-w01",
+      "kanji": "テープレコーダー",
+      "ruby": "テープレコーダー",
+      "reading": "テープレコーダー",
+      "meaning_ko": "테이프 레코더",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>テープレコーダー</u>で じゅぎょうを ききます。",
+        "ko": "테이프 레코더로 수업을 듣습니다."
+      }
+    },
+    {
+      "id": "day035-w02",
+      "kanji": "千",
+      "ruby": "千[せん]",
+      "reading": "せん",
+      "meaning_ko": "천, 1000",
+      "shinjitai_note": "일본 신자체에서 그대로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "この くつは <u>千[せん]</u>えんです。",
+        "ko": "이 신발은 1000엔입니다."
+      }
+    },
+    {
+      "id": "day035-w03",
+      "kanji": "先月",
+      "ruby": "先[せん]月[げつ]",
+      "reading": "せんげつ",
+      "meaning_ko": "지난달",
+      "shinjitai_note": "일본 신자체에서 그대로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>先[せん]月[げつ]</u>、 日本[にほん]へ いきました。",
+        "ko": "지난달에 일본에 갔습니다."
+      }
+    },
+    {
+      "id": "day035-w04",
+      "kanji": "先週",
+      "ruby": "先[せん]週[しゅう]",
+      "reading": "せんしゅう",
+      "meaning_ko": "지난주",
+      "shinjitai_note": "일본 신자체에서 그대로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>先[せん]週[しゅう]</u>は ひとりで えいがを みました。",
+        "ko": "지난주는 혼자 영화를 봤습니다."
+      }
+    },
+    {
+      "id": "day035-w05",
+      "kanji": "洗濯",
+      "ruby": "洗濯[せんたく]",
+      "reading": "せんたく",
+      "meaning_ko": "세탁",
+      "shinjitai_note": "탁자의 경우 일본 신자체 표기와 한국 한자 표기 형태에 유의해야 합니다.",
+      "example": {
+        "jp_ruby": "まいにち ふくを <u>洗[せん]濯[たく]</u>します。",
+        "ko": "매일 옷을 세탁합니다."
+      }
+    },
+    {
+      "id": "day035-w06",
+      "kanji": "全部",
+      "ruby": "全[ぜん]部[ぶ]",
+      "reading": "ぜんぶ",
+      "meaning_ko": "전부, 모두",
+      "shinjitai_note": "일본 신자체에서 그대로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "りんごを <u>全[ぜん]部[ぶ]</u> たべました。",
+        "ko": "사과를 전부 먹었습니다."
+      }
+    },
+    {
+      "id": "day035-w07",
+      "kanji": "掃除",
+      "ruby": "掃[そう]除[じ]",
+      "reading": "そうじ",
+      "meaning_ko": "청소",
+      "shinjitai_note": "일본 신자체에서 그대로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "へやを <u>掃[そう]除[じ]</u>します。",
+        "ko": "방을 청소합니다."
+      }
+    },
+    {
+      "id": "day035-w08",
+      "kanji": "外",
+      "ruby": "外[そと]",
+      "reading": "そと",
+      "meaning_ko": "밖, 바깥",
+      "shinjitai_note": "일본 신자체에서 그대로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>外[そと]</u>で こどもが あそんで います。",
+        "ko": "밖에서 어린이가 놀고 있습니다."
+      }
+    },
+    {
+      "id": "day035-w09",
+      "kanji": "できる",
+      "ruby": "できる",
+      "reading": "できる",
+      "meaning_ko": "할 수 있다, 생기다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "にほんごが すこし <u>できる</u>。",
+        "ko": "일본어를 조금 할 수 있다."
+      }
+    },
+    {
+      "id": "day035-w10",
+      "kanji": "テスト",
+      "ruby": "テスト",
+      "reading": "テスト",
+      "meaning_ko": "테스트, 시험",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あした はつかい <u>テスト</u>が あります。",
+        "ko": "내일 영어 테스트가 있습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day035-w01",
+      "targetWord": "テープレコーダー",
+      "targetReading": "テープレコーダー",
+      "targetMeaning": "테이프 레코더",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>テープレコーダー</u>で おんがくを ききます。",
+      "translation_ko": "테이프 레코더로 음악을 듣습니다.",
+      "choices": [
+        "おんがくを きく きかい",
+        "つくえの うえの ほん",
+        "へやの なかの いす",
+        "まいにち つかう かばん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "テープレコーダー는 소리를 듣는 기계를 뜻하므로, '음악을 듣는 기계(おんがくを きく きかい)'가 정답입니다.",
+      "choice_details_ko": [
+        "음악을 듣는 기계",
+        "책상 위의 책",
+        "방 안의 의자",
+        "매일 쓰는 가방"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day035-w02",
+      "targetWord": "千",
+      "targetReading": "せん",
+      "targetMeaning": "천, 1000",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この ぱんは <u>千</u>えんです。",
+      "translation_ko": "이 빵은 1000엔입니다.",
+      "choices": [
+        "せん",
+        "はん",
+        "まん",
+        "ちい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "한자 '千'은 숫자 1000을 뜻하며 'せん'이라고 읽습니다.",
+      "choice_details_ko": [
+        "올바른 읽기 (せん)",
+        "잘못된 읽기",
+        "만 (まん)",
+        "잘못된 읽기"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day035-w03",
+      "targetWord": "先月",
+      "targetReading": "せんげつ",
+      "targetMeaning": "지난달",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>先月</u>は しごとが おおかったです。",
+      "translation_ko": "지난달은 일이 많았습니다.",
+      "choices": [
+        "せんげつ",
+        "せんしゅう",
+        "らいげつ",
+        "きょねん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "先月는 '지난달'을 뜻하며 'せんげつ'라고 읽습니다.",
+      "choice_details_ko": [
+        "올바른 읽기 (せんげつ)",
+        "지난주 (せんしゅう)",
+        "다음달 (らいげつ)",
+        "작년 (きょねん)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day035-w04",
+      "targetWord": "先週",
+      "targetReading": "せんしゅう",
+      "targetMeaning": "지난주",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>せんしゅう</u>、 ともだちに あいました。",
+      "translation_ko": "지난주에 친구를 만났습니다.",
+      "choices": [
+        "せんしゅう",
+        "せんげつ",
+        "らいしゅう",
+        "きょねん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "지난주를 뜻하는 'せんしゅう'의 올바른 한자는 '先週'입니다.",
+      "choice_details_ko": [
+        "선주 / 지난주 (先週)",
+        "선월 / 지난달 (先月)",
+        "래주 / 다음주 (来週)",
+        "거년 / 작년 (去年)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day035-w05",
+      "targetWord": "洗濯",
+      "targetReading": "せんたく",
+      "targetMeaning": "세탁",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "きょうは <u>せんたく</u>を します。",
+      "translation_ko": "오늘은 세탁을 합니다.",
+      "choices": [
+        "せんたく",
+        "そうじ",
+        "りょうり",
+        "さんぽ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "세탁을 뜻하는 'せんたく'의 올바른 한자는 '洗濯'입니다.",
+      "choice_details_ko": [
+        "세탁 (洗濯)",
+        "청소 (掃除)",
+        "요리 (料理)",
+        "산책 (散歩)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day035-w06",
+      "targetWord": "全部",
+      "targetReading": "ぜんぶ",
+      "targetMeaning": "전부, 모두",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "じかんが ないから、 りょこうの しゃしんを （　　） みました。",
+      "translation_ko": "시간이 없어서 여행 사진을 전부(모두) 보았습니다.",
+      "choices": [
+        "全[ぜん]部[ぶ]",
+        "外[そと]",
+        "先[せん]週[しゅう]",
+        "先[せん]月[げつ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "문맥상 사진을 '전부' 보았다는 의미가 자연스러우므로 全部가 정답입니다.",
+      "choice_details_ko": [
+        "전부 (全部)",
+        "밖 (外)",
+        "지난주 (先週)",
+        "지난달 (先月)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day035-w07",
+      "targetWord": "掃除",
+      "targetReading": "そうじ",
+      "targetMeaning": "청소",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 말을 고르세요.",
+      "prompt_ruby": "まいにち きょうしつを （　　） します。",
+      "translation_ko": "매일 교실을 청소합니다.",
+      "choices": [
+        "掃[そう]除[じ]",
+        "洗[せん]濯[たく]",
+        "テスト",
+        "先[せん]月[げつ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "교실을 대상으로 하는 행동은 '청소(掃除)'가 가장 알맞습니다.",
+      "choice_details_ko": [
+        "청소 (掃除)",
+        "세탁 (洗濯)",
+        "테스트",
+        "지난달 (先月)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day035-w08",
+      "targetWord": "外",
+      "targetReading": "そと",
+      "targetMeaning": "밖, 바깥",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "あめが ふって いますから、 <u>外[そと]</u>へ いきません。",
+      "translation_ko": "비가 내리고 있으므로 밖으로 가지 않습니다.",
+      "choices": [
+        "へやの ほか",
+        "つくえの うえ",
+        "いえの なか",
+        "ベッドの した"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "外는 '밖, 바깥'을 뜻하므로 '방의 바깥(へやの ほか)'이 가장 가까운 뜻입니다.",
+      "choice_details_ko": [
+        "방의 바깥",
+        "책상 위",
+        "집 안",
+        "침대 밑"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day035-w09",
+      "targetWord": "できる",
+      "targetReading": "できる",
+      "targetMeaning": "할 수 있다, 생기다",
+      "instruction_ko": "제시어의 쓰임이 가장 바른 것을 고르세요.",
+      "prompt_ruby": "【 <u>できる</u> 】",
+      "translation_ko": "제시어의 올바른 활용 문장",
+      "choices": [
+        "かんたんな にほんごが <u>できる</u>。",
+        "まいにち パンを <u>できる</u>。",
+        "きょうしつで えいがを <u>できる</u>。",
+        "あした テストを <u>できる</u>。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'できる'는 능력이나 가능(할 수 있다)을 나타낼 때 사용하므로 '간단한 일본어를 할 수 있다'가 바른 쓰임입니다.",
+      "choice_details_ko": [
+        "간단한 일본어를 할 수 있다. (올바름)",
+        "매일 빵을 할 수 있다. (부정확)",
+        "교실에서 영화를 할 수 없다. (부정확)",
+        "내일 테스트를 할 수 있다. (부정확)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day035-w10",
+      "targetWord": "テスト",
+      "targetReading": "テスト",
+      "targetMeaning": "테스트, 시험",
+      "instruction_ko": "제시어의 쓰임이 가장 바른 것을 고르세요.",
+      "prompt_ruby": "【 <u>テスト</u> 】",
+      "translation_ko": "제시어의 올바른 활용 문장",
+      "choices": [
+        "あした かんじの <u>テスト</u>が あります。",
+        "きょうは <u>テスト</u>を たべます。",
+        "あさって <u>テスト</u>を のみます。",
+        "らいしゅう <u>テスト</u>を かいます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "테스트(시험)는 '있다(あります)'와 함께 쓰여 시험이 있음을 나타냅니다.",
+      "choice_details_ko": [
+        "내일 한자 테스트가 있습니다. (올바름)",
+        "오늘은 테스트를 먹습니다. (부정확)",
+        "모레 테스트를 마십니다. (부정확)",
+        "다음주 테스트를 삽니다. (부정확)"
+      ]
+    }
+  ]
+}

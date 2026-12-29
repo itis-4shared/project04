@@ -1,0 +1,380 @@
+{
+  "day": 37,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 37 필수 어휘",
+  "theme": "일상 대화와 기초 표현",
+  "words": [
+    {
+      "id": "day037-w01",
+      "kanji": "どう",
+      "ruby": "どう",
+      "reading": "どう",
+      "meaning_ko": "어떻게, 어때",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうのてんきは どうですか。",
+        "ko": "오늘 날씨는 어삽니까?"
+      }
+    },
+    {
+      "id": "day037-w02",
+      "kanji": "卵",
+      "ruby": "卵[たまご]",
+      "reading": "たまご",
+      "meaning_ko": "달걀, 계란",
+      "shinjitai_note": "일본 신자체에서 '卵'은 표준 한자로 그대로 사용됩니다.",
+      "example": {
+        "jp_ruby": "まいにち 卵[たまご]を たべます。",
+        "ko": "매일 달걀을 먹습니다."
+      }
+    },
+    {
+      "id": "day037-w03",
+      "kanji": "誰",
+      "ruby": "誰[だれ]",
+      "reading": "だれ",
+      "meaning_ko": "누구",
+      "shinjitai_note": "일본 신자체에서 '誰'는 일상적으로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "あの人[ひと]は 誰[だれ]ですか。",
+        "ko": "저 사람은 누구입니까?"
+      }
+    },
+    {
+      "id": "day037-w04",
+      "kanji": "誕生日",
+      "ruby": "誕生[たんじょう]日[び]",
+      "reading": "たんじょうび",
+      "meaning_ko": "생일",
+      "shinjitai_note": "생(生)과 일(日)이 결합된 N5 필수 한자어입니다.",
+      "example": {
+        "jp_ruby": "きょうは わたしの 誕生[たんじょう]日[び]です。",
+        "ko": "오늘은 나의 생일입니다."
+      }
+    },
+    {
+      "id": "day037-w05",
+      "kanji": "小さい",
+      "ruby": "小[ちい]さい",
+      "reading": "ちいさい",
+      "meaning_ko": "작다",
+      "shinjitai_note": "형용사 어미 'さい'와 한자 '小'가 결합된 형태입니다.",
+      "example": {
+        "jp_ruby": "これは 小[ちい]さい いぬです。",
+        "ko": "이것은 작은 강아지입니다."
+      }
+    },
+    {
+      "id": "day037-w06",
+      "kanji": "小さな",
+      "ruby": "小[ちい]さな",
+      "reading": "ちいさな",
+      "meaning_ko": "작은 (연체사)",
+      "shinjitai_note": "명사 앞에서 수식하는 연체사 형태의 작은 모양입니다.",
+      "example": {
+        "jp_ruby": "あそこに 小[ちい]さな いえが あります。",
+        "ko": "저기에 작은 집이 있습니다."
+      }
+    },
+    {
+      "id": "day037-w07",
+      "kanji": "近い",
+      "ruby": "近[ちか]い",
+      "reading": "ちかい",
+      "meaning_ko": "가깝다",
+      "shinjitai_note": "거리나 위치가 가까움을 나타내는 i형용사입니다.",
+      "example": {
+        "jp_ruby": "えきから ここは 近[ちか]い です。",
+        "ko": "역에서 이곳은 가깝습니다."
+      }
+    },
+    {
+      "id": "day037-w08",
+      "kanji": "違う",
+      "ruby": "違[ちが]う",
+      "reading": "ちがう",
+      "meaning_ko": "다르다, 틀리다",
+      "shinjitai_note": "5단 활용 동사로 상태나 내용이 다름을 나타냅니다.",
+      "example": {
+        "jp_ruby": "その こたえは 違[ちが]います。",
+        "ko": "그 대답은 틀립니다(다릅니다)."
+      }
+    },
+    {
+      "id": "day037-w09",
+      "kanji": "どうして",
+      "ruby": "どうして",
+      "reading": "どうして",
+      "meaning_ko": "어째서, 왜",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "どうして きますか。",
+        "ko": "어째서 옵니까?"
+      }
+    },
+    {
+      "id": "day037-w10",
+      "kanji": "どうぞ",
+      "ruby": "どうぞ",
+      "reading": "どうぞ",
+      "meaning_ko": "부디, 제발, 자 (권유할 때)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "どうぞ こちらへ。",
+        "ko": "부디 이쪽으로."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day037-w01",
+      "targetWord": "どう",
+      "targetReading": "どう",
+      "targetMeaning": "어떻게, 어때",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "きょうの てんきは <u>どう</u> ですか。",
+      "translation_ko": "오늘 날씨는 어떻습니까?",
+      "choices": [
+        "どのように",
+        "なぜ",
+        "だれに",
+        "どこに"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘どう’는 상태나 방법을 묻는 N5 의문사로 ‘어떻게/어때’를 뜻합니다.",
+      "choice_details_ko": [
+        "정답입니다. 상태나 방법을 물어볼 때 사용합니다.",
+        "이유를 물을 때는 ‘どうして’ 등을 사용합니다.",
+        "대상을 물을 때는 ‘だれ’나 ‘なに’를 사용합니다.",
+        "장소를 물을 때는 ‘どこ’를 사용합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day037-w02",
+      "targetWord": "卵",
+      "targetReading": "たまご",
+      "targetMeaning": "달걀, 계란",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "まいにち <u>卵</u>を たべます。",
+      "translation_ko": "매일 달걀을 먹습니다.",
+      "choices": [
+        "たまご",
+        "くだもの",
+        "やさい",
+        "にく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘卵’은 ‘たまご(달걀)’라고 읽습니다.",
+      "choice_details_ko": [
+        "정답입니다. 卵는 ‘たまご’입니다.",
+        "‘くだもの’는 과일을 뜻합니다.",
+        "‘やさい’는 채소를 뜻합니다.",
+        "‘にく’는 고기를 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day037-w03",
+      "targetWord": "誰",
+      "targetReading": "だれ",
+      "targetMeaning": "누구",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "あの 人[ひと]は <u>誰</u> ですか。",
+      "translation_ko": "저 사람은 누구입니까?",
+      "choices": [
+        "だれ",
+        "ここ",
+        "どれ",
+        "どこ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘誰’는 사람을 묻는 의문사 ‘だれ(누구)’로 읽습니다.",
+      "choice_details_ko": [
+        "정답입니다. 誰는 ‘だれ’라고 읽습니다.",
+        "‘ここ’는 이곳을 뜻합니다.",
+        "‘どれ’는 어느 것을 뜻합니다.",
+        "‘どこ’는 어디를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day037-w04",
+      "targetWord": "誕生日",
+      "targetReading": "たんじょうび",
+      "targetMeaning": "생일",
+      "instruction_ko": "밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "きょうは わたしの <u>たんじょうび</u> です。",
+      "translation_ko": "오늘은 나의 생일입니다.",
+      "choices": [
+        "たんじょうび",
+        "たんじょうつき",
+        "がくせいび",
+        "じかんひ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘たんじょうび’는 한자로 ‘誕生日’라고 씁니다.",
+      "choice_details_ko": [
+        "정답입니다. 誕生日가 생일을 뜻합니다.",
+        "‘誕生月’는 태어난 달을 의미하며 생일 단어가 아닙니다.",
+        "‘学生日’는 존재하지 않는 단어 조합입니다.",
+        "‘時間日’는 잘못된 조합입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day037-w05",
+      "targetWord": "小さい",
+      "targetReading": "ちいさい",
+      "targetMeaning": "작다",
+      "instruction_ko": "밑줄 친 단어의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "これは <u>ちいさい</u> いぬです。",
+      "translation_ko": "이것은 작은 강아지입니다.",
+      "choices": [
+        "ちいさい",
+        "だいい",
+        "ちかい",
+        "ながい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘작다’를 뜻하는 형용사 ‘ちいさい’는 ‘小さい’라고 씁니다.",
+      "choice_details_ko": [
+        "정답입니다. 小さい가 작다를 뜻합니다.",
+        "‘大い’는 바른 표기가 아니며 보통 ‘大きい’를 씁니다.",
+        "‘近い’는 가깝다를 뜻합니다.",
+        "‘長い’는 길다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day037-w06",
+      "targetWord": "小さな",
+      "targetReading": "ちいさな",
+      "targetMeaning": "작은 (연체사)",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "あそこに <u>（　　）</u> 家[いえ]が あります。",
+      "translation_ko": "저기에 작은 집이 있습니다.",
+      "choices": [
+        "小[ちい]さな",
+        "大[おお]きな",
+        "長[なが]い",
+        "新[あたら]しい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "명사 ‘家[いえ]’를 바로 수식하는 연체사 형태이므로 ‘小さな’가 적절합니다.",
+      "choice_details_ko": [
+        "정답입니다. 명사 앞에서 수식하는 연체사 ‘小さな’가 들어갑니다.",
+        "‘大きな’는 큰을 뜻하므로 문맥상 맞지 않습니다.",
+        "‘長い’는 길다를 뜻합니다.",
+        "‘新しい’는 새롭다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day037-w07",
+      "targetWord": "近い",
+      "targetReading": "ちかい",
+      "targetMeaning": "가깝다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "えきから ここは <u>（　　）</u> です。",
+      "translation_ko": "역에서 이곳은 가깝습니다.",
+      "choices": [
+        "近[ちか]い",
+        "遠[とお]い",
+        "高[たか]い",
+        "広[ひろ]い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "역에서부터의 거리를 나타낼 때 ‘近い(가깝다)’가 알맞습니다.",
+      "choice_details_ko": [
+        "정답입니다. 거리가 가까움을 나타내는 ‘近い’가 들어갑니다.",
+        "‘遠い’는 멀다를 뜻하므로 의미가 반대입니다.",
+        "‘高い’는 높다/비싸다를 뜻합니다.",
+        "‘広い’는 넓다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day037-w08",
+      "targetWord": "違う",
+      "targetReading": "ちがう",
+      "targetMeaning": "다르다, 틀리다",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "その こたえは <u>違[ちが]う</u> です。",
+      "translation_ko": "그 대답은 틀립니다(다릅니다).",
+      "choices": [
+        "正[ただ]しくない",
+        "同[おな]じだ",
+        "大[おお]きい",
+        "近[ちか]い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘違う’는 내용이 틀리거나 다름을 뜻하므로 ‘正しくない(바르지 않다)’와 통합니다.",
+      "choice_details_ko": [
+        "정답입니다. 같지 않거나 틀리다는 의미의 설명입니다.",
+        "‘同じだ’는 같다를 뜻하므로 반대말입니다.",
+        "‘大きい’는크다를 뜻합니다.",
+        "‘近い’는 가깝다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day037-w09",
+      "targetWord": "どうして",
+      "targetReading": "どうして",
+      "targetMeaning": "어째서, 왜",
+      "instruction_ko": "제시된 단어가 문법적으로 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>どうして</u> 】",
+      "translation_ko": "어째서/왜 라는 의미의 의문사 올바른 예문",
+      "choices": [
+        "<u>どうして</u> がっこうへ 行[い]きますか。",
+        "<u>どうして</u> 苹果[りんご] です。",
+        "<u>どうして</u> つくえの うえです。",
+        "<u>どうして</u> たかい です。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘どうして(어째서/왜)’는 이유를 물어볼 때 사용하므로 동사 ‘行く(가다)’와 함께 쓰는 첫 번째 문장이 옳습니다.",
+      "choice_details_ko": [
+        "정답입니다. 이유를 묻는 의문문으로 바르게 쓰였습니다.",
+        "사과라는 명사와는 이유를 묻는 문장을 구성하지 않습니다.",
+        "장소를 묻는 문맥이므로 ‘どうして’는 부적절합니다.",
+        "상태나 성질을 단순히 서술하는 문장에는 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day037-w10",
+      "targetWord": "どうぞ",
+      "targetReading": "どうぞ",
+      "targetMeaning": "부디, 제발, 자 (권유할 때)",
+      "instruction_ko": "제시된 단어가 문법적으로 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>どうぞ</u> 】",
+      "translation_ko": "권유나 정중한 부탁을 할 때 쓰는 ‘どうぞ’의 올바른 예문",
+      "choices": [
+        "<u>どうぞ</u> こちらへ 行[い]ってください。",
+        "<u>どうぞ</u> きのう きました。",
+        "<u>どうぞ</u> あした べんきょうします。",
+        "<u>どうぞ</u> なまえは なんですか。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘どうぞ’는 상대방에게 무엇을 권하거나 부탁할 때(부디, 자) 쓰므로 권유형 표현인 첫 번째 문장이 정답입니다.",
+      "choice_details_ko": [
+        "정답입니다. 권유와 부탁의 상황에 알맞게 사용되었습니다.",
+        "과거 시제 단순 서술에는 어울리지 않습니다.",
+        "미래의 계획을 말할 때 권유 부사를 쓰지 않습니다.",
+        "이름을 묻는 의문문에는 사용하지 않습니다."
+      ]
+    }
+  ]
+}

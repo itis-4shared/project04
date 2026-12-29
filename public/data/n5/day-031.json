@@ -1,0 +1,380 @@
+{
+  "day": 31,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 31 필수 어휘와 퀴즈",
+  "theme": "기초 일상 표현 및 명사",
+  "words": [
+    {
+      "id": "day031-w01",
+      "kanji": "それでは",
+      "ruby": "それでは",
+      "reading": "それでは",
+      "meaning_ko": "그럼, 그렇다면",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "それでは、またあした。",
+        "ko": "그럼, 내일 또 봐요."
+      }
+    },
+    {
+      "id": "day031-w02",
+      "kanji": "静か",
+      "ruby": "静[しず]か",
+      "reading": "しずか",
+      "meaning_ko": "조용함",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "この部屋[へや]は静[しず]かです。",
+        "ko": "이 방은 조용합니다."
+      }
+    },
+    {
+      "id": "day031-w03",
+      "kanji": "下",
+      "ruby": "下[した]",
+      "reading": "した",
+      "meaning_ko": "아래, 밑",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "机[つくえ]の下[した]に猫[ねこ]がいます。",
+        "ko": "책상 아래에 고양이가 있습니다."
+      }
+    },
+    {
+      "id": "day031-w04",
+      "kanji": "七",
+      "ruby": "七[しち]",
+      "reading": "しち",
+      "meaning_ko": "칠, 숫자 7",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "七[しち]時[じ]におきます。",
+        "ko": "7시에 일어납니다."
+      }
+    },
+    {
+      "id": "day031-w05",
+      "kanji": "質問",
+      "ruby": "質問[しつもん]",
+      "reading": "しつもん",
+      "meaning_ko": "질문",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "先生[せんせい]に質問[しつもん]します。",
+        "ko": "선생님께 질문합니다."
+      }
+    },
+    {
+      "id": "day031-w06",
+      "kanji": "自転車",
+      "ruby": "自転車[じてんしゃ]",
+      "reading": "じてんしゃ",
+      "meaning_ko": "자전거",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "自転車[じてんしゃ]で学校[がっこう]へ行[い]きます。",
+        "ko": "자전거로 학교에 갑니다."
+      }
+    },
+    {
+      "id": "day031-w07",
+      "kanji": "自動車",
+      "ruby": "自動車[じどうしゃ]",
+      "reading": "じどうしゃ",
+      "meaning_ko": "자동차",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "外[そと]に自動車[じどうしゃ]がたくさんあります。",
+        "ko": "밖에 자동차가 많이 있습니다."
+      }
+    },
+    {
+      "id": "day031-w08",
+      "kanji": "死ぬ",
+      "ruby": "死[し]ぬ",
+      "reading": "しぬ",
+      "meaning_ko": "죽다",
+      "shinjitai_note": "일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "木[き]や花[はな]が水[みず]がないと死[し]にます。",
+        "ko": "나무나 꽃이 물이 없으면 죽습니다."
+      }
+    },
+    {
+      "id": "day031-w09",
+      "kanji": "たいへん",
+      "ruby": "たいへん",
+      "reading": "たいへん",
+      "meaning_ko": "대단히, 몹시",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうはたいへん暑[あつ]いです。",
+        "ko": "오늘은 대단히 덥습니다."
+      }
+    },
+    {
+      "id": "day031-w10",
+      "kanji": "たくさん",
+      "ruby": "たくさん",
+      "reading": "たくさん",
+      "meaning_ko": "많이, 잔뜩",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "本[ほん]をたくさん読[よ]みます。",
+        "ko": "책을 많이 읽습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day031-w01",
+      "targetWord": "それでは",
+      "targetReading": "それでは",
+      "targetMeaning": "그럼, 그렇다면",
+      "instruction_ko": "밑줄 친 부분과 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>それでは</u>、また明日[あした]。",
+      "translation_ko": "그럼, 내일 또 봐요.",
+      "choices": [
+        "では",
+        "だから",
+        "それから",
+        "でも"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "それでは는 그럼, 그렇다면이라는 의미로 1인칭 회화에서 では와 가깝게 바꾸어 쓸 수 있습니다.",
+      "choice_details_ko": [
+        "1. では는 그럼이라는 뜻으로 가장 알맞은 유의어입니다.",
+        "2. だから는 그러므로, 그래서라는 인과 관계를 나타냅니다.",
+        "3. それから는 그리고 나서라는 순서나 추가를 나타냅니다.",
+        "4. でも는 하지만, 그렇지만이라는 역접을 나타냅니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day031-w02",
+      "targetWord": "静か",
+      "targetReading": "しずか",
+      "targetMeaning": "조용함",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この部屋[へや]は<u>静か</u>です。",
+      "translation_ko": "이 방은 조용합니다.",
+      "choices": [
+        "しずか",
+        "きよか",
+        "おだやか",
+        "ひそか"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "静か는 な형용사로 しずか라고 읽습니다.",
+      "choice_details_ko": [
+        "1. しずか가 올바른 읽기입니다.",
+        "2. きよか는 정답이 아닙니다.",
+        "3. おだやか는 온화하다는 뜻의 다른 단어입니다.",
+        "4. ひそか는 가만히, 몰래라는 뜻의 다른 단어입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day031-w03",
+      "targetWord": "下",
+      "targetReading": "した",
+      "targetMeaning": "아래, 밑",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "机[つくえ]の<u>下</u>に猫[ねこ]がいます。",
+      "translation_ko": "책상 아래에 고양이가 있습니다.",
+      "choices": [
+        "うえ",
+        "した",
+        "なか",
+        "そと"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "下는 어떤 것의 밑이나 아래를 뜻할 때 した라고 읽습니다.",
+      "choice_details_ko": [
+        "1. うえ는 위를 뜻합니다.",
+        "2. した가 아래를 뜻하는 올바른 읽기입니다.",
+        "3. なか는 안, 속을 뜻합니다.",
+        "4. そと는 밖을 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day031-w04",
+      "targetWord": "七",
+      "targetReading": "しち",
+      "targetMeaning": "칠, 숫자 7",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 바꾼 것을 고르세요.",
+      "prompt_ruby": "<u>しち</u>時[じ]におきます。",
+      "translation_ko": "7시에 일어납니다.",
+      "choices": [
+        "きゅう",
+        "はち",
+        "なな",
+        "じゅう"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "숫자 7은 한자로 七로 씁니다.",
+      "choice_details_ko": [
+        "1. 九는 9(きゅう)입니다.",
+        "2. 八은 8(はち)입니다.",
+        "3. 七이 숫자 7을 뜻하는 올바른 한자입니다.",
+        "4. 十은 10(じゅう)입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day031-w05",
+      "targetWord": "質問",
+      "targetReading": "しつもん",
+      "targetMeaning": "질문",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 바꾼 것을 고르세요.",
+      "prompt_ruby": "先生[せんせい]に<u>しつもん</u>します。",
+      "translation_ko": "선생님께 질문합니다.",
+      "choices": [
+        "しつもん",
+        "べんきょう",
+        "じかん",
+        "きょうしつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "질문이라는 뜻의 しつもん은 한자로 質問이라고 씁니다.",
+      "choice_details_ko": [
+        "1. 質問이 しつもん의 올바른 한자 표기입니다.",
+        "2. 勉強는 べんきょう(공부)입니다.",
+        "3. 時間는 じかん(시간)입니다.",
+        "4. 教室는 きょうしつ(교실)입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day031-w06",
+      "targetWord": "自転車",
+      "targetReading": "じてんしゃ",
+      "targetMeaning": "자전거",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　）で学校[がっこう]へ行[い]きます。",
+      "translation_ko": "자전거로 학교에 갑니다.",
+      "choices": [
+        "自転車[じてんしゃ]",
+        "自動車[じどうしゃ]",
+        "写真[しゃしん]",
+        "手紙[てがみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "학교에 타고 가는 교통수단으로 자전거를 뜻하는 自転車가 알맞습니다.",
+      "choice_details_ko": [
+        "1. 自転車(자전거)가 문맥에 가장 알맞습니다.",
+        "2. 自動車(자동차)는 보통 도로에서 타는 차입니다.",
+        "3. 写真(사진)은 촬영하는 물건입니다.",
+        "4. 手紙(편지)는 우편물입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day031-w07",
+      "targetWord": "自動車",
+      "targetReading": "じどうしゃ",
+      "targetMeaning": "자동차",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "外[そと]に（　　）がたくさんあります。",
+      "translation_ko": "밖에 자동차가 많이 있습니다.",
+      "choices": [
+        "自動車[じどうしゃ]",
+        "自転車[じてんしゃ]",
+        "果物[くだもの]",
+        "建物[たてもの]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "길가나 밖에서 많이 볼 수 있는 탈 것으로 自動車가 알맞습니다.",
+      "choice_details_ko": [
+        "1. 自動車(자동차)가 가장 자연스럽습니다.",
+        "2. 自転車(자전거)도 밖에서 보이지만 自動車가 일반적인 도로 표현에 더 어울립니다.",
+        "3. 果物(과일)은 먹는 것입니다.",
+        "4. 建物(건물)은 탈것이 아닙니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day031-w08",
+      "targetWord": "死ぬ",
+      "targetReading": "しぬ",
+      "targetMeaning": "죽다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "木[き]や花[はな]が水[みず]がないと<u>死[し]にます</u>。",
+      "translation_ko": "나무나 꽃이 물이 없으면 죽습니다.",
+      "choices": [
+        "いなくなります",
+        "なくなります",
+        "やすみます",
+        "つまります"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "생명이 다하여 죽는다는 의미는 なくなります(없어지다, 죽다)와 의미가 통합니다.",
+      "choice_details_ko": [
+        "1. いなくなります는 사람이 눈앞에서 사라진다는 뜻입니다.",
+        "2. なくなります는 물건이 없어지거나 생명이 다할 때 쓰는 완곡한 표현입니다.",
+        "3. やすみます는 쉬다라는 뜻입니다.",
+        "4. つまります는 막히다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day031-w09",
+      "targetWord": "たいへん",
+      "targetReading": "たいへん",
+      "targetMeaning": "대단히, 몹시",
+      "instruction_ko": "제시된 부사의 쓰임이 바른 것을 고르세요.",
+      "prompt_ruby": "【 <u>たいへん</u> 】",
+      "translation_ko": "대단히, 몹시",
+      "choices": [
+        "きょうは<u>たいへん</u>暑[あつ]いです。",
+        "<u>たいへん</u>水[みず]を呑[の]みます。",
+        "<u>たいへん</u>本[ほん]を読[よ]みます。",
+        "あしたは<u>たいへん</u>学校[がっこう]へ行[い]きます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "たいへんは 정도가 심함을 나타내는 부사로 형용사 暑い와 함께 쓰여 대단히 덥다는 의미를 만듭니다.",
+      "choice_details_ko": [
+        "1. 暑い(덥다)라는 형용사를 꾸며주는 올바른 쓰임입니다.",
+        "2. 물을 마시는 동작에는 많이(たくさん) 등이 더 어울립니다.",
+        "3. 책을 읽는 동작에는 어울리지 않습니다.",
+        "4. 학교에 가는 동작에는 어울리지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day031-w10",
+      "targetWord": "たくさん",
+      "targetReading": "たくさん",
+      "targetMeaning": "많이, 잔뜩",
+      "instruction_ko": "제시된 부사의 쓰임이 바른 것을 고르세요.",
+      "prompt_ruby": "【 <u>たくさん</u> 】",
+      "translation_ko": "많이, 잔뜩",
+      "choices": [
+        "本[ほん]を<u>たくさん</u>読[よ]みます。",
+        "きょうは<u>たくさん</u>静[しず]かです。",
+        "<u>たくさん</u>七時[しちじ]におきます。",
+        "かばんが<u>たくさん</u>小[ちい]さ[ちいさ]いです。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "たくさん은 수나 양이 많음을 나타내는 부사로, 책을 많이 읽는다는 표현에 자연스럽게 쓰입니다.",
+      "choice_details_ko": [
+        "1. 책을 많이 읽는다는 문맥으로 たくさん의 쓰임이 가장 알맞습니다.",
+        "2. 조용한 정도를 나타내는 데는 어울리지 않습니다.",
+        "3. 시각을 나타내는 말과 함께 쓰이지 않습니다.",
+        "4. 크기가 작다는 표현에는 쓰이지 않습니다."
+      ]
+    }
+  ]
+}
