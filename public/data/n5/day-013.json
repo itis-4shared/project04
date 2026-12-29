@@ -1,0 +1,380 @@
+{
+  "day": 13,
+  "date": "2026-12-29",
+  "title": "JLPT N5 Day 13 복습 퀴즈",
+  "theme": "취미와 일상 생활",
+  "words": [
+    {
+      "id": "day013-w01",
+      "kanji": "お酒",
+      "ruby": "お酒[さけ]",
+      "reading": "おさけ",
+      "meaning_ko": "술",
+      "shinjitai_note": "일본 신자체에서 술을 뜻하는 한자 '酒'는 그대로 사용됩니다.",
+      "example": {
+        "jp_ruby": "夜[よる]に お酒[さけ]を 飲[の]み[の]ます。",
+        "ko": "밤에 술을 마십니다."
+      }
+    },
+    {
+      "id": "day013-w02",
+      "kanji": "お皿",
+      "ruby": "お皿[さら]",
+      "reading": "おさら",
+      "meaning_ko": "접시",
+      "shinjitai_note": "접시를 뜻하는 '皿'은 일본 신자체와 전통 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "パンを お皿[さら]に 乗[の]せます。",
+        "ko": "빵을 접시에 올립니다."
+      }
+    },
+    {
+      "id": "day013-w03",
+      "kanji": "お祖父さん",
+      "ruby": "お祖父[じい]さん",
+      "reading": "おじいさん",
+      "meaning_ko": "할아버지",
+      "shinjitai_note": "조부를 뜻하는 '祖'와 '父'는 일본 신자체에서 그대로 사용됩니다.",
+      "example": {
+        "jp_ruby": "私[わたし]の お祖父[じい]さんは 元気[げんき]です。",
+        "ko": "우리 할아버지는 건강하십니다."
+      }
+    },
+    {
+      "id": "day013-w04",
+      "kanji": "教える",
+      "ruby": "教[おし]える",
+      "reading": "おしえる",
+      "meaning_ko": "가르치다, 알려주다",
+      "shinjitai_note": "가르칠 교 '教'는 일본 신자체로 그대로 쓰입니다.",
+      "example": {
+        "jp_ruby": "先生[せんせい]が 日本語[にほんご]を 教[おし]えます。",
+        "ko": "선생님이 일본어를 가르칩니다."
+      }
+    },
+    {
+      "id": "day013-w05",
+      "kanji": "押す",
+      "ruby": "押[お]す",
+      "reading": "おす",
+      "meaning_ko": "누르다, 밀다",
+      "shinjitai_note": "누를 압 '押'은 일본 신자체와 한자가 같습니다.",
+      "example": {
+        "jp_ruby": "この ボタンを 押[お]して ください。",
+        "ko": "이 버튼을 눌러 주세요."
+      }
+    },
+    {
+      "id": "day013-w06",
+      "kanji": "遅い",
+      "ruby": "遅[おそ]い",
+      "reading": "おそい",
+      "meaning_ko": "늦다, 느리다",
+      "shinjitai_note": "더딜 지 '遅'는 일본 신자체에서 간략화된 형태가 쓰입니다.",
+      "example": {
+        "jp_ruby": "電車[でんしゃ]が 遅[おそ]いです。",
+        "ko": "전차가 늦습니다."
+      }
+    },
+    {
+      "id": "day013-w07",
+      "kanji": "お茶",
+      "ruby": "お茶[ちゃ]",
+      "reading": "おちゃ",
+      "meaning_ko": "녹차, 차",
+      "shinjitai_note": "차 다 '茶'는 일본에서 일상적으로 널리 쓰이는 한자입니다.",
+      "example": {
+        "jp_ruby": "毎日[まいにち] 温[あたた]かい お茶[ちゃ]を 飲[の]み[の]ます。",
+        "ko": "매일 따뜻한 차를 마십니다."
+      }
+    },
+    {
+      "id": "day013-w08",
+      "kanji": "かぎ",
+      "ruby": "かぎ",
+      "reading": "かぎ",
+      "meaning_ko": "열쇠",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ドアの かぎを かけます。",
+        "ko": "문 열쇠를 잠급니다."
+      }
+    },
+    {
+      "id": "day013-w09",
+      "kanji": "かける",
+      "ruby": "かける",
+      "reading": "かける",
+      "meaning_ko": "(안경을) 쓰다, (전화를) 걸다, (열쇠를) 잠그다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "眼鏡[めがね]を かけます。",
+        "ko": "안경을 씁니다."
+      }
+    },
+    {
+      "id": "day013-w10",
+      "kanji": "カップ",
+      "ruby": "カップ",
+      "reading": "カップ",
+      "meaning_ko": "컵",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "カップに コーヒーを 入[い]れ[いれ]ます。",
+        "ko": "컵에 커피를 넣습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day013-w01",
+      "targetWord": "お酒",
+      "targetReading": "おさけ",
+      "targetMeaning": "술",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "夜[よる]に <u>お酒</u>を 飲[の]み[の]ます。",
+      "translation_ko": "밤에 술을 마십니다.",
+      "choices": [
+        "おさら",
+        "おさけ",
+        "おちゃ",
+        "おじいさん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "어휘 'お酒'는 '오사케'라고 읽으며 '술'을 뜻합니다.",
+      "choice_details_ko": [
+        "1번의 おさら(お皿)는 접시를 뜻합니다.",
+        "2번의 おさけ(お酒)가 정답입니다.",
+        "3번의 おちゃ(お茶)는 차를 뜻합니다.",
+        "4번의 おじいさん(お祖父さん)은 할아버지를 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day013-w02",
+      "targetWord": "お皿",
+      "targetReading": "おさら",
+      "targetMeaning": "접시",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "パンを <u>お皿</u>に 乗[の]せます。",
+      "translation_ko": "빵을 접시에 올립니다.",
+      "choices": [
+        "おさら",
+        "おさけ",
+        "おちゃ",
+        "おじいさん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "어휘 'お皿'는 '오사라'라고 읽으며 '접시'를 뜻합니다.",
+      "choice_details_ko": [
+        "1번의 おさら(お皿)가 정답입니다.",
+        "2번의 おさけ(お酒)는 술을 뜻합니다.",
+        "3번의 おちゃ(お茶)는 차를 뜻합니다.",
+        "4번의 おじいさん(お祖父さん)은 할아버지를 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day013-w03",
+      "targetWord": "お祖父さん",
+      "targetReading": "おじいさん",
+      "targetMeaning": "할아버지",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "私[わたし]の <u>おじいさん</u>は 元気[げんき]です。",
+      "translation_ko": "우리 할아버지는 건강하십니다.",
+      "choices": [
+        "おとうさん",
+        "おじいさん",
+        "おにいさん",
+        "おねえさん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'할아버지'를 뜻하는 올바른 한자 표기는 'お祖父さん'입니다.",
+      "choice_details_ko": [
+        "1번의 お父さんは 아버지를 뜻합니다.",
+        "2번의 お祖父さんが 정답입니다.",
+        "3번의 お兄さんは 형이나 오빠를 뜻합니다.",
+        "4번의 お姉さんは 언니나 누나를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day013-w04",
+      "targetWord": "教える",
+      "targetReading": "おしえる",
+      "targetMeaning": "가르치다, 알려주다",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "先生[せんせい]が 日本語[にほんご]を <u>おしえる</u>。",
+      "translation_ko": "선생님이 일본어를 가르친다.",
+      "choices": [
+        "はなしえる",
+        "おしえる",
+        "おぼえる",
+        "かえる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'가르치다'를 뜻하는 올바른 한자 표기는 '教える'입니다.",
+      "choice_details_ko": [
+        "1번의 話える는 올바른 어휘가 아닙니다.",
+        "2번의 教える가 정답입니다.",
+        "3번의 覚える는 기억하다, 외우다를 뜻합니다.",
+        "4번의 借える는 존재하지 않는 표현입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day013-w05",
+      "targetWord": "押す",
+      "targetReading": "おす",
+      "targetMeaning": "누르다, 밀다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "この ボタンを <u>（　　）</u>てください。",
+      "translation_ko": "이 버튼을 눌러 주세요.",
+      "choices": [
+        "押[お]し",
+        "見[み]",
+        "飲[の]み",
+        "買[か]い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "버튼이나 도장을 '누르다' 또는 '밀다'는 '押す'를 사용합니다.",
+      "choice_details_ko": [
+        "1번의 押し(押す의 연용형)가 정답입니다.",
+        "2번의 見い는 문법적으로 성립하지 않습니다.",
+        "3번의 飲み는 마시다를 뜻합니다.",
+        "4번의 買い는 사다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day013-w06",
+      "targetWord": "遅い",
+      "targetReading": "おそい",
+      "targetMeaning": "늦다, 느리다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "時間[じかん]が ないから、 今[いま]は <u>（　　）</u>です。",
+      "translation_ko": "시간이 없으니까, 지금은 늦습니다(늦었습니다).",
+      "choices": [
+        "遅[おそ]い",
+        "早[はや]い",
+        "高[たか]い",
+        "新[あたら]しい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시간이 늦었거나 행동이 느릴 때는 '遅い'를 사용합니다.",
+      "choice_details_ko": [
+        "1번의 遅い가 정답입니다.",
+        "2번의 早い는 빠르다, 이르다를 뜻합니다.",
+        "3번의 高い는 높다, 비싸다를 뜻합니다.",
+        "4번의 新しい는 새롭다를 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day013-w07",
+      "targetWord": "お茶",
+      "targetReading": "おちゃ",
+      "targetMeaning": "녹차, 차",
+      "instruction_ko": "밑줄 친 어휘와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "毎朝[まいあさ] <u>お茶[ちゃ]</u>を 飲[の]みます。",
+      "translation_ko": "매아침 차를 마십니다.",
+      "choices": [
+        "みず",
+        "おちゃ",
+        "ごはん",
+        "パン"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'お茶'는 일본 녹차나 차를 의미하며 선택지 중 동일한 의미의 단어는 'お茶'입니다.",
+      "choice_details_ko": [
+        "1번의 みず(水)는 물을 뜻합니다.",
+        "2번의 おちゃ(お茶)가 정답입니다.",
+        "3번의 ごはん은 밥을 뜻합니다.",
+        "4번의 パン은 빵을 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day013-w08",
+      "targetWord": "かぎ",
+      "targetReading": "かぎ",
+      "targetMeaning": "열쇠",
+      "instruction_ko": "밑줄 친 어휘와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "ドアの <u>かぎ</u>を かけます。",
+      "translation_ko": "문 열쇠를 잠급니다.",
+      "choices": [
+        "ドア",
+        "かぎ",
+        "まど",
+        "つくえ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'かぎ'는 '열쇠'를 뜻합니다.",
+      "choice_details_ko": [
+        "1번의 ドア는 문을 뜻합니다.",
+        "2번의 かぎ가 정답입니다.",
+        "3번의 まど(窓)는 창문을 뜻합니다.",
+        "4번의 つくえ(机)는 책상을 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day013-w09",
+      "targetWord": "かける",
+      "targetReading": "かける",
+      "targetMeaning": "(안경을) 쓰다, (전화를) 걸다, (열쇠를) 잠그다",
+      "instruction_ko": "제시된 어휘가 문법적으로 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>かける</u> 】",
+      "translation_ko": "올바른 예문 고르기",
+      "choices": [
+        "眼鏡[めがね]を かけます。",
+        "本[ほん]を かけます。",
+        "リンゴを かけます。",
+        "水[みず]を かけます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'眼鏡をかける'는 안경을 쓴다는 뜻으로 올바른 표현입니다.",
+      "choice_details_ko": [
+        "1번의 '眼鏡を かけます'가 정답입니다.",
+        "2번의 책은 '読む(읽다)'를 함께 씁니다.",
+        "3번의 사과는 '食べる(먹다)'를 함께 씁니다.",
+        "4번의 물은 '飲む(마시다)'나 '洗う(씻다)'를 함께 씁니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day013-w10",
+      "targetWord": "カップ",
+      "targetReading": "カップ",
+      "targetMeaning": "컵",
+      "instruction_ko": "제시된 어휘가 문법적으로 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>カップ</u> 】",
+      "translation_ko": "올바른 예문 고르기",
+      "choices": [
+        "カップに コーヒーを 入[い]れ[いれ]ます。",
+        "カップを きれいに 歩[ある]きます。",
+        "カップを おいしく 読[よ]みます。",
+        "カップを 元気[げんき]に 話[はな]します。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'カップに コーヒーを 入れます(컵에 커피를 넣습니다)'는 컵의 용도에 알맞은 올바른 문장입니다.",
+      "choice_details_ko": [
+        "1번이 정답입니다.",
+        "2번의 컵을 걷는다는 표현은 성립하지 않습니다.",
+        "3번의 컵을 읽는다는 표현은 성립하지 않습니다.",
+        "4번의 컵을 말한다는 표현은 성립하지 않습니다."
+      ]
+    }
+  ]
+}
