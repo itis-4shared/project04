@@ -642,7 +642,6 @@ export default function App() {
               isAdmin={isAdmin}
               level={profile.jlptLevel}
               day={dayData.day}
-              date={dayData.date}
               theme={dayData.theme}
               availableDays={contentIndex?.days ?? []}
               onSelectDay={handleSelectDay}

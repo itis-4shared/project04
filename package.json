@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "generate:daily": "node scripts/generate_daily.mjs",
-    "validate:data": "node scripts/generate_daily.mjs --level N3 --validate-only public/data/n3/day-042.json",
+    "validate:data": "node scripts/generate_daily.mjs --level N5 --validate-only public/data/n5/day-001.json",
     "generate:weekly": "node scripts/generate_weekly.mjs",
     "validate:weekly": "node scripts/generate_weekly.mjs --level N3 --validate-only public/data/n3/weekly/week-2026-W52.json",
     "bank:prepare": "node scripts/prepare_master_lists.mjs",

@@ -5,7 +5,6 @@ interface HeaderProps {
   isAdmin?: boolean;
   level: JlptLevel;
   day: number;
-  date: string;
   theme: string;
   availableDays: DayIndexEntry[];
   onSelectDay: (day: number) => void;
@@ -19,7 +18,6 @@ export function Header({
   isAdmin = false,
   level,
   day,
-  date,
   theme,
   availableDays,
   onSelectDay,
@@ -96,7 +94,7 @@ export function Header({
                 >
                   {sortedAsc.map((entry) => (
                     <option key={entry.day} value={entry.day}>
-                      Day {entry.day} ({entry.date})
+                      Day {entry.day}
                     </option>
                   ))}
                 </select>
@@ -112,12 +110,9 @@ export function Header({
               </button>
             </>
           ) : (
-            <>
-              <span className="inline-flex shrink-0 items-center rounded-full bg-[var(--primary)] px-2.5 py-0.5 text-xs font-bold text-white">
-                Day {day}
-              </span>
-              <span className="text-xs font-medium text-[var(--text-sub)]">{date}</span>
-            </>
+            <span className="inline-flex shrink-0 items-center rounded-full bg-[var(--primary)] px-2.5 py-0.5 text-xs font-bold text-white">
+              Day {day}
+            </span>
           )}
         </div>
         <h1 className="m-0 text-[1.18rem] font-bold text-[var(--text-main)] keep-all">

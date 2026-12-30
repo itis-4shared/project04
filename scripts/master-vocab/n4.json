@@ -2,853 +2,13 @@
   "level": "N4",
   "source": "OpenJLPT v0.3.0 (evanclan/OpenJLPT, CC-BY-SA-4.0 / JMdict)",
   "upstreamRef": "cc55e75f14e911fa2ad6eb4d6fdfdf93e8779c40",
-  "generatedAt": "2026-12-29T11:57:58.730Z",
-  "existingDaysCount": 2,
-  "existingStudiedCount": 20,
-  "remainingWordCount": 610,
-  "plannedNewDays": 61,
-  "droppedTailCount": 6,
+  "generatedAt": "2026-12-30T15:07:05.447Z",
+  "existingDaysCount": 23,
+  "existingStudiedCount": 230,
+  "remainingWordCount": 400,
+  "plannedNewDays": 40,
+  "droppedTailCount": 7,
   "words": [
-    {
-      "kanji": "間",
-      "reading": "あいだ",
-      "isKanji": true,
-      "glossEn": "between; interval; while",
-      "pos": "n"
-    },
-    {
-      "kanji": "合う",
-      "reading": "あう",
-      "isKanji": true,
-      "glossEn": "to match",
-      "pos": "v5u,vi"
-    },
-    {
-      "kanji": "上がる",
-      "reading": "あがる",
-      "isKanji": true,
-      "glossEn": "to rise",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "赤ん坊",
-      "reading": "あかんぼう",
-      "isKanji": true,
-      "glossEn": "baby",
-      "pos": "n"
-    },
-    {
-      "kanji": "空く",
-      "reading": "あく",
-      "isKanji": true,
-      "glossEn": "to become empty; to become vacant",
-      "pos": "v5k,vi"
-    },
-    {
-      "kanji": "浅い",
-      "reading": "あさい",
-      "isKanji": true,
-      "glossEn": "shallow; superficial",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "味",
-      "reading": "あじ",
-      "isKanji": true,
-      "glossEn": "flavour",
-      "pos": "n"
-    },
-    {
-      "kanji": "あ",
-      "reading": "あ",
-      "isKanji": false,
-      "glossEn": "Ah",
-      "pos": "int"
-    },
-    {
-      "kanji": "ああ",
-      "reading": "ああ",
-      "isKanji": false,
-      "glossEn": "like that",
-      "pos": "adv"
-    },
-    {
-      "kanji": "あいさつする",
-      "reading": "あいさつする",
-      "isKanji": false,
-      "glossEn": "to greet",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "遊び",
-      "reading": "あそび",
-      "isKanji": true,
-      "glossEn": "play",
-      "pos": "n"
-    },
-    {
-      "kanji": "集まる",
-      "reading": "あつまる",
-      "isKanji": true,
-      "glossEn": "to gather",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "集める",
-      "reading": "あつめる",
-      "isKanji": true,
-      "glossEn": "to collect something",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "謝る",
-      "reading": "あやまる",
-      "isKanji": true,
-      "glossEn": "to apologize",
-      "pos": "v5r,vt"
-    },
-    {
-      "kanji": "安心",
-      "reading": "あんしん",
-      "isKanji": true,
-      "glossEn": "relief",
-      "pos": "n,adj-na"
-    },
-    {
-      "kanji": "以下",
-      "reading": "いか",
-      "isKanji": true,
-      "glossEn": "less than",
-      "pos": "n-suf"
-    },
-    {
-      "kanji": "以外",
-      "reading": "いがい",
-      "isKanji": true,
-      "glossEn": "with the exception of",
-      "pos": "n-suf"
-    },
-    {
-      "kanji": "あかちゃん",
-      "reading": "あかちゃん",
-      "isKanji": false,
-      "glossEn": "infant",
-      "pos": "n"
-    },
-    {
-      "kanji": "アクセサリー",
-      "reading": "アクセサリー",
-      "isKanji": false,
-      "glossEn": "accessory",
-      "pos": "n"
-    },
-    {
-      "kanji": "アジア",
-      "reading": "アジア",
-      "isKanji": false,
-      "glossEn": "Asia",
-      "pos": "n"
-    },
-    {
-      "kanji": "医学",
-      "reading": "いがく",
-      "isKanji": true,
-      "glossEn": "medical science",
-      "pos": "n"
-    },
-    {
-      "kanji": "生きる",
-      "reading": "いきる",
-      "isKanji": true,
-      "glossEn": "to live",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "意見",
-      "reading": "いけん",
-      "isKanji": true,
-      "glossEn": "opinion",
-      "pos": "n"
-    },
-    {
-      "kanji": "石",
-      "reading": "いし",
-      "isKanji": true,
-      "glossEn": "stone",
-      "pos": "n"
-    },
-    {
-      "kanji": "以上",
-      "reading": "いじょう",
-      "isKanji": true,
-      "glossEn": "more than; this is all",
-      "pos": "n-suf"
-    },
-    {
-      "kanji": "急ぐ",
-      "reading": "いそぐ",
-      "isKanji": true,
-      "glossEn": "to hurry",
-      "pos": "v5g,vi"
-    },
-    {
-      "kanji": "致す",
-      "reading": "いたす",
-      "isKanji": true,
-      "glossEn": "(humble) to do",
-      "pos": "v5s,vt"
-    },
-    {
-      "kanji": "アナウンサー",
-      "reading": "アナウンサー",
-      "isKanji": false,
-      "glossEn": "announcer",
-      "pos": "n"
-    },
-    {
-      "kanji": "アフリカ",
-      "reading": "アフリカ",
-      "isKanji": false,
-      "glossEn": "Africa",
-      "pos": "n"
-    },
-    {
-      "kanji": "アメリカ",
-      "reading": "アメリカ",
-      "isKanji": false,
-      "glossEn": "America",
-      "pos": "n"
-    },
-    {
-      "kanji": "一度",
-      "reading": "いちど",
-      "isKanji": true,
-      "glossEn": "once",
-      "pos": "n,adv"
-    },
-    {
-      "kanji": "一生懸命",
-      "reading": "いっしょうけんめい",
-      "isKanji": true,
-      "glossEn": "with utmost effort",
-      "pos": "adv,adj-na"
-    },
-    {
-      "kanji": "糸",
-      "reading": "いと",
-      "isKanji": true,
-      "glossEn": "thread",
-      "pos": "n,n-suf"
-    },
-    {
-      "kanji": "以内",
-      "reading": "いない",
-      "isKanji": true,
-      "glossEn": "within",
-      "pos": "n,n-suf"
-    },
-    {
-      "kanji": "田舎",
-      "reading": "いなか",
-      "isKanji": true,
-      "glossEn": "countryside",
-      "pos": "n"
-    },
-    {
-      "kanji": "祈る",
-      "reading": "いのる",
-      "isKanji": true,
-      "glossEn": "to pray",
-      "pos": "v5r,vt"
-    },
-    {
-      "kanji": "植える",
-      "reading": "うえる",
-      "isKanji": true,
-      "glossEn": "to plant; to grow",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "アルコール",
-      "reading": "アルコール",
-      "isKanji": false,
-      "glossEn": "alcohol",
-      "pos": "n"
-    },
-    {
-      "kanji": "あんな",
-      "reading": "あんな",
-      "isKanji": false,
-      "glossEn": "such",
-      "pos": "adj-pn"
-    },
-    {
-      "kanji": "いじめる",
-      "reading": "いじめる",
-      "isKanji": false,
-      "glossEn": "to tease",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "受付",
-      "reading": "うけつけ",
-      "isKanji": true,
-      "glossEn": "reception (desk); receptionist",
-      "pos": "n"
-    },
-    {
-      "kanji": "受ける",
-      "reading": "うける",
-      "isKanji": true,
-      "glossEn": "to receive; to take (a lesson or test)",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "動く",
-      "reading": "うごく",
-      "isKanji": true,
-      "glossEn": "to move",
-      "pos": "v5k,vi"
-    },
-    {
-      "kanji": "打つ",
-      "reading": "うつ",
-      "isKanji": true,
-      "glossEn": "to hit",
-      "pos": "v5t,vt"
-    },
-    {
-      "kanji": "美しい",
-      "reading": "うつくしい",
-      "isKanji": true,
-      "glossEn": "beautiful",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "写す",
-      "reading": "うつす",
-      "isKanji": true,
-      "glossEn": "to copy or photograph",
-      "pos": "v5s,vt"
-    },
-    {
-      "kanji": "移る",
-      "reading": "うつる",
-      "isKanji": true,
-      "glossEn": "to move house or transfer",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "いただく",
-      "reading": "いただく",
-      "isKanji": false,
-      "glossEn": "(humble) to receive",
-      "pos": "v5k,vt"
-    },
-    {
-      "kanji": "いっぱい",
-      "reading": "いっぱい",
-      "isKanji": false,
-      "glossEn": "full",
-      "pos": "adj-na,adj-no"
-    },
-    {
-      "kanji": "いらっしゃる",
-      "reading": "いらっしゃる",
-      "isKanji": false,
-      "glossEn": "(respectful) to be; to come or to go",
-      "pos": "v5aru,vi"
-    },
-    {
-      "kanji": "腕",
-      "reading": "うで",
-      "isKanji": true,
-      "glossEn": "arm",
-      "pos": "n"
-    },
-    {
-      "kanji": "裏",
-      "reading": "うら",
-      "isKanji": true,
-      "glossEn": "reverse side",
-      "pos": "n"
-    },
-    {
-      "kanji": "売り場",
-      "reading": "うりば",
-      "isKanji": true,
-      "glossEn": "sales counter; selling area",
-      "pos": "n"
-    },
-    {
-      "kanji": "運転",
-      "reading": "うんてん",
-      "isKanji": true,
-      "glossEn": "driving (a vehicle); to drive",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "運転手",
-      "reading": "うんてんしゅ",
-      "isKanji": true,
-      "glossEn": "driver",
-      "pos": "n"
-    },
-    {
-      "kanji": "運動",
-      "reading": "うんどう",
-      "isKanji": true,
-      "glossEn": "exercise; physical training; to exercise",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "枝",
-      "reading": "えだ",
-      "isKanji": true,
-      "glossEn": "branch; twig",
-      "pos": "n"
-    },
-    {
-      "kanji": "うかがう",
-      "reading": "うかがう",
-      "isKanji": false,
-      "glossEn": "(humble) to visit; (humble) to ask",
-      "pos": "v5u,vt"
-    },
-    {
-      "kanji": "うそ",
-      "reading": "うそ",
-      "isKanji": false,
-      "glossEn": "a lie",
-      "pos": "n,adj-no"
-    },
-    {
-      "kanji": "うち",
-      "reading": "うち",
-      "isKanji": false,
-      "glossEn": "within",
-      "pos": "n,adv"
-    },
-    {
-      "kanji": "選ぶ",
-      "reading": "えらぶ",
-      "isKanji": true,
-      "glossEn": "to choose",
-      "pos": "v5b,vt"
-    },
-    {
-      "kanji": "遠慮",
-      "reading": "えんりょ",
-      "isKanji": true,
-      "glossEn": "reserve; constraint; to be reserved",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "お祝い",
-      "reading": "おいわい",
-      "isKanji": true,
-      "glossEn": "congratulation",
-      "pos": "n"
-    },
-    {
-      "kanji": "お金持ち",
-      "reading": "おかねもち",
-      "isKanji": true,
-      "glossEn": "rich person",
-      "pos": "n"
-    },
-    {
-      "kanji": "億",
-      "reading": "おく",
-      "isKanji": true,
-      "glossEn": "one hundred million",
-      "pos": "num"
-    },
-    {
-      "kanji": "屋上",
-      "reading": "おくじょう",
-      "isKanji": true,
-      "glossEn": "rooftop",
-      "pos": "n"
-    },
-    {
-      "kanji": "贈り物",
-      "reading": "おくりもの",
-      "isKanji": true,
-      "glossEn": "gift",
-      "pos": "n"
-    },
-    {
-      "kanji": "うまい",
-      "reading": "うまい",
-      "isKanji": false,
-      "glossEn": "delicious; skillful",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "うれしい",
-      "reading": "うれしい",
-      "isKanji": false,
-      "glossEn": "glad",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "うん",
-      "reading": "うん",
-      "isKanji": false,
-      "glossEn": "(informal) yes",
-      "pos": "int"
-    },
-    {
-      "kanji": "送る",
-      "reading": "おくる",
-      "isKanji": true,
-      "glossEn": "to send",
-      "pos": "v5r,vt"
-    },
-    {
-      "kanji": "遅れる",
-      "reading": "おくれる",
-      "isKanji": true,
-      "glossEn": "to be late",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "起す",
-      "reading": "おこす",
-      "isKanji": true,
-      "glossEn": "to wake",
-      "pos": "v5s,vt"
-    },
-    {
-      "kanji": "行う",
-      "reading": "おこなう",
-      "isKanji": true,
-      "glossEn": "to do",
-      "pos": "v5u,vt"
-    },
-    {
-      "kanji": "怒る",
-      "reading": "おこる",
-      "isKanji": true,
-      "glossEn": "to get angry; to be angry",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "押し入れ",
-      "reading": "おしいれ",
-      "isKanji": true,
-      "glossEn": "closet",
-      "pos": "n"
-    },
-    {
-      "kanji": "お嬢さん",
-      "reading": "おじょうさん",
-      "isKanji": true,
-      "glossEn": "young lady; (someone's) daughter",
-      "pos": "n"
-    },
-    {
-      "kanji": "エスカレーター",
-      "reading": "エスカレーター",
-      "isKanji": false,
-      "glossEn": "escalator",
-      "pos": "n"
-    },
-    {
-      "kanji": "おいでになる",
-      "reading": "おいでになる",
-      "isKanji": false,
-      "glossEn": "(respectful) to be; (respectful) to come; (respectful) to go",
-      "pos": "exp,v5r"
-    },
-    {
-      "kanji": "オートバイ",
-      "reading": "オートバイ",
-      "isKanji": false,
-      "glossEn": "motorcycle",
-      "pos": "n"
-    },
-    {
-      "kanji": "お宅",
-      "reading": "おたく",
-      "isKanji": true,
-      "glossEn": "(polite) your house",
-      "pos": "n"
-    },
-    {
-      "kanji": "落ちる",
-      "reading": "おちる",
-      "isKanji": true,
-      "glossEn": "to fall or drop",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "夫",
-      "reading": "おっと",
-      "isKanji": true,
-      "glossEn": "husband",
-      "pos": "n"
-    },
-    {
-      "kanji": "音",
-      "reading": "おと",
-      "isKanji": true,
-      "glossEn": "sound; note",
-      "pos": "n"
-    },
-    {
-      "kanji": "落す",
-      "reading": "おとす",
-      "isKanji": true,
-      "glossEn": "to drop",
-      "pos": "v5s,vt"
-    },
-    {
-      "kanji": "踊り",
-      "reading": "おどり",
-      "isKanji": true,
-      "glossEn": "a dance",
-      "pos": "n"
-    },
-    {
-      "kanji": "踊る",
-      "reading": "おどる",
-      "isKanji": true,
-      "glossEn": "to dance",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "おかげ",
-      "reading": "おかげ",
-      "isKanji": false,
-      "glossEn": "thanks to; assistance",
-      "pos": "n"
-    },
-    {
-      "kanji": "おかしい",
-      "reading": "おかしい",
-      "isKanji": false,
-      "glossEn": "funny; strange",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "おっしゃる",
-      "reading": "おっしゃる",
-      "isKanji": false,
-      "glossEn": "(respectful) to say",
-      "pos": "v5aru,vt"
-    },
-    {
-      "kanji": "驚く",
-      "reading": "おどろく",
-      "isKanji": true,
-      "glossEn": "to be surprised",
-      "pos": "v5k,vi"
-    },
-    {
-      "kanji": "お祭り",
-      "reading": "おまつり",
-      "isKanji": true,
-      "glossEn": "festival",
-      "pos": "n"
-    },
-    {
-      "kanji": "お見舞い",
-      "reading": "おみまい",
-      "isKanji": true,
-      "glossEn": "visit to someone who is ill",
-      "pos": "n"
-    },
-    {
-      "kanji": "お土産",
-      "reading": "おみやげ",
-      "isKanji": true,
-      "glossEn": "souvenir",
-      "pos": "n"
-    },
-    {
-      "kanji": "思い出す",
-      "reading": "おもいだす",
-      "isKanji": true,
-      "glossEn": "to remember",
-      "pos": "v5s,vt"
-    },
-    {
-      "kanji": "思う",
-      "reading": "おもう",
-      "isKanji": true,
-      "glossEn": "to think; to feel",
-      "pos": "v5u,vt"
-    },
-    {
-      "kanji": "表",
-      "reading": "おもて",
-      "isKanji": true,
-      "glossEn": "the front",
-      "pos": "n"
-    },
-    {
-      "kanji": "おつり",
-      "reading": "おつり",
-      "isKanji": false,
-      "glossEn": "change from purchase; balance",
-      "pos": "n"
-    },
-    {
-      "kanji": "おもちゃ",
-      "reading": "おもちゃ",
-      "isKanji": false,
-      "glossEn": "toy",
-      "pos": "n"
-    },
-    {
-      "kanji": "カーテン",
-      "reading": "カーテン",
-      "isKanji": false,
-      "glossEn": "curtain",
-      "pos": "n"
-    },
-    {
-      "kanji": "親",
-      "reading": "おや",
-      "isKanji": true,
-      "glossEn": "parents",
-      "pos": "n"
-    },
-    {
-      "kanji": "泳ぎ方",
-      "reading": "およぎかた",
-      "isKanji": true,
-      "glossEn": "way of swimming",
-      "pos": "n"
-    },
-    {
-      "kanji": "下りる",
-      "reading": "おりる",
-      "isKanji": true,
-      "glossEn": "to get off",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "折る",
-      "reading": "おる",
-      "isKanji": true,
-      "glossEn": "to break or to fold",
-      "pos": "v5r,vt"
-    },
-    {
-      "kanji": "お礼",
-      "reading": "おれい",
-      "isKanji": true,
-      "glossEn": "expression of gratitude",
-      "pos": "n"
-    },
-    {
-      "kanji": "折れる",
-      "reading": "おれる",
-      "isKanji": true,
-      "glossEn": "to break or be folded",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "終わり",
-      "reading": "おわり",
-      "isKanji": true,
-      "glossEn": "the end",
-      "pos": "n"
-    },
-    {
-      "kanji": "ガス",
-      "reading": "ガス",
-      "isKanji": false,
-      "glossEn": "gas",
-      "pos": "n"
-    },
-    {
-      "kanji": "ガソリン",
-      "reading": "ガソリン",
-      "isKanji": false,
-      "glossEn": "petrol",
-      "pos": "n"
-    },
-    {
-      "kanji": "ガソリンスタンド",
-      "reading": "ガソリンスタンド",
-      "isKanji": false,
-      "glossEn": "petrol station",
-      "pos": "n"
-    },
-    {
-      "kanji": "海岸",
-      "reading": "かいがん",
-      "isKanji": true,
-      "glossEn": "coast",
-      "pos": "n"
-    },
-    {
-      "kanji": "会議室",
-      "reading": "かいぎしつ",
-      "isKanji": true,
-      "glossEn": "meeting room",
-      "pos": "n"
-    },
-    {
-      "kanji": "会場",
-      "reading": "かいじょう",
-      "isKanji": true,
-      "glossEn": "assembly hall or meeting place",
-      "pos": "n"
-    },
-    {
-      "kanji": "会話",
-      "reading": "かいわ",
-      "isKanji": true,
-      "glossEn": "conversation",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "帰り",
-      "reading": "かえり",
-      "isKanji": true,
-      "glossEn": "return",
-      "pos": "n"
-    },
-    {
-      "kanji": "変える",
-      "reading": "かえる",
-      "isKanji": true,
-      "glossEn": "to change",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "科学",
-      "reading": "かがく",
-      "isKanji": true,
-      "glossEn": "science",
-      "pos": "n"
-    },
-    {
-      "kanji": "かっこう",
-      "reading": "かっこう",
-      "isKanji": false,
-      "glossEn": "appearance",
-      "pos": "n"
-    },
-    {
-      "kanji": "かまう",
-      "reading": "かまう",
-      "isKanji": false,
-      "glossEn": "to mind",
-      "pos": "v5u,vi"
-    },
-    {
-      "kanji": "ガラス",
-      "reading": "ガラス",
-      "isKanji": false,
-      "glossEn": "glass (the material)",
-      "pos": "n"
-    },
     {
       "kanji": "鏡",
       "reading": "かがみ",
@@ -899,6 +59,13 @@
       "pos": "n"
     },
     {
+      "kanji": "ガラス",
+      "reading": "ガラス",
+      "isKanji": false,
+      "glossEn": "glass (the material)",
+      "pos": "n"
+    },
+    {
       "kanji": "きっと",
       "reading": "きっと",
       "isKanji": false,
@@ -911,363 +78,6 @@
       "isKanji": false,
       "glossEn": "(respectful) to give",
       "pos": "v5aru,vt"
-    },
-    {
-      "kanji": "くれる",
-      "reading": "くれる",
-      "isKanji": false,
-      "glossEn": "to give",
-      "pos": "v1-s,vt"
-    },
-    {
-      "kanji": "勝つ",
-      "reading": "かつ",
-      "isKanji": true,
-      "glossEn": "to win",
-      "pos": "v5t,vi"
-    },
-    {
-      "kanji": "家内",
-      "reading": "かない",
-      "isKanji": true,
-      "glossEn": "(my) wife",
-      "pos": "n"
-    },
-    {
-      "kanji": "悲しい",
-      "reading": "かなしい",
-      "isKanji": true,
-      "glossEn": "sad",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "必ず",
-      "reading": "かならず",
-      "isKanji": true,
-      "glossEn": "certainly; necessarily",
-      "pos": "adv"
-    },
-    {
-      "kanji": "彼女",
-      "reading": "かのじょ",
-      "isKanji": true,
-      "glossEn": "she; girlfriend",
-      "pos": "pn"
-    },
-    {
-      "kanji": "壁",
-      "reading": "かべ",
-      "isKanji": true,
-      "glossEn": "wall",
-      "pos": "n"
-    },
-    {
-      "kanji": "髪",
-      "reading": "かみ",
-      "isKanji": true,
-      "glossEn": "hair",
-      "pos": "n"
-    },
-    {
-      "kanji": "ケーキ",
-      "reading": "ケーキ",
-      "isKanji": false,
-      "glossEn": "cake",
-      "pos": "n"
-    },
-    {
-      "kanji": "けがする",
-      "reading": "けがする",
-      "isKanji": false,
-      "glossEn": "to injure",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "けれど",
-      "reading": "けれど",
-      "isKanji": false,
-      "glossEn": "however",
-      "pos": "conj,prt"
-    },
-    {
-      "kanji": "噛む",
-      "reading": "かむ",
-      "isKanji": true,
-      "glossEn": "to bite; to chew",
-      "pos": "v5m,vt"
-    },
-    {
-      "kanji": "通う",
-      "reading": "かよう",
-      "isKanji": true,
-      "glossEn": "to commute; to attend (school)",
-      "pos": "v5u,vi"
-    },
-    {
-      "kanji": "彼",
-      "reading": "かれ",
-      "isKanji": true,
-      "glossEn": "he; boyfriend",
-      "pos": "pn"
-    },
-    {
-      "kanji": "彼ら",
-      "reading": "かれら",
-      "isKanji": true,
-      "glossEn": "they",
-      "pos": "pn"
-    },
-    {
-      "kanji": "乾く",
-      "reading": "かわく",
-      "isKanji": true,
-      "glossEn": "to get dry",
-      "pos": "v5k,vi"
-    },
-    {
-      "kanji": "代わり",
-      "reading": "かわり",
-      "isKanji": true,
-      "glossEn": "substitute; alternate",
-      "pos": "n,adj-no"
-    },
-    {
-      "kanji": "変わる",
-      "reading": "かわる",
-      "isKanji": true,
-      "glossEn": "to change",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "けんかする",
-      "reading": "けんかする",
-      "isKanji": false,
-      "glossEn": "to quarrel",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "こう",
-      "reading": "こう",
-      "isKanji": false,
-      "glossEn": "this way",
-      "pos": "adv"
-    },
-    {
-      "kanji": "ごちそう",
-      "reading": "ごちそう",
-      "isKanji": false,
-      "glossEn": "a feast",
-      "pos": "n"
-    },
-    {
-      "kanji": "考える",
-      "reading": "かんがえる",
-      "isKanji": true,
-      "glossEn": "to think; to consider",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "関係",
-      "reading": "かんけい",
-      "isKanji": true,
-      "glossEn": "relationship",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "看護婦",
-      "reading": "かんごふ",
-      "isKanji": true,
-      "glossEn": "female nurse",
-      "pos": "n"
-    },
-    {
-      "kanji": "簡単",
-      "reading": "かんたん",
-      "isKanji": true,
-      "glossEn": "simple",
-      "pos": "adj-na,n"
-    },
-    {
-      "kanji": "気",
-      "reading": "き",
-      "isKanji": true,
-      "glossEn": "spirit; mood",
-      "pos": "n"
-    },
-    {
-      "kanji": "機会",
-      "reading": "きかい",
-      "isKanji": true,
-      "glossEn": "opportunity",
-      "pos": "n"
-    },
-    {
-      "kanji": "危険",
-      "reading": "きけん",
-      "isKanji": true,
-      "glossEn": "danger",
-      "pos": "n,adj-na"
-    },
-    {
-      "kanji": "こと",
-      "reading": "こと",
-      "isKanji": false,
-      "glossEn": "thing; matter",
-      "pos": "n"
-    },
-    {
-      "kanji": "このあいだ",
-      "reading": "このあいだ",
-      "isKanji": false,
-      "glossEn": "the other day; recently",
-      "pos": "n,adv"
-    },
-    {
-      "kanji": "このごろ",
-      "reading": "このごろ",
-      "isKanji": false,
-      "glossEn": "these days; nowadays",
-      "pos": "adv,n"
-    },
-    {
-      "kanji": "聞こえる",
-      "reading": "きこえる",
-      "isKanji": true,
-      "glossEn": "to be heard",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "汽車",
-      "reading": "きしゃ",
-      "isKanji": true,
-      "glossEn": "steam train",
-      "pos": "n"
-    },
-    {
-      "kanji": "技術",
-      "reading": "ぎじゅつ",
-      "isKanji": true,
-      "glossEn": "technology; technique; skill",
-      "pos": "n"
-    },
-    {
-      "kanji": "季節",
-      "reading": "きせつ",
-      "isKanji": true,
-      "glossEn": "season",
-      "pos": "n,adj-no"
-    },
-    {
-      "kanji": "規則",
-      "reading": "きそく",
-      "isKanji": true,
-      "glossEn": "regulations",
-      "pos": "n"
-    },
-    {
-      "kanji": "絹",
-      "reading": "きぬ",
-      "isKanji": true,
-      "glossEn": "silk",
-      "pos": "n"
-    },
-    {
-      "kanji": "厳しい",
-      "reading": "きびしい",
-      "isKanji": true,
-      "glossEn": "strict",
-      "pos": "adj-i"
-    },
-    {
-      "kanji": "ごみ",
-      "reading": "ごみ",
-      "isKanji": false,
-      "glossEn": "rubbish",
-      "pos": "n"
-    },
-    {
-      "kanji": "ごらんになる",
-      "reading": "ごらんになる",
-      "isKanji": false,
-      "glossEn": "(respectful) to see",
-      "pos": "exp,v5r"
-    },
-    {
-      "kanji": "これから",
-      "reading": "これから",
-      "isKanji": false,
-      "glossEn": "after this",
-      "pos": "exp"
-    },
-    {
-      "kanji": "気分",
-      "reading": "きぶん",
-      "isKanji": true,
-      "glossEn": "mood",
-      "pos": "n"
-    },
-    {
-      "kanji": "決まる",
-      "reading": "きまる",
-      "isKanji": true,
-      "glossEn": "to be decided",
-      "pos": "v5r,vi"
-    },
-    {
-      "kanji": "君",
-      "reading": "きみ",
-      "isKanji": true,
-      "glossEn": "you (familiar, to equals or juniors)",
-      "pos": "pn"
-    },
-    {
-      "kanji": "決める",
-      "reading": "きめる",
-      "isKanji": true,
-      "glossEn": "to decide",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "気持ち",
-      "reading": "きもち",
-      "isKanji": true,
-      "glossEn": "feeling; mood",
-      "pos": "n"
-    },
-    {
-      "kanji": "着物",
-      "reading": "きもの",
-      "isKanji": true,
-      "glossEn": "kimono",
-      "pos": "n"
-    },
-    {
-      "kanji": "客",
-      "reading": "きゃく",
-      "isKanji": true,
-      "glossEn": "guest; customer",
-      "pos": "n"
-    },
-    {
-      "kanji": "コンサート",
-      "reading": "コンサート",
-      "isKanji": false,
-      "glossEn": "concert",
-      "pos": "n"
-    },
-    {
-      "kanji": "コンピュータ",
-      "reading": "コンピュータ",
-      "isKanji": false,
-      "glossEn": "computer",
-      "pos": "n"
-    },
-    {
-      "kanji": "さっき",
-      "reading": "さっき",
-      "isKanji": false,
-      "glossEn": "some time ago",
-      "pos": "n,adv"
     },
     {
       "kanji": "急",
@@ -1319,6 +129,13 @@
       "pos": "n,adj-no"
     },
     {
+      "kanji": "さっき",
+      "reading": "さっき",
+      "isKanji": false,
+      "glossEn": "some time ago",
+      "pos": "n,adv"
+    },
+    {
       "kanji": "サラダ",
       "reading": "サラダ",
       "isKanji": false,
@@ -1331,223 +148,6 @@
       "isKanji": false,
       "glossEn": "sandal",
       "pos": "n"
-    },
-    {
-      "kanji": "サンドイッチ",
-      "reading": "サンドイッチ",
-      "isKanji": false,
-      "glossEn": "sandwich",
-      "pos": "n"
-    },
-    {
-      "kanji": "具合",
-      "reading": "ぐあい",
-      "isKanji": true,
-      "glossEn": "condition; health",
-      "pos": "n"
-    },
-    {
-      "kanji": "空気",
-      "reading": "くうき",
-      "isKanji": true,
-      "glossEn": "air; atmosphere",
-      "pos": "n"
-    },
-    {
-      "kanji": "空港",
-      "reading": "くうこう",
-      "isKanji": true,
-      "glossEn": "airport",
-      "pos": "n"
-    },
-    {
-      "kanji": "草",
-      "reading": "くさ",
-      "isKanji": true,
-      "glossEn": "grass",
-      "pos": "n"
-    },
-    {
-      "kanji": "首",
-      "reading": "くび",
-      "isKanji": true,
-      "glossEn": "neck",
-      "pos": "n"
-    },
-    {
-      "kanji": "雲",
-      "reading": "くも",
-      "isKanji": true,
-      "glossEn": "cloud",
-      "pos": "n"
-    },
-    {
-      "kanji": "比べる",
-      "reading": "くらべる",
-      "isKanji": true,
-      "glossEn": "to compare",
-      "pos": "v1,vt"
-    },
-    {
-      "kanji": "しかる",
-      "reading": "しかる",
-      "isKanji": false,
-      "glossEn": "to scold",
-      "pos": "v5r,vt"
-    },
-    {
-      "kanji": "しっかり",
-      "reading": "しっかり",
-      "isKanji": false,
-      "glossEn": "firmly; steadily",
-      "pos": "adv,adv-to"
-    },
-    {
-      "kanji": "しばらく",
-      "reading": "しばらく",
-      "isKanji": false,
-      "glossEn": "for a while; for a moment",
-      "pos": "adv,vs"
-    },
-    {
-      "kanji": "暮れる",
-      "reading": "くれる",
-      "isKanji": true,
-      "glossEn": "to get dark; to come to an end",
-      "pos": "v1,vi"
-    },
-    {
-      "kanji": "毛",
-      "reading": "け",
-      "isKanji": true,
-      "glossEn": "hair or fur",
-      "pos": "n"
-    },
-    {
-      "kanji": "計画",
-      "reading": "けいかく",
-      "isKanji": true,
-      "glossEn": "plan; project; to plan",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "経験",
-      "reading": "けいけん",
-      "isKanji": true,
-      "glossEn": "experience; to experience",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "経済",
-      "reading": "けいざい",
-      "isKanji": true,
-      "glossEn": "economy; economics; finance",
-      "pos": "n"
-    },
-    {
-      "kanji": "警察",
-      "reading": "けいさつ",
-      "isKanji": true,
-      "glossEn": "police",
-      "pos": "n"
-    },
-    {
-      "kanji": "景色",
-      "reading": "けしき",
-      "isKanji": true,
-      "glossEn": "scene; landscape",
-      "pos": "n"
-    },
-    {
-      "kanji": "じゃま",
-      "reading": "じゃま",
-      "isKanji": false,
-      "glossEn": "hindrance; intrusion",
-      "pos": "n,adj-na"
-    },
-    {
-      "kanji": "ジャム",
-      "reading": "ジャム",
-      "isKanji": false,
-      "glossEn": "jam",
-      "pos": "n"
-    },
-    {
-      "kanji": "ずいぶん",
-      "reading": "ずいぶん",
-      "isKanji": false,
-      "glossEn": "extremely",
-      "pos": "adv,adv-to"
-    },
-    {
-      "kanji": "消しゴム",
-      "reading": "けしごむ",
-      "isKanji": true,
-      "glossEn": "eraser",
-      "pos": "n"
-    },
-    {
-      "kanji": "下宿",
-      "reading": "げしゅく",
-      "isKanji": true,
-      "glossEn": "lodging",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "決して",
-      "reading": "けっして",
-      "isKanji": true,
-      "glossEn": "never",
-      "pos": "adv"
-    },
-    {
-      "kanji": "原因",
-      "reading": "げんいん",
-      "isKanji": true,
-      "glossEn": "cause; source",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "研究",
-      "reading": "けんきゅう",
-      "isKanji": true,
-      "glossEn": "research",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "研究室",
-      "reading": "けんきゅうしつ",
-      "isKanji": true,
-      "glossEn": "laboratory; professor's office",
-      "pos": "n"
-    },
-    {
-      "kanji": "見物",
-      "reading": "けんぶつ",
-      "isKanji": true,
-      "glossEn": "sightseeing",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "スーツ",
-      "reading": "スーツ",
-      "isKanji": false,
-      "glossEn": "suit",
-      "pos": "n"
-    },
-    {
-      "kanji": "スーツケース",
-      "reading": "スーツケース",
-      "isKanji": false,
-      "glossEn": "suitcase",
-      "pos": "n"
-    },
-    {
-      "kanji": "すく",
-      "reading": "すく",
-      "isKanji": false,
-      "glossEn": "to become empty",
-      "pos": "v5k,vi"
     },
     {
       "kanji": "子",
@@ -1599,6 +199,13 @@
       "pos": "n"
     },
     {
+      "kanji": "すく",
+      "reading": "すく",
+      "isKanji": false,
+      "glossEn": "to become empty",
+      "pos": "v5k,vi"
+    },
+    {
       "kanji": "スクリーン",
       "reading": "スクリーン",
       "isKanji": false,
@@ -1611,83 +218,6 @@
       "isKanji": false,
       "glossEn": "completely",
       "pos": "adv,adv-to"
-    },
-    {
-      "kanji": "すっと",
-      "reading": "すっと",
-      "isKanji": false,
-      "glossEn": "straight; all of a sudden",
-      "pos": "adv,vs"
-    },
-    {
-      "kanji": "校長",
-      "reading": "こうちょう",
-      "isKanji": true,
-      "glossEn": "headmaster",
-      "pos": "n"
-    },
-    {
-      "kanji": "交通",
-      "reading": "こうつう",
-      "isKanji": true,
-      "glossEn": "traffic; transportation",
-      "pos": "n,vs"
-    },
-    {
-      "kanji": "講堂",
-      "reading": "こうどう",
-      "isKanji": true,
-      "glossEn": "auditorium",
-      "pos": "n"
-    },
-    {
-      "kanji": "高等学校",
-      "reading": "こうとうがっこう",
-      "isKanji": true,
-      "glossEn": "high school",
-      "pos": "n"
-    },
-    {
-      "kanji": "公務員",
-      "reading": "こうむいん",
-      "isKanji": true,
-      "glossEn": "government worker",
-      "pos": "n"
-    },
-    {
-      "kanji": "国際",
-      "reading": "こくさい",
-      "isKanji": true,
-      "glossEn": "international",
-      "pos": "adj-no,n"
-    },
-    {
-      "kanji": "心",
-      "reading": "こころ",
-      "isKanji": true,
-      "glossEn": "heart; mind",
-      "pos": "n"
-    },
-    {
-      "kanji": "ステーキ",
-      "reading": "ステーキ",
-      "isKanji": false,
-      "glossEn": "steak",
-      "pos": "n"
-    },
-    {
-      "kanji": "ステレオ",
-      "reading": "ステレオ",
-      "isKanji": false,
-      "glossEn": "stereo",
-      "pos": "n"
-    },
-    {
-      "kanji": "すばらしい",
-      "reading": "すばらしい",
-      "isKanji": false,
-      "glossEn": "wonderful",
-      "pos": "adj-i"
     },
     {
       "kanji": "御主人",
@@ -1739,6 +269,13 @@
       "pos": "v5m,vi"
     },
     {
+      "kanji": "すばらしい",
+      "reading": "すばらしい",
+      "isKanji": false,
+      "glossEn": "wonderful",
+      "pos": "adj-i"
+    },
+    {
       "kanji": "すり",
       "reading": "すり",
       "isKanji": false,
@@ -1751,13 +288,6 @@
       "isKanji": false,
       "glossEn": "then",
       "pos": "conj"
-    },
-    {
-      "kanji": "ぜひ",
-      "reading": "ぜひ",
-      "isKanji": false,
-      "glossEn": "without fail",
-      "pos": "adv"
     },
     {
       "kanji": "米",
@@ -1809,6 +339,13 @@
       "pos": "n,adj-no"
     },
     {
+      "kanji": "ぜひ",
+      "reading": "ぜひ",
+      "isKanji": false,
+      "glossEn": "without fail",
+      "pos": "adv"
+    },
+    {
       "kanji": "ぜんぜん",
       "reading": "ぜんぜん",
       "isKanji": false,
@@ -1821,13 +358,6 @@
       "isKanji": false,
       "glossEn": "so; like that",
       "pos": "adv"
-    },
-    {
-      "kanji": "ソフト",
-      "reading": "ソフト",
-      "isKanji": false,
-      "glossEn": "soft",
-      "pos": "adj-na,adj-no"
     },
     {
       "kanji": "最後",
@@ -1879,6 +409,13 @@
       "pos": "v1,vt"
     },
     {
+      "kanji": "ソフト",
+      "reading": "ソフト",
+      "isKanji": false,
+      "glossEn": "soft",
+      "pos": "adj-na,adj-no"
+    },
+    {
       "kanji": "それで",
       "reading": "それで",
       "isKanji": false,
@@ -1891,13 +428,6 @@
       "isKanji": false,
       "glossEn": "moreover",
       "pos": "conj"
-    },
-    {
-      "kanji": "それほど",
-      "reading": "それほど",
-      "isKanji": false,
-      "glossEn": "to that extent",
-      "pos": "adv"
     },
     {
       "kanji": "差し上げる",
@@ -1949,6 +479,13 @@
       "pos": "n"
     },
     {
+      "kanji": "それほど",
+      "reading": "それほど",
+      "isKanji": false,
+      "glossEn": "to that extent",
+      "pos": "adv"
+    },
+    {
       "kanji": "そろそろ",
       "reading": "そろそろ",
       "isKanji": false,
@@ -1961,13 +498,6 @@
       "isKanji": false,
       "glossEn": "that sort of",
       "pos": "adj-pn"
-    },
-    {
-      "kanji": "そんなに",
-      "reading": "そんなに",
-      "isKanji": false,
-      "glossEn": "so much; like that",
-      "pos": "adv"
     },
     {
       "kanji": "残念",
@@ -2019,6 +549,13 @@
       "pos": "n"
     },
     {
+      "kanji": "そんなに",
+      "reading": "そんなに",
+      "isKanji": false,
+      "glossEn": "so much; like that",
+      "pos": "adv"
+    },
+    {
       "kanji": "たいてい",
       "reading": "たいてい",
       "isKanji": false,
@@ -2031,13 +568,6 @@
       "isKanji": false,
       "glossEn": "type; style",
       "pos": "n"
-    },
-    {
-      "kanji": "だから",
-      "reading": "だから",
-      "isKanji": false,
-      "glossEn": "so; therefore",
-      "pos": "conj"
     },
     {
       "kanji": "地震",
@@ -2089,6 +619,13 @@
       "pos": "n"
     },
     {
+      "kanji": "だから",
+      "reading": "だから",
+      "isKanji": false,
+      "glossEn": "so; therefore",
+      "pos": "conj"
+    },
+    {
       "kanji": "たまに",
       "reading": "たまに",
       "isKanji": false,
@@ -2101,13 +638,6 @@
       "isKanji": false,
       "glossEn": "no good",
       "pos": "adj-na,n"
-    },
-    {
-      "kanji": "チェックする",
-      "reading": "チェックする",
-      "isKanji": false,
-      "glossEn": "to check",
-      "pos": "n,adj-no"
     },
     {
       "kanji": "島",
@@ -2159,6 +689,13 @@
       "pos": "n"
     },
     {
+      "kanji": "チェックする",
+      "reading": "チェックする",
+      "isKanji": false,
+      "glossEn": "to check",
+      "pos": "n,adj-no"
+    },
+    {
       "kanji": "ちっとも",
       "reading": "ちっとも",
       "isKanji": false,
@@ -2171,13 +708,6 @@
       "isKanji": false,
       "glossEn": "suffix for familiar female person",
       "pos": "suf"
-    },
-    {
-      "kanji": "つき",
-      "reading": "つき",
-      "isKanji": false,
-      "glossEn": "moon",
-      "pos": "n"
     },
     {
       "kanji": "住所",
@@ -2229,6 +759,13 @@
       "pos": "n"
     },
     {
+      "kanji": "つき",
+      "reading": "つき",
+      "isKanji": false,
+      "glossEn": "moon",
+      "pos": "n"
+    },
+    {
       "kanji": "つもり",
       "reading": "つもり",
       "isKanji": false,
@@ -2241,13 +778,6 @@
       "isKanji": false,
       "glossEn": "textbook; text",
       "pos": "n"
-    },
-    {
-      "kanji": "できるだけ",
-      "reading": "できるだけ",
-      "isKanji": false,
-      "glossEn": "as much as possible",
-      "pos": "exp,adv"
     },
     {
       "kanji": "小説",
@@ -2299,6 +829,13 @@
       "pos": "n,adj-no"
     },
     {
+      "kanji": "できるだけ",
+      "reading": "できるだけ",
+      "isKanji": false,
+      "glossEn": "as much as possible",
+      "pos": "exp,adv"
+    },
+    {
       "kanji": "テニス",
       "reading": "テニス",
       "isKanji": false,
@@ -2311,13 +848,6 @@
       "isKanji": false,
       "glossEn": "finally; after all",
       "pos": "adv"
-    },
-    {
-      "kanji": "とこや",
-      "reading": "とこや",
-      "isKanji": false,
-      "glossEn": "barber",
-      "pos": "n"
     },
     {
       "kanji": "知らせる",
@@ -2369,6 +899,13 @@
       "pos": "n"
     },
     {
+      "kanji": "とこや",
+      "reading": "とこや",
+      "isKanji": false,
+      "glossEn": "barber",
+      "pos": "n"
+    },
+    {
       "kanji": "どんどん",
       "reading": "どんどん",
       "isKanji": false,
@@ -2381,13 +918,6 @@
       "isKanji": false,
       "glossEn": "(respectful) to do",
       "pos": "v5aru,vt"
-    },
-    {
-      "kanji": "なるべく",
-      "reading": "なるべく",
-      "isKanji": false,
-      "glossEn": "as much as possible",
-      "pos": "adv"
     },
     {
       "kanji": "水泳",
@@ -2439,6 +969,13 @@
       "pos": "v1,vt"
     },
     {
+      "kanji": "なるべく",
+      "reading": "なるべく",
+      "isKanji": false,
+      "glossEn": "as much as possible",
+      "pos": "adv"
+    },
+    {
       "kanji": "なるほど",
       "reading": "なるほど",
       "isKanji": false,
@@ -2451,13 +988,6 @@
       "isKanji": false,
       "glossEn": "a smell",
       "pos": "n"
-    },
-    {
-      "kanji": "ぬれる",
-      "reading": "ぬれる",
-      "isKanji": false,
-      "glossEn": "to get wet",
-      "pos": "v1,vi"
     },
     {
       "kanji": "砂",
@@ -2509,6 +1039,13 @@
       "pos": "n"
     },
     {
+      "kanji": "ぬれる",
+      "reading": "ぬれる",
+      "isKanji": false,
+      "glossEn": "to get wet",
+      "pos": "v1,vi"
+    },
+    {
       "kanji": "ねだん",
       "reading": "ねだん",
       "isKanji": false,
@@ -2521,13 +1058,6 @@
       "isKanji": false,
       "glossEn": "enthusiastic; eager; enthusiasm",
       "pos": "adj-na,n"
-    },
-    {
-      "kanji": "のど",
-      "reading": "のど",
-      "isKanji": false,
-      "glossEn": "throat",
-      "pos": "n"
     },
     {
       "kanji": "西洋",
@@ -2579,6 +1109,13 @@
       "pos": "n,n-suf"
     },
     {
+      "kanji": "のど",
+      "reading": "のど",
+      "isKanji": false,
+      "glossEn": "throat",
+      "pos": "n"
+    },
+    {
       "kanji": "パート",
       "reading": "パート",
       "isKanji": false,
@@ -2591,13 +1128,6 @@
       "isKanji": false,
       "glossEn": "should be; ought to be",
       "pos": "aux"
-    },
-    {
-      "kanji": "パソコン",
-      "reading": "パソコン",
-      "isKanji": false,
-      "glossEn": "personal computer",
-      "pos": "n"
     },
     {
       "kanji": "戦争",
@@ -2649,6 +1179,13 @@
       "pos": "n"
     },
     {
+      "kanji": "パソコン",
+      "reading": "パソコン",
+      "isKanji": false,
+      "glossEn": "personal computer",
+      "pos": "n"
+    },
+    {
       "kanji": "ハンドバッグ",
       "reading": "ハンドバッグ",
       "isKanji": false,
@@ -2660,13 +1197,6 @@
       "reading": "ピアノ",
       "isKanji": false,
       "glossEn": "piano",
-      "pos": "n"
-    },
-    {
-      "kanji": "ひげ",
-      "reading": "ひげ",
-      "isKanji": false,
-      "glossEn": "beard",
       "pos": "n"
     },
     {
@@ -2719,6 +1249,13 @@
       "pos": "v1,vi"
     },
     {
+      "kanji": "ひげ",
+      "reading": "ひげ",
+      "isKanji": false,
+      "glossEn": "beard",
+      "pos": "n"
+    },
+    {
       "kanji": "びっくりする",
       "reading": "びっくりする",
       "isKanji": false,
@@ -2731,13 +1268,6 @@
       "isKanji": false,
       "glossEn": "awful",
       "pos": "adj-i"
-    },
-    {
-      "kanji": "ビル",
-      "reading": "ビル",
-      "isKanji": false,
-      "glossEn": "building",
-      "pos": "n"
     },
     {
       "kanji": "確か",
@@ -2789,6 +1319,13 @@
       "pos": "v1,vt"
     },
     {
+      "kanji": "ビル",
+      "reading": "ビル",
+      "isKanji": false,
+      "glossEn": "building",
+      "pos": "n"
+    },
+    {
       "kanji": "ファックス",
       "reading": "ファックス",
       "isKanji": false,
@@ -2800,13 +1337,6 @@
       "reading": "ぶどう",
       "isKanji": false,
       "glossEn": "grapes",
-      "pos": "n"
-    },
-    {
-      "kanji": "ベル",
-      "reading": "ベル",
-      "isKanji": false,
-      "glossEn": "bell",
       "pos": "n"
     },
     {
@@ -2859,6 +1389,13 @@
       "pos": "v1,vi"
     },
     {
+      "kanji": "ベル",
+      "reading": "ベル",
+      "isKanji": false,
+      "glossEn": "bell",
+      "pos": "n"
+    },
+    {
       "kanji": "ほど",
       "reading": "ほど",
       "isKanji": false,
@@ -2871,13 +1408,6 @@
       "isKanji": false,
       "glossEn": "mostly",
       "pos": "adv"
-    },
-    {
-      "kanji": "ほめる",
-      "reading": "ほめる",
-      "isKanji": false,
-      "glossEn": "to praise",
-      "pos": "v1,vt"
     },
     {
       "kanji": "男性",
@@ -2929,6 +1459,13 @@
       "pos": "n,vs"
     },
     {
+      "kanji": "ほめる",
+      "reading": "ほめる",
+      "isKanji": false,
+      "glossEn": "to praise",
+      "pos": "v1,vt"
+    },
+    {
       "kanji": "まじめ",
       "reading": "まじめ",
       "isKanji": false,
@@ -2941,13 +1478,6 @@
       "isKanji": false,
       "glossEn": "first of all",
       "pos": "adv"
-    },
-    {
-      "kanji": "または",
-      "reading": "または",
-      "isKanji": false,
-      "glossEn": "or",
-      "pos": "conj"
     },
     {
       "kanji": "駐車場",
@@ -2999,6 +1529,13 @@
       "pos": "v1,vt"
     },
     {
+      "kanji": "または",
+      "reading": "または",
+      "isKanji": false,
+      "glossEn": "or",
+      "pos": "conj"
+    },
+    {
       "kanji": "もうすぐ",
       "reading": "もうすぐ",
       "isKanji": false,
@@ -3010,13 +1547,6 @@
       "reading": "もし",
       "isKanji": false,
       "glossEn": "if",
-      "pos": "adv"
-    },
-    {
-      "kanji": "もちろん",
-      "reading": "もちろん",
-      "isKanji": false,
-      "glossEn": "of course",
       "pos": "adv"
     },
     {
@@ -3069,6 +1599,13 @@
       "pos": "adj-na,n"
     },
     {
+      "kanji": "もちろん",
+      "reading": "もちろん",
+      "isKanji": false,
+      "glossEn": "of course",
+      "pos": "adv"
+    },
+    {
       "kanji": "もっとも",
       "reading": "もっとも",
       "isKanji": false,
@@ -3081,13 +1618,6 @@
       "isKanji": false,
       "glossEn": "to receive",
       "pos": "v5u,vt"
-    },
-    {
-      "kanji": "やっと",
-      "reading": "やっと",
-      "isKanji": false,
-      "glossEn": "at last",
-      "pos": "adv"
     },
     {
       "kanji": "適当",
@@ -3139,6 +1669,13 @@
       "pos": "n"
     },
     {
+      "kanji": "やっと",
+      "reading": "やっと",
+      "isKanji": false,
+      "glossEn": "at last",
+      "pos": "adv"
+    },
+    {
       "kanji": "やはり",
       "reading": "やはり",
       "isKanji": false,
@@ -3151,13 +1688,6 @@
       "isKanji": false,
       "glossEn": "(respectful) OK; all right",
       "pos": "adj-i"
-    },
-    {
-      "kanji": "レジ",
-      "reading": "レジ",
-      "isKanji": false,
-      "glossEn": "cash register; checkout",
-      "pos": "n"
     },
     {
       "kanji": "電灯",
@@ -3209,11 +1739,11 @@
       "pos": "n,adv"
     },
     {
-      "kanji": "通る",
-      "reading": "とおる",
-      "isKanji": true,
-      "glossEn": "to go through",
-      "pos": "v5r,vi"
+      "kanji": "レジ",
+      "reading": "レジ",
+      "isKanji": false,
+      "glossEn": "cash register; checkout",
+      "pos": "n"
     },
     {
       "kanji": "レポート",
@@ -3228,6 +1758,13 @@
       "isKanji": false,
       "glossEn": "word processor",
       "pos": "n"
+    },
+    {
+      "kanji": "通る",
+      "reading": "とおる",
+      "isKanji": true,
+      "glossEn": "to go through",
+      "pos": "v5r,vi"
     },
     {
       "kanji": "特に",
@@ -4271,13 +2808,6 @@
       "isKanji": true,
       "glossEn": "to boil; to heat",
       "pos": "v5s,vt"
-    },
-    {
-      "kanji": "別れる",
-      "reading": "わかれる",
-      "isKanji": true,
-      "glossEn": "to part (from); to separate; to break up",
-      "pos": "v1,vi"
     }
   ]
 }

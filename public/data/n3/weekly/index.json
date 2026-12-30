@@ -1,13 +1,4 @@
 {
-  "latestWeekId": "2026-W52",
-  "weeks": [
-    {
-      "week_id": "2026-W52",
-      "date": "2026-12-27",
-      "file": "data/n3/weekly/week-2026-W52.json",
-      "source_days": [42],
-      "title": "JLPT N3 2026-W52 주간 종합 복습 퀴즈",
-      "quizCount": 10
-    }
-  ]
+  "latestWeekId": "",
+  "weeks": []
 }
