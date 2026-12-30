@@ -1,0 +1,380 @@
+{
+  "day": 50,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 50 복습 퀴즈",
+  "theme": "우체국과 여행",
+  "words": [
+    {
+      "id": "day050-w01",
+      "kanji": "ポスト",
+      "ruby": "ポスト",
+      "reading": "ポスト",
+      "meaning_ko": "우체통, 우편함",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ポストに 手紙[てがみ]を 入[い]れます。",
+        "ko": "우체통에 편지를 넣습니다."
+      }
+    },
+    {
+      "id": "day050-w02",
+      "kanji": "晴れ",
+      "ruby": "晴[は]れ",
+      "reading": "はれ",
+      "meaning_ko": "맑음",
+      "shinjitai_note": "맑을 晴은 일본 신자체와 정자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうは 晴[は]れです。",
+        "ko": "오늘은 맑음입니다."
+      }
+    },
+    {
+      "id": "day050-w03",
+      "kanji": "晴れる",
+      "ruby": "晴[は]れる",
+      "reading": "はれる",
+      "meaning_ko": "날이 개다, 맑아지다",
+      "shinjitai_note": "맑을 晴은 일본 신자체와 정자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "あしたは 天気[てんき]が 晴[は]れます。",
+        "ko": "내일은 날씨가 갭니다."
+      }
+    },
+    {
+      "id": "day050-w04",
+      "kanji": "半",
+      "ruby": "半[はん]",
+      "reading": "はん",
+      "meaning_ko": "반, 절반",
+      "shinjitai_note": "반 半은 일본 신자체와 정자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "いま 3時[じ] 半[はん]です。",
+        "ko": "지금 3시 반입니다."
+      }
+    },
+    {
+      "id": "day050-w05",
+      "kanji": "晩",
+      "ruby": "晩[ばん]",
+      "reading": "ばん",
+      "meaning_ko": "저녁, 밤",
+      "shinjitai_note": "저녁 晩은 일본 신자체와 정자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "晩[ばん]に 本[ほん]を 読[よ]みます。",
+        "ko": "저녁에 책을 읽습니다."
+      }
+    },
+    {
+      "id": "day050-w06",
+      "kanji": "番号",
+      "ruby": "番[ばん]号[ごう]",
+      "reading": "ばんごう",
+      "meaning_ko": "번호",
+      "shinjitai_note": "차례 番, 이름 号 모두 일본 신자체와 정자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "電話[でんわ]の 番[ばん]号[ごう]を 教[おし]えてください。",
+        "ko": "전화번호를 가르쳐 주세요."
+      }
+    },
+    {
+      "id": "day050-w07",
+      "kanji": "晩御飯",
+      "ruby": "晩[ばん]御[ご]飯[はん]",
+      "reading": "ばんごはん",
+      "meaning_ko": "저녁 식사, 저녁밥",
+      "shinjitai_note": "저녁 晩, 밥 飯은 일본 신자체와 정자체가 동일하며 御는 미화어입니다.",
+      "example": {
+        "jp_ruby": "晩[ばん]御[ご]飯[はん]を 食[た]べます。",
+        "ko": "저녁 식사를 먹습니다."
+      }
+    },
+    {
+      "id": "day050-w08",
+      "kanji": "半分",
+      "ruby": "半[はん]分[ぶん]",
+      "reading": "はんぶん",
+      "meaning_ko": "절반, 반",
+      "shinjitai_note": "반 半, 나눌 分 모두 일본 신자체와 정자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "りんごを 半分[はんぶん] 食[た]べます。",
+        "ko": "사과를 절반 먹습니다."
+      }
+    },
+    {
+      "id": "day050-w09",
+      "kanji": "ボタン",
+      "ruby": "ボタン",
+      "reading": "ボタン",
+      "meaning_ko": "단추, 버튼",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ボタンを 押[お]します。",
+        "ko": "단추를 누릅니다."
+      }
+    },
+    {
+      "id": "day050-w10",
+      "kanji": "ホテル",
+      "ruby": "ホテル",
+      "reading": "ホテル",
+      "meaning_ko": "호텔",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ホテルに 泊[と]まります。",
+        "ko": "호텔에 묵습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day050-w01",
+      "targetWord": "ポスト",
+      "targetReading": "ポスト",
+      "targetMeaning": "우체통, 우편함",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>ポスト</u>に 手紙[てがみ]を 入[い]れます。",
+      "translation_ko": "우체통에 편지를 넣습니다.",
+      "choices": [
+        "ゆうびんばょん",
+        "ゆうびんばく",
+        "ゆうびんばこ",
+        "ゆうびんはこ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "포스트(ポスト)는 우체통을 뜻하므로 ゆうびんばこ(우편함)가 유의어입니다.",
+      "choice_details_ko": [
+        "오타가 섞인 틀린 표현입니다.",
+        "올바른 단어가 아닙니다.",
+        "정답입니다. 우편함을 뜻합니다.",
+        "발음이 약간 변형된 틀린 형태입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day050-w02",
+      "targetWord": "晴れ",
+      "targetReading": "はれ",
+      "targetMeaning": "맑음",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "きょうは <u>晴れ</u>です。",
+      "translation_ko": "오늘은 맑음입니다.",
+      "choices": [
+        "あめ",
+        "くもり",
+        "ゆき",
+        "はれ"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "晴れ는 '맑음'을 뜻하며 'はれ'라고 읽습니다.",
+      "choice_details_ko": [
+        "비(雨)를 뜻합니다.",
+        "흐림(曇り)을 뜻합니다.",
+        "눈(雪)을 뜻합니다.",
+        "정답입니다. 맑음이라는 뜻의 晴れ입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day050-w03",
+      "targetWord": "晴れる",
+      "targetReading": "はれる",
+      "targetMeaning": "날이 개다, 맑아지다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "あしたは 天気[てんき]が <u>晴れる</u>。",
+      "translation_ko": "내일은 날씨가 갠다.",
+      "choices": [
+        "まがる",
+        "はれる",
+        "かわる",
+        "おる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "晴れる는 '날이 개다'라는 뜻이며 'はれる'로 읽습니다.",
+      "choice_details_ko": [
+        "구부러지다(曲がる)를 뜻합니다.",
+        "정답입니다. 晴れる는 はれる입니다.",
+        "바뀌다(変わる)를 뜻합니다.",
+        "꺾다, 접다(折る)를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day050-w04",
+      "targetWord": "半",
+      "targetReading": "はん",
+      "targetMeaning": "반, 절반",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "いま 3時[じ] <u>はん</u>です。",
+      "translation_ko": "지금 3시 반입니다.",
+      "choices": [
+        "ぶん",
+        "はん",
+        "ばん",
+        "じかん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "3시 반의 '반'은 한자로 '半'을 씁니다.",
+      "choice_details_ko": [
+        "나눌 분(分)입니다.",
+        "정답입니다. 절반을 뜻하는 半입니다.",
+        "차례 번(番)입니다.",
+        "시간(時間)입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day050-w05",
+      "targetWord": "晩",
+      "targetReading": "ばん",
+      "targetMeaning": "저녁, 밤",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "<u>ばん</u>に 本[ほん]を 読[よ]みます。",
+      "translation_ko": "저녁에 책을 읽습니다.",
+      "choices": [
+        "あさ",
+        "ひる",
+        "ばん",
+        "はん"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "저녁을 뜻하는 'ばん'은 한자로 '晩'입니다.",
+      "choice_details_ko": [
+        "아침 조(朝)입니다.",
+        "낮 주(昼)입니다.",
+        "정답입니다. 저녁 만(晩)입니다.",
+        "반 반(半)입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day050-w06",
+      "targetWord": "番号",
+      "targetReading": "ばんごう",
+      "targetMeaning": "번호",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "電話[でんわ]の （　　）を 教[おし]えてください。",
+      "translation_ko": "전화번호를 가르쳐 주세요.",
+      "choices": [
+        "時間[じかん]",
+        "番号[ばんごう]",
+        "天気[てんき]",
+        "手紙[てがみ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "전화 '번호'를 물어볼 때 番号를 사용합니다.",
+      "choice_details_ko": [
+        "시간을 뜻합니다.",
+        "정답입니다. 번호(番号)를 뜻합니다.",
+        "날씨를 뜻합니다.",
+        "편지를 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day050-w07",
+      "targetWord": "晩御飯",
+      "targetReading": "ばんごはん",
+      "targetMeaning": "저녁 식사, 저녁밥",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きのうの （　　）は 魚[さかな]でした。",
+      "translation_ko": "어제 저녁 식사는 생선이었습니다.",
+      "choices": [
+        "朝御飯[あさごはん]",
+        "昼御飯[ひるごはん]",
+        "晩御飯[ばんごはん]",
+        "果物[くだもの]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "문맥상 어제 저녁 식사를 의미하므로 晩御飯이 정답입니다.",
+      "choice_details_ko": [
+        "아침 식사를 뜻합니다.",
+        "점심 식사를 뜻합니다.",
+        "정답입니다. 저녁 식사(晩御飯)입니다.",
+        "과일을 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day050-w08",
+      "targetWord": "半分",
+      "targetReading": "はんぶん",
+      "targetMeaning": "절반, 반",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "りんごを <u>半分[はんぶん]</u> 食[た]べます。",
+      "translation_ko": "사과를 절반 먹습니다.",
+      "choices": [
+        "両方[りょうほう]",
+        "全部[ぜんぶ]",
+        "半分[はんぶん]",
+        "半分[はんぶん]の半分[はんぶん]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "半分은 절반을 뜻하므로 동일한 단어인 半分이 유의어입니다.",
+      "choice_details_ko": [
+        "양쪽을 뜻합니다.",
+        "전부를 뜻합니다.",
+        "정답입니다. 같은 뜻의 半分입니다.",
+        "절반의 절반을 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day050-w09",
+      "targetWord": "ボタン",
+      "targetReading": "ボタン",
+      "targetMeaning": "단추, 버튼",
+      "instruction_ko": "제시어가 문법과 맥락에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>ボタン</u> 】",
+      "translation_ko": "제시어: 버튼, 단추",
+      "choices": [
+        "ボタンを 読[よ]みます。",
+        "ボタンを 押[お]します。",
+        "ボタンを 食[た]べます。",
+        "ボタンを 飲[の]みます。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "버튼이나 단추는 '누르다(押す)'와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "버튼을 읽는다는 것은 부자연스럽습니다.",
+        "정답입니다. 버튼을 누릅니다.",
+        "버튼을 먹는다는 것은 틀렸습니다.",
+        "버튼을 마신다는 것은 틀렸습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day050-w10",
+      "targetWord": "ホテル",
+      "targetReading": "ホテル",
+      "targetMeaning": "호텔",
+      "instruction_ko": "제시어가 문법과 맥락에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>ホテル</u> 】",
+      "translation_ko": "제시어: 호텔",
+      "choices": [
+        "ホテルに 泊[と]まります。",
+        "ホテルを 書[か]きます。",
+        "ホテルを 聴[き]きます。",
+        "ホテルを 買[か]います。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "호텔에는 '묵다(泊まる)'라는 표현이 자연스럽게 어울립니다.",
+      "choice_details_ko": [
+        "정답입니다. 호텔에 묵습니다.",
+        "호텔을 쓴다는 것은 어색합니다.",
+        "호텔을 듣는다는 것은 틀렸습니다.",
+        "호텔을 산다는 표현은 일반적이지 않습니다."
+      ]
+    }
+  ]
+}

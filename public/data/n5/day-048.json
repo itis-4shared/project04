@@ -1,0 +1,380 @@
+{
+  "day": 48,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 48 복습 퀴즈",
+  "theme": "주거·이사·생활 시설",
+  "words": [
+    {
+      "id": "day048-w01",
+      "kanji": "フォーク",
+      "ruby": "フォーク",
+      "reading": "フォーク",
+      "meaning_ko": "포크",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>フォーク</u>でごはんをたべます。",
+        "ko": "포크로 밥을 먹습니다."
+      }
+    },
+    {
+      "id": "day048-w02",
+      "kanji": "歯",
+      "ruby": "歯[は]",
+      "reading": "は",
+      "meaning_ko": "치아, 이",
+      "shinjitai_note": "상용한자 歯의 일본 신자체",
+      "example": {
+        "jp_ruby": "まいにち<u>歯[は]</u>をみがきます。",
+        "ko": "매일 이를 닦습니다."
+      }
+    },
+    {
+      "id": "day048-w03",
+      "kanji": "灰皿",
+      "ruby": "灰[はい]皿[さら]",
+      "reading": "はいざら",
+      "meaning_ko": "재떨이",
+      "shinjitai_note": "상용한자 灰, 皿의 결합",
+      "example": {
+        "jp_ruby": "ここに<u>灰[はい]皿[さら]</u>があります。",
+        "ko": "여기에 재떨이가 있습니다."
+      }
+    },
+    {
+      "id": "day048-w04",
+      "kanji": "入る",
+      "ruby": "入[はい]る",
+      "reading": "はいる",
+      "meaning_ko": "들어가다, 들어오다",
+      "shinjitai_note": "상용한자 入의 일본 신자체",
+      "example": {
+        "jp_ruby": "へやに<u>入[はい]る</u>。",
+        "ko": "방에 들어가다."
+      }
+    },
+    {
+      "id": "day048-w05",
+      "kanji": "葉書",
+      "ruby": "葉[は]書[がき]",
+      "reading": "はがき",
+      "meaning_ko": "엽서",
+      "shinjitai_note": "상용한자 葉, 書의 결합",
+      "example": {
+        "jp_ruby": "ともだちに<u>葉[は]書[がき]</u>をかきます。",
+        "ko": "친구에게 엽서를 씁니다."
+      }
+    },
+    {
+      "id": "day048-w06",
+      "kanji": "箱",
+      "ruby": "箱[はこ]",
+      "reading": "はこ",
+      "meaning_ko": "상자, 박스",
+      "shinjitai_note": "상용한자 箱의 일본 신자체",
+      "example": {
+        "jp_ruby": "この<u>箱[はこ]</u>は大[おお]きいです。",
+        "ko": "이 상자는 큽니다."
+      }
+    },
+    {
+      "id": "day048-w07",
+      "kanji": "橋",
+      "ruby": "橋[はし]",
+      "reading": "はし",
+      "meaning_ko": "다리(교량)",
+      "shinjitai_note": "상용한자 橋의 일본 신자체",
+      "example": {
+        "jp_ruby": "<u>橋[はし]</u>をわたります。",
+        "ko": "다리를 건넙니다."
+      }
+    },
+    {
+      "id": "day048-w08",
+      "kanji": "初め",
+      "ruby": "初[はじ]め",
+      "reading": "はじめ",
+      "meaning_ko": "처음, 시작",
+      "shinjitai_note": "상용한자 初의 일본 신자체",
+      "example": {
+        "jp_ruby": "これは一[1][いち]年[ねん]の<u>初[はじ]め</u>です。",
+        "ko": "이것은 1년의 처음입니다."
+      }
+    },
+    {
+      "id": "day048-w09",
+      "kanji": "ふろ",
+      "ruby": "ふろ",
+      "reading": "ふろ",
+      "meaning_ko": "욕조, 목욕",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいにち<u>ふろ</u>に入[はい]ります。",
+        "ko": "매일 목욕을 합니다."
+      }
+    },
+    {
+      "id": "day048-w10",
+      "kanji": "ページ",
+      "ruby": "ページ",
+      "reading": "ページ",
+      "meaning_ko": "페이지, 쪽",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうは十[10][じゅっ]<u>ページ</u>をよみます。",
+        "ko": "오늘은 10페이지를 읽습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day048-w01",
+      "targetWord": "フォーク",
+      "targetReading": "フォーク",
+      "targetMeaning": "포크",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "ごはんを食[た]べる時[とき]に<u>フォーク</u>を使[つか]います。",
+      "translation_ko": "밥을 먹을 때 포크를 사용합니다.",
+      "choices": [
+        "スプーン",
+        "本[ほん]",
+        "机[つくえ]",
+        "靴[くつ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "フォーク는 식사 도구인 포크를 뜻하며, 스푼(スプーン)과 같은 식사 도구 계열입니다. 本(책), 机(책상), 靴(신발)은 관련이 없습니다.",
+      "choice_details_ko": [
+        "스푼을 뜻합니다.",
+        "책을 뜻합니다.",
+        "책상을 뜻합니다.",
+        "신발을 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day048-w02",
+      "targetWord": "歯",
+      "targetReading": "は",
+      "targetMeaning": "치아, 이",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "まいにち朝[あさ]に<u>歯</u>をみがきます。",
+      "translation_ko": "매일 아침에 이를 닦습니다.",
+      "choices": [
+        "は",
+        "め",
+        "みみ",
+        "はな"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「歯」는 「は」라고 읽으며 '이, 치아'를 뜻합니다.",
+      "choice_details_ko": [
+        "올바른 읽기입니다.",
+        "눈(目)을 뜻합니다.",
+        "귀(耳)를 뜻합니다.",
+        "코(鼻)를 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day048-w03",
+      "targetWord": "灰皿",
+      "targetReading": "はいざら",
+      "targetMeaning": "재떨이",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "ここに<u>灰皿</u>がありますか。",
+      "translation_ko": "여기에 재떨이가 있습니까?",
+      "choices": [
+        "はいざら",
+        "ちゃわん",
+        "おさら",
+        "まど"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「灰皿」는 「はいざら」라고 읽으며 '재떨이'를 뜻합니다.",
+      "choice_details_ko": [
+        "올바른 읽기입니다.",
+        "밥공기를 뜻합니다.",
+        "접시를 뜻합니다.",
+        "창문을 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day048-w04",
+      "targetWord": "入る",
+      "targetReading": "はいる",
+      "targetMeaning": "들어가다, 들어오다",
+      "instruction_ko": "괄호 안의 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "へやに（<u>はいる</u>）時[とき]はノックをします。",
+      "translation_ko": "방에 들어갈 때는 노크를 합니다.",
+      "choices": [
+        "はいる",
+        "でる",
+        "くる",
+        "いく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「はいる」는 한자로 「入る」라고 씁니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기입니다.",
+        "나오다(でる)를 뜻합니다.",
+        "오다(くる)를 뜻합니다.",
+        "가다(いく)를 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day048-w05",
+      "targetWord": "葉書",
+      "targetReading": "はがき",
+      "targetMeaning": "엽서",
+      "instruction_ko": "괄호 안의 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "日本[にほん]の友[とも]だちに（<u>はがき</u>）を出[だ]します。",
+      "translation_ko": "일본의 친구에게 엽서를 보냅니다.",
+      "choices": [
+        "はがき",
+        "きって",
+        "てがみ",
+        "ざっし"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「はがき」는 한자로 「葉書」라고 씁니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기입니다.",
+        "우표(きって)를 뜻합니다.",
+        "편지(てがみ)를 뜻합니다.",
+        "잡지(ざっし)를 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day048-w06",
+      "targetWord": "箱",
+      "targetReading": "はこ",
+      "targetMeaning": "상자, 박스",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "これはおおきい（　　）です。なかになにが入[はい]っていますか。",
+      "translation_ko": "이것은 큰 상자입니다. 안에 무엇이 들어 있습니까?",
+      "choices": [
+        "箱[はこ]",
+        "机[つくえ]",
+        "椅子[いす]",
+        "本[ほん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "안에 무엇이 들어갈 수 있는 물건은 상자(箱[はこ])입니다.",
+      "choice_details_ko": [
+        "올바른 정답입니다.",
+        "책상을 뜻합니다.",
+        "의자를 뜻합니다.",
+        "책을 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day048-w07",
+      "targetWord": "橋",
+      "targetReading": "はし",
+      "targetMeaning": "다리(교량)",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "かわの上[うえ]にある（　　）をわたります。",
+      "translation_ko": "강 위에 있는 다리를 건넙니다.",
+      "choices": [
+        "橋[はし]",
+        "道[みち]",
+        "家[いえ]",
+        "店[みせ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "강(かわ) 위에 있는 것은 다리(橋[はし])입니다.",
+      "choice_details_ko": [
+        "올바른 정답입니다.",
+        "길을 뜻합니다.",
+        "집을 뜻합니다.",
+        "가게를 뜻합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day048-w08",
+      "targetWord": "初め",
+      "targetReading": "はじめ",
+      "targetMeaning": "처음, 시작",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 표현을 고르세요.",
+      "prompt_ruby": "これは日本[にほん]語[ご]のべんきょうの<u>初[はじ]め</u>です。",
+      "translation_ko": "이것은 일본어 공부의 처음입니다.",
+      "choices": [
+        "最初[さいしょ]",
+        "最後[さいご]",
+        "今日[きょう]",
+        "明日[あした]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「初[はじ]め」는 '처음'을 뜻하며, 「最初[さいしょ]」(최초, 처음)와 의미가 같습니다.",
+      "choice_details_ko": [
+        "최초, 처음에 해당합니다.",
+        "마지막을 뜻합니다.",
+        "오늘을 뜻합니다.",
+        "내일을 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day048-w09",
+      "targetWord": "ふろ",
+      "targetReading": "ふろ",
+      "targetMeaning": "욕조, 목욕",
+      "instruction_ko": "제시된 단어가 문맥과 문법에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ふろ</u> 】",
+      "translation_ko": "제시어 '목욕'이 바르게 쓰인 문장 찾기",
+      "choices": [
+        "よる、お<u>ふろ</u>に入[はい]ります。",
+        "あした、お<u>ふろ</u>をよみます。",
+        "ここで お<u>ふろ</u>を食[た]べ[た]ます。",
+        "お<u>ふろ</u>をかいます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "목욕을 하거나 욕조에 들어갈 때는 入[はい]る 동사를 사용하므로 1번이 정답입니다.",
+      "choice_details_ko": [
+        "밤에 목욕을 합니다(올바른 표현입니다).",
+        "목욕을 읽습니다(부적절한 동사입니다).",
+        "여기서 목욕을 먹습니다(부적절한 동사입니다).",
+        "목욕을 삽니다(부적절한 동사입니다)."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day048-w10",
+      "targetWord": "ページ",
+      "targetReading": "ページ",
+      "targetMeaning": "페이지, 쪽",
+      "instruction_ko": "제시된 단어가 문맥과 문법에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ページ</u> 】",
+      "translation_ko": "제시어 '페이지'가 바르게 쓰인 문장 찾기",
+      "choices": [
+        "本[ほん]の十[10][じゅっ]<u>ページ</u>をひらきます。",
+        "十[10][じゅっ]<u>ページ</u>をのみます。",
+        "十[10][じゅっ]<u>ページ</u>をかきます。",
+        "十[10][じゅっ]<u>ページ</u>をはります。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "책의 페이지를 펼치거나 읽을 때는 ひらく(펼치다) 등의 동사를 함께 씁니다.",
+      "choice_details_ko": [
+        "책의 10페이지를 펼칩니다(올바른 표현입니다).",
+        "10페이지를 마십니다(부적절한 동사입니다).",
+        "10페이지를 씁니다(문맥상 부자연스럽습니다).",
+        "10페이지를 붙입니다(문맥상 부자연스럽습니다)."
+      ]
+    }
+  ]
+}

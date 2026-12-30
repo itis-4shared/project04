@@ -1,0 +1,380 @@
+{
+  "day": 51,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 51 복습 퀴즈",
+  "theme": "기초 명사 및 부사 학습",
+  "words": [
+    {
+      "id": "day051-w01",
+      "kanji": "まだ",
+      "ruby": "まだ",
+      "reading": "まだ",
+      "meaning_ko": "아직",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まだごはんを食[た]べていません。",
+        "ko": "아직 밥을 먹지 않았습니다."
+      }
+    },
+    {
+      "id": "day051-w02",
+      "kanji": "一つ",
+      "ruby": "一[ひと]つ",
+      "reading": "ひとつ",
+      "meaning_ko": "하나",
+      "shinjitai_note": "일본 신자체에서 숫자의 기본 형태를 유지하며 일상에서 자주 쓰이는 표기입니다.",
+      "example": {
+        "jp_ruby": "りんごを一[ひと]つください。",
+        "ko": "사과를 하나 주세요."
+      }
+    },
+    {
+      "id": "day051-w03",
+      "kanji": "一月",
+      "ruby": "一月[ひとつき]",
+      "reading": "ひとつき",
+      "meaning_ko": "한 달",
+      "shinjitai_note": "숫자 1을 뜻하는 한자와 달을 뜻하는 한자가 결합된 기초 기간 표현입니다.",
+      "example": {
+        "jp_ruby": "日本[にほん]に一月[ひとつき]います。",
+        "ko": "일본에 한 달 있습니다."
+      }
+    },
+    {
+      "id": "day051-w04",
+      "kanji": "一人",
+      "ruby": "一人[ひとり]",
+      "reading": "ひとり",
+      "meaning_ko": "한 사람, 혼자",
+      "shinjitai_note": "사람을 세는 불규칙 독음이 적용되는 기초 인원 표현입니다.",
+      "example": {
+        "jp_ruby": "きょうは一人[ひとり]でがっこうに行[い]きます。",
+        "ko": "오늘은 혼자서 학교에 갑니다."
+      }
+    },
+    {
+      "id": "day051-w05",
+      "kanji": "暇",
+      "ruby": "暇[ひま]",
+      "reading": "ひま",
+      "meaning_ko": "한가함, 여가",
+      "shinjitai_note": "일상생활에서 시간적 여유를 나타낼 때 자주 사용되는 형용동사 어간입니다.",
+      "example": {
+        "jp_ruby": "あしたは暇[ひま]ですか。",
+        "ko": "내일은 한가합니까?"
+      }
+    },
+    {
+      "id": "day051-w06",
+      "kanji": "百",
+      "ruby": "百[ひゃく]",
+      "reading": "ひゃく",
+      "meaning_ko": "백, 100",
+      "shinjitai_note": "기초 숫자 단위로 물건의 가격이나 수량을 셀 때 필수적인 한자입니다.",
+      "example": {
+        "jp_ruby": "これは百[ひゃく]円[えん]です。",
+        "ko": "이것은 100엔입니다."
+      }
+    },
+    {
+      "id": "day051-w07",
+      "kanji": "病院",
+      "ruby": "病[びょう]院[いん]",
+      "reading": "びょういん",
+      "meaning_ko": "병원",
+      "shinjitai_note": "몸이 아플 때 가는 장소를 나타내는 기초 명사입니다.",
+      "example": {
+        "jp_ruby": "病[びょう]院[いん]に行[い]きます。",
+        "ko": "병원에 갑니다."
+      }
+    },
+    {
+      "id": "day051-w08",
+      "kanji": "病気",
+      "ruby": "病[びょう]気[き]",
+      "reading": "びょうき",
+      "meaning_ko": "병, 질병, 아픔",
+      "shinjitai_note": "몸의 상태가 나빠져서 아픈 상태를 가리키는 기초 명사입니다.",
+      "example": {
+        "jp_ruby": "病[びょう]気[き]になりました。",
+        "ko": "병에 걸렸습니다."
+      }
+    },
+    {
+      "id": "day051-w09",
+      "kanji": "まっすぐ",
+      "ruby": "まっすぐ",
+      "reading": "まっすぐ",
+      "meaning_ko": "곧장, 똑바로",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ここをまっすぐ行[い]ってください。",
+        "ko": "여기를 곧장 가 주세요."
+      }
+    },
+    {
+      "id": "day051-w10",
+      "kanji": "マッチ",
+      "ruby": "マッチ",
+      "reading": "マッチ",
+      "meaning_ko": "성냥, 시합",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "マッチで火[ひ]をつけます。",
+        "ko": "성냥으로 불을 켭니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day051-w01",
+      "targetWord": "まだ",
+      "targetReading": "まだ",
+      "targetMeaning": "아직",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>まだ</u>じかんがあります。",
+      "translation_ko": "아직 시간이 있습니다.",
+      "choices": [
+        "いま",
+        "もう",
+        "いつも",
+        "すこし"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "아직을 뜻하는 아직 완료되지 않음을 나타내는 부사입니다. 보기 중 'いま'는 지금이라는 뜻이며, 'もう'는 벌써, 'いつも'는 언제나, 'すこし'는 조금을 뜻합니다.",
+      "choice_details_ko": [
+        "지금",
+        "벌써",
+        "언제나",
+        "조금"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day051-w02",
+      "targetWord": "一つ",
+      "targetReading": "ひとつ",
+      "targetMeaning": "하나",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "パンを<u>一つ</u>買[か]いました。",
+      "translation_ko": "빵을 하나 샀습니다.",
+      "choices": [
+        "ひとつ",
+        "ふたつ",
+        "みっつ",
+        "よっつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "한자 '一つ'의 올바른 읽기는 'ひとつ'입니다. 'ふたつ'는 둘, 'みっつ'는 셋, 'よっつ'는 넷을 뜻합니다.",
+      "choice_details_ko": [
+        "하나",
+        "둘",
+        "셋",
+        "넷"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day051-w03",
+      "targetWord": "一月",
+      "targetReading": "ひとつき",
+      "targetMeaning": "한 달",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>一月</u>休[やす]みます。",
+      "translation_ko": "한 달 쉽니다.",
+      "choices": [
+        "ひとつき",
+        "いちがつ",
+        "ふたつき",
+        "なのか"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "기간으로서의 한 달은 'ひとつき'로 읽습니다. 'いちがつ'는 1월을 뜻합니다.",
+      "choice_details_ko": [
+        "한 달",
+        "1월",
+        "두 달",
+        "7일"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day051-w04",
+      "targetWord": "一人",
+      "targetReading": "ひとり",
+      "targetMeaning": "한 사람, 혼자",
+      "instruction_ko": "밑줄 친 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>ひとり</u>でいきます。",
+      "translation_ko": "혼자서 갑니다.",
+      "choices": [
+        "いちにん",
+        "ににん",
+        "にちじん",
+        "いちがつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "혼자 또는 한 사람을 뜻하는 단어는 '一人'입니다. '二人'는 두 사람을 뜻합니다.",
+      "choice_details_ko": [
+        "한 사람",
+        "두 사람",
+        "사용되지 않는 표현",
+        "한 달"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day051-w05",
+      "targetWord": "暇",
+      "targetReading": "ひま",
+      "targetMeaning": "한가함, 여가",
+      "instruction_ko": "밑줄 친 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "きょうは<u>ひま</u>です。",
+      "translation_ko": "오늘은 한가합니다.",
+      "choices": [
+        "ひま",
+        "ま",
+        "じかん",
+        "びょうき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "한가하다를 뜻하는 한자는 '暇'입니다.",
+      "choice_details_ko": [
+        "한가함",
+        "사이, 간격",
+        "시간",
+        "병기"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day051-w06",
+      "targetWord": "百",
+      "targetReading": "ひゃく",
+      "targetMeaning": "백, 100",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この本[ほん]は（　　）円[えん]です。",
+      "translation_ko": "이 책은 100엔입니다.",
+      "choices": [
+        "百[ひゃく]",
+        "十[じゅう]",
+        "千[せん]",
+        "万[まん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "100엔을 나타낼 때는 '百[ひゃく]'를 사용합니다. '十[じゅう]'는 10, '千[せん]'은 1000, '万[まん]'은 만입니다.",
+      "choice_details_ko": [
+        "백",
+        "십",
+        "천",
+        "만"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day051-w07",
+      "targetWord": "病院",
+      "targetReading": "びょういん",
+      "targetMeaning": "병원",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "熱[ねつ]が出[で]たので、（　　）に行[い]きます。",
+      "translation_ko": "열이 났기 때문에, 병원에 갑니다.",
+      "choices": [
+        "病[びょう]院[いん]",
+        "学[がく]校[こう]",
+        "銀[ぎん]行[こう]",
+        "図[と]書[しょ]館[かん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "열이 날 때 가는 곳은 '病[びょう]院[いん]'입니다. '学[がく]校[こう]'는 학교, '銀[ぎん]行[こう]'는 은행, '図[と]書[しょ]館[かん]'은 도서관입니다.",
+      "choice_details_ko": [
+        "병원",
+        "학교",
+        "은행",
+        "도서관"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day051-w08",
+      "targetWord": "病気",
+      "targetReading": "びょうき",
+      "targetMeaning": "병, 질병, 아픔",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "父[ちち]は<u>病[びょう]気[き]</u>です。",
+      "translation_ko": "아버지는 병에 걸려 아프십니다.",
+      "choices": [
+        "元気[げんき]がないこと",
+        "うれしいこと",
+        "暇[ひま]なこと",
+        "新[あたら]しいこと"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "病気(병기)는 몸이 아픈 상태를 뜻하므로 '元気がないこと'(기운이 없는 것, 아픈 것)와 의미가 통합니다.",
+      "choice_details_ko": [
+        "기운이 없는 것",
+        "기쁜 것",
+        "한가한 것",
+        "새로운 것"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day051-w09",
+      "targetWord": "まっすぐ",
+      "targetReading": "まっすぐ",
+      "targetMeaning": "곧장, 똑바로",
+      "instruction_ko": "제시어의 용법이 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>まっすぐ</u> 】",
+      "translation_ko": "제시어의 바른 용법",
+      "choices": [
+        "この道[みち]を<u>まっすぐ</u>行[い]ってください。",
+        "<u>まっすぐ</u>ごはんを食[た]べます。",
+        "<u>まっすぐ</u>お酒[さけ]を飲[のん]でください。",
+        "<u>まっすぐ</u>本[ほん]を読[よ]みます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'まっすぐ'는 방향이 곧거나 길을 곧장 갈 때 사용합니다. 길을 가다라는 표현과 함께 쓰이는 첫 번째 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "이 길을 곧장 가 주세요.",
+        "곧장 밥을 먹습니다.",
+        "곧장 술을 마셔 주세요.",
+        "곧장 책을 읽습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day051-w10",
+      "targetWord": "マッチ",
+      "targetReading": "マッチ",
+      "targetMeaning": "성냥, 시합",
+      "instruction_ko": "제시어의 용법이 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>マッチ</u> 】",
+      "translation_ko": "제시어의 바른 용법",
+      "choices": [
+        "<u>マッチ</u>で火[ひ]をつけてください。",
+        "<u>マッチ</u>をおいしく飲[の]みます。",
+        "<u>マッチ</u>をきれいに読[よ]みます。",
+        "<u>マッチ</u>を静[しず]かに聞[き]きます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'マッチ'는 성냥을 뜻하므로 불을 켜는 행위와 함께 쓰이는 첫 번째 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "성냥으로 불을 켜 주세요.",
+        "성냥을 맛있게 마십니다.",
+        "성냥을 이쁘게 읽습니다.",
+        "성냥을 조용히 듣습니다."
+      ]
+    }
+  ]
+}

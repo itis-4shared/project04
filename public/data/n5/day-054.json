@@ -1,0 +1,380 @@
+{
+  "day": 54,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 54 어휘와 표현",
+  "theme": "일상 생활과 공부",
+  "words": [
+    {
+      "id": "day054-w01",
+      "kanji": "よく",
+      "ruby": "よく",
+      "reading": "よく",
+      "meaning_ko": "자주, 잘",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "わたしは <u>よく</u> じしょを つかいます。",
+        "ko": "저는 자주 사전을 사용합니다."
+      }
+    },
+    {
+      "id": "day054-w02",
+      "kanji": "文章",
+      "ruby": "文[ぶん]章[しょう]",
+      "reading": "ぶんしょう",
+      "meaning_ko": "문장, 글",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この <u>文[ぶん]章[しょう]</u>は かんたんです。",
+        "ko": "이 문장은 간단합니다."
+      }
+    },
+    {
+      "id": "day054-w03",
+      "kanji": "下手",
+      "ruby": "下[へ]手[た]",
+      "reading": "へた",
+      "meaning_ko": "서투름, 미숙함",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "わたしは えが <u>下[へ]手[た]</u>です。",
+        "ko": "저는 그림이 서투릅니다."
+      }
+    },
+    {
+      "id": "day054-w04",
+      "kanji": "部屋",
+      "ruby": "部[へ]屋[や]",
+      "reading": "へや",
+      "meaning_ko": "방",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "わたしのは <u>部[へ]屋[や]</u>は ひろいです。",
+        "ko": "나의 방은 넓습니다."
+      }
+    },
+    {
+      "id": "day054-w05",
+      "kanji": "辺",
+      "ruby": "辺[へん]",
+      "reading": "へん",
+      "meaning_ko": "근처, 부근",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この <u>辺[へん]</u>に えきが ありますか。",
+        "ko": "이 근처에 역이 있습니까?"
+      }
+    },
+    {
+      "id": "day054-w06",
+      "kanji": "勉強",
+      "ruby": "勉[べん]強[きょう]",
+      "reading": "べんきょう",
+      "meaning_ko": "공부, 공부함",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "まいにち じせんで <u>勉[べん]強[きょう]</u>を します。",
+        "ko": "매일 교실에서 공부를 합니다."
+      }
+    },
+    {
+      "id": "day054-w07",
+      "kanji": "便利",
+      "ruby": "便[べん]利[り]",
+      "reading": "べんり",
+      "meaning_ko": "편리함",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この パソコンは とても <u>便[べん]利[り]</u>です。",
+        "ko": "이 개인용 컴퓨터는 매우 편리합니다."
+      }
+    },
+    {
+      "id": "day054-w08",
+      "kanji": "帽子",
+      "ruby": "帽[ぼう]子[し]",
+      "reading": "ぼうし",
+      "meaning_ko": "모자",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "あたらしい <u>帽[ぼう]子[し]を かいました。</u>",
+        "ko": "새로운 모자를 샀습니다."
+      }
+    },
+    {
+      "id": "day054-w09",
+      "kanji": "より",
+      "ruby": "より",
+      "reading": "より",
+      "meaning_ko": "~보다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "りんごは バナナ <u>より</u> おおきいです。",
+        "ko": "사과는 바나나보다 큽니다."
+      }
+    },
+    {
+      "id": "day054-w10",
+      "kanji": "ラジオ",
+      "ruby": "ラジオ",
+      "reading": "ラジオ",
+      "meaning_ko": "라디오",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいにち あさ <u>ラジオ</u>を ききます。",
+        "ko": "매일 아침 라디오를 듣습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day054-w01",
+      "targetWord": "よく",
+      "targetReading": "よく",
+      "targetMeaning": "자주, 잘",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "わたしは <u>よく</u> えいがを みます。",
+      "translation_ko": "저는 자주 영화를 봅니다.",
+      "choices": [
+        "いつも",
+        "ちょっと",
+        "あまり",
+        "ぜんぜん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "よく는 '자주, 잘'이라는 뜻으로 항상이나 늘을 뜻하는 いつも와 의미가 유사합니다.",
+      "choice_details_ko": [
+        "항상, 늘",
+        "잠깐, 조금",
+        "별로",
+        "전혀"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day054-w02",
+      "targetWord": "文章",
+      "targetReading": "ぶんしょう",
+      "targetMeaning": "문장, 글",
+      "instruction_ko": "밑줄 친 한자의 읽기로 바른 것을 고르세요.",
+      "prompt_ruby": "この <u>文章</u>を よんで ください。",
+      "translation_ko": "이 문장을 읽어 주세요.",
+      "choices": [
+        "ぶんしょう",
+        "ぶんしょうう",
+        "ふんしょう",
+        "もじ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "文章는 ぶんしょう라고 읽습니다.",
+      "choice_details_ko": [
+        "정답",
+        "오답",
+        "오답",
+        "문자라는 뜻의 다른 단어"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day054-w03",
+      "targetWord": "下手",
+      "targetReading": "へた",
+      "targetMeaning": "서투름, 미숙함",
+      "instruction_ko": "밑줄 친 한자의 읽기로 바른 것을 고르세요.",
+      "prompt_ruby": "わたしは り料理[りょうり]が <u>下手</u>です。",
+      "translation_ko": "저는 요리가 서투릅니다.",
+      "choices": [
+        "へた",
+        "じょうず",
+        "へだ",
+        "したて"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "下手는 へた라고 읽으며 서투르다는 뜻입니다.",
+      "choice_details_ko": [
+        "정답",
+        "잘함(上手)",
+        "오답",
+        "오답"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day054-w04",
+      "targetWord": "部屋",
+      "targetReading": "へや",
+      "targetMeaning": "방",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "わたしの <u>へや</u>は ここです。",
+      "translation_ko": "나의 방은 여기입니다.",
+      "choices": [
+        "へや",
+        "ぶたに",
+        "ぶか",
+        "とや"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "방을 뜻하는 단어는 部屋입니다.",
+      "choice_details_ko": [
+        "정답",
+        "오답",
+        "오답",
+        "오답"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day054-w05",
+      "targetWord": "辺",
+      "targetReading": "へん",
+      "targetMeaning": "근처, 부근",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "この <u>へん</u>は しずかです。",
+      "translation_ko": "이 근처는 조용합니다.",
+      "choices": [
+        "あたり",
+        "かえ",
+        "ぶ",
+        "へん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "근처를 뜻하는 단어는 辺입니다.",
+      "choice_details_ko": [
+        "정답",
+        "돌릴 반",
+        "부수 부",
+        "조각 편"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day054-w06",
+      "targetWord": "勉強",
+      "targetReading": "べんきょう",
+      "targetMeaning": "공부, 공부함",
+      "instruction_ko": "문맥상 빈칸에 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きのう たくさん <u>勉[べん]強[きょう]</u>を （　　）。",
+      "translation_ko": "어제 많이 공부를 (했다).",
+      "choices": [
+        "しました",
+        "いきます",
+        "かいました",
+        "みます"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "勉強를 할 때는 する 동사를 사용하여 勉強をしました가 됩니다.",
+      "choice_details_ko": [
+        "정답 (하다의 과거형)",
+        "가다",
+        "사다",
+        "보다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day054-w07",
+      "targetWord": "便利",
+      "targetReading": "べんり",
+      "targetMeaning": "편리함",
+      "instruction_ko": "문맥상 빈칸에 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この でんしゃは かんたんて <u>便[べん]利[り]</u> （　　） です。",
+      "translation_ko": "이 전철은 간단하고 편리합니다.",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "が"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "나형용사 편리는 명사나 다른 형용사와 연결될 때 어간에 で를 붙입니다.",
+      "choice_details_ko": [
+        "정답",
+        "오답",
+        "오답",
+        "오답"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day054-w08",
+      "targetWord": "帽子",
+      "targetReading": "ぼうし",
+      "targetMeaning": "모자",
+      "instruction_ko": "밑줄 친 단어와 같은 종류의 물건을 나타내는 것을 고르세요.",
+      "prompt_ruby": "あたらしい <u>帽[ぼう]子[し]</u>を かいます。",
+      "translation_ko": "새로운 모자를 삽니다.",
+      "choices": [
+        "コート",
+        "いす",
+        "つくえ",
+        "えんぴつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "帽子(모자)는 의류 및 착용하는 소품이므로 코트(コート)와 종류가 같습니다.",
+      "choice_details_ko": [
+        "코트 (의류)",
+        "의자",
+        "책상",
+        "연필"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day054-w09",
+      "targetWord": "より",
+      "targetReading": "より",
+      "targetMeaning": "~보다",
+      "instruction_ko": "제시된 문법이 바르게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>より</u> 】",
+      "translation_ko": "~보다",
+      "choices": [
+        "きょうは きのう <u>より</u> さむいです。",
+        "きょうは きのう <u>より</u> いきます。",
+        "きょうは きのう <u>より</u> たべます。",
+        "きょうは きのう <u>より</u> かいます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "より는 비교의 대상 뒤에 붙어 '~보다'라는 뜻을 나타냅니다.",
+      "choice_details_ko": [
+        "정답 (오늘은 어제보다 춥습니다)",
+        "오답",
+        "오답",
+        "오답"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day054-w10",
+      "targetWord": "ラジオ",
+      "targetReading": "ラジオ",
+      "targetMeaning": "라디오",
+      "instruction_ko": "제시된 단어가 바르게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>ラジオ</u> 】",
+      "translation_ko": "라디오",
+      "choices": [
+        "あさ <u>ラジオ</u>を ききます。",
+        "くるまの <u>ラジオ</u>を よみます。",
+        "<u>ラジオ</u>を かきます。",
+        "<u>ラジオ</u>を はきます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "라디오는 귀로 듣는 방송 매체이므로 듣다(きく)와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "정답 (아침에 라디오를 듣습니다)",
+        "오답 (읽다와 호응 불가)",
+        "오답 (쓰다와 호응 불가)",
+        "오답 (신다와 호응 불가)"
+      ]
+    }
+  ]
+}

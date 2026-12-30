@@ -1,0 +1,380 @@
+{
+  "day": 52,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 52 복습 퀴즈",
+  "theme": "일상 생활과 기초 표현",
+  "words": [
+    {
+      "id": "day052-w01",
+      "kanji": "みんな",
+      "ruby": "みんな",
+      "reading": "みんな",
+      "meaning_ko": "모두, 다 함께",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>みんな</u>で ごはんを たべます。",
+        "ko": "모두 함께 밥을 먹습니다."
+      }
+    },
+    {
+      "id": "day052-w02",
+      "kanji": "昼",
+      "ruby": "昼[ひる]",
+      "reading": "ひる",
+      "meaning_ko": "낮, 점심",
+      "shinjitai_note": "일본 신자체와 전통 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>昼[ひる]</u>に えきで ともだちに あいました。",
+        "ko": "낮에 역에서 친구를 만났습니다."
+      }
+    },
+    {
+      "id": "day052-w03",
+      "kanji": "昼御飯",
+      "ruby": "昼[ひる]御[ご]飯[はん]",
+      "reading": "ひるごはん",
+      "meaning_ko": "점심밥, 점심식사",
+      "shinjitai_note": "御와 飯는 일본 신자체로 간략화되지 않는 상용한자입니다.",
+      "example": {
+        "jp_ruby": "きょうは じかんで <u>昼[ひる]御[ご]飯[はん]を たべます。</u>",
+        "ko": "오늘은 시간에 점심밥을 먹습니다."
+      }
+    },
+    {
+      "id": "day052-w04",
+      "kanji": "広い",
+      "ruby": "広[ひろ]い",
+      "reading": "ひろい",
+      "meaning_ko": "넓다",
+      "shinjitai_note": "広는 廣의 신자체입니다.",
+      "example": {
+        "jp_ruby": "この へやは とても <u>広[ひろ]い</u>です。",
+        "ko": "이 방은 아주 넓습니다."
+      }
+    },
+    {
+      "id": "day052-w05",
+      "kanji": "封筒",
+      "ruby": "封[ふう]筒[とう]",
+      "reading": "ふうとう",
+      "meaning_ko": "봉투",
+      "shinjitai_note": "封과 筒은 일본 신자체와 전통 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "てがみを <u>封[ふう]筒[とう]に</u> いれます。",
+        "ko": "편지를 봉투에 넣습니다."
+      }
+    },
+    {
+      "id": "day052-w06",
+      "kanji": "吹く",
+      "ruby": "吹[ふ]く",
+      "reading": "ふく",
+      "meaning_ko": "(바람이) 불다, (악기 등을) 불다",
+      "shinjitai_note": "吹는 일본 신자체와 전통 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうは かぜが つよく <u>吹[ふ]く</u>。",
+        "ko": "오늘은 바람이 강하게 분다."
+      }
+    },
+    {
+      "id": "day052-w07",
+      "kanji": "服",
+      "ruby": "服[ふく]",
+      "reading": "ふく",
+      "meaning_ko": "옷",
+      "shinjitai_note": "服은 일본 신자체와 전통 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "あたらしい <u>服[ふく]を</u> かいました。",
+        "ko": "새 옷을 샀습니다."
+      }
+    },
+    {
+      "id": "day052-w08",
+      "kanji": "二つ",
+      "ruby": "二[ふた]つ",
+      "reading": "ふたつ",
+      "meaning_ko": "두 개",
+      "shinjitai_note": "二는 일본 신자체와 전통 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "りんごを <u>二[ふた]つ</u> ください。",
+        "ko": "사과를 두 개 주세요."
+      }
+    },
+    {
+      "id": "day052-w09",
+      "kanji": "メートル",
+      "ruby": "メートル",
+      "reading": "メートル",
+      "meaning_ko": "미터",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ここから えきまで 100 <u>メートル</u>です。",
+        "ko": "여기서 역까지 100미터입니다."
+      }
+    },
+    {
+      "id": "day052-w10",
+      "kanji": "もう",
+      "ruby": "もう",
+      "reading": "もう",
+      "meaning_ko": "이미, 벌써, 이제",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>もう</u> ひるごはんを たべましたか。",
+        "ko": "벌써 점심밥을 먹었습니까?"
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day052-w01",
+      "targetWord": "みんな",
+      "targetReading": "みんな",
+      "targetMeaning": "모두, 다 함께",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>だれも</u> えきへ いきます。",
+      "translation_ko": "모두 역으로 갑니다.",
+      "choices": [
+        "みんな",
+        "ひと",
+        "くるま",
+        "いぬ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "みんな는 대화나 문장에서 '모두'를 뜻하며, 다 같이 행동하는 주체를 나타냅니다.",
+      "choice_details_ko": [
+        "1. 모두",
+        "2. 사람",
+        "3. 자동차",
+        "4. 개"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day052-w02",
+      "targetWord": "昼",
+      "targetReading": "ひる",
+      "targetMeaning": "낮, 점심",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>昼</u>にほんを よみます。",
+      "translation_ko": "낮에 책을 읽습니다.",
+      "choices": [
+        "ひる",
+        "よる",
+        "あさ",
+        "はる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "昼은 '낮'을 뜻하며 'ひる'라고 읽습니다.",
+      "choice_details_ko": [
+        "1. 낮",
+        "2. 밤",
+        "3. 아침",
+        "4. 봄"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day052-w03",
+      "targetWord": "昼御飯",
+      "targetReading": "ひるごはん",
+      "targetMeaning": "점심밥, 점심식사",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>昼御飯</u>を たべます。",
+      "translation_ko": "점심밥을 먹습니다.",
+      "choices": [
+        "ひるごはん",
+        "あさごはん",
+        "ばんごはん",
+        "おちゃ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "昼御飯은 '점심밥'을 의미하며 'ひるごはん'으로 읽습니다.",
+      "choice_details_ko": [
+        "1. 점심밥",
+        "2. 아침밥",
+        "3. 저녁밥",
+        "4. 차"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day052-w04",
+      "targetWord": "広い",
+      "targetReading": "ひろい",
+      "targetMeaning": "넓다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "この まちは とても <u>ひろい</u>です。",
+      "translation_ko": "이 도시는 아주 넓습니다.",
+      "choices": [
+        "ひろい",
+        "しろい",
+        "ふるい",
+        "くろい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'넓다'를 뜻하는 형용사는 '広い'입니다.",
+      "choice_details_ko": [
+        "1. 넓다",
+        "2. 희다",
+        "3. 오래되다",
+        "4. 검다"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day052-w05",
+      "targetWord": "封筒",
+      "targetReading": "ふうとう",
+      "targetMeaning": "봉투",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>ふうとう</u>に てがみを いれます。",
+      "translation_ko": "봉투에 편지를 넣습니다.",
+      "choices": [
+        "ふうとう",
+        "しょくどう",
+        "としょ",
+        "がっこう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'봉투'는 한자로 '封筒'라고 씁니다.",
+      "choice_details_ko": [
+        "1. 봉투",
+        "2. 식당",
+        "3. 도서",
+        "4. 학교"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day052-w06",
+      "targetWord": "吹く",
+      "targetReading": "ふく",
+      "targetMeaning": "(바람이) 불다, (악기 등을) 불다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "きょうは かぜが つよく（　　）。",
+      "translation_ko": "오늘은 바람이 세게 붑니다.",
+      "choices": [
+        "吹[ふ]く",
+        "読[よ]む[よ]む",
+        "書[か]く",
+        "歩[ある]く"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "바람이나 악기 등에 쓰이는 동사는 '吹く'입니다.",
+      "choice_details_ko": [
+        "1. 불다",
+        "2. 읽다",
+        "3. 쓰다",
+        "4. 걷다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day052-w07",
+      "targetWord": "服",
+      "targetReading": "ふく",
+      "targetMeaning": "옷",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "あたらしい（　　）を かいました。",
+      "translation_ko": "새 옷을 샀습니다.",
+      "choices": [
+        "服[ふく]",
+        "本[ほん]",
+        "車[くるま]",
+        "家[いえ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "쇼핑이나 착용과 관련된 명사는 '服(옷)'이 알맞습니다.",
+      "choice_details_ko": [
+        "1. 옷",
+        "2. 책",
+        "3. 자동차",
+        "4. 집"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day052-w08",
+      "targetWord": "二つ",
+      "targetReading": "ふたつ",
+      "targetMeaning": "두 개",
+      "instruction_ko": "밑줄 친 부분과 의미가 비슷한 것을 고르세요.",
+      "prompt_ruby": "みかんを <u>ふたつ</u> ください。",
+      "translation_ko": "귤을 두 개 주세요.",
+      "choices": [
+        "二[ふた]つ",
+        "一[ひと]つ[ひとつ]",
+        "三[みっ]つ[みっつ]",
+        "四[よっ]つ[よっつ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ふたつ는 일본어 개수 세기에서 '두 개'를 의미합니다.",
+      "choice_details_ko": [
+        "1. 두 개",
+        "2. 한 개",
+        "3. 세 개",
+        "4. 네 개"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day052-w09",
+      "targetWord": "メートル",
+      "targetReading": "メートル",
+      "targetMeaning": "미터",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>メートル</u> 】",
+      "translation_ko": "제시어: 미터",
+      "choices": [
+        "ここから 学校[がっこう]まで 500 <u>メートル</u>です。",
+        "きのう <u>メートル</u>を たべました。",
+        "あかい <u>メートル</u>を きました。",
+        "<u>メートル</u>を よんでいます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "メートル는 단위를 나타내는 외래어이므로 거리 수치 뒤에 쓰는 것이 올바릅니다.",
+      "choice_details_ko": [
+        "1. 여기서 학교까지 500미터입니다.",
+        "2. 어제 미터를 먹었습니다.",
+        "3. 빨간 미터를 입었습니다.",
+        "4. 미터를 읽고 있습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day052-w10",
+      "targetWord": "もう",
+      "targetReading": "もう",
+      "targetMeaning": "이미, 벌써, 이제",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>もう</u> 】",
+      "translation_ko": "제시어: 이미, 벌써",
+      "choices": [
+        "<u>もう</u> しゅくだいを おわりました。",
+        "あした <u>もう</u> ひるごはんを たべます。",
+        "<u>もう</u> えきが 大[おお]き[おおき]い です。",
+        "<u>もう</u> かぜが 吹[ふ]かない でください。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "もう는 이미 완료된 동작이나 상태를 나타낼 때 주로 사용됩니다.",
+      "choice_details_ko": [
+        "1. 벌써 숙제를 끝냈습니다.",
+        "2. 내일 벌써 점심밥을 먹습니다.",
+        "3. 벌써 역이 큽니다.",
+        "4. 벌써 바람이 불지 마세요."
+      ]
+    }
+  ]
+}

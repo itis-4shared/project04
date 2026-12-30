@@ -1,0 +1,380 @@
+{
+  "day": 47,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 47 복습 퀴즈",
+  "theme": "일상 생활과 행동",
+  "words": [
+    {
+      "id": "day047-w01",
+      "kanji": "どちら",
+      "ruby": "どちら",
+      "reading": "どちら",
+      "meaning_ko": "어느 쪽",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>どちら</u>の かばんが いいですか。",
+        "ko": "어느 쪽 가방이 좋습니까?"
+      }
+    },
+    {
+      "id": "day047-w02",
+      "kanji": "着く",
+      "ruby": "着[つ]く",
+      "reading": "つく",
+      "meaning_ko": "도착하다",
+      "shinjitai_note": "일본 신사체 및 표준 한자 '着'는 한국 한자와 거의 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうとへ <u>着[つ]く</u>。",
+        "ko": "교토에 도착하다."
+      }
+    },
+    {
+      "id": "day047-w03",
+      "kanji": "作る",
+      "ruby": "作[つく]る",
+      "reading": "つくる",
+      "meaning_ko": "만들다",
+      "shinjitai_note": "일본 신사체 및 표준 한자 '作'는 한국 한자와 동일합니다.",
+      "example": {
+        "jp_ruby": "ごはんを <u>作[つく]る</u>。",
+        "ko": "밥을 만들다."
+      }
+    },
+    {
+      "id": "day047-w04",
+      "kanji": "勤める",
+      "ruby": "勤[つと]める",
+      "reading": "つとめる",
+      "meaning_ko": "근무하다, 다니다",
+      "shinjitai_note": "일본 신사체 '勤'은 한국 한자 '勤'의 이체자 형태를 표준으로 사용합니다.",
+      "example": {
+        "jp_ruby": "かいしゃに <u>勤[つと]める</u>。",
+        "ko": "회사에 근무하다."
+      }
+    },
+    {
+      "id": "day047-w05",
+      "kanji": "冷たい",
+      "ruby": "冷[つめ]たい",
+      "reading": "つめたい",
+      "meaning_ko": "차갑다",
+      "shinjitai_note": "일본 신사체 '冷'은 한국 한자 '冷'과 동일합니다.",
+      "example": {
+        "jp_ruby": "<u>冷[つめ]たい</u> みずを のむ。",
+        "ko": "차가운 물을 마시다."
+      }
+    },
+    {
+      "id": "day047-w06",
+      "kanji": "強い",
+      "ruby": "強[つよ]い",
+      "reading": "つよい",
+      "meaning_ko": "강하다, 세다",
+      "shinjitai_note": "일본 신사체 '強'는 한국 한자와 동일합니다.",
+      "example": {
+        "jp_ruby": "かぜが <u>強[つよ]い</u> です。",
+        "ko": "바람이 강합니다."
+      }
+    },
+    {
+      "id": "day047-w07",
+      "kanji": "手",
+      "ruby": "手[て]",
+      "reading": "て",
+      "meaning_ko": "손",
+      "shinjitai_note": "상용한자 '手'는 한일 공통으로 사용됩니다.",
+      "example": {
+        "jp_ruby": "<u>手[て]</u>を あらう。",
+        "ko": "손을 씻다."
+      }
+    },
+    {
+      "id": "day047-w08",
+      "kanji": "出かける",
+      "ruby": "出[で]かける",
+      "reading": "でかける",
+      "meaning_ko": "외출하다",
+      "shinjitai_note": "'出'는 한일 공통으로 사용되는 상용한자입니다.",
+      "example": {
+        "jp_ruby": "いまから <u>出[で]かける</u>。",
+        "ko": "지금부터 외출하다."
+      }
+    },
+    {
+      "id": "day047-w09",
+      "kanji": "どっち",
+      "ruby": "どっち",
+      "reading": "どっち",
+      "meaning_ko": "어느 쪽",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>どっち</u>が いいですか。",
+        "ko": "어느 쪽이 좋습니까?"
+      }
+    },
+    {
+      "id": "day047-w10",
+      "kanji": "とても",
+      "ruby": "とても",
+      "reading": "とても",
+      "meaning_ko": "매우, 아주",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうは <u>とても</u> あつい。",
+        "ko": "오늘은 매우 덥다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day047-w01",
+      "targetWord": "どちら",
+      "targetReading": "どちら",
+      "targetMeaning": "어느 쪽",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>どちら</u>が すきですか。",
+      "translation_ko": "어느 쪽을 좋아합니까?",
+      "choices": [
+        "<u>どっち</u>",
+        "<u>なに</u>",
+        "<u>どこ</u>",
+        "<u>だれ</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "どちら는 어느 쪽을 뜻하며, 구어체인 どっち와 의미가 같습니다.",
+      "choice_details_ko": [
+        "どっち는 どちら의 일상 회화 표현으로 의미가 같습니다.",
+        "なに는 무엇을 뜻합니다.",
+        "どこ는 어디를 뜻합니다.",
+        "だれ는 누구를 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day047-w02",
+      "targetWord": "着く",
+      "targetReading": "つく",
+      "targetMeaning": "도착하다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "えきに <u>着く</u>。",
+      "translation_ko": "역에 도착하다.",
+      "choices": [
+        "つく",
+        "つくる",
+        "つとめる",
+        "つよい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "着く는 도착하다를 뜻하며 つく로 읽습니다.",
+      "choice_details_ko": [
+        "つく는 着く의 올바른 읽기입니다.",
+        "つくる는 作る의 읽기입니다.",
+        "つとめる는 勤める의 읽기입니다.",
+        "つよい는 強い의 읽기입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day047-w03",
+      "targetWord": "作る",
+      "targetReading": "つくる",
+      "targetMeaning": "만들다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "パンを <u>作る</u>。",
+      "translation_ko": "빵을 만들다.",
+      "choices": [
+        "つくる",
+        "つく",
+        "つめる",
+        "でかける"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "作る는 만들다를 뜻하며 つくる로 읽습니다.",
+      "choice_details_ko": [
+        "つくる는 作る의 올바른 읽기입니다.",
+        "つく는 着く의 읽기입니다.",
+        "つめる는 채우다 등을 뜻하는 단어의 읽기입니다.",
+        "でかける는 出かける의 읽기입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day047-w04",
+      "targetWord": "勤める",
+      "targetReading": "つとめる",
+      "targetMeaning": "근무하다, 다니다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "がいしゃに <u>つとめる</u>。",
+      "translation_ko": "회사에 근무하다.",
+      "choices": [
+        "つとめる",
+        "つくる",
+        "つく",
+        "つよい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "つとめる는 한자로 勤める라고 씁니다.",
+      "choice_details_ko": [
+        "勤める는 つとめる의 올바른 한자 표기입니다.",
+        "作る는 つくる입니다.",
+        "着く는 つく입니다.",
+        "強い는 つよい입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day047-w05",
+      "targetWord": "冷たい",
+      "targetReading": "つめたい",
+      "targetMeaning": "차갑다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "<u>つめたい</u> おちゃ。",
+      "translation_ko": "차가운 차.",
+      "choices": [
+        "つめたい",
+        "つよい",
+        "つくる",
+        "つく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "つめたい는 한자로 冷たい라고 씁니다.",
+      "choice_details_ko": [
+        "冷たい는 つめたい의 올바른 한자 표기입니다.",
+        "強い는 つよい입니다.",
+        "作る는 つくる입니다.",
+        "着く는 つく입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day047-w06",
+      "targetWord": "強い",
+      "targetReading": "つよい",
+      "targetMeaning": "강하다, 세다",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きょうは あめが （　　） です。",
+      "translation_ko": "오늘은 비가 강합니다(거셉니다).",
+      "choices": [
+        "<u>強[つよ]い</u>",
+        "<u>冷[つめ]たい</u>",
+        "<u>作[つく]る</u>",
+        "<u>着[つ]く</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "비나 바람이 심할 때 強い(강하다)를 사용합니다.",
+      "choice_details_ko": [
+        "強い는 비나 바람이 거세다는 의미로 알맞습니다.",
+        "冷たい는 차갑다는 뜻으로 문맥에 맞지 않습니다.",
+        "作る는 만들다라는 동사입니다.",
+        "着く는 도착하다라는 동사입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day047-w07",
+      "targetWord": "手",
+      "targetReading": "て",
+      "targetMeaning": "손",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "せっけんで （　　） を あらう。",
+      "translation_ko": "비누로 손을 씻다.",
+      "choices": [
+        "<u>手[て]</u>",
+        "<u>冷[つめ]たい</u>",
+        "<u>強[つよ]い</u>",
+        "<u>出[で]かける</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "씻는 대상은 보통 손이므로 手(테)가 알맞습니다.",
+      "choice_details_ko": [
+        "手는 손을 뜻하며 씻는 대상에 알맞습니다.",
+        "冷たい는 차갑다는 형용사입니다.",
+        "強い는 강하다는 형용사입니다.",
+        "出かける는 외출하다라는 동사입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day047-w08",
+      "targetWord": "出かける",
+      "targetReading": "でかける",
+      "targetMeaning": "외출하다",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "いまから <u>出[で]かける</u>。",
+      "translation_ko": "지금부터 외출하다.",
+      "choices": [
+        "<u>外[そと]へ 行[い]く</u>",
+        "<u>家[いえ]に 入[はい]る</u>",
+        "<u>ごはを 食[た]べる</u>",
+        "<u>本[ほん]を 読[よ]む</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "出かける는 집밖으로 나간다는 뜻으로 外へ 行く(밖으로 가다)와 의미가 통합니다.",
+      "choice_details_ko": [
+        "外へ 行く는 밖으로 간다는 뜻으로 외출하다와 유사합니다.",
+        "家に 入る는 집에 들어간다는 뜻입니다.",
+        "ごはんを 食べる는 밥을 먹는다는 뜻입니다.",
+        "本を読む는 책을 읽는다는 뜻입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day047-w09",
+      "targetWord": "どっち",
+      "targetReading": "どっち",
+      "targetMeaning": "어느 쪽",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>どっち</u> 】",
+      "translation_ko": "어느 쪽",
+      "choices": [
+        "りんご席[せき]と みかん席[せき]、 <u>どっち</u>が すきですか。",
+        "きのう、 <u>どっち</u>へ いきましたか。",
+        "あした、 <u>どっち</u>を かいますか。",
+        "これは <u>どっち</u>の でんわですか。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "どっち는 두 가지 선택지 중 어느 쪽을 고를 때 사용합니다.",
+      "choice_details_ko": [
+        "사과 자리와 귤 자리 중 어느 쪽을 좋아하는지 묻는 올바른 표현입니다.",
+        "장소를 물을 때는 どこ를 사용하는 것이 자연스럽습니다.",
+        "사물을 특정할 때는 どちら나 무엇인지 묻는 표현이 자연스럽습니다.",
+        "소유를 물을 때는 どちら(어느 쪽의)나 どっち의 소유격 형태가 쓰일 수 있으나 선택지 1이 가장 전형적입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day047-w10",
+      "targetWord": "とても",
+      "targetReading": "とても",
+      "targetMeaning": "매우, 아주",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>とても</u> 】",
+      "translation_ko": "매우, 아주",
+      "choices": [
+        "この りんごは <u>とても</u> おいしいです。",
+        "きょうは <u>とても</u> ありません。",
+        "<u>とても</u> たべません。",
+        "<u>とても</u> いきました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "とても는 정도가 심함을 나타내는 부사로, 형용사 앞에 주로 쓰여 아주/매우를 뜻합니다.",
+      "choice_details_ko": [
+        "사과가 매우 맛있다는 뜻으로 ととても가 바르게 쓰였습니다.",
+        "とても 뒤에는 부정이나 상태 동사가 바로 오지 않고 주로 긍정 형용사나 부사가 옵니다.",
+        "とても 뒤에 단순 부정형이 오는 것은 문맥상 어색합니다.",
+        "완료된 과거 동작에 직접 꾸며주지 않습니다."
+      ]
+    }
+  ]
+}
