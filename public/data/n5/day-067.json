@@ -1,0 +1,380 @@
+{
+  "day": 67,
+  "date": "2026-12-31",
+  "title": "JLPT N5 Day 67 마스터 어휘 퀴즈",
+  "theme": "일상 기초 어휘",
+  "words": [
+    {
+      "id": "day067-w01",
+      "kanji": "七つ",
+      "ruby": "七[なな]つ",
+      "reading": "ななつ",
+      "meaning_ko": "일곱 개",
+      "shinjitai_note": "일본 신자체에서 숫자의 기본 단위 형태를 유지하는 한자입니다.",
+      "example": {
+        "jp_ruby": "リンゴが七[なな]つあります。",
+        "ko": "사과가 일곱 개 있습니다."
+      }
+    },
+    {
+      "id": "day067-w02",
+      "kanji": "鼻",
+      "ruby": "鼻[はな]",
+      "reading": "はな",
+      "meaning_ko": "코",
+      "shinjitai_note": "신체 부위를 나타내는 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "犬[いぬ]は鼻[はな]がいいです。",
+        "ko": "강아지는 코가 좋습니다(후각이 뛰어납니다)."
+      }
+    },
+    {
+      "id": "day067-w03",
+      "kanji": "話",
+      "ruby": "話[はなし]",
+      "reading": "はなし",
+      "meaning_ko": "이야기",
+      "shinjitai_note": "말씀 언(言) 변이 들어가는 기초 명사 한자입니다.",
+      "example": {
+        "jp_ruby": "おもしろい話[はなし]を聞[き]きました。",
+        "ko": "재미있는 이야기를 들었습니다."
+      }
+    },
+    {
+      "id": "day067-w04",
+      "kanji": "話す",
+      "ruby": "話[はな]す",
+      "reading": "はなす",
+      "meaning_ko": "말하다",
+      "shinjitai_note": "이야기 화(話)를 활용하는 1그룹 동사입니다.",
+      "example": {
+        "jp_ruby": "日本[にほん]語[ご]で話[はな]します。",
+        "ko": "일본어로 말합니다."
+      }
+    },
+    {
+      "id": "day067-w05",
+      "kanji": "早い",
+      "ruby": "早[はや]い",
+      "reading": "はやい",
+      "meaning_ko": "이르다, 빠르다 (시간상)",
+      "shinjitai_note": "시간이나 시각이 빠름을 나타내는 형용사입니다.",
+      "example": {
+        "jp_ruby": "朝[あさ]は早[はや]く起[お]きます。",
+        "ko": "아침에는 일찍 일어납니다."
+      }
+    },
+    {
+      "id": "day067-w06",
+      "kanji": "速い",
+      "ruby": "速[はや]い",
+      "reading": "はやい",
+      "meaning_ko": "빠르다 (속도상)",
+      "shinjitai_note": "속도가 빠름을 나타내는 형용사입니다.",
+      "example": {
+        "jp_ruby": "この電[でん]車[しゃ]は速[はや]いです。",
+        "ko": "이 전철은 빠릅니다."
+      }
+    },
+    {
+      "id": "day067-w07",
+      "kanji": "春",
+      "ruby": "春[はる]",
+      "reading": "はる",
+      "meaning_ko": "봄",
+      "shinjitai_note": "계절을 나타내는 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "春[はる]に桜[さくら]が咲[さ]きます。",
+        "ko": "봄에 벚꽃이 핍니다."
+      }
+    },
+    {
+      "id": "day067-w08",
+      "kanji": "ボールペン",
+      "ruby": "ボールペン",
+      "reading": "ボールペン",
+      "meaning_ko": "볼펜",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ボールペンで名前[なまえ]を書[か]きます。",
+        "ko": "볼펜으로 이름을 씁니다."
+      }
+    },
+    {
+      "id": "day067-w09",
+      "kanji": "ほか",
+      "ruby": "ほか",
+      "reading": "ほか",
+      "meaning_ko": "그 외, 다른",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ほかに質問[しつもん]がありますか。",
+        "ko": "그 외에 질문이 있습니까?"
+      }
+    },
+    {
+      "id": "day067-w10",
+      "kanji": "ポケット",
+      "ruby": "ポケット",
+      "reading": "ポケット",
+      "meaning_ko": "주머니, 포켓",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ポケットにハンカチが入[はい]っています。",
+        "ko": "주머니에 손수건이 들어 있습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day067-w01",
+      "targetWord": "七つ",
+      "targetReading": "ななつ",
+      "targetMeaning": "일곱 개",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>七つ</u>のリンゴを食[た]べます。",
+      "translation_ko": "일곱 개의 사과를 먹습니다.",
+      "choices": [
+        "いくつ",
+        "よっつ",
+        "ななつ",
+        "むっつ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "七[なな]つ는 'ななつ'라고 읽으며 '일곱 개'를 뜻합니다.",
+      "choice_details_ko": [
+        "いくつ는 '몇 개'를 뜻합니다.",
+        "よっつ는 '네 개'를 뜻합니다.",
+        "ななつ는 '일곱 개'로 정답입니다.",
+        "むっつ는 '여섯 개'를 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day067-w02",
+      "targetWord": "鼻",
+      "targetReading": "はな",
+      "targetMeaning": "코",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>鼻</u>が痛[いた]いです。",
+      "translation_ko": "코가 아픕니다.",
+      "choices": [
+        "はな",
+        "はね",
+        "ほね",
+        "はた"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "鼻는 'はな'라고 읽으며 '코'를 뜻합니다.",
+      "choice_details_ko": [
+        "は나는 '코'로 정답입니다.",
+        "はね는 '날개'를 뜻합니다.",
+        "ほね는 '뼈'를 뜻합니다.",
+        "はた는 '기(깃발)' 등을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day067-w03",
+      "targetWord": "話",
+      "targetReading": "はなし",
+      "targetMeaning": "이야기",
+      "instruction_ko": "다음 밑줄 친 단어의 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "先生[せんせい]の<u>はなし</u>を聞[き]きます。",
+      "translation_ko": "선생님의 이야기를 듣습니다.",
+      "choices": [
+        "はなし",
+        "読",
+        "しょ",
+        "み"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'이야기'를 뜻하는 한자는 '話'입니다.",
+      "choice_details_ko": [
+        "話는 '이야기'를 뜻하므로 정답입니다.",
+        "読은 '읽다'를 뜻합니다.",
+        "書는 '쓰다'를 뜻합니다.",
+        "見은 '보다'를 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day067-w04",
+      "targetWord": "話す",
+      "targetReading": "はなす",
+      "targetMeaning": "말하다",
+      "instruction_ko": "다음 밑줄 친 단어의 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "友[とも]だちと<u>はなす</u>。",
+      "translation_ko": "친구와 말하다(이야기하다).",
+      "choices": [
+        "がいす",
+        "はなす",
+        "かす",
+        "おす"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'말하다'를 뜻하는 올바른 한자 표기는 '話す'입니다.",
+      "choice_details_ko": [
+        "買す는 잘못된 표기입니다.",
+        "話す는 '말하다'를 뜻하므로 정답입니다.",
+        "貸す는 '빌려주다'를 뜻합니다.",
+        "押す는 '누르다'를 뜻합니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day067-w05",
+      "targetWord": "早い",
+      "targetReading": "はやい",
+      "targetMeaning": "이르다, 빠르다 (시간상)",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きょうは日[にっ]曜[よう]日[び]ですから、（　　）起[お]きません。",
+      "translation_ko": "오늘은 일요일이니까, (일찍) 일어나지 않습니다.",
+      "choices": [
+        "早[はや]く",
+        "速[はや]く",
+        "高[たか]く",
+        "大[おお]きく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시간이 이름(早[はや]い)의 부사형 早[はや]く가 들어가 '일찍'을 나타냅니다.",
+      "choice_details_ko": [
+        "早[はや]く는 '일찍'을 뜻하므로 정답입니다.",
+        "速[はや]く는 속도가 빠름을 뜻하므로 문맥에 맞지 않습니다.",
+        "高[たか]く는 '높게, 비싸게'를 뜻합니다.",
+        "大[おお]きく는 '크게'를 뜻합니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day067-w06",
+      "targetWord": "速い",
+      "targetReading": "はやい",
+      "targetMeaning": "빠르다 (속도상)",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "あの新[しん]干[かん]線[せん]はとても（　　）です。",
+      "translation_ko": "저 신칸센은 아주 (빠릅)니다.",
+      "choices": [
+        "早[はや]い",
+        "速[はや]い",
+        "古[ふる]い",
+        "長[なが]い"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "속도가 빠름을 나타낼 때는 速[はや]い를 사용합니다.",
+      "choice_details_ko": [
+        "早[はや]い는 시간상 이른 것을 뜻합니다.",
+        "速[はや]い는 속도가 빠른 것을 뜻하므로 정답입니다.",
+        "古[ふる]い는 '낡다, 오래되다'를 뜻합니다.",
+        "長[なが]い는 '길다'를 뜻합니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day067-w07",
+      "targetWord": "春",
+      "targetReading": "はる",
+      "targetMeaning": "봄",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "日本[にほん]の<u>春[はる]</u>はきれいです。",
+      "translation_ko": "일본의 봄은 예쁩니다.",
+      "choices": [
+        "夏[なつ]",
+        "秋[あき]",
+        "冬[ふゆ]",
+        "春[はる]の季[き]節[せつ]"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "春[はる]는 '봄'을 뜻하며 '春[はる]の季[き]節[せつ](봄의 계절)'로 바꾸어 표현할 수 있습니다.",
+      "choice_details_ko": [
+        "夏[なつ]는 여름을 뜻합니다.",
+        "秋[あき]는 가을을 뜻합니다.",
+        "冬[ふゆ]는 겨울을 뜻합니다.",
+        "春[はる]の季[き]節[せつ]는 봄의 계절을 뜻하므로 봄과 일맥상통합니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day067-w08",
+      "targetWord": "ボールペン",
+      "targetReading": "ボールペン",
+      "targetMeaning": "볼펜",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>ボールペン</u>で書[か]きます。",
+      "translation_ko": "볼펜으로 씁니다.",
+      "choices": [
+        "えんぴつ",
+        "ノート",
+        "ペン",
+        "つくえ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "ボールペン은 펜의 일종이므로 펜(ペン)으로 바꾸어 표현할 수 있습니다.",
+      "choice_details_ko": [
+        "えんぴつ는 연필을 뜻합니다.",
+        "ノート는 노트를 뜻합니다.",
+        "ペン은 펜을 뜻하며 볼펜을 포괄하는 유사 표현입니다.",
+        "つくえ는 책상을 뜻합니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day067-w09",
+      "targetWord": "ほか",
+      "targetReading": "ほか",
+      "targetMeaning": "그 외, 다른",
+      "instruction_ko": "제시어 【 <u>ほか</u> 】가 문법적으로 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "ほか",
+      "translation_ko": "제시어: 그 외",
+      "choices": [
+        "<u>ほか</u>の人[ひと]が来[き]ました。",
+        "<u>ほか</u>を食[た]べます。",
+        "<u>ほか</u>へ行[い]きます。",
+        "おいしい<u>ほか</u>です。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'ほかの + 명사' 형태로 '다른 사람'이라는 의미로 바르게 사용되었습니다.",
+      "choice_details_ko": [
+        "ほかの人[ひと]로 명사를 수식하는 올바른 용법입니다.",
+        "ほかが 목적어로 쓰이는 형태는 어색합니다.",
+        "ほかへ行[い]きます는 '다른 곳으로 갑니다'라는 뜻으로 ほか ni 에 가깝게 쓰입니다.",
+        "おいしいほか입니다는 문법에 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day067-w10",
+      "targetWord": "ポケット",
+      "targetReading": "ポケット",
+      "targetMeaning": "주머니, 포켓",
+      "instruction_ko": "제시어 【 <u>ポケット</u> 】가 문법적으로 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "ポケット",
+      "translation_ko": "제시어: 주머니",
+      "choices": [
+        "<u>ポケット</u>に入[い]れます。",
+        "<u>ポケット</u>を読[よ]みます。",
+        "<u>ポケット</u>を飲[の]みます。",
+        "<u>ポケット</u>を走[は]走[はし]ります。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "주머니에 넣는다는 의미로 'ポケットに入[い]れます'가 올바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "ポケットに入[い]れます는 '주머니에 넣습니다'로 올바른 표현입니다.",
+        "주머니를 읽을 수 없습니다.",
+        "주머니를 마실 수 없습니다.",
+        "주머니를 달릴 수 없습니다."
+      ]
+    }
+  ]
+}

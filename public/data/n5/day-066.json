@@ -1,0 +1,380 @@
+{
+  "day": 66,
+  "date": "2026-12-31",
+  "title": "JLPT N5 Day 66 복습 퀴즈",
+  "theme": "일상 생활과 주변 환경",
+  "words": [
+    {
+      "id": "day066-w01",
+      "kanji": "建物",
+      "ruby": "建[た]物[もの]",
+      "reading": "たてもの",
+      "meaning_ko": "건물",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "あの 建[た]物[もの]は 大[おお]きいです。",
+        "ko": "저 건물은 큽니다."
+      }
+    },
+    {
+      "id": "day066-w02",
+      "kanji": "中",
+      "ruby": "中[なか]",
+      "reading": "なか",
+      "meaning_ko": "안, 속, 가운데",
+      "shinjitai_note": "상용한자이며 형태 변화가 없습니다.",
+      "example": {
+        "jp_ruby": "箱[はこ]の 中[なか]に 何[なに]が ありますか。",
+        "ko": "상자 안에 무엇이 있습니까?"
+      }
+    },
+    {
+      "id": "day066-w03",
+      "kanji": "長い",
+      "ruby": "長[なが]い",
+      "reading": "ながい",
+      "meaning_ko": "길다",
+      "shinjitai_note": "상용한자 '長'의 형용사 활용입니다.",
+      "example": {
+        "jp_ruby": "この ペンは 長[なが]いです。",
+        "ko": "이 펜은 깁니다."
+      }
+    },
+    {
+      "id": "day066-w04",
+      "kanji": "鳴く",
+      "ruby": "鳴[な]く",
+      "reading": "なく",
+      "meaning_ko": "(동물이) 울다",
+      "shinjitai_note": "새나 동물 등의 울음소리에 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "鳥[とり]が 木[き]の 上[うえ]で 鳴[な]いています。",
+        "ko": "새가 나무 위에서 울고 있습니다."
+      }
+    },
+    {
+      "id": "day066-w05",
+      "kanji": "無くす",
+      "ruby": "無[な]くす",
+      "reading": "なくす",
+      "meaning_ko": "잃어버리다",
+      "shinjitai_note": "물건을 잃어버릴 때 사용하는 동사입니다.",
+      "example": {
+        "jp_ruby": "財布[さいふ]を 無[な]くしました。",
+        "ko": "지갑을 잃어버렸습니다."
+      }
+    },
+    {
+      "id": "day066-w06",
+      "kanji": "夏",
+      "ruby": "夏[なつ]",
+      "reading": "なつ",
+      "meaning_ko": "여름",
+      "shinjitai_note": "계절을 나타내는 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "日本[にほん]の 夏[なつ]は 暑[あつ]いです。",
+        "ko": "일본의 여름은 덥습니다."
+      }
+    },
+    {
+      "id": "day066-w07",
+      "kanji": "夏休み",
+      "ruby": "夏休[なつやす]み",
+      "reading": "なつやすみ",
+      "meaning_ko": "여름방학, 여름휴가",
+      "shinjitai_note": "'夏'와 '休'가 결합된 복합 명사입니다.",
+      "example": {
+        "jp_ruby": "夏休[なつやす]みに 海[うみ]へ 行[い]きます。",
+        "ko": "여름방학에 바다로 갑니다."
+      }
+    },
+    {
+      "id": "day066-w08",
+      "kanji": "ノート",
+      "ruby": "ノート",
+      "reading": "ノート",
+      "meaning_ko": "노트, 공책",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ノートに 名前[なまえ]を 書[か]いてください。",
+        "ko": "노트에 이름을 적어 주세요."
+      }
+    },
+    {
+      "id": "day066-w09",
+      "kanji": "パーティー",
+      "ruby": "パーティー",
+      "reading": "パーティー",
+      "meaning_ko": "파티",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "今夜[こんや]は 友[とも]だちの 家[いえ]で パーティーを します。",
+        "ko": "오늘 밤은 친구 집에서 파티를 합니다."
+      }
+    },
+    {
+      "id": "day066-w10",
+      "kanji": "はい",
+      "ruby": "はい",
+      "reading": "はい",
+      "meaning_ko": "네, 예",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "はい、わかりました。",
+        "ko": "네, 알겠습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day066-w01",
+      "targetWord": "建物",
+      "targetReading": "たてもの",
+      "targetMeaning": "건물",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "あそこに 新[あたら]しい <u>建物</u>が あります。",
+      "translation_ko": "저기에 새 건물이 있습니다.",
+      "choices": [
+        "たてもの",
+        "たもの",
+        "たてものか",
+        "たてうり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「建物」는 '건물'을 뜻하며 'たてもの'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답입니다.",
+        "오답입니다. 'たもの'는 올바른 읽기가 아닙니다.",
+        "오답입니다. 글자수가 잘못 되었습니다.",
+        "오답입니다. 다른 단어의 읽기입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day066-w02",
+      "targetWord": "中",
+      "targetReading": "なか",
+      "targetMeaning": "안, 속, 가운데",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "かばんの <u>中</u>に 本[ほん]が あります。",
+      "translation_ko": "가방 안에 책이 있습니다.",
+      "choices": [
+        "うえ",
+        "なか",
+        "した",
+        "そと"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「中」는 '안'을 뜻하며 'なか'라고 읽습니다.",
+      "choice_details_ko": [
+        "오답입니다. 'うえ'는 위를 뜻합니다.",
+        "정답입니다.",
+        "오답입니다. 'した'는 아래를 뜻합니다.",
+        "오답입니다. 'そと'는 밖을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day066-w03",
+      "targetWord": "長い",
+      "targetReading": "ながい",
+      "targetMeaning": "길다",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "この えんぴつは <u>ながい</u>です。",
+      "translation_ko": "이 연필은 깁니다.",
+      "choices": [
+        "みじかい",
+        "ながい",
+        "あかるい",
+        "つよい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘길다’를 뜻하는 형용사는 「長い」입니다.",
+      "choice_details_ko": [
+        "오답입니다. '短い'는 짧다는 뜻입니다.",
+        "정답입니다.",
+        "오답입니다. '明るい'는 밝다는 뜻입니다.",
+        "오답입니다. '強い'는 강하다는 뜻입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day066-w04",
+      "targetWord": "鳴く",
+      "targetReading": "なく",
+      "targetMeaning": "(동물이) 울다",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "いぬが <u>なく</u>こえが 聞[き]こえます。",
+      "translation_ko": "개가 짖는(우는) 소리가 들립니다.",
+      "choices": [
+        "なくす",
+        "なく",
+        "なぐ",
+        "ぬぐ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "동물의 울음소리를 나타낼 때는 「鳴く」를 씁니다.",
+      "choice_details_ko": [
+        "오답입니다. '無くす'는 잃어버리다라는 뜻입니다.",
+        "정답입니다.",
+        "오답입니다. 올바른 활용이 아닙니다.",
+        "오답입니다. '脱ぐ'는 옷을 벗다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day066-w05",
+      "targetWord": "無くす",
+      "targetReading": "なくす",
+      "targetMeaning": "잃어버리다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きっぷを （　　）しまいました。",
+      "translation_ko": "표를 잃어버렸습니다.",
+      "choices": [
+        "買[か]って",
+        "見[み]て",
+        "無[な]くして",
+        "食[た]べて"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "표를 '잃어버렸다'는 의미가 되어야 하므로 「無くして」(~て 형태)가 정답입니다.",
+      "choice_details_ko": [
+        "오답입니다. '買って'는 사서라는 뜻입니다.",
+        "오답입니다. '見て'는 보고라는 뜻입니다.",
+        "정답입니다.",
+        "오답입니다. '食べて'는 먹고라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day066-w06",
+      "targetWord": "夏",
+      "targetReading": "なつ",
+      "targetMeaning": "여름",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "（　　）に プールへ 行[い]きます。",
+      "translation_ko": "여름에 수영장에 갑니다.",
+      "choices": [
+        "春[はる]",
+        "夏[なつ]",
+        "秋[あき]",
+        "冬[ふゆ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "수영장에 가는 계절로는 '여름'인 「夏」가 적절합니다.",
+      "choice_details_ko": [
+        "오답입니다. '春'은 봄입니다.",
+        "정답입니다.",
+        "오답입니다. '秋'는 가을입니다.",
+        "오답입니다. '冬'은 겨울입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day066-w07",
+      "targetWord": "夏休み",
+      "targetReading": "なつやすみ",
+      "targetMeaning": "여름방학, 여름휴가",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>夏休[なつやす]み</u>に りょこうを します。",
+      "translation_ko": "여름방학에 여행을 합니다.",
+      "choices": [
+        "冬休[ふゆやす]み",
+        "夏[なつ]の 日[ひ]",
+        "休[やす]みの日[ひ]",
+        "夏休[なつやす]み"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "밑줄 친 '夏休み'와 동일한 단어를 고르는 문제입니다.",
+      "choice_details_ko": [
+        "오답입니다. '冬休み'는 겨울방학입니다.",
+        "오답입니다. '夏の日'는 여름의 날입니다.",
+        "오답입니다. '休みの日'는 쉬는 날입니다.",
+        "정답입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day066-w08",
+      "targetWord": "ノート",
+      "targetReading": "ノート",
+      "targetMeaning": "노트, 공책",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>ノート</u>に えを かきます。",
+      "translation_ko": "노트에 그림을 그립니다.",
+      "choices": [
+        "ほん",
+        "ノート",
+        "えぴん",
+        "つくえ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "밑줄 친 'ノート(노트)'와 같은 의미의 외래어 표기입니다.",
+      "choice_details_ko": [
+        "오답입니다. 'ほん'은 책입니다.",
+        "정답입니다.",
+        "오답입니다. 존재하지 않는 단어입니다.",
+        "오답입니다. 'つくえ'는 책상입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day066-w09",
+      "targetWord": "パーティー",
+      "targetReading": "パーティー",
+      "targetMeaning": "파티",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>パーティー</u> 】",
+      "translation_ko": "파티",
+      "choices": [
+        "きょうは たのしい <u>パーティー</u>を します。",
+        "<u>パーティー</u>を ごはんから たべます。",
+        "いすに <u>パーティー</u>が あります。",
+        "<u>パーティー</u>を よんで ください。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'즐거운 파티를 합니다'라는 표현이므로 1번 예문이 자연스럽습니다.",
+      "choice_details_ko": [
+        "정답입니다.",
+        "오답입니다. 파티를 밥부터 먹는다는 표현은 어색합니다.",
+        "오답입니다. 의자에 파티가 있다는 것은 의미가 통하지 않습니다.",
+        "오답입니다. 파티를 읽어 달라는 표현은 어색합니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day066-w10",
+      "targetWord": "はい",
+      "targetReading": "はい",
+      "targetMeaning": "네, 예",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>はい</u> 】",
+      "translation_ko": "네",
+      "choices": [
+        "<u>はい</u>、きょうは さむいです。",
+        "<u>はい</u>を みずで のみます。",
+        "くるまに <u>はい</u>を のります。",
+        "えきで <u>はい</u>を かいました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "상대방의 물음에 대답할 때 쓰는 '네'의 의미로 「はい、きょうは さむいです。」가 올바릅니다.",
+      "choice_details_ko": [
+        "정답입니다.",
+        "오답입니다. '네'를 물과 함께 마실 수 없습니다.",
+        "오답입니다. 문법과 의미가 맞지 않습니다.",
+        "오답입니다. '네'를 역에서 살 수 없습니다."
+      ]
+    }
+  ]
+}
