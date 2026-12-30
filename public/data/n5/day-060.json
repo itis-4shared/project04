@@ -1,0 +1,380 @@
+{
+  "day": 60,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 60 복습 퀴즈",
+  "theme": "생활과 주변 환경",
+  "words": [
+    {
+      "id": "day060-w01",
+      "kanji": "村",
+      "ruby": "村[むら]",
+      "reading": "むら",
+      "meaning_ko": "마을",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この 村[むら]は とても 静[しず]かです。",
+        "ko": "이 마을은 아주 조용합니다."
+      }
+    },
+    {
+      "id": "day060-w02",
+      "kanji": "目",
+      "ruby": "目[め]",
+      "reading": "め",
+      "meaning_ko": "눈",
+      "shinjitai_note": "신체 부위를 나타내는 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "目[め]が 痛[いた]いです。",
+        "ko": "눈이 아픕니다."
+      }
+    },
+    {
+      "id": "day060-w03",
+      "kanji": "眼鏡",
+      "ruby": "眼鏡[めがね]",
+      "reading": "めがね",
+      "meaning_ko": "안경",
+      "shinjitai_note": "두 글자 모두 일상생활에서 자주 쓰이는 한자입니다.",
+      "example": {
+        "jp_ruby": "新[あたら]しい 眼鏡[めがね]を 買[か]いました。",
+        "ko": "새 안경을 샀습니다."
+      }
+    },
+    {
+      "id": "day060-w04",
+      "kanji": "もう一度",
+      "ruby": "もう一[いち]度[ど]",
+      "reading": "もういちど",
+      "meaning_ko": "다시 한 번",
+      "shinjitai_note": "숫자 '一'과 '度'가 결합된 표현입니다.",
+      "example": {
+        "jp_ruby": "もう 一[いち]度[ど] 言[い]ってください。",
+        "ko": "다시 한 번 말씀해 주세요."
+      }
+    },
+    {
+      "id": "day060-w05",
+      "kanji": "木曜日",
+      "ruby": "木曜[もくよう]日[び]",
+      "reading": "もくようび",
+      "meaning_ko": "목요일",
+      "shinjitai_note": "요일을 나타내는 기초 한자어입니다.",
+      "example": {
+        "jp_ruby": "明日[あした]は 木曜[もくよう]日[び]です。",
+        "ko": "내일은 목요일입니다."
+      }
+    },
+    {
+      "id": "day060-w06",
+      "kanji": "持つ",
+      "ruby": "持[も]つ",
+      "reading": "もつ",
+      "meaning_ko": "가지다, 들다",
+      "shinjitai_note": "1그룹 동사로 활용되는 한자입니다.",
+      "example": {
+        "jp_ruby": "重[おも]い 荷物[にもつ]を 持[も]っています。",
+        "ko": "무거운 짐을 들고 있습니다."
+      }
+    },
+    {
+      "id": "day060-w07",
+      "kanji": "物",
+      "ruby": "物[もの]",
+      "reading": "もの",
+      "meaning_ko": "물건",
+      "shinjitai_note": "사물을 뜻하는 기본 한자입니다.",
+      "example": {
+        "jp_ruby": "店[みせ]で 物[もの]を 見[み]ます。",
+        "ko": "가게에서 물건을 봅니다."
+      }
+    },
+    {
+      "id": "day060-w08",
+      "kanji": "門",
+      "ruby": "門[もん]",
+      "reading": "もん",
+      "meaning_ko": "문",
+      "shinjitai_note": "출입구를 뜻하는 한자입니다.",
+      "example": {
+        "jp_ruby": "学校[がっこう]の 門[もん]の 前[まえ]です。",
+        "ko": "학교 문 앞입니다."
+      }
+    },
+    {
+      "id": "day060-w09",
+      "kanji": "問題",
+      "ruby": "問[もん]題[だい]",
+      "reading": "もんだい",
+      "meaning_ko": "문제",
+      "shinjitai_note": "시험이나 상황의 문제를 뜻하는 한자입니다.",
+      "example": {
+        "jp_ruby": "この 問題[もんだい]は 簡単[かんたん]です。",
+        "ko": "이 문제는 간단합니다."
+      }
+    },
+    {
+      "id": "day060-w10",
+      "kanji": "八百屋",
+      "ruby": "八百屋[やおや]",
+      "reading": "やおや",
+      "meaning_ko": "채소가게",
+      "shinjitai_note": "독특한 음독과 훈독이 결합된 상점 이름입니다.",
+      "example": {
+        "jp_ruby": "八百屋[やおや]で 野菜[やさい]を 買[か]います。",
+        "ko": "채소가게에서 채소를 삽니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day060-w01",
+      "targetWord": "村",
+      "targetReading": "むら",
+      "targetMeaning": "마을",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "この <u>村</u>は とても 小[ちい]さいです。",
+      "translation_ko": "이 마을은 아주 작습니다.",
+      "choices": [
+        "まち",
+        "むら",
+        "くに",
+        "いえ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「村」는 '마을'을 뜻하며 「むら」라고 읽습니다.",
+      "choice_details_ko": [
+        "1. まち (도시, 거리)",
+        "2. むら (마을 - 정답)",
+        "3. くに (나라)",
+        "4. いえ (집)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day060-w02",
+      "targetWord": "目",
+      "targetReading": "め",
+      "targetMeaning": "눈",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "猫[ねこ]の <u>目</u>が きれいです。",
+      "translation_ko": "고양이 눈이 예쁩니다.",
+      "choices": [
+        "みみ",
+        "はな",
+        "め",
+        "くち"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "「目」는 '눈'을 뜻하며 「め」라고 읽습니다.",
+      "choice_details_ko": [
+        "1. みみ (귀)",
+        "2. はな (코)",
+        "3. め (눈 - 정답)",
+        "4. くち (입)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day060-w03",
+      "targetWord": "眼鏡",
+      "targetReading": "めがね",
+      "targetMeaning": "안경",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "机[つくえ]の 上[うえ]に <u>めがね</u>が あります。",
+      "translation_ko": "책상 위에 안경이 있습니다.",
+      "choices": [
+        "くつした",
+        "めがね",
+        "ぼうし",
+        "てぶくろ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「めがね」는 한자로 「眼鏡」라고 씁니다.",
+      "choice_details_ko": [
+        "1. くつした (양말)",
+        "2. めがね (안경 - 정답)",
+        "3. ぼうし (모자)",
+        "4. てぶくろ (장갑)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day060-w04",
+      "targetWord": "もう一度",
+      "targetReading": "もういちど",
+      "targetMeaning": "다시 한 번",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "<u>もういちど</u> おねがいします。",
+      "translation_ko": "다시 한 번 부탁합니다.",
+      "choices": [
+        "いちど",
+        "もういちど",
+        "こんど",
+        "まいど"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「もういちど」는 「もう一度」라고 씁니다.",
+      "choice_details_ko": [
+        "1. いちど (한 번)",
+        "2. もういちど (다시 한 번 - 정답)",
+        "3. こんど (이번에, 다음)",
+        "4. まいど (매번)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day060-w05",
+      "targetWord": "木曜日",
+      "targetReading": "もくようび",
+      "targetMeaning": "목요일",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "水曜日[すいようび]の 次[つぎ]は （　　） です。",
+      "translation_ko": "수요일 다음은 (목요일)입니다.",
+      "choices": [
+        "火曜日[かようび]",
+        "木曜日[もくようび]",
+        "金曜日[きんようび]",
+        "月曜日[げつようび]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "수요일(水曜日) 다음 요일은 목요일(木曜日)입니다.",
+      "choice_details_ko": [
+        "1. 화요일",
+        "2. 목요일 (정답)",
+        "3. 금요일",
+        "4. 월요일"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day060-w06",
+      "targetWord": "持つ",
+      "targetReading": "もつ",
+      "targetMeaning": "가지다, 들다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "傘[かさ]を （　　） 行[い]きます。",
+      "translation_ko": "우산을 (가지고) 갑니다.",
+      "choices": [
+        "持[も]って",
+        "言[い]って",
+        "見[み]て",
+        "入[はい]って"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "우산을 '들고/가지고' 가는 것이므로 「持って」가 알맞습니다.",
+      "choice_details_ko": [
+        "1. 가지고 (정답)",
+        "2. 말하고",
+        "3. 보고",
+        "4. 들어가고"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day060-w07",
+      "targetWord": "物",
+      "targetReading": "もの",
+      "targetMeaning": "물건",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "大切[たいせつ]な <u>物[もの]</u>を 失[うしな]いました。",
+      "translation_ko": "소중한 물건을 잃어버렸습니다.",
+      "choices": [
+        "品物[しなもの]",
+        "建物[たてもの]",
+        "果物[くだもの]",
+        "動物[どうぶつ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「物」는 '물건'을 뜻하며 「品物」와 유의어 관계입니다.",
+      "choice_details_ko": [
+        "1. 상품, 물건 (정답)",
+        "2. 건물",
+        "3. 과일",
+        "4. 동물"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day060-w08",
+      "targetWord": "門",
+      "targetReading": "もん",
+      "targetMeaning": "문",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "公園[こうえん]の <u>門[もん]</u>が 閉[し]まっています。",
+      "translation_ko": "공원 문이 닫혀 있습니다.",
+      "choices": [
+        "窓[まど]",
+        "出入口[でいりぐち]",
+        "部屋[へや]",
+        "机[つくえ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「門」은 드나드는 곳인 「出入口(출입구)」와 유사한 의미로 쓰입니다.",
+      "choice_details_ko": [
+        "1. 창문",
+        "2. 출입구 (정답)",
+        "3. 방",
+        "4. 책상"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day060-w09",
+      "targetWord": "問題",
+      "targetReading": "もんだい",
+      "targetMeaning": "문제",
+      "instruction_ko": "제시된 단어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>問[もん]題[だい]</u> 】",
+      "translation_ko": "제시어: 문제",
+      "choices": [
+        "この <u>問題[もんだい]</u>は 難[むずか]しいです。",
+        "あした <u>問題[もんだい]</u>を 食[た]べます。",
+        "新[あたら]しい <u>問題[もんだい]</u>を 穿[は]きます。",
+        "きれいに <u>問題[もんだい]</u>を 読[よ]みます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "문제는 어렵거나 쉽다고 표현하므로 1번 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "1. 이 문제는 어렵습니다. (정답)",
+        "2. 내일 문제를 먹습니다. (오답)",
+        "3. 새 문제를 입습니다. (오답)",
+        "4. 깨끗하게 문제를 읽습니다. (어색함)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day060-w10",
+      "targetWord": "八百屋",
+      "targetReading": "やおや",
+      "targetMeaning": "채소가게",
+      "instruction_ko": "제시된 단어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>八[はっ]百[百]屋[や]</u> 】",
+      "translation_ko": "제시어: 채소가게",
+      "choices": [
+        "<u>八百屋[やおや]</u>で トマトを 買[か]います。",
+        "<u>八百屋[やおや]</u>で 本[ほん]を 読[よ]みます。",
+        "<u>八百屋[やおや]</u>へ 電車[でんしゃ]で 行[い]きます。",
+        "<u>八百屋[やおや]</u>を きれいに 洗[あら]います。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "채소가게(八百屋)에서는 채소나 과일을 사므로 1번이 바른 표현입니다.",
+      "choice_details_ko": [
+        "1. 채소가게에서 토마토를 삽니다. (정답)",
+        "2. 채소가게에서 책을 읽습니다. (오답)",
+        "3. 채소가게로 전차를 타고 갑니다. (가게 이동으로는 어색함)",
+        "4. 채소가게를 깨끗이 씻습니다. (오답)"
+      ]
+    }
+  ]
+}

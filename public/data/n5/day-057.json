@@ -1,0 +1,380 @@
+{
+  "day": 57,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 57 복습 퀴즈",
+  "theme": "기초 필수 어휘 10선",
+  "words": [
+    {
+      "id": "day057-w01",
+      "kanji": "タクシー",
+      "ruby": "タクシー",
+      "reading": "タクシー",
+      "meaning_ko": "택시",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "えきからタクシーにのります。",
+        "ko": "역에서 택시를 탑니다."
+      }
+    },
+    {
+      "id": "day057-w02",
+      "kanji": "字引",
+      "ruby": "字[じ]引[びき]",
+      "reading": "じびき",
+      "meaning_ko": "자전, 사전",
+      "shinjitai_note": "일본 신자체와 정자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "これはあたらしい字[じ]引[びき]です。",
+        "ko": "이것은 새로운 사전입니다."
+      }
+    },
+    {
+      "id": "day057-w03",
+      "kanji": "自分",
+      "ruby": "自[じ]分[ぶん]",
+      "reading": "じぶん",
+      "meaning_ko": "자기, 자신",
+      "shinjitai_note": "일본 신자체와 정자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "それは自[じ]分[ぶん]のいすです。",
+        "ko": "그것은 내(자신) 의자입니다."
+      }
+    },
+    {
+      "id": "day057-w04",
+      "kanji": "閉まる",
+      "ruby": "閉[し]まる",
+      "reading": "しまる",
+      "meaning_ko": "닫히다, 잠기다",
+      "shinjitai_note": "일본 신자체 '閉'는 문짝을 뜻하는 '門' 아래에 '才' 형태를 취하는 구조입니다.",
+      "example": {
+        "jp_ruby": "ドアが閉[し]まります。",
+        "ko": "문이 닫힙니다."
+      }
+    },
+    {
+      "id": "day057-w05",
+      "kanji": "締める",
+      "ruby": "締[し]める",
+      "reading": "しめる",
+      "meaning_ko": "매다, 죄다",
+      "shinjitai_note": "실을 뜻하는 糸 변에 帝를 결합한 신자체 한자입니다.",
+      "example": {
+        "jp_ruby": "ネクタイを締[し]めます。",
+        "ko": "넥타이를 맵니다."
+      }
+    },
+    {
+      "id": "day057-w06",
+      "kanji": "閉める",
+      "ruby": "閉[し]める",
+      "reading": "しめる",
+      "meaning_ko": "(문을) 닫다",
+      "shinjitai_note": "자동사 '閉まる'와 대조되는 타동사 표현입니다.",
+      "example": {
+        "jp_ruby": "まどを閉[し]めてください。",
+        "ko": "창문을 닫아 주세요."
+      }
+    },
+    {
+      "id": "day057-w07",
+      "kanji": "写真",
+      "ruby": "写[しゃ]真[しん]",
+      "reading": "しゃしん",
+      "meaning_ko": "사진",
+      "shinjitai_note": "일본 신자체와 정자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "ここで写[しゃ]真[しん]をとります。",
+        "ko": "여기서 사진을 찍습니다."
+      }
+    },
+    {
+      "id": "day057-w08",
+      "kanji": "十",
+      "ruby": "十[じゅう]",
+      "reading": "じゅう",
+      "meaning_ko": "십, 열",
+      "shinjitai_note": "숫자 10을 나타내는 기초 한자입니다.",
+      "example": {
+        "jp_ruby": "りんごが十[じゅう]個[こ]あります。",
+        "ko": "사과가 10개 있습니다."
+      }
+    },
+    {
+      "id": "day057-w09",
+      "kanji": "たて",
+      "ruby": "たて",
+      "reading": "たて",
+      "meaning_ko": "세로, 높이",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "このかみはたてが長[なが]いです。",
+        "ko": "이 종이는 세로가 깁니다."
+      }
+    },
+    {
+      "id": "day057-w10",
+      "kanji": "たばこ",
+      "ruby": "たばこ",
+      "reading": "たばこ",
+      "meaning_ko": "담배",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ここでたばこをすいます。",
+        "ko": "여기서 담배를 피웁니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day057-w01",
+      "targetWord": "タクシー",
+      "targetReading": "タクシー",
+      "targetMeaning": "택시",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "まいにち<u>タクシー</u>にのります。",
+      "translation_ko": "매일 택시에 탑니다.",
+      "choices": [
+        "くるま",
+        "じてんしゃ",
+        "バス",
+        "ひこうき"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "タクシー(택시)는 네 바퀴로 달리는 대중교통 수단인 バス(버스)와 계통상 가깝게 묶이는 교통 수단 표현입니다.",
+      "choice_details_ko": [
+        "くるまは 자동차를 뜻합니다.",
+        "じてんしゃ는 자전거를 뜻합니다.",
+        "バス는 버스를 뜻하며 택시와 같은 교통 수단입니다.",
+        "ひこうき는 비행기를 뜻합니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day057-w02",
+      "targetWord": "字引",
+      "targetReading": "じびき",
+      "targetMeaning": "자전, 사전",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この<u>字引</u>はべんりです。",
+      "translation_ko": "이 사전에 편리합니다.",
+      "choices": [
+        "じびき",
+        "じぶん",
+        "しゃしん",
+        "じゅう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "字引은 'じびき'라고 읽습니다.",
+      "choice_details_ko": [
+        "じびき가 올바른 읽기입니다.",
+        "じぶんは '自分'을 뜻합니다.",
+        "しゃしんは '写真'을 뜻합니다.",
+        "じゅう는 '十'을 뜻합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day057-w03",
+      "targetWord": "自分",
+      "targetReading": "じぶん",
+      "targetMeaning": "자기, 자신",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "それは<u>自分</u>のノートです。",
+      "translation_ko": "그것은 자신의 공책입니다.",
+      "choices": [
+        "じびき",
+        "じぶん",
+        "しゃしん",
+        "じゅう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "自分은 'じぶん'이라고 읽습니다.",
+      "choice_details_ko": [
+        "じびき는 '字引'을 뜻합니다.",
+        "じぶん이 올바른 읽기입니다.",
+        "しゃしんは '写真'을 뜻합니다.",
+        "じゅう는 '十'을 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day057-w04",
+      "targetWord": "閉まる",
+      "targetReading": "しまる",
+      "targetMeaning": "닫히다, 잠기다",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 적은 것을 고르세요.",
+      "prompt_ruby": "みせのドアが（<u>しまる</u>）。",
+      "translation_ko": "가게 문이 닫히다.",
+      "choices": [
+        "しまる",
+        "しめる",
+        "ひらく",
+        "うつす"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "자동사 '닫히다'는 '閉まる'로 씁니다.",
+      "choice_details_ko": [
+        "閉まる가 올바른 표기입니다.",
+        "閉める는 문을 닫는 타동사입니다.",
+        "ひらく는 열다를 뜻하는 동사입니다.",
+        "写す는 베끼거나 찍는 동사입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day057-w05",
+      "targetWord": "締める",
+      "targetReading": "しめる",
+      "targetMeaning": "매다, 죄다",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 적은 것을 고르세요.",
+      "prompt_ruby": "ネクタイを（<u>しめる</u>）。",
+      "translation_ko": "넥타이를 매다.",
+      "choices": [
+        "しまる",
+        "しめる",
+        "あける",
+        "かく"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "넥타이를 매는 행위는 '締める'를 사용합니다.",
+      "choice_details_ko": [
+        "閉まる는 자동사 닫히다입니다.",
+        "締める가 올바른 표기입니다.",
+        "開ける는 열다입니다.",
+        "書く는 글을 쓰다입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day057-w06",
+      "targetWord": "閉める",
+      "targetReading": "しめる",
+      "targetMeaning": "(문을) 닫다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "さむいから、まどを（　　）ください。",
+      "translation_ko": "추우니까 창문을 닫아 주세요.",
+      "choices": [
+        "閉[し]める",
+        "締[し]める",
+        "開[あ]ける",
+        "見[み]る"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "창문을 닫는 행위이므로 타동사 '閉める'가 정답입니다.",
+      "choice_details_ko": [
+        "閉める가 올바른 문맥 표현입니다.",
+        "締める는 넥타이 등을 맬 때 씁니다.",
+        "開ける는 열다라는 뜻입니다.",
+        "見る는 보다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day057-w07",
+      "targetWord": "写真",
+      "targetReading": "しゃしん",
+      "targetMeaning": "사진",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ここで、きれいな（　　）をとります。",
+      "translation_ko": "여기서 예쁜 사진을 찍습니다.",
+      "choices": [
+        "写[しゃ]真[しん]",
+        "字[じ]引[びき]",
+        "自[じ]分[ぶん]",
+        "本[ほん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사진을 찍다라는 표현은 '写真を撮る'이므로 '写真'이 알맞습니다.",
+      "choice_details_ko": [
+        "写真이 올바른 문맥 표현입니다.",
+        "字引는 사전입니다.",
+        "自分은 자기 자신입니다.",
+        "本은 책입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day057-w08",
+      "targetWord": "十",
+      "targetReading": "じゅう",
+      "targetMeaning": "십, 열",
+      "instruction_ko": "밑줄 친 숫자와 같은 값을 나타내는 것을 고르세요.",
+      "prompt_ruby": "りんごが<u>十[じゅう]</u>個[こ]あります。",
+      "translation_ko": "사과가 10개 있습니다.",
+      "choices": [
+        "五[ご]",
+        "六[ろく]",
+        "十[じゅう]",
+        "百[ひゃく]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "十은 숫자 10(じゅう)을 의미합니다.",
+      "choice_details_ko": [
+        "五는 5입니다.",
+        "六은 6입니다.",
+        "十이 올바른 일치 표현입니다.",
+        "百은 100입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day057-w09",
+      "targetWord": "たて",
+      "targetReading": "たて",
+      "targetMeaning": "세로, 높이",
+      "instruction_ko": "제시어의 의미와 용법이 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>たて</u> 】",
+      "translation_ko": "세로",
+      "choices": [
+        "このかみは<u>たて</u>が長[なが]いです。",
+        "まいにち<u>たて</u>をのみます。",
+        "あした<u>たて</u>を買[か]います。",
+        "ここで<u>たて</u>をよみます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "たて(세로)는 '이 종이는 세로가 깁니다'라는 문장처럼 크기나 방향을 나타낼 때 올바르게 사용됩니다.",
+      "choice_details_ko": [
+        "세로가 길다는 올바른 용법입니다.",
+        "마시지 않는 명사이므로 오답입니다.",
+        "사지 않는 명사이므로 오답입니다.",
+        "읽지 않는 명사이므로 오답입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day057-w10",
+      "targetWord": "たばこ",
+      "targetReading": "たばこ",
+      "targetMeaning": "담배",
+      "instruction_ko": "제시어의 의미와 용법이 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>たばこ</u> 】",
+      "translation_ko": "담배",
+      "choices": [
+        "ここで<u>たばこ</u>をすいます。",
+        "いすで<u>たばこ</u>をよみます。",
+        "あした<u>たて</u>ものをたべます。",
+        "かばんから<u>たばこ</u>をかきます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "담배는 피우다(すう)라는 동사와 함께 쓰이므로 첫 번째 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "담배를 피우다라는 올바른 문맥입니다.",
+        "읽는 대상이 아니므로 오답입니다.",
+        "먹는 대상이 아니므로 오답입니다.",
+        "쓰는 대상이 아니므로 오답입니다."
+      ]
+    }
+  ]
+}

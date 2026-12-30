@@ -1,0 +1,380 @@
+{
+  "day": 61,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 61 마스터 어휘 및 복습 퀴즈",
+  "theme": "일상 생활과 시간 표현",
+  "words": [
+    {
+      "id": "day061-w01",
+      "kanji": "昨夜",
+      "ruby": "昨[ゆう]夜[べ]",
+      "reading": "ゆうべ",
+      "meaning_ko": "어젯밤, 지난밤",
+      "shinjitai_note": "일본 신자체에서 어젯밤 昨夜(さくや) 등으로도 쓰이며, ゆうべ는 관용적인 읽기입니다.",
+      "example": {
+        "jp_ruby": "昨[ゆう]夜[べ]、本[ほん]を読[よ]みました。",
+        "ko": "어젯밤 책을 읽었습니다."
+      }
+    },
+    {
+      "id": "day061-w02",
+      "kanji": "有名",
+      "ruby": "有[ゆう]名[めい]",
+      "reading": "ゆうめい",
+      "meaning_ko": "유명함",
+      "shinjitai_note": "통상적인 한자 형태를 그대로 유지합니다.",
+      "example": {
+        "jp_ruby": "ここは有[ゆう]名[めい]な所[ところ]です。",
+        "ko": "여기는 유명한 곳입니다."
+      }
+    },
+    {
+      "id": "day061-w03",
+      "kanji": "雪",
+      "ruby": "雪[ゆき]",
+      "reading": "ゆき",
+      "meaning_ko": "눈",
+      "shinjitai_note": "상용한자 '雪'는 비우(雨) 부수에 속합니다.",
+      "example": {
+        "jp_ruby": "あした雪[ゆき]が降[ふ]りますか。",
+        "ko": "내일 눈이 내립니까?"
+      }
+    },
+    {
+      "id": "day061-w04",
+      "kanji": "八日",
+      "ruby": "八[よう]日[か]",
+      "reading": "ようか",
+      "meaning_ko": "8일, 8일 동안",
+      "shinjitai_note": "일본어 날짜 읽기 고유어(훈독) 형태입니다.",
+      "example": {
+        "jp_ruby": "今[こ]月[げつ]の八[よう]日[か]です。",
+        "ko": "이번 달 8일입니다."
+      }
+    },
+    {
+      "id": "day061-w05",
+      "kanji": "洋服",
+      "ruby": "洋[よう]服[ふく]",
+      "reading": "ようふく",
+      "meaning_ko": "양복, 서양 옷",
+      "shinjitai_note": "바다 '洋'과 옷 '服'의 조합입니다.",
+      "example": {
+        "jp_ruby": "新[あたら]しい洋[よう]服[ふく]を買[か]います。",
+        "ko": "새 양복을 삽니다."
+      }
+    },
+    {
+      "id": "day061-w06",
+      "kanji": "横",
+      "ruby": "横[よこ]",
+      "reading": "よこ",
+      "meaning_ko": "옆, 옆쪽",
+      "shinjitai_note": "나무 '木'과 노란색 '黄' 변형이 포함된 상용한자입니다.",
+      "example": {
+        "jp_ruby": "机[つくえ]の横[よこ]に本[ほん]があります。",
+        "ko": "책상 옆에 책이 있습니다."
+      }
+    },
+    {
+      "id": "day061-w07",
+      "kanji": "四日",
+      "ruby": "四[よっ]日[か]",
+      "reading": "よっか",
+      "meaning_ko": "4일, 4일 동안",
+      "shinjitai_note": "날짜를 셀 때 쓰는 특수한 읽기 형태입니다.",
+      "example": {
+        "jp_ruby": "四[よっ]日[か]に友[とも]だちに会[あ]います。",
+        "ko": "4일에 친구를 만납니다."
+      }
+    },
+    {
+      "id": "day061-w08",
+      "kanji": "四つ",
+      "ruby": "四[よっ]つ",
+      "reading": "よっつ",
+      "meaning_ko": "네 개",
+      "shinjitai_note": "개수를 셀 때 쓰는 고유어 수사입니다.",
+      "example": {
+        "jp_ruby": "リンゴを四[よっ]つ食[た]べます。",
+        "ko": "사과를 네 개 먹습니다."
+      }
+    },
+    {
+      "id": "day061-w09",
+      "kanji": "呼ぶ",
+      "ruby": "呼[よ]ぶ",
+      "reading": "よぶ",
+      "meaning_ko": "부르다, 초대하다",
+      "shinjitai_note": "입 '口' 변이 들어가는 5단 활용 동사입니다.",
+      "example": {
+        "jp_ruby": "タクシーを呼[よ]んでください。",
+        "ko": "택시를 불러 주세요."
+      }
+    },
+    {
+      "id": "day061-w10",
+      "kanji": "読む",
+      "ruby": "読[よ]む",
+      "reading": "よむ",
+      "meaning_ko": "읽다",
+      "shinjitai_note": "말씀 '言' 변이 들어가는 5단 활용 동사입니다.",
+      "example": {
+        "jp_ruby": "まいにち新聞[しんぶん]を読[よ]みます。",
+        "ko": "매일 신문을 읽습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day061-w01",
+      "targetWord": "昨夜",
+      "targetReading": "ゆうべ",
+      "targetMeaning": "어젯밤, 지난밤",
+      "instruction_ko": "밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>昨夜</u>、本[ほん]を読[よ]みました。",
+      "translation_ko": "어젯밤 책을 읽었습니다.",
+      "choices": [
+        "ゆうべ",
+        "さくや",
+        "きのう",
+        "こんや"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「昨夜」는 ゆうべ라고 읽으며 어젯밤을 뜻합니다.",
+      "choice_details_ko": [
+        "정답입니다. 昨夜는 보통 ゆうべ로 읽습니다.",
+        "오답입니다. 漢字表記의 다른 독음일 수 있으나 본문 낱말은 ゆうべ입니다.",
+        "오답입니다. きのう는 어제입니다.",
+        "오답입니다. こんや는 오늘 밤입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day061-w02",
+      "targetWord": "有名",
+      "targetReading": "ゆうめい",
+      "targetMeaning": "유명함",
+      "instruction_ko": "밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "ここは<u>有名</u>な所[ところ]です。",
+      "translation_ko": "여기는 유명한 곳입니다.",
+      "choices": [
+        "ゆうめい",
+        "ゆめい",
+        "ゆうまい",
+        "ゆうまえ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「有名」의 올바른 읽기는 ゆうめい입니다.",
+      "choice_details_ko": [
+        "정답입니다. 有名는 ゆうめい로 읽습니다.",
+        "오답입니다. 장음이 누락되었습니다.",
+        "오답입니다. 잘못된 음독입니다.",
+        "오답입니다. 잘못된 음독입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day061-w03",
+      "targetWord": "雪",
+      "targetReading": "ゆき",
+      "targetMeaning": "눈",
+      "instruction_ko": "밑줄 친 발음에 해당하는 한자 표기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "あした<u>ゆき</u>が降[ふ]りますか。",
+      "translation_ko": "내일 눈이 내립니까?",
+      "choices": [
+        "ゆき",
+        "あめ",
+        "くも",
+        "かぜ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "하늘에서 내리는 '눈'을 뜻하는 한자는 雪입니다.",
+      "choice_details_ko": [
+        "정답입니다. 雪(ゆき)는 눈을 뜻합니다.",
+        "오답입니다. 雨(あめ)는 비입니다.",
+        "오답입니다. 雲(くも)는 구름입니다.",
+        "오답입니다. 風(かぜ)는 바람입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day061-w04",
+      "targetWord": "八日",
+      "targetReading": "ようか",
+      "targetMeaning": "8일, 8일 동안",
+      "instruction_ko": "밑줄 친 발음에 해당하는 한자 표기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "今[こ]月[げつ]の<u>ようか</u>です。",
+      "translation_ko": "이번 달 8일입니다.",
+      "choices": [
+        "はちにち",
+        "よんにち",
+        "きゅうにち",
+        "いちにち"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "8일을 뜻하는 한자는 八日입니다.",
+      "choice_details_ko": [
+        "정답입니다. 八日(ようか)는 8일입니다.",
+        "오답입니다. 四日(よっか)는 4일입니다.",
+        "오답입니다. 九日(このか)는 9일입니다.",
+        "오답입니다. 一日(ついたち)는 1일입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day061-w05",
+      "targetWord": "洋服",
+      "targetReading": "ようふく",
+      "targetMeaning": "양복, 서양 옷",
+      "instruction_ko": "빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "新[あたら]しい（　　）を買[か]います。",
+      "translation_ko": "새 양복을 삽니다.",
+      "choices": [
+        "洋[よう]服[ふく]",
+        "果[くだ]物[もの]",
+        "御[ご]飯[はん]",
+        "切[き]手[って]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "옷을 산다는 문맥이므로 양복을 뜻하는 洋服이 가장 적절합니다.",
+      "choice_details_ko": [
+        "정답입니다. 洋服(ようふく)는 양복을 뜻합니다.",
+        "오답입니다. 果物(くだもの)는 과일입니다.",
+        "오답입니다. ご飯(はん)은 밥입니다.",
+        "오답입니다. 切手(きって)는 우표입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day061-w06",
+      "targetWord": "横",
+      "targetReading": "よこ",
+      "targetMeaning": "옆, 옆쪽",
+      "instruction_ko": "빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "机[つくえ]の（　　）に本[ほん]があります。",
+      "translation_ko": "책상 옆에 책이 있습니다.",
+      "choices": [
+        "横[よこ]",
+        "上[うえ]",
+        "下[した]",
+        "中[なか]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "책상과 관련된 위치 표현으로 '옆'을 뜻하는 横이 정답입니다.",
+      "choice_details_ko": [
+        "정답입니다. 横(よこ)는 옆입니다.",
+        "오답입니다. 上(うえ)는 위입니다.",
+        "오답입니다. 下(した)는 아래입니다.",
+        "오답입니다. 中(なか)는 안입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day061-w07",
+      "targetWord": "四日",
+      "targetReading": "よっか",
+      "targetMeaning": "4일, 4일 동안",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>四[よっ]日[か]</u>に会[あ]いましょう。",
+      "translation_ko": "4일에 만나요.",
+      "choices": [
+        "四[よっ]日[か]",
+        "三[みっ]日[か]",
+        "五[いつ]日[か]",
+        "六[むい]日[か]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "四日(よっか)는 4일을 의미합니다.",
+      "choice_details_ko": [
+        "정답입니다. 四日는 4일입니다.",
+        "오답입니다. 三日(みっか)는 3일입니다.",
+        "오답입니다. 五日(いつか)는 5일입니다.",
+        "오답입니다. 六日(むいか)는 6일입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day061-w08",
+      "targetWord": "四つ",
+      "targetReading": "よっつ",
+      "targetMeaning": "네 개",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "リンゴを<u>四[よん]</u>つ食[た]べます。",
+      "translation_ko": "사과를 네 개 먹습니다.",
+      "choices": [
+        "四[よっ]つ",
+        "三[みっ]つ",
+        "五[いつ]つ",
+        "六[むっ]つ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "四つ(よっつ)는 개수 4개를 뜻합니다.",
+      "choice_details_ko": [
+        "정답입니다. 四つ는 네 개입니다.",
+        "오답입니다. 三つ(みっつ)는 세 개입니다.",
+        "오답입니다. 五つ(いくつ)는 다섯 개입니다.",
+        "오답입니다. 六つ(むっつ)는 여섯 개입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day061-w09",
+      "targetWord": "呼ぶ",
+      "targetReading": "よぶ",
+      "targetMeaning": "부르다, 초대하다",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>呼[よ]ぶ</u> 】",
+      "translation_ko": "부르다",
+      "choices": [
+        "タクシーを呼[よ]んでください。",
+        "本[ほん]を呼[よ]んでください。",
+        "水[みず]を呼[よ]んでください。",
+        "洋[よう]服[ふく]を呼[よ]んでください。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "택시나 사람 등을 부를 때 呼ぶ를 사용합니다.",
+      "choice_details_ko": [
+        "정답입니다. 택시를 부르다라는 표현으로 呼ぶ가 올바르게 쓰였습니다.",
+        "오답입니다. 책은 읽는 것이므로 読む를 씁니다.",
+        "오답입니다. 물은 마시는 것이므로 飲む를 씁니다.",
+        "오답입니다. 옷은 사는 것이므로 買う 등을 씁니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day061-w10",
+      "targetWord": "読む",
+      "targetReading": "よむ",
+      "targetMeaning": "읽다",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>読[よ]む</u> 】",
+      "translation_ko": "읽다",
+      "choices": [
+        "まいにち新聞[しんぶん]を読[よ]みます。",
+        "まいにちリンゴを読[よ]みます。",
+        "まいにちドアを読[よ]みます。",
+        "まいにちテレビを読[よ]みます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "신문이나 책 등을 읽을 때 読む를 사용합니다.",
+      "choice_details_ko": [
+        "정답입니다. 신문을 읽다라는 표현으로 読む가 올바르게 쓰였습니다.",
+        "오답입니다. 사과는 먹는 것이므로 食べる를 씁니다.",
+        "오답입니다. 문은 여닫는 것이므로 開ける나 閉める를 씁니다.",
+        "오답입니다. 텔레비전은 보는 것이므로 見る를 씁니다."
+      ]
+    }
+  ]
+}
