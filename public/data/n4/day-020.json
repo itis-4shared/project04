@@ -1,0 +1,380 @@
+{
+  "day": 20,
+  "date": "2026-12-30",
+  "title": "JLPT N4 Day 20 복습 퀴즈",
+  "theme": "생활과 주변 환경",
+  "words": [
+    {
+      "id": "day020-w01",
+      "kanji": "サンドイッチ",
+      "ruby": "サンドイッチ",
+      "reading": "サンドイッチ",
+      "meaning_ko": "샌드위치",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "休[やす]みの時間[じかん]にサンドイッチを食[た]べます。",
+        "ko": "휴식 시간에 샌드위치를 먹습니다."
+      }
+    },
+    {
+      "id": "day020-w02",
+      "kanji": "具合",
+      "ruby": "具[ぐ]合[あい]",
+      "reading": "ぐあい",
+      "meaning_ko": "컨디션, 상태",
+      "shinjitai_note": "具合는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "今日[きょう]は体[からだ]の具[ぐ]合[あい]が良[よ]くありません。",
+        "ko": "오늘은 몸 상태가 좋지 않습니다."
+      }
+    },
+    {
+      "id": "day020-w03",
+      "kanji": "空気",
+      "ruby": "空[くう]気[き]",
+      "reading": "くうき",
+      "meaning_ko": "공기, 대기",
+      "shinjitai_note": "空気는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "山[やま]の上[うえ]の空[くう]気[き]はとても綺麗[きれい]です。",
+        "ko": "산 위의 공기는 매우 깨끗합니다."
+      }
+    },
+    {
+      "id": "day020-w04",
+      "kanji": "空港",
+      "ruby": "空[くう]港[こう]",
+      "reading": "くうこう",
+      "meaning_ko": "공항",
+      "shinjitai_note": "空港는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "明日[あした]、朝[あさ]早[はや]く空[くう]港[こう]へ行[い]きます。",
+        "ko": "내일 아침 일찍 공항에 갑니다."
+      }
+    },
+    {
+      "id": "day020-w05",
+      "kanji": "草",
+      "ruby": "草[くさ]",
+      "reading": "くさ",
+      "meaning_ko": "풀, 잔디",
+      "shinjitai_note": "草는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "庭[にわ]の草[くさ]を抜[ぬ]きました。",
+        "ko": "정원의 풀을 뽑았습니다."
+      }
+    },
+    {
+      "id": "day020-w06",
+      "kanji": "首",
+      "ruby": "首[くび]",
+      "reading": "くび",
+      "meaning_ko": "목",
+      "shinjitai_note": "首는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "長[なが]い間[あいだ]パソコンを使[つ]かって、首[くび]が痛[いた]いです。",
+        "ko": "오랫동안 컴퓨터를 써서 목이 아픕니다."
+      }
+    },
+    {
+      "id": "day020-w07",
+      "kanji": "雲",
+      "ruby": "雲[くも]",
+      "reading": "くも",
+      "meaning_ko": "구름",
+      "shinjitai_note": "雲는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "空[そら]に黒[くろ]い雲[くも]が出[で]てきました。",
+        "ko": "하늘에 검은 구름이 나타났습니다."
+      }
+    },
+    {
+      "id": "day020-w08",
+      "kanji": "比べる",
+      "ruby": "比[くら]べる",
+      "reading": "くらべる",
+      "meaning_ko": "비교하다",
+      "shinjitai_note": "比べる는 일본 신자체 한자 표기로 올바르게 작성되었습니다.",
+      "example": {
+        "jp_ruby": "昨日[きのう]の天気[てんき]と今日[きょう]の天気[てんき]を比[くら]べます。",
+        "ko": "어제 날씨와 오늘 날씨를 비교합니다."
+      }
+    },
+    {
+      "id": "day020-w09",
+      "kanji": "しかる",
+      "ruby": "しかる",
+      "reading": "しかる",
+      "meaning_ko": "야단치다, 꾸짖다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "母[はは]は子供[こども]を優[やさ]しくしかりました。",
+        "ko": "어머니는 아이를 부드럽게 꾸짖었습니다."
+      }
+    },
+    {
+      "id": "day020-w10",
+      "kanji": "しっかり",
+      "ruby": "しっかり",
+      "reading": "しっかり",
+      "meaning_ko": "단단히, 야무지게, 확실히",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "日本語[にほんご]の勉強[べんきょう]をしっかりします。",
+        "ko": "일본어 공부를 단단히(확실히) 합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day020-w01",
+      "targetWord": "サンドイッチ",
+      "targetReading": "サンドイッチ",
+      "targetMeaning": "샌드위치",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "昼[ひる]ご飯[はん]に<u>サンドイッチ</u>を食[た]べた。",
+      "translation_ko": "점심밥으로 샌드위치를 먹었다.",
+      "choices": [
+        "パン",
+        "リンゴ",
+        "ジュース",
+        "ケーキ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "샌드위치는 빵 사이에 재료를 넣은 음식이므로, 빵을 뜻하는 パン이 가장 밀접합니다.",
+      "choice_details_ko": [
+        "정답: 빵",
+        "오답: 사과",
+        "오답: 주스",
+        "오답: 케이크"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day020-w02",
+      "targetWord": "具合",
+      "targetReading": "ぐあい",
+      "targetMeaning": "컨디션, 상태",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "体[からだ]の<u>具合</u>が悪[わる]いです。",
+      "translation_ko": "몸 상태가 안 좋습니다.",
+      "choices": [
+        "ぐあい",
+        "くあい",
+        "きあい",
+        "けあい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "具合의 올바른 히라가나 읽기는 ぐあい입니다.",
+      "choice_details_ko": [
+        "정답: ぐあい",
+        "오답: くあい",
+        "오답: きあい",
+        "오답: けあい"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day020-w03",
+      "targetWord": "空気",
+      "targetReading": "くうき",
+      "targetMeaning": "공기, 대기",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "窓[まど]を開[あ]けて、新鮮[しんせん]な<u>空気</u>を入[い]れましょう。",
+      "translation_ko": "창문을 열고 신선한 공기를 들여보내죠.",
+      "choices": [
+        "くうき",
+        "こうき",
+        "くき",
+        "こき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "空気는 くうき라고 읽습니다.",
+      "choice_details_ko": [
+        "정답: くうき",
+        "오답: こうき",
+        "오답: くき",
+        "오답: こき"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day020-w04",
+      "targetWord": "空港",
+      "targetReading": "くうこう",
+      "targetMeaning": "공항",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "明日[あした]、<u>くうこう</u>へ友達[ともだち]を迎[むか]えに行[い]きます。",
+      "translation_ko": "내일, 공항으로 친구를 마중하러 갑니다.",
+      "choices": [
+        "くうこう",
+        "こうくう",
+        "おおやけこう",
+        "そらこう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "공항을 뜻하는 올바른 한자는 空港입니다.",
+      "choice_details_ko": [
+        "정답: 空港",
+        "오답: 航空",
+        "오답: 公講",
+        "오답: 空項"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day020-w05",
+      "targetWord": "草",
+      "targetReading": "くさ",
+      "targetMeaning": "풀, 잔디",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "庭[にわ]の<u>くさ</u>を刈[か]ります。",
+      "translation_ko": "정원의 풀을 깎습니다.",
+      "choices": [
+        "くさ",
+        "はな",
+        "き",
+        "はやし"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "풀을 뜻하는 한자는 草입니다.",
+      "choice_details_ko": [
+        "정답: 草",
+        "오답: 꽃",
+        "오답: 나무",
+        "오답: 숲"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day020-w06",
+      "targetWord": "首",
+      "targetReading": "くび",
+      "targetMeaning": "목",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "マフラーを巻[ま]いて、<u>（　　）</u>を暖[あたた]かくします。",
+      "translation_ko": "목도리를 둘러서 목을 따뜻하게 합니다.",
+      "choices": [
+        "首[くび]",
+        "手[て]",
+        "足[あし]",
+        "耳[みみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "목도리를 두르는 신체 부위는 首(목)입니다.",
+      "choice_details_ko": [
+        "정답: 목",
+        "오답: 손",
+        "오답: 발",
+        "오답: 귀"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day020-w07",
+      "targetWord": "雲",
+      "targetReading": "くも",
+      "targetMeaning": "구름",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "空[そら]に白[しろ]い<u>（　　）</u>が浮[う]かんでいます。",
+      "translation_ko": "하늘에 하얀 구름이 떠 있습니다.",
+      "choices": [
+        "雲[くも]",
+        "雨[あめ]",
+        "雪[ゆき]",
+        "風[かぜ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "하늘에 떠 있는 것은 雲(구름)입니다.",
+      "choice_details_ko": [
+        "정답: 구름",
+        "오답: 비",
+        "오답: 눈",
+        "오답: 바람"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day020-w08",
+      "targetWord": "比べる",
+      "targetReading": "くらべる",
+      "targetMeaning": "비교하다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 통하는 것을 고르세요.",
+      "prompt_ruby": "両[ふた]つの物[もの]を<u>比[くら]べる</u>。",
+      "translation_ko": "두 가지 물건을 비교한다.",
+      "choices": [
+        "検討[けんとう]する",
+        "探[さが]す",
+        "選[えら]ぶ",
+        "買[か]う"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "比べる(비교하다)와 의미상 유사하게 견주어 본다는 의미를 가진 検討する 등이 가깝습니다.",
+      "choice_details_ko": [
+        "정답: 검토하다(비교해 보다)",
+        "오답: 찾다",
+        "오답: 고르다",
+        "오답: 사다"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day020-w09",
+      "targetWord": "しかる",
+      "targetReading": "しかる",
+      "targetMeaning": "야단치다, 꾸짖다",
+      "instruction_ko": "제시어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【<u>しかる</u>】",
+      "translation_ko": "야단치다",
+      "choices": [
+        "先生[せんせい]は宿題[しゅくだい]を忘[わす]れた学生[がくせい]を<u>しかりました</u>。",
+        "友達[ともだち]に誕[たん]生[じょう]日[び]のプレゼントを<u>しかりました</u>。",
+        "駅[えき]まで走[はし]って電車[でんしゃ]に<u>しかりました</u>。",
+        "食堂[しょくどう]で美味[おい]しいラーメンを<u>しかりました</u>。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "선생님이 숙제를 잊은 학생을 야단쳤다는 의미가 올바릅니다.",
+      "choice_details_ko": [
+        "정답: 선생님은 숙제를 잊은 학생을 야단쳤습니다.",
+        "오답: 친구에게 생일 선물을 야단쳤습니다(부자연스러움).",
+        "오답: 역까지 달려가서 전철을 야단쳤습니다(오용).",
+        "오답: 식당에서 맛있는 라면을 야단쳤습니다(오용)."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day020-w10",
+      "targetWord": "しっかり",
+      "targetReading": "しっかり",
+      "targetMeaning": "단단히, 야무지게, 확실히",
+      "instruction_ko": "제시어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【<u>しっかり</u>】",
+      "translation_ko": "단단히, 야무지게",
+      "choices": [
+        "明[あま]りから落[お]ちないように、<u>しっかり</u>手[て]をつないでください。",
+        "今日[きょう]は頭[あたま]が痛[いた]くて、<u>しっかり</u>歩[ある]けません。",
+        "冷蔵庫[れいぞうこ]の中[なか]のジュースを<u>しっかり</u>飲[の]みました。",
+        "部屋[へや]の掃除[そうじ]を<u>しっかり</u>掃除[そうじ]します。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "머리가 아파서 확실하게(똑바로) 걸을 수 없다는 표현으로しっかり가 바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "오답: 떨어지지 않도록 확실하게 손을 잡으세요.",
+        "정답: 오늘은 머리가 아파서 똑바로/제대로 걷지 못합니다.",
+        "오답: 냉장고 안의 주스를 단단히 마셨습니다(부자연스러움).",
+        "오답: 방 청소를 확실히 청소합니다(중복 표현)."
+      ]
+    }
+  ]
+}

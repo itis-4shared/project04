@@ -1,0 +1,380 @@
+{
+  "day": 19,
+  "date": "2026-12-30",
+  "title": "JLPT N4 Day 19 마스터 어휘 및 퀴즈",
+  "theme": "일상 생활과 커뮤니케이션",
+  "words": [
+    {
+      "id": "day019-w01",
+      "kanji": "これから",
+      "ruby": "これから",
+      "reading": "これから",
+      "meaning_ko": "지금부터, 앞으로",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "これから 図書館[としょかん]へ 行[い]きます。",
+        "ko": "지금부터 도서관에 갑니다."
+      }
+    },
+    {
+      "id": "day019-w02",
+      "kanji": "気分",
+      "ruby": "気[き]分[ぶん]",
+      "reading": "きぶん",
+      "meaning_ko": "기분",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "今日[きょう]は 気分[きぶん]が よいです。",
+        "ko": "오늘은 기분이 좋습니다."
+      }
+    },
+    {
+      "id": "day019-w03",
+      "kanji": "決まる",
+      "ruby": "決[き]まる",
+      "reading": "きまる",
+      "meaning_ko": "정해지다, 결정되다",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "旅行[りょこう]の 日[ひ]が 決[き]まりました。",
+        "ko": "여행 날짜가 정해졌습니다."
+      }
+    },
+    {
+      "id": "day019-w04",
+      "kanji": "君",
+      "ruby": "君[きみ]",
+      "reading": "きみ",
+      "meaning_ko": "자네, 너 (동등하거나 아랫사람에게 사용)",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "君[きみ]は どう 思[おも]いますか。",
+        "ko": "너는 어떻게 생각하니?"
+      }
+    },
+    {
+      "id": "day019-w05",
+      "kanji": "決める",
+      "ruby": "決[き]める",
+      "reading": "きめる",
+      "meaning_ko": "정하다, 결정하다",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "メニューを 決[き]めて ください。",
+        "ko": "메뉴를 정해 주세요."
+      }
+    },
+    {
+      "id": "day019-w06",
+      "kanji": "気持ち",
+      "ruby": "気[き]持[もち]ち",
+      "reading": "きもち",
+      "meaning_ko": "기분, 심정",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "散歩[さんぽ]すると 気持[きも]ちが いいです。",
+        "ko": "산책하면 기분이 좋습니다."
+      }
+    },
+    {
+      "id": "day019-w07",
+      "kanji": "着物",
+      "ruby": "着[き]物[もの]",
+      "reading": "きもの",
+      "meaning_ko": "기모노 (일본 전통 의상)",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "祭[まつ]りで 着物[きもの]を 着[き]ました。",
+        "ko": "축제에서 기모노를 입었습니다."
+      }
+    },
+    {
+      "id": "day019-w08",
+      "kanji": "客",
+      "ruby": "客[きゃく]",
+      "reading": "きゃく",
+      "meaning_ko": "손님, 고객",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "店[みせ]に 多[おお]くの 客[きゃく]が 来[き]ました。",
+        "ko": "가게에 많은 손님이 왔습니다."
+      }
+    },
+    {
+      "id": "day019-w09",
+      "kanji": "コンサート",
+      "ruby": "コンサート",
+      "reading": "コンサート",
+      "meaning_ko": "콘서트, 음악회",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "今週末[こんしゅうまつ] コンサートに 行[い]きます。",
+        "ko": "이번 주말에 콘서트에 갑니다."
+      }
+    },
+    {
+      "id": "day019-w10",
+      "kanji": "コンピュータ",
+      "ruby": "コンピュータ",
+      "reading": "コンピュータ",
+      "meaning_ko": "컴퓨터",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "会社[かいしゃ]で コンピュータを 使[つ]います。",
+        "ko": "회사에서 컴퓨터를 사용합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day019-w01",
+      "targetWord": "これから",
+      "targetReading": "これから",
+      "targetMeaning": "지금부터, 앞으로",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>これから</u> 映画[えいが]を 見[み]に行[い]きます。",
+      "translation_ko": "지금부터 영화를 보러 갑니다.",
+      "choices": [
+        "いまから",
+        "きのう",
+        "きょねん",
+        "いつも"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "これから는 지금부터라는 뜻이므로 이마카라와 의미가 가장 비슷합니다.",
+      "choice_details_ko": [
+        "지금부터",
+        "어제",
+        "작년",
+        "항상"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day019-w02",
+      "targetWord": "気分",
+      "targetReading": "きぶん",
+      "targetMeaning": "기분",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "今日[きょう]は <u>気分</u>が わるいです。",
+      "translation_ko": "오늘은 기분이 나쁩니다.",
+      "choices": [
+        "きぶん",
+        "きもち",
+        "きもの",
+        "きみ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "気分은 きぶん으로 읽습니다.",
+      "choice_details_ko": [
+        "기분 (정답)",
+        "기분, 심정",
+        "기모노",
+        "너, 자네"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day019-w03",
+      "targetWord": "決まる",
+      "targetReading": "きまる",
+      "targetMeaning": "정해지다, 결정되다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "時間[じかん]が <u>決</u>まりました。",
+      "translation_ko": "시간이 정해졌습니다.",
+      "choices": [
+        "きまる",
+        "きめる",
+        "はじまる",
+        "おわる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "決まる는 きまる로 읽습니다.",
+      "choice_details_ko": [
+        "정해지다 (정답)",
+        "정하다",
+        "시작되다",
+        "끝나다"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day019-w04",
+      "targetWord": "君",
+      "targetReading": "きみ",
+      "targetMeaning": "자네, 너 (동등하거나 아랫사람에게 사용)",
+      "instruction_ko": "괄호 안에 들어갈 가장 올바른 한자를 고르세요.",
+      "prompt_ruby": "（ <u>きみ</u> ）は どう 思[おも]いますか。",
+      "translation_ko": "너는 어떻게 생각하니?",
+      "choices": [
+        "きみ",
+        "きゃく",
+        "き",
+        "もの"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "き미를 뜻하는 한자는 君입니다.",
+      "choice_details_ko": [
+        "君 (정답, 너)",
+        "客 (손님)",
+        "気 (기운, 마음)",
+        "物 (물건)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day019-w05",
+      "targetWord": "決める",
+      "targetReading": "きめる",
+      "targetMeaning": "정하다, 결정하다",
+      "instruction_ko": "괄호 안에 들어갈 가장 올바른 한자를 고르세요.",
+      "prompt_ruby": "明日[あした]の 予定[よてい]を （ <u>きめ</u> ）ます。",
+      "translation_ko": "내일의 예정을 정합니다.",
+      "choices": [
+        "けつ",
+        "ちゃく",
+        "き",
+        "くだり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "きめる를 나타내는 한자는 決める입니다.",
+      "choice_details_ko": [
+        "決 (정답)",
+        "着 (입다, 도착하다)",
+        "気 (기)",
+        "行 (가다)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day019-w06",
+      "targetWord": "気持ち",
+      "targetReading": "きもち",
+      "targetMeaning": "기분, 심정",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 적절한 단어를 고르세요.",
+      "prompt_ruby": "朝[あさ] シャワーを あびて、（　　）が よくなりました。",
+      "translation_ko": "아침에 샤워를 하고, 기분이 좋아졌습니다.",
+      "choices": [
+        "気[き]持[もち]ち",
+        "気[き]分[ぶん]",
+        "着[き]物[もの]",
+        "客[きゃく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "샤워 후 산뜻한 기분을 나타낼 때는 気持ち를 사용합니다.",
+      "choice_details_ko": [
+        "기분, 심정 (정답)",
+        "기분 (몸 상태나 전반적 컨디션에 주로 씀)",
+        "기모노",
+        "손님"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day019-w07",
+      "targetWord": "着物",
+      "targetReading": "きもの",
+      "targetMeaning": "기모노 (일본 전통 의상)",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 적절한 단어를 고르세요.",
+      "prompt_ruby": "日本[にほん]の 伝統[でんとう]的[でんとうてき]な （　　）を 見[み]ました。",
+      "translation_ko": "일본의 전통적인 기모노를 보았습니다.",
+      "choices": [
+        "着[き]物[もの]",
+        "客[きゃく]",
+        "気分[きぶん]",
+        "君[きみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일본 전통 의상은 着物(きもの)입니다.",
+      "choice_details_ko": [
+        "기모노 (정답)",
+        "손님",
+        "기분",
+        "너"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day019-w08",
+      "targetWord": "客",
+      "targetReading": "きゃく",
+      "targetMeaning": "손님, 고객",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "レストランに <u>客[きゃく]</u>が たくさん います。",
+      "translation_ko": "레스토랑에 손님이 많이 있습니다.",
+      "choices": [
+        "人[ひと]",
+        "友[とも]だち",
+        "先生[せんせい]",
+        "家族[かぞく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "객(손님)은 사람이란 의미의 ひと와 맥락이 가장 가깝게 통합니다.",
+      "choice_details_ko": [
+        "사람 (정답)",
+        "친구",
+        "선생님",
+        "가족"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day019-w09",
+      "targetWord": "コンサート",
+      "targetReading": "コンサート",
+      "targetMeaning": "콘서트, 음악회",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>コンサート</u> 】",
+      "translation_ko": "제시어: 콘서트",
+      "choices": [
+        "今週末[こんしゅうまつ]の <u>コンサート</u>の チケットを 買[か]いました。",
+        "<u>コンサート</u>で 日本語[にほんご]の 本[ほん]を 読[よ]みます。",
+        "<u>コンサート</u>を かけて、メガネを かけます。",
+        "おいしい <u>コンサート</u>を 食[た]べました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "콘서트 티켓을 샀다는 표현이 자연스럽습니다.",
+      "choice_details_ko": [
+        "이번 주말 콘서트 티켓을 샀습니다. (정답)",
+        "콘서트에서 일본어 책을 읽습니다. (부적절)",
+        "콘서트를 걸고, 안경을 씁니다. (부적절)",
+        "맛있는 콘서트를 먹었습니다. (부적절)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day019-w10",
+      "targetWord": "コンピュータ",
+      "targetReading": "コンピュータ",
+      "targetMeaning": "컴퓨터",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>コンピュータ</u> 】",
+      "translation_ko": "제시어: 컴퓨터",
+      "choices": [
+        "<u>コンピュータ</u>を 使[つ]って 宿題[しゅくだい]を します。",
+        "<u>コンピュータ</u>を 着[き]て 外[そと]に 行[い]きます。",
+        "<u>コンピュータ</u>の 音[おと]を 聞[き]いて 寝[ね]ます。",
+        "熱[ねつ]が あるので <u>コンピュータ</u>を 飲[の]みます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "컴퓨터를 사용하여 숙제를 한다는 표현이 올바릅니다.",
+      "choice_details_ko": [
+        "컴퓨터를 사용하여 숙제를 합니다. (정답)",
+        "컴퓨터를 입고 밖에 나갑니다. (부적절)",
+        "컴퓨터 소리를 듣고 잡니다. (부적절)",
+        "열이 있어서 컴퓨터를 마십니다. (부적절)"
+      ]
+    }
+  ]
+}
