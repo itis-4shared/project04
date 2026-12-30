@@ -1,0 +1,380 @@
+{
+  "day": 65,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 65 복습 퀴즈",
+  "theme": "생활 기초 어휘",
+  "words": [
+    {
+      "id": "day065-w01",
+      "kanji": "野菜",
+      "ruby": "野[や]菜[さい]",
+      "reading": "やさい",
+      "meaning_ko": "채소, 야채",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "まいにち 野[や]菜[さい]を 食[た]べます。",
+        "ko": "매일 채소를 먹습니다."
+      }
+    },
+    {
+      "id": "day065-w02",
+      "kanji": "易しい",
+      "ruby": "易[やさ]しい",
+      "reading": "やさしい",
+      "meaning_ko": "쉽다, 간단하다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この 日本[にほん]語[ご]の 本[ほん]は 易[やさ]しいです。",
+        "ko": "이 일본어 책은 쉽습니다."
+      }
+    },
+    {
+      "id": "day065-w03",
+      "kanji": "安い",
+      "ruby": "安[やす]い",
+      "reading": "やすい",
+      "meaning_ko": "싸다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この りんごは 安[やす]いです。",
+        "ko": "이 사과는 쌉니다."
+      }
+    },
+    {
+      "id": "day065-w04",
+      "kanji": "休み",
+      "ruby": "休[やす]み",
+      "reading": "やすみ",
+      "meaning_ko": "휴식, 휴일, 방학",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "あしたは 休[やす]みです。",
+        "ko": "내일은 휴일입니다."
+      }
+    },
+    {
+      "id": "day065-w05",
+      "kanji": "休む",
+      "ruby": "休[やす]む",
+      "reading": "やすむ",
+      "meaning_ko": "쉬다, 결석하다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "きょうは 学校[がっこう]を 休[やす]みます。",
+        "ko": "오늘은 학교를 쉽습니다(결석합니다)."
+      }
+    },
+    {
+      "id": "day065-w06",
+      "kanji": "八つ",
+      "ruby": "八[やっ]つ",
+      "reading": "やっつ",
+      "meaning_ko": "여덟 개",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "りんごを 八[やっ]つ 買[か]いました。",
+        "ko": "사과를 여덟 개 샀습니다."
+      }
+    },
+    {
+      "id": "day065-w07",
+      "kanji": "山",
+      "ruby": "山[やま]",
+      "reading": "やま",
+      "meaning_ko": "산",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "日曜日[にちようび]に 山[やま]に 行[い]きます。",
+        "ko": "일요일에 산에 갑니다."
+      }
+    },
+    {
+      "id": "day065-w08",
+      "kanji": "夕方",
+      "ruby": "夕方[ゆうがた]",
+      "reading": "ゆうがた",
+      "meaning_ko": "저녁때, 해질녘",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "夕方[ゆうがた]に 家[いえ]に 帰[かえ]ります。",
+        "ko": "저녁 무렵에 집에 돌아갑니다."
+      }
+    },
+    {
+      "id": "day065-w09",
+      "kanji": "夕飯",
+      "ruby": "夕飯[ゆうはん]",
+      "reading": "ゆうはん",
+      "meaning_ko": "저녁 식사",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "今[いま]から 夕飯[ゆうはん]を 食[た]べます。",
+        "ko": "지금부터 저녁 식사를 먹습니다."
+      }
+    },
+    {
+      "id": "day065-w10",
+      "kanji": "郵便局",
+      "ruby": "郵便局[ゆうびんきょく]",
+      "reading": "ゆうびんきょく",
+      "meaning_ko": "우체국",
+      "shinjitai_note": "국(局) 자의 일본 신자체에 유의합니다.",
+      "example": {
+        "jp_ruby": "郵便局[ゆうびんきょく]で 手紙[てがみ]を 出[だ]します。",
+        "ko": "우체국에서 편지를 부칩니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day065-w01",
+      "targetWord": "野菜",
+      "targetReading": "やさい",
+      "targetMeaning": "채소, 야채",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "まいにち <u>野菜</u>を 食[た]べます。",
+      "translation_ko": "매일 채소를 먹습니다.",
+      "choices": [
+        "やさい",
+        "くだもの",
+        "にく",
+        "さかな"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "野菜는 채소를 뜻하며 'やさい'라고 읽습니다.",
+      "choice_details_ko": [
+        "1. やさい (채소 - 정답)",
+        "2. くだもの (과일)",
+        "3. にく (고기)",
+        "4. さかな (생선)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day065-w02",
+      "targetWord": "易しい",
+      "targetReading": "やさしい",
+      "targetMeaning": "쉽다, 간단하다",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "この 問題[もんだい]は <u>易しい</u>です。",
+      "translation_ko": "이 문제는 쉽습니다.",
+      "choices": [
+        "むずかしい",
+        "やさしい",
+        "たかい",
+        "ひくい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "易しい는 '쉬움, 간단함'을 뜻하며 'やさしい'라고 읽습니다.",
+      "choice_details_ko": [
+        "1. むずかしい (어렵다)",
+        "2. やさしい (쉽다 - 정답)",
+        "3. たかい (비싸다/높다)",
+        "4. ひくい (낮다)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day065-w03",
+      "targetWord": "安い",
+      "targetReading": "やすい",
+      "targetMeaning": "싸다",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "この くつは とても <u>やすい</u>です。",
+      "translation_ko": "이 신발은 아주 쌉니다.",
+      "choices": [
+        "やすい",
+        "やさしい",
+        "たかい",
+        "あたらしい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "가격이 쌀 때는 '安い'를 씁니다.",
+      "choice_details_ko": [
+        "1. 安い (싸다 - 정답)",
+        "2. 易しい (쉽다)",
+        "3. 高い (비싸다/높다)",
+        "4. 新しい (새롭다)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day065-w04",
+      "targetWord": "休み",
+      "targetReading": "やすみ",
+      "targetMeaning": "휴식, 휴일, 방학",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "日曜日[にちようび]は 学校[がっこう]の <u>やすみ</u>です。",
+      "translation_ko": "일요일은 학교 휴일입니다.",
+      "choices": [
+        "やすみ",
+        "あゆみ",
+        "よみ",
+        "あそび"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "휴일이나 쉼을 뜻하는 단어는 '休み'입니다.",
+      "choice_details_ko": [
+        "1. 休み (휴일/쉼 - 정답)",
+        "2. 歩み (걸음)",
+        "3. 読み (읽기)",
+        "4. 遊び (놀이)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day065-w05",
+      "targetWord": "休む",
+      "targetReading": "やすむ",
+      "targetMeaning": "쉬다, 결석하다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "きょうは かぜで 学校[がっこう]を（　　）ます。",
+      "translation_ko": "오늘은 감기로 학교를 쉽니다(결석합니다).",
+      "choices": [
+        "休[やす]み",
+        "休[やす]む",
+        "行[い]く",
+        "来[き]る"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "ます형 앞에는 동사의 기본형 어간에 연결되는 동사 '休む'가 들어가야 문법적으로 맞습니다.",
+      "choice_details_ko": [
+        "1. 休み (명사형이므로 문맥에 맞지 않음)",
+        "2. 休む (쉬다, 결석하다 - 정답)",
+        "3. 行く (가다)",
+        "4. 来る (오다)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day065-w06",
+      "targetWord": "八つ",
+      "targetReading": "やっつ",
+      "targetMeaning": "여덟 개",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "りんごを（　　） 買[か]いました。",
+      "translation_ko": "사과를 여덟 개 샀습니다.",
+      "choices": [
+        "七[なな]つ",
+        "八[やっ]つ",
+        "九[こん]こ",
+        "十[じゅう]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "갯수 '여덟 개'를 나타내는 표현은 '八つ(やっつ)'입니다.",
+      "choice_details_ko": [
+        "1. 七つ (일곱 개)",
+        "2. 八つ (여덟 개 - 정답)",
+        "3. 九こ (잘못된 표현 혹은 9개는 こ가 아님)",
+        "4. 十 (열)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day065-w07",
+      "targetWord": "山",
+      "targetReading": "やま",
+      "targetMeaning": "산",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "あかい <u>山[やま]</u>が 見[み]えます。",
+      "translation_ko": "붉은 산이 보입니다.",
+      "choices": [
+        "川[かわ]",
+        "海[うみ]",
+        "山[やま]",
+        "空[そら]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "山(やま)은 '산'을 의미하므로 같은 단어인 '山'이 유의어 선택지로 적절합니다.",
+      "choice_details_ko": [
+        "1. 川 (강)",
+        "2. 海 (바다)",
+        "3. 山 (산 - 정답)",
+        "4. 空 (하늘)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day065-w08",
+      "targetWord": "夕方",
+      "targetReading": "ゆうがた",
+      "targetMeaning": "저녁때, 해질녘",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>夕方[ゆうがた]</u>に さんぽを します。",
+      "translation_ko": "저녁때에 산책을 합니다.",
+      "choices": [
+        "朝[あさ]",
+        "昼[ひる]",
+        "夕方[ゆうがた]",
+        "夜[よる]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "夕方(ゆうがた)는 저녁 무렵을 뜻하므로 같은 의미의 '夕方'가 정답입니다.",
+      "choice_details_ko": [
+        "1. 朝 (아침)",
+        "2. 昼 (낮)",
+        "3. 夕方 (저녁때 - 정답)",
+        "4. 夜 (밤)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day065-w09",
+      "targetWord": "夕飯",
+      "targetReading": "ゆうはん",
+      "targetMeaning": "저녁 식사",
+      "instruction_ko": "제시된 단어가 문맥과 문법에 맞게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>夕飯[ゆうはん]</u> 】",
+      "translation_ko": "'夕飯'이 바르게 쓰인 문장 찾기",
+      "choices": [
+        "まいにち 朝[あさ]に 夕飯[ゆうはん]を 食[た]べます。",
+        "いまから 夕飯[ゆうはん]を 食[た]べます。",
+        "夕飯[ゆうはん]を よく 読[よ]みます。",
+        "夕飯[ゆうはん]を きれいに 書[か]きます."
+      ],
+      "answer_index": 1,
+      "explanation_ko": "저녁 식사(夕飯)는 먹는(食べる) 대상이므로 2번 문장이 올바릅니다. (1번은 아침에 저녁을 먹는다고 하여 모순, 3번은 읽는다, 4번은 쓴다와 호응하지 않음)",
+      "choice_details_ko": [
+        "1. 아침에 저녁을 먹는다 (모순)",
+        "2. 지금부터 저녁 식사를 먹는다 (정답)",
+        "3. 저녁 식사를 잘 읽습니다 (오류)",
+        "4. 저녁 식사를 예쁘게 씁니다 (오류)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day065-w10",
+      "targetWord": "郵便局",
+      "targetReading": "ゆうびんきょく",
+      "targetMeaning": "우체국",
+      "instruction_ko": "제시된 단어가 문맥과 문법에 맞게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>郵便局[ゆうびんきょく]</u> 】",
+      "translation_ko": "'郵便局'이 바르게 쓰인 문장 찾기",
+      "choices": [
+        "郵便局[ゆうびんきょく]で 手紙[てがみ]を 出[だ]します。",
+        "郵便局[ゆうびんきょく]を おいしく 食[た]べます。",
+        "郵便局[ゆうびんきょく]を きれいに 歌[うた]います。",
+        "郵便局[ゆうびんきょく]で 新[あたら]しい 服[ふく]を きます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "우체국(郵便局)에서는 편지를 부치거나(出す) 업무를 보므로 1번이 올바릅니다.",
+      "choice_details_ko": [
+        "1. 우체국에서 편지를 부칩니다 (정답)",
+        "2. 우체국을 맛있게 먹습니다 (오류)",
+        "3. 우체국을 예쁘게 노래합니다 (오류)",
+        "4. 우체국에서 새 옷을 입습니다 (장소가 맞지 않음)"
+      ]
+    }
+  ]
+}

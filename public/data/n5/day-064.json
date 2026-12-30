@@ -1,0 +1,380 @@
+{
+  "day": 64,
+  "date": "2026-12-30",
+  "title": "JLPT N5 Day 64 복습 퀴즈",
+  "theme": "생활 및 주변 환경",
+  "words": [
+    {
+      "id": "day064-w01",
+      "kanji": "テレビ",
+      "ruby": "テレビ",
+      "reading": "テレビ",
+      "meaning_ko": "텔레비전",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "まいにち <u>テレビ</u>を みます。",
+        "ko": "매일 텔레비전을 봅니다."
+      }
+    },
+    {
+      "id": "day064-w02",
+      "kanji": "高い",
+      "ruby": "高[たか]い",
+      "reading": "たかい",
+      "meaning_ko": "높다, 비싸다",
+      "shinjitai_note": "신자체 고(高)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "この くつは とても <u>高[たか]い</u>です。",
+        "ko": "이 신발은 아주 비쌉니다."
+      }
+    },
+    {
+      "id": "day064-w03",
+      "kanji": "出す",
+      "ruby": "出[だ]す",
+      "reading": "だす",
+      "meaning_ko": "내다, 꺼내다",
+      "shinjitai_note": "신자체 출(出)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "ごみを <u>出[だ]す</u> おねがいします。",
+        "ko": "쓰레기를 내놓아 주세요."
+      }
+    },
+    {
+      "id": "day064-w04",
+      "kanji": "立つ",
+      "ruby": "立[た]つ",
+      "reading": "たつ",
+      "meaning_ko": "서다",
+      "shinjitai_note": "신자체 립(立)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "ここに <u>立[た]つ</u> ください。",
+        "ko": "여기에 서 주세요."
+      }
+    },
+    {
+      "id": "day064-w05",
+      "kanji": "建て物",
+      "ruby": "建[た]て物[もの]",
+      "reading": "たてもの",
+      "meaning_ko": "건물",
+      "shinjitai_note": "신자체 건(建), 물(物)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "あの おおきい <u>建[た]て物[もの]</u>は ぎんこうです。",
+        "ko": "저 큰 건물은 은행입니다."
+      }
+    },
+    {
+      "id": "day064-w06",
+      "kanji": "楽しい",
+      "ruby": "楽[たの]しい",
+      "reading": "たのしい",
+      "meaning_ko": "즐겁다",
+      "shinjitai_note": "신자체 락(楽)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "きょうは とても <u>楽[たの]しい</u>です。",
+        "ko": "오늘은 아주 즐겁습니다."
+      }
+    },
+    {
+      "id": "day064-w07",
+      "kanji": "頼む",
+      "ruby": "頼[たの]む",
+      "reading": "たのむ",
+      "meaning_ko": "부탁하다",
+      "shinjitai_note": "신자체 뢰(頼)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "ともだちに しごとを <u>頼[たの]む</u>。",
+        "ko": "친구에게 일을 부탁한다."
+      }
+    },
+    {
+      "id": "day064-w08",
+      "kanji": "食べる",
+      "ruby": "食[た]べる",
+      "reading": "たべる",
+      "meaning_ko": "먹다",
+      "shinjitai_note": "신자체 식(食)자를 사용하여 표기합니다.",
+      "example": {
+        "jp_ruby": "あさごはんを <u>食[た]べる</u>。",
+        "ko": "아침밥을 먹는다."
+      }
+    },
+    {
+      "id": "day064-w09",
+      "kanji": "ドア",
+      "ruby": "ドア",
+      "reading": "ドア",
+      "meaning_ko": "문",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>ドア</u>を あけて ください。",
+        "ko": "문을 열어 주세요."
+      }
+    },
+    {
+      "id": "day064-w10",
+      "kanji": "トイレ",
+      "ruby": "トイレ",
+      "reading": "トイレ",
+      "meaning_ko": "화장실",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>トイレ</u>は どこですか。",
+        "ko": "화장실은 어디입니까?"
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day064-w01",
+      "targetWord": "テレビ",
+      "targetReading": "テレビ",
+      "targetMeaning": "텔레비전",
+      "instruction_ko": "다음 밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "きのう <u>テレビ</u>を みました。",
+      "translation_ko": "어제 텔레비전을 보았습니다.",
+      "choices": [
+        "ラジオ",
+        "ほん",
+        "つくえ",
+        "いす"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "테레비(텔레비전)는 라디오와 같은 방송 매체 및 전자기기인 '라디오'가 가장 가까운 보기 중 하나로 출제되었습니다. 다만 의미상 방송을 수신하는 기기로서의 성격을 고려합니다.",
+      "choice_details_ko": [
+        "라디오",
+        "책",
+        "책상",
+        "의자"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day064-w02",
+      "targetWord": "高い",
+      "targetReading": "たかい",
+      "targetMeaning": "높다, 비싸다",
+      "instruction_ko": "다음 한자 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この やまは <u>高い</u>です。",
+      "translation_ko": "이 산은 높습니다.",
+      "choices": [
+        "ひくい",
+        "たかい",
+        "ちいさい",
+        "おおきい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "高(たか)い는 '높다' 또는 '비싸다'를 뜻하며, 읽기는 'たかい'입니다.",
+      "choice_details_ko": [
+        "낮다",
+        "높다/비싸다",
+        "작다",
+        "크다"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day064-w03",
+      "targetWord": "出す",
+      "targetReading": "だす",
+      "targetMeaning": "내다, 꺼내다",
+      "instruction_ko": "다음 한자 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "てがみを <u>出す</u>。",
+      "translation_ko": "편지를 부치다(내다).",
+      "choices": [
+        "はいる",
+        "だす",
+        "とる",
+        "みる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "出(だ)す는 '내다, 꺼내다'라는 뜻이며, 'だす'라고 읽습니다.",
+      "choice_details_ko": [
+        "들어가다",
+        "내다/꺼내다",
+        "잡다/집다",
+        "보다"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day064-w04",
+      "targetWord": "立つ",
+      "targetReading": "たつ",
+      "targetMeaning": "서다",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "いすから <u>たつ</u>。",
+      "translation_ko": "의자에서 일어서다.",
+      "choices": [
+        "たつ",
+        "でる",
+        "いく",
+        "くる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일어서다, 서다는 '立つ'로 씁니다.",
+      "choice_details_ko": [
+        "서다",
+        "나가다",
+        "가다",
+        "오다"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day064-w05",
+      "targetWord": "建て物",
+      "targetReading": "たてもの",
+      "targetMeaning": "건물",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "きれいな <u>たてもの</u>ですね。",
+      "translation_ko": "아름다운 건물이네요.",
+      "choices": [
+        "たてもの",
+        "さくもつ",
+        "にもつ",
+        "どうぶつ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "건물은 '建物(たてもの)'라고 씁니다.",
+      "choice_details_ko": [
+        "건물",
+        "작물",
+        "짐",
+        "동물"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day064-w06",
+      "targetWord": "楽しい",
+      "targetReading": "たのしい",
+      "targetMeaning": "즐겁다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "きょうの りょこうは とても （　　）です。",
+      "translation_ko": "오늘의 여행은 아주 즐겁습니다.",
+      "choices": [
+        "楽[たの]しい",
+        "悲[かな]しい",
+        "新[あたら]しい",
+        "古[ふる]い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "여행이나 활동 등이 즐겁다는 뜻을 나타낼 때는 '楽しい(たのしい)'를 씁니다.",
+      "choice_details_ko": [
+        "즐겁다",
+        "슬프다",
+        "새롭다",
+        "낡다/오래되다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day064-w07",
+      "targetWord": "頼む",
+      "targetReading": "たのむ",
+      "targetMeaning": "부탁하다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ともだちに しごとを （　　）。",
+      "translation_ko": "친구에게 일을 부탁하다.",
+      "choices": [
+        "頼[たの]む",
+        "買[か]う",
+        "売[う]る",
+        "読[よ]む"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "다른 사람에게 일을 요청하거나 부탁할 때는 '頼む(たのむ)'를 사용합니다.",
+      "choice_details_ko": [
+        "부탁하다",
+        "사다",
+        "팔다",
+        "읽다"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day064-w08",
+      "targetWord": "食べる",
+      "targetReading": "たべる",
+      "targetMeaning": "먹다",
+      "instruction_ko": "다음 밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "まいにち ごはんを <u>食[た]べる</u>。",
+      "translation_ko": "매일 밥을 먹는다.",
+      "choices": [
+        "呑[の]む",
+        "飲[の]む",
+        "見[み]る",
+        "聞[き]く"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "음식을 입을 통해 섭취한다는 의미에서 '食べる'와 유사하게 음료 등을 마시는 '飲む'가 가장 관련 깊은 신체 행위 관련 어휘입니다.",
+      "choice_details_ko": [
+        "삼키다(한자 비표준)",
+        "마시다",
+        "보다",
+        "듣다"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day064-w09",
+      "targetWord": "ドア",
+      "targetReading": "ドア",
+      "targetMeaning": "문",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ドア</u> 】",
+      "translation_ko": "제시어: 닫다, 열다 등의 대상이 되는 문",
+      "choices": [
+        "<u>ドア</u>を とんで ください。",
+        "<u>ドア</u>を あけて ください。",
+        "<u>ドア</u>を よんで ください。",
+        "<u>ドア</u>を かいて ください。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "문(ドア)은 열거나 닫는 대상이므로 'あけて(열어)'와 함께 쓰는 것이 올바릅니다.",
+      "choice_details_ko": [
+        "문을 날아 주세요 (비문)",
+        "문을 열어 주세요 (정문)",
+        "문을 읽어 주세요 (비문)",
+        "문을 그려 주세요 (문맥상 부자연스러움)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day064-w10",
+      "targetWord": "トイレ",
+      "targetReading": "トイレ",
+      "targetMeaning": "화장실",
+      "instruction_ko": "제시된 단어가 문법과 의미에 맞게 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>トイレ</u> 】",
+      "translation_ko": "제시어: 장소나 위치를 묻는 대상인 화장실",
+      "choices": [
+        "<u>トイレ</u>は うたいます。",
+        "<u>トイレ</u>は はしります。",
+        "<u>トイレ</u>は どこですか。",
+        "<u>トイレ</u>は よみます。"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "장소를 묻는 표현인 'どこですか(어디입니까)'와 함께 쓰이는 것이 자연스럽습니다.",
+      "choice_details_ko": [
+        "화장실은 노래합니다 (비문)",
+        "화장실은 달립니다 (비문)",
+        "화장실은 어디입니까 (정문)",
+        "화장실은 읽습니다 (비문)"
+      ]
+    }
+  ]
+}

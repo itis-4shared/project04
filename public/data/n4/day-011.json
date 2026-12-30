@@ -1,0 +1,380 @@
+{
+  "day": 11,
+  "date": "2026-12-30",
+  "title": "JLPT N4 Day 11 복습 퀴즈",
+  "theme": "일상 생활과 주변 환경",
+  "words": [
+    {
+      "id": "day011-w01",
+      "kanji": "オートバイ",
+      "ruby": "オートバイ",
+      "reading": "オートバイ",
+      "meaning_ko": "오토바이, 이륜차",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "父[ちち]はオートバイで会[かい]社[しゃ]へ行[い]きます。",
+        "ko": "아버지는 오토바이로 회사에 갑니다."
+      }
+    },
+    {
+      "id": "day011-w02",
+      "kanji": "お宅",
+      "ruby": "お宅[たく]",
+      "reading": "おたく",
+      "meaning_ko": "댁, 상대방의 집",
+      "shinjitai_note": "宅은 집 택 자로, 住宅(주택) 등에 쓰이는 상용한자입니다.",
+      "example": {
+        "jp_ruby": "お宅[たく]の犬[いぬ]はとても元[げん]気[き]ですね。",
+        "ko": "댁의 강아지는 아주 활기차네요."
+      }
+    },
+    {
+      "id": "day011-w03",
+      "kanji": "落ちる",
+      "ruby": "落[お]ちる",
+      "reading": "おちる",
+      "meaning_ko": "떨어지다",
+      "shinjitai_note": "落은 떨어질 락/낙 자로, 落下(낙하) 등에 쓰입니다.",
+      "example": {
+        "jp_ruby": "木[き]からリンゴが落[お]ちました。",
+        "ko": "나무에서 사과가 떨어졌습니다."
+      }
+    },
+    {
+      "id": "day011-w04",
+      "kanji": "夫",
+      "ruby": "夫[おっと]",
+      "reading": "おっと",
+      "meaning_ko": "남편",
+      "shinjitai_note": "夫는 지아비 부 자로, 夫婦(부부) 등에 쓰입니다.",
+      "example": {
+        "jp_ruby": "私[わたし]の夫[おっと]は会社[かいしゃ]員[いん]です。",
+        "ko": "나의 남편은 회사원입니다."
+      }
+    },
+    {
+      "id": "day011-w05",
+      "kanji": "音",
+      "ruby": "音[おと]",
+      "reading": "おと",
+      "meaning_ko": "소리, 음",
+      "shinjitai_note": "音은 소리 음 자로, 音楽(음악) 등에 쓰입니다.",
+      "example": {
+        "jp_ruby": "外[そと]で大[おお]きなおとがしました。",
+        "ko": "밖에서 큰소리가 났습니다."
+      }
+    },
+    {
+      "id": "day011-w06",
+      "kanji": "落す",
+      "ruby": "落[おと]す",
+      "reading": "おとす",
+      "meaning_ko": "떨어뜨리다",
+      "shinjitai_note": "落은 떨어질 락 자입니다.",
+      "example": {
+        "jp_ruby": "道[みち]で財布[さいふ]を落[お]としてしまいました。",
+        "ko": "길에서 지갑을 떨어뜨리고 말았습니다."
+      }
+    },
+    {
+      "id": "day011-w07",
+      "kanji": "踊り",
+      "ruby": "踊[おど]り",
+      "reading": "おどり",
+      "meaning_ko": "춤",
+      "shinjitai_note": "踊은 춤출 용 자로, 踊る(춤추다)에 쓰입니다.",
+      "example": {
+        "jp_ruby": "日本[にほん]の伝統的[でんとうてき]な踊[おど]りを見[み]ました。",
+        "ko": "일본의 전통적인 춤을 보았습니다."
+      }
+    },
+    {
+      "id": "day011-w08",
+      "kanji": "踊る",
+      "ruby": "踊[おど]る",
+      "reading": "おどる",
+      "meaning_ko": "춤추다",
+      "shinjitai_note": "踊은 춤출 용 자입니다.",
+      "example": {
+        "jp_ruby": "みんなで楽[たの]しく踊[おど]りました。",
+        "ko": "다 함께 즐겁게 춤추었습니다."
+      }
+    },
+    {
+      "id": "day011-w09",
+      "kanji": "おかげ",
+      "ruby": "おかげ",
+      "reading": "おかげ",
+      "meaning_ko": "덕분, 덕",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "先生[せんせい]のおかげで、合格[ごうかく]できました。",
+        "ko": "선생님 덕분에 합격할 수 있었습니다."
+      }
+    },
+    {
+      "id": "day011-w10",
+      "kanji": "おかしい",
+      "ruby": "おかしい",
+      "reading": "おかしい",
+      "meaning_ko": "이상하다, 우습다, 재미있다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "このパソコンはちょっとおかしいです。",
+        "ko": "이 컴퓨터는 조금 이상합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day011-w01",
+      "targetWord": "オートバイ",
+      "targetReading": "オートバイ",
+      "targetMeaning": "오토바이, 이륜차",
+      "instruction_ko": "다음 밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "兄[あに]は毎日[まいにち]<u>オートバイ</u>で学校[がっこう]へ行[い]きます。",
+      "translation_ko": "형은 매일 오토바로 학교에 갑니다.",
+      "choices": [
+        "じてんしゃ",
+        "ばいく",
+        "くるま",
+        "バス"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "오토바이를 뜻하는 オートバイ는 バイク와 같은 의미로 자주 사용됩니다.",
+      "choice_details_ko": [
+        "자전거",
+        "오토바이, 바이크",
+        "자동차",
+        "버스"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day011-w02",
+      "targetWord": "お宅",
+      "targetReading": "おたく",
+      "targetMeaning": "댁, 상대방의 집",
+      "instruction_ko": "다음 밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>お宅</u>の猫[ねこ]はとてもかわいいですね。",
+      "translation_ko": "댁의 고양이는 아주 귀엽네요.",
+      "choices": [
+        "おみせ",
+        "おたく",
+        "おんな",
+        "おてら"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "お宅는 상대방의 집을 공경하여 부르는 말로 おたく라고 읽습니다.",
+      "choice_details_ko": [
+        "가게",
+        "댁, 상대방의 집",
+        "여자",
+        "절"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day011-w03",
+      "targetWord": "落ちる",
+      "targetReading": "おちる",
+      "targetMeaning": "떨어지다",
+      "instruction_ko": "다음 밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "机[つくえ]の上[うえ]からペンが<u>落ちる</u>。",
+      "translation_ko": "책상 위에서 펜이 떨어지다.",
+      "choices": [
+        "おとす",
+        "おどる",
+        "おちる",
+        "あがる"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "落ちる는 자동사로 '떨어지다'를 뜻하며 おちる라고 읽습니다.",
+      "choice_details_ko": [
+        "떨어뜨리다",
+        "춤추다",
+        "떨어지다",
+        "오르다"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day011-w04",
+      "targetWord": "夫",
+      "targetReading": "おっと",
+      "targetMeaning": "남편",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "きのう、私[わたし]の<u>おっと</u>と買[か]い物[もの]に行[い]きました。",
+      "translation_ko": "어제, 나의 남편과 쇼핑하러 갔습니다.",
+      "choices": [
+        "つま",
+        "おっと",
+        "ちち",
+        "あに"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'남편'을 뜻하는 단어는 夫(おっと)입니다.",
+      "choice_details_ko": [
+        "아내",
+        "남편",
+        "아버지",
+        "형, 오빠"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day011-w05",
+      "targetWord": "音",
+      "targetReading": "おと",
+      "targetMeaning": "소리, 음",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "隣[となり]の部屋[へや]から変[へん]な<u>おと</u>が聞[き]こ[きこ]えます。",
+      "translation_ko": "옆방에서 이상한 소리가 들립니다.",
+      "choices": [
+        "こえ",
+        "はなし",
+        "おと",
+        "いろ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "'소리'를 뜻하는 한자는 音(おと)입니다.",
+      "choice_details_ko": [
+        "목소리",
+        "이야기",
+        "소리",
+        "색"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day011-w06",
+      "targetWord": "落す",
+      "targetReading": "おとす",
+      "targetMeaning": "떨어뜨리다",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "カギを（　　）しまいましたから、家[いえ]に入[はい]れません。",
+      "translation_ko": "열쇠를 떨어뜨리고 말았기 때문에, 집에 들어갈 수 없습니다.",
+      "choices": [
+        "落[おと]し",
+        "落[おち]し",
+        "踊[おど]り",
+        "立[た]ち"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물건을 '떨어뜨리다'는 落[おと]す이며, てしまいます 형태와 연결될 때 연용형 落[おと]し가 됩니다.",
+      "choice_details_ko": [
+        "떨어뜨리기",
+        "잘못된 읽기 형태",
+        "춤",
+        "서기"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day011-w07",
+      "targetWord": "踊り",
+      "targetReading": "おどり",
+      "targetMeaning": "춤",
+      "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "この祭[まつ]りでは、みんなで一緒[いっしょ]に美[うつく]しい（　　）を踊[おど]ります。",
+      "translation_ko": "이 축제에서는, 모두 함께 아름다운 춤을 춥니다.",
+      "choices": [
+        "音[おと]",
+        "踊[おど]り",
+        "夫[おっと]",
+        "宅[たく]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "춤을 춘다는 표현에서 踊[おど]り(춤)를 목적어로 취합니다.",
+      "choice_details_ko": [
+        "소리",
+        "춤",
+        "남편",
+        "집, 댁"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day011-w08",
+      "targetWord": "踊る",
+      "targetReading": "おどる",
+      "targetMeaning": "춤추다",
+      "instruction_ko": "다음 밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "パーティで楽[たの]しそうに<u>踊[おど]っている</u>人[ひと]を見[み]ました。",
+      "translation_ko": "파티에서 즐겁게 춤추고 있는 사람을 보았습니다.",
+      "choices": [
+        "歌[うた]っている",
+        "走[はし]っている",
+        "ダンスしている",
+        "歩[ある]いている"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "踊る(춤추다)는 외래어 ダンスする(댄스하다, 춤추다)와 의미가 같습니다.",
+      "choice_details_ko": [
+        "노래하고 있는",
+        "달리고 있는",
+        "춤추고 있는 (댄스하고 있는)",
+        "걷고 있는"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day011-w09",
+      "targetWord": "おかげ",
+      "targetReading": "おかげ",
+      "targetMeaning": "덕분, 덕",
+      "instruction_ko": "제시어 【 <u>おかげ</u> 】가 문법적으로 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>おかげ</u> 】",
+      "translation_ko": "제시어: 덕분",
+      "choices": [
+        "友[ともだち]だちのおかげで、テストに落[お]ちました。",
+        "雨[あめ]のおかげで、サッカーができませんでした。",
+        "先生[せんせい]のおかげで、日本語[にほんご]が上手[じょうず]になりました。",
+        "病気[びょうき]のおかげで、会社[かいしゃ]を休[やす]みました。"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "おかげ(덕분)는 주로 고마운 결과나 긍정적인 상황에 사용됩니다.",
+      "choice_details_ko": [
+        "부정적인 결과(시험에 떨어짐)에는 おかげ를 쓰지 않습니다.",
+        "부정적인 상황(축구를 못 함)에는 せい를 씁니다.",
+        "긍정적인 결과(일본어가 능숙해짐)에 알맞게 쓰였습니다.",
+        "부정적인 상황(병에 걸려 쉼)에는 せい를 씁니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day011-w10",
+      "targetWord": "おかしい",
+      "targetReading": "おかしい",
+      "targetMeaning": "이상하다, 우습다, 재미있다",
+      "instruction_ko": "제시어 【 <u>おかしい</u> 】가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>おかしい</u> 】",
+      "translation_ko": "제시어: 이상하다, 우습다",
+      "choices": [
+        "この映画[えいが]はとてもおもしろくて、おかしいです。",
+        "外[そと]が暗[くら]いので、おかしいです。",
+        "夏[なつ]なのに、とても寒[さむ]くておかしいです。",
+        "この漢字[かんじ]の書[か]き方[かた]はむずかしくておかしいです。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "おかしい는 '우스꽝스럽다, 우습다'라는 뜻으로 재미있는 영화 등에 쓸 수 있습니다.",
+      "choice_details_ko": [
+        "영화가 재미있어서 우습다(재미있다)는 의미로 바르게 쓰였습니다.",
+        "날씨나 밝기에 쓰는 표현으로 어색합니다.",
+        "계절에 맞지 않는 추위에는 変だ(이상하다)가 더 자연스럽습니다.",
+        "어려운 한자 쓰기에는 むずかしい 등을 씁니다."
+      ]
+    }
+  ]
+}
