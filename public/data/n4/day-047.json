@@ -1,0 +1,380 @@
+{
+  "day": 47,
+  "date": "2026-12-31",
+  "title": "JLPT N4 Day 47 복습 퀴즈",
+  "theme": "문학·생활·여가",
+  "words": [
+    {
+      "id": "day047-w01",
+      "kanji": "小説",
+      "ruby": "小[しょう]説[せつ]",
+      "reading": "しょうせつ",
+      "meaning_ko": "소설",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "日[にっ]本[ほん]の小[しょう]説[せつ]を読[よ]みます。",
+        "ko": "일본 소설을 읽습니다."
+      }
+    },
+    {
+      "id": "day047-w02",
+      "kanji": "招待",
+      "ruby": "招[しょう]待[たい]",
+      "reading": "しょうたい",
+      "meaning_ko": "초대",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "友[とも]達[だち]を家[いえ]に招[しょう]待[たい]しました。",
+        "ko": "친구를 집에 초대했습니다."
+      }
+    },
+    {
+      "id": "day047-w03",
+      "kanji": "承知",
+      "ruby": "承[しょう]知[ち]",
+      "reading": "しょうち",
+      "meaning_ko": "승낙, 양해, 알겠습니다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "はい、承[しょう]知[ち]しました。",
+        "ko": "네, 잘 알겠습니다."
+      }
+    },
+    {
+      "id": "day047-w04",
+      "kanji": "将来",
+      "ruby": "将[しょう]来[らい]",
+      "reading": "しょうらい",
+      "meaning_ko": "장래, 미래",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "將[しょう]来[らい]は何[なに]になりたいですか。",
+        "ko": "장래에 무엇이 되고 싶습니까?"
+      }
+    },
+    {
+      "id": "day047-w05",
+      "kanji": "食事",
+      "ruby": "食[しょく]事[じ]",
+      "reading": "しょくじ",
+      "meaning_ko": "식사",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "一[いっ]緒[しょ]に食[しょく]事[じ]をしましょう。",
+        "ko": "함께 식사를 합시다."
+      }
+    },
+    {
+      "id": "day047-w06",
+      "kanji": "食料品",
+      "ruby": "食[しょく]料[りょう]品[ひん]",
+      "reading": "しょくりょうひん",
+      "meaning_ko": "식료품",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "スーパーで食[しょく]料[りょう]品[ひん]を買[か]いました。",
+        "ko": "슈퍼에서 식료품을 샀습니다."
+      }
+    },
+    {
+      "id": "day047-w07",
+      "kanji": "女性",
+      "ruby": "女[じょ]性[せい]",
+      "reading": "じょせい",
+      "meaning_ko": "여성",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "あそこにいる女[じょ]性[せい]は誰[だれ]ですか。",
+        "ko": "저쪽에 있는 여성은 누구입니까?"
+      }
+    },
+    {
+      "id": "day047-w08",
+      "kanji": "できるだけ",
+      "ruby": "できるだけ",
+      "reading": "できるだけ",
+      "meaning_ko": "가능한 한, 가능한",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "できるだけ早[はや]く来[き]てください。",
+        "ko": "가능한 한 빨리 와 주세요."
+      }
+    },
+    {
+      "id": "day047-w09",
+      "kanji": "テニス",
+      "ruby": "テニス",
+      "reading": "テニス",
+      "meaning_ko": "테니스",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "日[にち]曜[よう]日[び]にテニスをします。",
+        "ko": "일요일에 테니스를 칩니다."
+      }
+    },
+    {
+      "id": "day047-w10",
+      "kanji": "とうとう",
+      "ruby": "とうとう",
+      "reading": "とうとう",
+      "meaning_ko": "드디어, 마침내",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "雨[あめ]がとうとう止[や]みました。",
+        "ko": "비가 드디어 그쳤습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day047-w01",
+      "targetWord": "小説",
+      "targetReading": "しょうせつ",
+      "targetMeaning": "소설",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "休[やす]みに長[なが]い<u>小説</u>を読[よ]みました。",
+      "translation_ko": "휴일에 긴 소설을 읽었습니다.",
+      "choices": [
+        "しょうせつ",
+        "ざっし",
+        "てがみ",
+        "しんぶん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「小説」은 「しょうせつ」라고 읽으며 소설을 뜻합니다.",
+      "choice_details_ko": [
+        "しょうせつ (소설)",
+        "ざっし (잡지)",
+        "てがみ (편지)",
+        "しんぶん (신문)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day047-w02",
+      "targetWord": "招待",
+      "targetReading": "しょうたい",
+      "targetMeaning": "초대",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "誕[たん]生[じょう]日[び]パーティーに<u>招待</u>されました。",
+      "translation_ko": "생일 파티에 초대되었습니다.",
+      "choices": [
+        "しょうたい",
+        "しょうかい",
+        "そうたい",
+        "そうかい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「招待」는 「しょうたい」라고 읽으며 초대를 뜻합니다.",
+      "choice_details_ko": [
+        "しょうたい (초대)",
+        "しょうかい (소개)",
+        "そうたい (조퇴)",
+        "そうかい (총회)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day047-w03",
+      "targetWord": "承知",
+      "targetReading": "しょうち",
+      "targetMeaning": "승낙, 양해, 알겠습니다",
+      "instruction_ko": "다음 괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "その件[けん]は<u>しょうち</u>いたしました。",
+      "translation_ko": "그 건은 잘 양해(승낙)했습니다.",
+      "choices": [
+        "しょうち",
+        "つうち",
+        "しょうかい",
+        "そうだん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「しょうち」는 한자로 「承知」라고 씁니다.",
+      "choice_details_ko": [
+        "承知 (승낙, 양해)",
+        "通知 (통지)",
+        "紹介 (소개)",
+        "相談 (상담)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day047-w04",
+      "targetWord": "将来",
+      "targetReading": "しょうらい",
+      "targetMeaning": "장래, 미래",
+      "instruction_ko": "다음 괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "<u>しょうらい</u>の夢[ゆめ]を話[はな]します。",
+      "translation_ko": "장래의 꿈을 이야기합니다.",
+      "choices": [
+        "しょうらい",
+        "もくぜん",
+        "ぜんめん",
+        "ひくま"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「しょうらい」는 한자로 「将来」라고 씁니다.",
+      "choice_details_ko": [
+        "将来 (장래)",
+        "目前 (목전)",
+        "前面 (전면)",
+        "日前 (일전)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day047-w05",
+      "targetWord": "食事",
+      "targetReading": "しょくじ",
+      "targetMeaning": "식사",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "レストランで一[いっ]緒[しょ]に<u>（　　）</u>をしました。",
+      "translation_ko": "레스토랑에서 함께 식사를 했습니다.",
+      "choices": [
+        "食[しょく]事[じ]",
+        "運[うん]動[どう]",
+        "散[さん]歩[ぽ]",
+        "洗[せん]濯[たく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "레스토랑에서 할 수 있는 활동으로 「食事(식사)」가 가장 적절합니다.",
+      "choice_details_ko": [
+        "食事 (식사)",
+        "運動 (운동)",
+        "散歩 (산책)",
+        "洗濯 (세탁)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day047-w06",
+      "targetWord": "食料品",
+      "targetReading": "しょくりょうひん",
+      "targetMeaning": "식료품",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "スーパーで野[や]菜[さい]などの<u>（　　）</u>を買[か]いました。",
+      "translation_ko": "슈퍼에서 채소 등의 식료품을 샀습니다.",
+      "choices": [
+        "食[しょく]料[りょう]品[ひん]",
+        "文[ぶん]房[ぼう]具[ぐ]",
+        "電[でん]気[き]製[せい]品[ひん]",
+        "家[か]具[ぐ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "채소 등 마트에서 사는 먹거리는 「食料品(식료품)」입니다.",
+      "choice_details_ko": [
+        "食料品 (식료품)",
+        "文房具 (문구류)",
+        "電気製品 (전기제품)",
+        "家具 (가구)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day047-w07",
+      "targetWord": "女性",
+      "targetReading": "じょせい",
+      "targetMeaning": "여성",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 바른 말을 고르세요.",
+      "prompt_ruby": "あの<u>おんなのひと</u>は親[しん]切[せつ]です。",
+      "translation_ko": "저 여성(여자는) 친절합니다.",
+      "choices": [
+        "女[じょ]性[せい]",
+        "男[だん]性[せい]",
+        "子供[こども]",
+        "大人[おとな]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「おんなのひと(여자)」는 「女性(여성)」과 뜻이 통합니다.",
+      "choice_details_ko": [
+        "女性 (여성)",
+        "男性 (남성)",
+        "子供 (아이)",
+        "大人 (어른)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day047-w08",
+      "targetWord": "できるだけ",
+      "targetReading": "できるだけ",
+      "targetMeaning": "가능한 한, 가능한",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 바른 말을 고르세요.",
+      "prompt_ruby": "<u>なるべく</u>たくさん本[ほん]を読[よ]んでください。",
+      "translation_ko": "가능한 한(되도록) 많이 책을 읽어 주세요.",
+      "choices": [
+        "できるだけ",
+        "ぜんぜん",
+        "あまり",
+        "もうすぐ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「なるべく」와 「できるだけ」는 모두 '가능한 한, 되도록'이라는 뜻의 유의어입니다.",
+      "choice_details_ko": [
+        "できるだけ (가능한 한)",
+        "ぜんぜん (전혀)",
+        "あまり (별로)",
+        "もうすぐ (이제 곧)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day047-w09",
+      "targetWord": "テニス",
+      "targetReading": "テニス",
+      "targetMeaning": "테니스",
+      "instruction_ko": "제시어가 바르게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>テニス</u> 】",
+      "translation_ko": "테니스",
+      "choices": [
+        "午[ご]後[ご]から友[とも]達[だち]と<u>テニス</u>をします。",
+        "この<u>テニス</u>はとてもおいしいです。",
+        "白[しろ]い<u>テニス</u>を五[ご]枚[まい]買[か]いました。",
+        "おふろに入[はい]って<u>テニス</u>をしました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「テニス(테니스)」는 운동 종목이므로 '친구와 테니스를 합니다'가 바른 용법입니다.",
+      "choice_details_ko": [
+        "오후에 친구와 테니스를 합니다. (올바름)",
+        "이 테니스는 아주 맛있습니다. (먹을 수 없음)",
+        "하얀 테니스를 다섯 장 샀습니다. (종이/옷 등이 아님)",
+        "목욕을 하고 테니스를 했습니다. (문맥 부자연스러움)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day047-w10",
+      "targetWord": "とうとう",
+      "targetReading": "とうとう",
+      "targetMeaning": "드디어, 마침내",
+      "instruction_ko": "제시어가 바르게 사용된 예문을 고르세요.",
+      "prompt_ruby": "【 <u>とうとう</u> 】",
+      "translation_ko": "드디어, 마침내",
+      "choices": [
+        "何[なん]日[ち]も考[かんが]えて、<u>とうとう</u>決[き]めました。",
+        "あしたは<u>とうとう</u>天[てん]気[き]になるでしょう。",
+        "<u>とうとう</u>毎[まい]朝[あさ]ごちそうを食[た]べます。",
+        "これは<u>とうとう</u>大切[たいせつ]な本[ほん]です。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「とうとう」는 오랜 시간 끝에 마침내 어떤 일이 이루어졌을 때 사용합니다.",
+      "choice_details_ko": [
+        "며칠이나 고민해서 마침내 결정했습니다. (올바름)",
+        "내일은 드디어 날씨가 될 것입니다. (추측 시점 부자연스러움)",
+        "마침내 매일 아침 진수성찬을 먹습니다. (습관적 일에 부적합)",
+        "이것은 드디어 소중한 책입니다. (상태 서술에 부적합)"
+      ]
+    }
+  ]
+}

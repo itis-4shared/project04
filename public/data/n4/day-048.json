@@ -1,0 +1,380 @@
+{
+  "day": 48,
+  "date": "2026-12-31",
+  "title": "JLPT N4 Day 48 핵심 어휘 및 퀴즈",
+  "theme": "생활과 행동 표현",
+  "words": [
+    {
+      "id": "day048-w01",
+      "kanji": "もし",
+      "ruby": "もし",
+      "reading": "もし",
+      "meaning_ko": "만약",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "もし時間[じかん]があれば、一緒[いっしょ]に行[い]きましょう。",
+        "ko": "만약 시간이 있으면, 함께 가요."
+      }
+    },
+    {
+      "id": "day048-w02",
+      "kanji": "続く",
+      "ruby": "続[つづ]く",
+      "reading": "つづく",
+      "meaning_ko": "계속되다",
+      "shinjitai_note": "속(續)의 신자체는 続입니다.",
+      "example": {
+        "jp_ruby": "明日[あした]も雨[あめ]が続[つづ]きます。",
+        "ko": "내일도 비가 계속됩니다."
+      }
+    },
+    {
+      "id": "day048-w03",
+      "kanji": "続ける",
+      "ruby": "続[つづ]ける",
+      "reading": "つづける",
+      "meaning_ko": "계속하다",
+      "shinjitai_note": "속(續)의 신자체는 続입니다.",
+      "example": {
+        "jp_ruby": "日本語[にほんご]の勉強[べんきょう]を続[つづ]けます。",
+        "ko": "일본어 공부를 계속합니다."
+      }
+    },
+    {
+      "id": "day048-w04",
+      "kanji": "包む",
+      "ruby": "包[つつ]む",
+      "reading": "つつむ",
+      "meaning_ko": "싸다, 포장하다",
+      "shinjitai_note": "포(包)의 고유 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "プレゼントを紙[かみ]で包[つつ]みました。",
+        "ko": "선원을 종이로 포장했습니다."
+      }
+    },
+    {
+      "id": "day048-w05",
+      "kanji": "妻",
+      "ruby": "妻[つま]",
+      "reading": "つま",
+      "meaning_ko": "아내 (겸양어)",
+      "shinjitai_note": "처(妻)의 고유 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "これはい私[わたし]の妻[つま]です。",
+        "ko": "이쪽은 제 아내입니다."
+      }
+    },
+    {
+      "id": "day048-w06",
+      "kanji": "釣る",
+      "ruby": "釣[つ]る",
+      "reading": "つる",
+      "meaning_ko": "낚다",
+      "shinjitai_note": "조(釣)의 고유 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "川[かわ]で魚[さかな]を釣[つ]りました。",
+        "ko": "강에서 물고기를 낚았습니다."
+      }
+    },
+    {
+      "id": "day048-w07",
+      "kanji": "連れる",
+      "ruby": "連[つ]れる",
+      "reading": "つれる",
+      "meaning_ko": "데리고 가다, 데리고 오다",
+      "shinjitai_note": "연(連)의 신자체는 連입니다.",
+      "example": {
+        "jp_ruby": "子供[こども]を連[つ]れて公園[こうえん]に行[い]きます。",
+        "ko": "아이를 데리고 공원에 갑니다."
+      }
+    },
+    {
+      "id": "day048-w08",
+      "kanji": "丁寧",
+      "ruby": "丁寧[ていねい]",
+      "reading": "ていねい",
+      "meaning_ko": "정중함, 공손함",
+      "shinjitai_note": "정(丁寧)의 한자 조합입니다.",
+      "example": {
+        "jp_ruby": "彼女[かのじょ]はいつも丁寧[ていねい]に話[はな]します。",
+        "ko": "그녀는 항상 정중하게 말합니다."
+      }
+    },
+    {
+      "id": "day048-w09",
+      "kanji": "もちろん",
+      "ruby": "もちろん",
+      "reading": "もちろん",
+      "meaning_ko": "물론",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "「明日[あした]来[き]ますか。」「もちろんですよ。」",
+        "ko": "\"내일 오나요?\" \"물론이지요.\""
+      }
+    },
+    {
+      "id": "day048-w10",
+      "kanji": "もっとも",
+      "ruby": "もっとも",
+      "reading": "もっとも",
+      "meaning_ko": "가장, 제일",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "このクラスで彼[かれ]がもっとも背[せ]が高[たか]いです。",
+        "ko": "이 반에서 그가 가장 키가 큽니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day048-w01",
+      "targetWord": "もし",
+      "targetReading": "もし",
+      "targetMeaning": "만약",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>もし</u>時間[じかん]があれば、手伝[てつだ]ってください。",
+      "translation_ko": "만약 시간이 있으면, 도와주세요.",
+      "choices": [
+        "万一[まんいち]",
+        "本当[ほんとう]",
+        "絶対[ぜったい]",
+        "突然[とつぜん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "もし는 만약, 혹시라는 뜻으로 만일이라는 뜻의 万一와 유의어입니다.",
+      "choice_details_ko": [
+        "1. 만일",
+        "2. 진짜",
+        "3. 절대",
+        "4. 갑자기"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day048-w02",
+      "targetWord": "続く",
+      "targetReading": "つづく",
+      "targetMeaning": "계속되다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "暑[あつ]い日[ひ]が<u>続</u>く。",
+      "translation_ko": "더운 날이 계속된다.",
+      "choices": [
+        "うごく",
+        "つづく",
+        "すすむ",
+        "かよう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "続く는 つづく라고 읽으며, 어떤 상태가 계속 이어짐을 뜻합니다.",
+      "choice_details_ko": [
+        "1. 움직이다",
+        "2. 계속되다",
+        "3. 나아가다",
+        "4. 다니이다"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day048-w03",
+      "targetWord": "続ける",
+      "targetReading": "つづける",
+      "targetMeaning": "계속하다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "日本語[にほんご]の勉強[べんきょう]を<u>続</u>ける。",
+      "translation_ko": "일본어 공부를 계속한다.",
+      "choices": [
+        "つづける",
+        "いじめる",
+        "かぞえる",
+        "みつける"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "続ける는 つづける라고 읽으며, 행동이나 상태를 계속해 나간다는 뜻입니다.",
+      "choice_details_ko": [
+        "1. 계속하다",
+        "2. 괴롭히다",
+        "3. 세다",
+        "4. 찾다"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day048-w04",
+      "targetWord": "包む",
+      "targetReading": "つつむ",
+      "targetMeaning": "싸다, 포장하다",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "大切[たいせつ]なもの紙[かみ]で(<u>つつむ</u>)。",
+      "translation_ko": "소중한 것을 종이로 싸다.",
+      "choices": [
+        "つつむ",
+        "くむ",
+        "ぬすむ",
+        "たのむ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물건을 종이 등으로 감싸는 것은 包む입니다.",
+      "choice_details_ko": [
+        "1. 싸다",
+        "2. 짜다",
+        "3. 훔치다",
+        "4. 부탁하다"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day048-w05",
+      "targetWord": "妻",
+      "targetReading": "つま",
+      "targetMeaning": "아내 (겸양어)",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "昨日[きのう]、(<u>つま</u>)と映画[えいが]を見[み]に行[い]きました。",
+      "translation_ko": "어제, 아내와 영화를 보러 갔습니다.",
+      "choices": [
+        "おっと",
+        "つま",
+        "あね",
+        "いもうと"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "자신의 아내를 낮추어 부르는 말은 妻입니다.",
+      "choice_details_ko": [
+        "1. 남편",
+        "2. 아내",
+        "3. 언니, 누나",
+        "4. 여동생"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day048-w06",
+      "targetWord": "釣る",
+      "targetReading": "つる",
+      "targetMeaning": "낚다",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "週末[しゅうまつ]に海[うみ]へ行[い]って魚[さかな]を（　　）つもりです。",
+      "translation_ko": "주말에 바다에 가서 생선을 낚을(잡을) 참입니다.",
+      "choices": [
+        "釣[つ]る",
+        "売[う]る",
+        "撮[と]る",
+        "取[と]る"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "낚싯대 등으로 물고기를 잡는 것은 釣る를 사용합니다.",
+      "choice_details_ko": [
+        "1. 낚다",
+        "2. 팔다",
+        "3. 찍다",
+        "4. 잡다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day048-w07",
+      "targetWord": "連れる",
+      "targetReading": "つれる",
+      "targetMeaning": "데리고 가다, 데리고 오다",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "母[はは]は弟[おとうと]を（　　）て病院[びょういん]に行[い]きました。",
+      "translation_ko": "어머니는 남동생을 데리고 병원에 갔습니다.",
+      "choices": [
+        "連[つ]れ",
+        "導[みちび]い",
+        "持[も]っ",
+        "迎[むか]え"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사람이나 동물과 함께 이동할 때는 連れる(~て連れて)를 사용합니다.",
+      "choice_details_ko": [
+        "1. 데리고",
+        "2. 이끌고",
+        "3. 가지고",
+        "4. 마중"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day048-w08",
+      "targetWord": "丁寧",
+      "targetReading": "ていねい",
+      "targetMeaning": "정중함, 공손함",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "店員[てんいん]の態度[たいど]がとても<u>丁寧[ていねい]</u>です。",
+      "translation_ko": "점원의 태도가 아주 정중합니다.",
+      "choices": [
+        "親切[しんせつ]",
+        "元気[げんき]",
+        "便利[べんり]",
+        "上手[じょうず]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "丁寧는 정중하고 공손함을 의미하며 친절함(親切)과 유의한 맥락으로 쓰입니다.",
+      "choice_details_ko": [
+        "1. 친절",
+        "2. 건강, 활기",
+        "3. 편리",
+        "4. 능숙함"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day048-w09",
+      "targetWord": "もちろん",
+      "targetReading": "もちろん",
+      "targetMeaning": "물론",
+      "instruction_ko": "【 <u>...</u> 】의 표현이 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>もちろん</u> 】",
+      "translation_ko": "【もちろん】",
+      "choices": [
+        "明日[あした]のテストは【 <u>もちろん</u> 】難[むずか]しいです。",
+        "水[みず]を【 <u>もちろん</u> 】飲[の]んでください。",
+        "本[ほん]を【 <u>もちろん</u> 】読[よ]んでいます。",
+        "映画[えいが]を【 <u>もちろん</u> 】見[み]ました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물론이라는 뜻으로 당연한 전제를 강조할 때 뒤의 내용과 호응하여 자연스럽게 쓰였습니다.",
+      "choice_details_ko": [
+        "1. 내일 테스트는 물론 어렵습니다.",
+        "2. 물을 물론 마셔주세요 (부자연스러움)",
+        "3. 책을 물론 읽고 있습니다 (부자연스러움)",
+        "4. 영화를 물론 보았습니다 (부자연스러움)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day048-w10",
+      "targetWord": "もっとも",
+      "targetReading": "もっとも",
+      "targetMeaning": "가장, 제일",
+      "instruction_ko": "【 <u>...</u> 】의 표현이 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>もっとも</u> 】",
+      "translation_ko": "【もっとも】",
+      "choices": [
+        "クラスで彼[かれ]が【 <u>もっとも</u> 】頭[あたま]がいいです。",
+        "昨日[きのう]は【 <u>もっとも</u> 】雨[あめ]が降[ふ]りました。",
+        "リンゴを【 <u>もっとも</u> 】食[た]べました。",
+        "部屋[へや]で【 <u>もっとも</u> 】寝[ね]ました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "もっとも는 최상급을 나타내는 가장, 제일이라는 의미로 정도가 심함을 나타내는 형용사 앞에서 가장 잘 쓰입니다.",
+      "choice_details_ko": [
+        "1. 반에서 그가 가장 머리가 좋습니다.",
+        "2. 어제는 가장 비가 내렸습니다 (어색함)",
+        "3. 사과를 가장 먹었습니다 (어색함)",
+        "4. 방에서 가장 잤습니다 (어색함)"
+      ]
+    }
+  ]
+}
