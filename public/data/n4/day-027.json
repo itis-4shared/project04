@@ -1,0 +1,380 @@
+{
+  "day": 27,
+  "date": "2026-12-31",
+  "title": "JLPT N4 Day 27 마스터 어휘 및 복습 퀴즈",
+  "theme": "일상생활과 이동",
+  "words": [
+    {
+      "id": "day027-w01",
+      "kanji": "急",
+      "ruby": "急[きゅう]",
+      "reading": "きゅう",
+      "meaning_ko": "급함, 갑작스러움, 가파름",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "道[みち]が 急[きゅう]ですから、気[き]をつけてください。",
+        "ko": "길이 가파르니 조심하세요."
+      }
+    },
+    {
+      "id": "day027-w02",
+      "kanji": "急行",
+      "ruby": "急[きゅう]行[こう]",
+      "reading": "きゅうこう",
+      "meaning_ko": "급행",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "次[つぎ]の 急[きゅう]行[こう]に 乗[の]ります。",
+        "ko": "다음 급행열차를 탑니다."
+      }
+    },
+    {
+      "id": "day027-w03",
+      "kanji": "教育",
+      "ruby": "教[きょう]育[いく]",
+      "reading": "きょういく",
+      "meaning_ko": "교육",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は 大[だいがく]学[がく]で 教[きょう]育[いく]を 勉強[べんきょう]しています。",
+        "ko": "그는 대학에서 교육을 공부하고 있습니다."
+      }
+    },
+    {
+      "id": "day027-w04",
+      "kanji": "教会",
+      "ruby": "教[きょう]会[かい]",
+      "reading": "きょうかい",
+      "meaning_ko": "교회",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "日[にち]曜日[ようび]に 教[きょう]会[かい]へ 行[い]きます。",
+        "ko": "일요일에 교회에 갑니다."
+      }
+    },
+    {
+      "id": "day027-w05",
+      "kanji": "競争",
+      "ruby": "競[きょう]争[そう]",
+      "reading": "きょうそう",
+      "meaning_ko": "경쟁",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "二人[ふたり]で 速[はや]さを 競[きょう]争[そう]しました。",
+        "ko": "두 사람이 속도를 경쟁했습니다."
+      }
+    },
+    {
+      "id": "day027-w06",
+      "kanji": "興味",
+      "ruby": "興[きょう]味[み]",
+      "reading": "きょうみ",
+      "meaning_ko": "흥미",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "日本[にほん]の 歴史[れきし]に 興[きょう]味[み]が あります。",
+        "ko": "일본의 역사에 흥미가 있습니다."
+      }
+    },
+    {
+      "id": "day027-w07",
+      "kanji": "近所",
+      "ruby": "近[きん]所[じょ]",
+      "reading": "きんじょ",
+      "meaning_ko": "근처, 이웃 동네",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "近所[きんじょ]の スーパーで 野菜[やさい]を 買[か]いました。",
+        "ko": "근처 슈퍼에서 채소를 샀습니다."
+      }
+    },
+    {
+      "id": "day027-w08",
+      "kanji": "さっき",
+      "ruby": "さっき",
+      "reading": "さっき",
+      "meaning_ko": "아까, 조금 전",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "さっき 友[とも]達[だち]から 電話[でんわ]が 来[き]ました。",
+        "ko": "아까 친구에게서 전화가 왔습니다."
+      }
+    },
+    {
+      "id": "day027-w09",
+      "kanji": "サラダ",
+      "ruby": "サラダ",
+      "reading": "サラダ",
+      "meaning_ko": "샐러드",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "毎朝[まいあさ] 野菜[やさい]の サラダを 食[た]べます。",
+        "ko": "매아침 채소 샐러드를 먹습니다."
+      }
+    },
+    {
+      "id": "day027-w10",
+      "kanji": "サンダル",
+      "ruby": "サンダル",
+      "reading": "サンダル",
+      "meaning_ko": "샌들",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "夏[なつ]には サンダルを 履[は]いて 歩[ある]きます。",
+        "ko": "여름에는 샌들을 신고 걷습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day027-w01",
+      "targetWord": "急",
+      "targetReading": "きゅう",
+      "targetMeaning": "급함, 갑작스러움, 가파름",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "道[みち]が <u>急</u>ですから、気[き]をつけてください。",
+      "translation_ko": "길이 가파르니 조심하세요.",
+      "choices": [
+        "きゅう",
+        "きょう",
+        "ゆう",
+        "ひく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「急」는 여기에서 '가파름'을 뜻하며 'きゅう'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답: きゅう",
+        "오답: きょう",
+        "오답: ゆう",
+        "오답: ひく"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day027-w02",
+      "targetWord": "急行",
+      "targetReading": "きゅうこう",
+      "targetMeaning": "급행",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "次[つぎ]の <u>急行</u>に 乗[の]ります。",
+      "translation_ko": "다음 급행열차를 탑니다.",
+      "choices": [
+        "きゅうこう",
+        "きょうこう",
+        "きゅうこうし",
+        "きょうごう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「急行」는 'きゅうこう'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답: きゅうこう",
+        "오답: きょうこう",
+        "오답: きゅうこうし",
+        "오답: きょうごう"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day027-w03",
+      "targetWord": "教育",
+      "targetReading": "きょういく",
+      "targetMeaning": "교육",
+      "instruction_ko": "괄호 안의 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "彼[かれ]は 大[だいがく]学[がく]で <u>きょういく</u>を 勉強[べんきょう]しています。",
+      "translation_ko": "그는 대학에서 교육을 공부하고 있습니다.",
+      "choices": [
+        "きょういく",
+        "きょうかい",
+        "きょうそう",
+        "きょうみ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'きょういく'는 한자로 「教育」라고 씁니다.",
+      "choice_details_ko": [
+        "정답: 教育",
+        "오답: 教会",
+        "오답: 競争",
+        "오답: 興味"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day027-w04",
+      "targetWord": "教会",
+      "targetReading": "きょうかい",
+      "targetMeaning": "교회",
+      "instruction_ko": "괄호 안의 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "日[にち]曜日[ようび]に <u>きょうかい</u>へ 行[い]きます。",
+      "translation_ko": "일요일에 교회에 갑니다.",
+      "choices": [
+        "きょうかい",
+        "きょういく",
+        "きんじょ",
+        "きゅうこう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'きょうかい'는 한자로 「教会」라고 씁니다.",
+      "choice_details_ko": [
+        "정답: 교회",
+        "오답: 교육",
+        "오답: 근처",
+        "오답: 급행"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day027-w05",
+      "targetWord": "競争",
+      "targetReading": "きょうそう",
+      "targetMeaning": "경쟁",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "二人[ふたり]で 速[はや]さを <u>（　　）</u>しました。",
+      "translation_ko": "두 사람이 속도를 경쟁했습니다.",
+      "choices": [
+        "競[きょう]争[そう]",
+        "興[きょう]味[み]",
+        "近[きん]所[じょ]",
+        "教[きょう]育[いく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "속도를 다툰다는 의미이므로 '競争(경쟁)'이 적절합니다.",
+      "choice_details_ko": [
+        "정답: 競争",
+        "오답: 興味",
+        "오답: 近所",
+        "오답: 教育"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day027-w06",
+      "targetWord": "興味",
+      "targetReading": "きょうみ",
+      "targetMeaning": "흥미",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "日本[にほん]の 歴史[れきし]に <u>（　　）</u>が あります。",
+      "translation_ko": "일본의 역사에 흥미가 있습니다.",
+      "choices": [
+        "興[きょう]味[み]",
+        "競[きょう]争[そう]",
+        "急[きゅう]行[こう]",
+        "教[きょう]会[かい]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "역사에 관심을 둔다는 의미이므로 '興味(흥미)'가 적절합니다.",
+      "choice_details_ko": [
+        "정답: 興味",
+        "오답: 競争",
+        "오답: 急行",
+        "오답: 教会"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day027-w07",
+      "targetWord": "近所",
+      "targetReading": "きんじょ",
+      "targetMeaning": "근처, 이웃 동네",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>近[きん]所[じょ]</u>の スーパーで 野菜[やさい]を 買[か]いました。",
+      "translation_ko": "근처 슈퍼에서 채소를 샀습니다.",
+      "choices": [
+        "まわり",
+        "とおい",
+        "うえ",
+        "した"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「近所」는 주위나 근처를 의미하므로 'まわり'와 의미가 가장 가깝습니다.",
+      "choice_details_ko": [
+        "정답: まわり",
+        "오답: とおい",
+        "오답: うえ",
+        "오답: した"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day027-w08",
+      "targetWord": "さっき",
+      "targetReading": "さっき",
+      "targetMeaning": "아까, 조금 전",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "<u>さっき</u> 友[とも]達[だち]から 電話[でんわ]が 来[き]ました。",
+      "translation_ko": "아까 친구에게서 전화가 왔습니다.",
+      "choices": [
+        "すこしまえ",
+        "あした",
+        "らいしゅう",
+        "まいにち"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「さっき」는 조금 전을 뜻하므로 'すこしまえ'와 일치합니다.",
+      "choice_details_ko": [
+        "정답: すこしまえ",
+        "오답: あした",
+        "오답: らいしゅう",
+        "오답: まいにち"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day027-w09",
+      "targetWord": "サラダ",
+      "targetReading": "サラダ",
+      "targetMeaning": "샐러드",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 올바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>サラダ</u> 】",
+      "translation_ko": "제시어가 올바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "毎朝[まいあさ] 野菜[やさい]の <u>サラダ</u>を 食[た]べます。",
+        "足[あし]が 痛[いた]いから <u>サラダ</u>に 乗[の]ります。",
+        "今日[きょう]は <u>サラダ</u>を 着[き]て 外[そと]に 行[い]きます。",
+        "机[つくえ]の 上[うえ]に <u>サラダ</u>を 書[か]きました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「サラダ」는 음식(샐러드)이므로 먹는다는 동사 '食べます'와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "정답: 샐러드를 먹습니다.",
+        "오답: 샐러드에 탑니다(탈것이 아님).",
+        "오답: 샐러드를 입고 나갑니다(옷이 아님).",
+        "오답: 샐러드를 그렸습니다(글이나 그림이 아님)."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day027-w10",
+      "targetWord": "サンダル",
+      "targetReading": "サンダル",
+      "targetMeaning": "샌들",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 올바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>サンダル</u> 】",
+      "translation_ko": "제시어가 올바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "夏[なつ]には <u>サンダル</u>を 履[は]いて 歩[ある]きます。",
+        "お腹[なか]が 空[す]いたので <u>サンダル</u>を 飲[の]みます。",
+        "窓[まど]を 開[あ]けて <u>サンダル</u>を 読[よ]みます。",
+        "歌[うた]を 歌[うた]いながら <u>サンダル</u>を 作[つく]ります。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「サンダル」는 신발(샌들)이므로 '履く(신다)'와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "정답: 샌들을 신고 걷습니다.",
+        "오답: 샌들을 마십니다(음료가 아님).",
+        "오답: 샌들을 읽습니다(책이 아님).",
+        "오답: 노래를 부르며 샌들을 만듭니다(문맥상 부자연스러움)."
+      ]
+    }
+  ]
+}
