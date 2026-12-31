@@ -1,0 +1,380 @@
+{
+  "day": 39,
+  "date": "2026-12-31",
+  "title": "JLPT N4 Day 39 복습 퀴즈",
+  "theme": "생활과 여가 / 일상 어휘",
+  "words": [
+    {
+      "id": "day039-w01",
+      "kanji": "ぶどう",
+      "ruby": "ぶどう",
+      "reading": "ぶどう",
+      "meaning_ko": "포도",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "甘[あま]い<u>ぶどう</u>を食[た]べました。",
+        "ko": "달콤한 포도를 먹었습니다."
+      }
+    },
+    {
+      "id": "day039-w02",
+      "kanji": "立てる",
+      "ruby": "立[た]てる",
+      "reading": "たてる",
+      "meaning_ko": "세우다, (계획을) 짜다",
+      "shinjitai_note": "立은 한국 한자 '설 립(立)'과 모양이 같습니다.",
+      "example": {
+        "jp_ruby": "来年[らいねん]の計画[けいかく]を<u>立[た]てます</u>。",
+        "ko": "내년 계획을 세웁니다."
+      }
+    },
+    {
+      "id": "day039-w03",
+      "kanji": "例えば",
+      "ruby": "例[たと]えば",
+      "reading": "たとえば",
+      "meaning_ko": "예를 들면",
+      "shinjitai_note": "例는 한국 한자 '법식 례(例)'와 모양이 같습니다.",
+      "example": {
+        "jp_ruby": "<u>例[たと]えば</u>、どんなスポーツが好[す]きですか。",
+        "ko": "예를 들면 어떤 스포츠를 좋아합니까?"
+      }
+    },
+    {
+      "id": "day039-w04",
+      "kanji": "棚",
+      "ruby": "棚[たな]",
+      "reading": "たな",
+      "meaning_ko": "선반",
+      "shinjitai_note": "棚는 한국 한자 '선반 붕(棚)'과 모양이 같습니다.",
+      "example": {
+        "jp_ruby": "本[ほん]を<u>棚[たな]</u>に戻[もど]しました。",
+        "ko": "책을 선반에 되돌려 놓았습니다."
+      }
+    },
+    {
+      "id": "day039-w05",
+      "kanji": "楽しみ",
+      "ruby": "楽[たの]しみ",
+      "reading": "たのしみ",
+      "meaning_ko": "즐거움, 기대",
+      "shinjitai_note": "楽은 한국 한자 '즐길 락(樂)'의 신자체(簡略化) 표기입니다.",
+      "example": {
+        "jp_ruby": "旅行[りょこう]がとても<u>楽[たの]しみ</u>です。",
+        "ko": "여행이 매우 기대됩니다."
+      }
+    },
+    {
+      "id": "day039-w06",
+      "kanji": "楽しむ",
+      "ruby": "楽[たの]しむ",
+      "reading": "たのしむ",
+      "meaning_ko": "즐기다",
+      "shinjitai_note": "楽은 한국 한자 '즐길 락(樂)'의 신자체(簡略化) 표기입니다.",
+      "example": {
+        "jp_ruby": "休日[きゅうじつ]は音楽[おんがく]を<u>楽[たの]しみます</u>。",
+        "ko": "휴일에는 음악을 즐깁니다."
+      }
+    },
+    {
+      "id": "day039-w07",
+      "kanji": "為",
+      "ruby": "為[ため]",
+      "reading": "ため",
+      "meaning_ko": "위함, 목적, 때문",
+      "shinjitai_note": "為는 한국 한자 '할 위(爲)'의 신자체 표기입니다.",
+      "example": {
+        "jp_ruby": "家族[かぞく]の<u>為[ため]</u>に料理[りょうり]を作[つく]ります。",
+        "ko": "가족을 위해 요리를 만듭니다."
+      }
+    },
+    {
+      "id": "day039-w08",
+      "kanji": "足りる",
+      "ruby": "足[た]りる",
+      "reading": "たりる",
+      "meaning_ko": "충분하다, 족하다",
+      "shinjitai_note": "足은 한국 한자 '발 족(足)'과 모양이 같습니다.",
+      "example": {
+        "jp_ruby": "時間[じかん]が<u>足[た]りません</u>。",
+        "ko": "시간이 부족합니다."
+      }
+    },
+    {
+      "id": "day039-w09",
+      "kanji": "ベル",
+      "ruby": "ベル",
+      "reading": "ベル",
+      "meaning_ko": "벨, 종",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "授業[じゅぎょう]の<u>ベル</u>が鳴[な]りました。",
+        "ko": "수업 벨이 울렸습니다."
+      }
+    },
+    {
+      "id": "day039-w10",
+      "kanji": "ほど",
+      "ruby": "ほど",
+      "reading": "ほど",
+      "meaning_ko": "정도, 쯤",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "３時間[さんじかん]<u>ほど</u>勉強[べんきょう]しました。",
+        "ko": "3시간 정도 공부했습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day039-w01",
+      "targetWord": "ぶどう",
+      "targetReading": "ぶどう",
+      "targetMeaning": "포도",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "スーパーで<u>ぶどう</u>を買[か]いました。",
+      "translation_ko": "마트에서 포도를 샀습니다.",
+      "choices": [
+        "果物[くだもの]",
+        "野菜[やさい]",
+        "魚[さかな]",
+        "肉[にく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'ぶどう(포도)'는 과일(果物)의 일종이므로, '果物(과일)'이 가장 적절합니다.",
+      "choice_details_ko": [
+        "果物(과일)",
+        "野菜(야채, 채소)",
+        "魚(생선)",
+        "肉(고기)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day039-w02",
+      "targetWord": "立てる",
+      "targetReading": "たてる",
+      "targetMeaning": "세우다, (계획을) 짜다",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "来年[らいねん]の計画[けいかく]を<u>立てる</u>。",
+      "translation_ko": "내년 계획을 세우다.",
+      "choices": [
+        "たてる",
+        "すてる",
+        "かてる",
+        "もてる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'立てる'는 'たてる'로 읽으며, '(계획을) 세우다'라는 뜻입니다.",
+      "choice_details_ko": [
+        "たてる(세우다)",
+        "すてる(버리다)",
+        "かてる(이기다 - 勝てる)",
+        "もてる(인기 있다)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day039-w03",
+      "targetWord": "例えば",
+      "targetReading": "たとえば",
+      "targetMeaning": "예를 들면",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>例えば</u>、どんな果物[くだもの]が好[す]きですか。",
+      "translation_ko": "예를 들면, 어떤 과일을 좋아합니까?",
+      "choices": [
+        "たとえば",
+        "たとえは",
+        "たたえば",
+        "たてえば"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'例えば'는 'たとえば'로 읽으며, '예를 들면'이라는 뜻입니다.",
+      "choice_details_ko": [
+        "たとえば(예를 들면)",
+        "오답 (잘못된 읽기)",
+        "오답 (잘못된 읽기)",
+        "오답 (잘못된 읽기)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day039-w04",
+      "targetWord": "棚",
+      "targetReading": "たな",
+      "targetMeaning": "선반",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "本[ほん]を<u>たな</u>に戻[もど]してください。",
+      "translation_ko": "책을 선반에 되돌려 놓아 주세요.",
+      "choices": [
+        "たな",
+        "はこ",
+        "つくえ",
+        "まど"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'たな(선반)'의 올바른 한자 표기는 '棚'입니다.",
+      "choice_details_ko": [
+        "棚(선반)",
+        "箱(상자)",
+        "机(책상)",
+        "窓(창문)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day039-w05",
+      "targetWord": "楽しみ",
+      "targetReading": "たのしみ",
+      "targetMeaning": "즐거움, 기대",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "旅行[りょこう]がとても<u>たのしみ</u>です。",
+      "translation_ko": "여행이 매우 기대됩니다.",
+      "choices": [
+        "たのしみ",
+        "くるしみ",
+        "かなしみ",
+        "いかり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'たのしみ(즐거움, 기대)'의 올바른 한자 표기는 '楽しみ'입니다.",
+      "choice_details_ko": [
+        "楽しみ(즐거움, 기대)",
+        "苦しみ(괴로움)",
+        "悲しみ(슬픔)",
+        "怒り(분노, 화)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day039-w06",
+      "targetWord": "楽しむ",
+      "targetReading": "たのしむ",
+      "targetMeaning": "즐기다",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "prompt_ruby": "休日[きゅうじつ]は家族[かぞく]と旅行[りょこう]を（　　）。",
+      "translation_ko": "휴일에는 가족과 여행을 즐깁니다.",
+      "choices": [
+        "楽[たの]しみます",
+        "楽[たの]しみです",
+        "楽[たの]しいです",
+        "楽[たの]しくなりました"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "목적어 '旅行を(여행을)' 뒤에서 '즐깁니다'라는 동사 형태인 '楽しみます'가 들어가는 것이 가장 적절합니다.",
+      "choice_details_ko": [
+        "楽しみます(즐깁니다)",
+        "楽しみです(기대됩니다)",
+        "楽しいです(즐겁습니다)",
+        "楽しくなりました(즐거워졌습니다)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day039-w07",
+      "targetWord": "為",
+      "targetReading": "ため",
+      "targetMeaning": "위함, 목적, 때문",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 적절한 단어를 고르세요.",
+      "prompt_ruby": "健康[けんこう]の（　　）に、毎日[まいにち]運動[うんどう]しています。",
+      "translation_ko": "건강을 위해서 매일 운동하고 있습니다.",
+      "choices": [
+        "為[ため]",
+        "時[とき]",
+        "事[こと]",
+        "物[もの]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'~の ために'는 '~을/를 위해서'라는 목적을 나타내는 표현입니다.",
+      "choice_details_ko": [
+        "為(위함, 목적)",
+        "時(때)",
+        "事(일, 것)",
+        "物(물건)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day039-w08",
+      "targetWord": "足りる",
+      "targetReading": "たりる",
+      "targetMeaning": "충분하다, 족하다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "買[か]い物[もの]をする時[とき]、お金[かね]が<u>足[た]りませんでした</u>。",
+      "translation_ko": "쇼핑할 때 돈이 부족했습니다.",
+      "choices": [
+        "十分[じゅうぶん]ではありませんでした",
+        "多[おお]すぎました",
+        "高[たか]すぎました",
+        "安[やす]すぎました"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'足りない(부족하다)'는 '十分ではない(충분하지 않다)'와 같은 의미입니다.",
+      "choice_details_ko": [
+        "十分ではありませんでした(충분하지 않았습니다)",
+        "多すぎました(너무 많았습니다)",
+        "高すぎました(너무 비쌌습니다)",
+        "安すぎました(너무 쌌습니다)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day039-w09",
+      "targetWord": "ベル",
+      "targetReading": "ベル",
+      "targetMeaning": "벨, 종",
+      "instruction_ko": "제시된 단어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ベル</u> 】",
+      "translation_ko": "수업 벨이 울려서 교실에 들어갔습니다.",
+      "choices": [
+        "授業[じゅぎょう]の<u>ベル</u>が鳴[な]ったので教室[きょうしつ]に入[はい]りました。",
+        "靴[くつ]の<u>ベル</u>を履[は]いて学校[がっこう]へ行[い]きます。",
+        "薬[くすり]の<u>ベル</u>を飲[の]んで風邪[かぜ]を治[なお]します。",
+        "服[ふく]の<u>ベル</u>を着[き]て外[そと]に出[で]ます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'ベル'는 종이나 벨 소리를 뜻하므로 '授業のベルが鳴る(수업 벨이 울리다)'로 사용하는 것이 올바릅니다.",
+      "choice_details_ko": [
+        "올바른 용법 (수업 벨이 울리다)",
+        "신발을 신다는 履く를 사용해야 함",
+        "약을 먹다는 飲む를 사용해야 함",
+        "옷을 입다는 着る를 사용해야 함"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day039-w10",
+      "targetWord": "ほど",
+      "targetReading": "ほど",
+      "targetMeaning": "정도, 쯤",
+      "instruction_ko": "제시된 단어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ほど</u> 】",
+      "translation_ko": "어제는 3시간 정도 도서관에서 공부했습니다.",
+      "choices": [
+        "昨日[きのう]は３時間[さんじかん]<u>ほど</u>図書館[としょかん]で勉強[べんきょう]しました。",
+        "<u>ほど</u>ご飯[はん]を美味[おい]しく食[た]べました。",
+        "本[ほん]を<u>ほど</u>買[か]って家[いえ]に帰[かえ]りました。",
+        "<u>ほど</u>から雨[あめ]が降[ふ]り始[はじ]めました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'ほど'는 수량이나 시간 뒤에 붙어 '~정도', '~쯤'의 대략적인 수치를 나타냅니다.",
+      "choice_details_ko": [
+        "올바른 용법 (3시간 정도)",
+        "문두에 바로 접속할 수 없음",
+        "수량어 뒤에 위치해야 함",
+        "시점을 나타내는 접속이 잘못됨"
+      ]
+    }
+  ]
+}

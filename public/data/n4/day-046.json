@@ -1,0 +1,380 @@
+{
+  "day": 46,
+  "date": "2026-12-31",
+  "title": "JLPT N4 Day 46 복습 퀴즈",
+  "theme": "돈과 생활",
+  "words": [
+    {
+      "id": "day046-w01",
+      "kanji": "払う",
+      "ruby": "払[はら]う",
+      "reading": "はらう",
+      "meaning_ko": "지불하다, 치르다",
+      "shinjitai_note": "일본 신자체에서 일반적인 한자 형태를 사용합니다.",
+      "example": {
+        "jp_ruby": "デパートで[金[きん]][かね]を払[はら]います。",
+        "ko": "백화점에서 돈을 지불합니다."
+      }
+    },
+    {
+      "id": "day046-w02",
+      "kanji": "番組",
+      "ruby": "番[ばん]組[ぐみ]",
+      "reading": "ばんぐみ",
+      "meaning_ko": "프로그램, 방송",
+      "shinjitai_note": "일본 신자체에서 '組'의 구성이 간소화되었습니다.",
+      "example": {
+        "jp_ruby": "今[いま]夜[や]のテレ[ビ]の番組[ばんぐみ]を見[み]ます。",
+        "ko": "오늘 밤 텔레비전 프로그램을 봅니다."
+      }
+    },
+    {
+      "id": "day046-w03",
+      "kanji": "反対",
+      "ruby": "反[はん]対[たい]",
+      "reading": "はんたい",
+      "meaning_ko": "반대",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "その意[い]見[けん]には反対[はんたい]です。",
+        "ko": "그 의견에는 반대입니다."
+      }
+    },
+    {
+      "id": "day046-w04",
+      "kanji": "火",
+      "ruby": "火[ひ]",
+      "reading": "ひ",
+      "meaning_ko": "불",
+      "shinjitai_note": "기본 상용한자입니다.",
+      "example": {
+        "jp_ruby": "スト[ー]ブの火[ひ]を消[け]してください。",
+        "ko": "난로의 불을 꺼 주세요."
+      }
+    },
+    {
+      "id": "day046-w05",
+      "kanji": "日",
+      "ruby": "日[ひ]",
+      "reading": "ひ",
+      "meaning_ko": "날, 해, 낮",
+      "shinjitai_note": "기본 상용한자입니다.",
+      "example": {
+        "jp_ruby": "日[ひ]が長[なが]くなりました。",
+        "ko": "낮이 길어졌습니다."
+      }
+    },
+    {
+      "id": "day046-w06",
+      "kanji": "冷える",
+      "ruby": "冷[ひ]える",
+      "reading": "ひえる",
+      "meaning_ko": "차갑다, 식다, 추워지다",
+      "shinjitai_note": "일본 신자체에서 '冷'의 변형에 주의합니다.",
+      "example": {
+        "jp_ruby": "ビ[ー]ルが冷[ひ]えていません。",
+        "ko": "맥주가 차갑게 식어 있지 않습니다."
+      }
+    },
+    {
+      "id": "day046-w07",
+      "kanji": "光",
+      "ruby": "光[ひかり]",
+      "reading": "ひかり",
+      "meaning_ko": "빛",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "遠[とお]くから光[ひかり]が見[み]えます。",
+        "ko": "멀리서 빛이 보입니다."
+      }
+    },
+    {
+      "id": "day046-w08",
+      "kanji": "光る",
+      "ruby": "光[ひか]る",
+      "reading": "ひかる",
+      "meaning_ko": "빛나다, 반짝이다",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "星[ほし]が夜[よる]空[ぞら]で光[ひか]っています。",
+        "ko": "별이 밤하늘에서 반짝이고 있습니다."
+      }
+    },
+    {
+      "id": "day046-w09",
+      "kanji": "引き出し",
+      "ruby": "引[ひ]き出[だ]し",
+      "reading": "ひきだし",
+      "meaning_ko": "서랍",
+      "shinjitai_note": "복합동사에서 파생된 명사입니다.",
+      "example": {
+        "jp_ruby": "机[つくえ]の引[ひ]き出[だ]しを開[あ]けます。",
+        "ko": "책상 서랍을 엽니다."
+      }
+    },
+    {
+      "id": "day046-w10",
+      "kanji": "引き出す",
+      "ruby": "引[ひ]き出[だ]す",
+      "reading": "ひきだす",
+      "meaning_ko": "인출하다, 꺼내다",
+      "shinjitai_note": "두 개의 동사가 결합된 형태입니다.",
+      "example": {
+        "jp_ruby": "銀行[ぎんこう]でお金[かね]を引[ひ]き出[だ]します。",
+        "ko": "은행에서 돈을 인출합니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day046-w01",
+      "targetWord": "払う",
+      "targetReading": "はらう",
+      "targetMeaning": "지불하다, 치르다",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "デパートでお金[かね]を<u>払う</u>。",
+      "translation_ko": "백화점에서 돈을 지불하다.",
+      "choices": [
+        "おもう",
+        "はらう",
+        "ならう",
+        "たとう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "払う는 'はらう'라고 읽으며 돈이나 대금을 지불한다는 뜻입니다.",
+      "choice_details_ko": [
+        "오모우는 생각하다라는 뜻입니다.",
+        "하라으는 올바른 읽기입니다.",
+        "나라우는 배우다라는 뜻입니다.",
+        "타타우는 올바른 어휘가 아닙니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day046-w02",
+      "targetWord": "番組",
+      "targetReading": "ばんぐみ",
+      "targetMeaning": "프로그램, 방송",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "今[いま]夜[や]のテレビの<u>番組</u>を見[み]る。",
+      "translation_ko": "오늘 밤 텔레비전 프로그램을 보다.",
+      "choices": [
+        "ばんくみ",
+        "はんぐみ",
+        "ばんぐみ",
+        "はんくみ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "番組는 'ばんぐみ'라고 읽으며 텔레비전이나 라디오 방송 프로그램을 뜻합니다.",
+      "choice_details_ko": [
+        "탁음 처리가 잘못되었습니다.",
+        "첫 글자 발음이 틀렸습니다.",
+        "올바른 읽기입니다.",
+        "탁음과 첫 글자 모두 틀렸습니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day046-w03",
+      "targetWord": "反対",
+      "targetReading": "はんたい",
+      "targetMeaning": "반대",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "その意見[いけん]には<u>はんたい</u>です。",
+      "translation_ko": "그 의견에는 반대입니다.",
+      "choices": [
+        "はんたい",
+        "かえたい",
+        "はん對",
+        "ともたい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "はんたい는 '反対'라고 씁니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기입니다.",
+        "잘못된 한자입니다.",
+        "중국식 번체자 또는 잘못된 형태입니다.",
+        "잘못된 한자입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day046-w04",
+      "targetWord": "火",
+      "targetReading": "ひ",
+      "targetMeaning": "불",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "スト[ー]ブの<u>ひ</u>を消[け]す。",
+      "translation_ko": "난로의 불을 끄다.",
+      "choices": [
+        "みず",
+        "ひ",
+        "あかり",
+        "ひかり"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "불을 뜻하는 단어는 '火'입니다.",
+      "choice_details_ko": [
+        "물이라는 뜻입니다.",
+        "올바른 한자 표기입니다.",
+        "불빛이라는 뜻입니다.",
+        "빛이라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day046-w05",
+      "targetWord": "日",
+      "targetReading": "ひ",
+      "targetMeaning": "날, 해, 낮",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "春[はる]になって、（　　）が長[なが]くなりました。",
+      "translation_ko": "봄이 되어서 낮이 길어졌습니다.",
+      "choices": [
+        "光[ひかり]",
+        "日[ひ]",
+        "火[ひ]",
+        "番組[ばんぐみ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "낮이나 해를 뜻하는 '日(ひ)'가 문맥에 가장 알맞습니다.",
+      "choice_details_ko": [
+        "빛이라는 뜻으로 문맥에 맞지 않습니다.",
+        "올바른 정답입니다.",
+        "불이라는 뜻으로 문맥에 맞지 않습니다.",
+        "프로그램이라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day046-w06",
+      "targetWord": "冷える",
+      "targetReading": "ひえる",
+      "targetMeaning": "차갑다, 식다, 추워지다",
+      "instruction_ko": "문맥에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "冷蔵庫[れいぞうこ]に入[い]れたので、ジュ[ー]ジュがよく（　　）ています。",
+      "translation_ko": "냉장고에 넣었기 때문에 주스가 잘 차가워져 있습니다.",
+      "choices": [
+        "光[ひか]っ",
+        "冷[ひ]え",
+        "払[はら]っ",
+        "引[ひ]き出[だ]し"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "음료 등이 차가워지다는 뜻의 '冷える'가 알맞습니다.",
+      "choice_details_ko": [
+        "빛나다라는 뜻입니다.",
+        "올바른 정답입니다.",
+        "지불하다라는 뜻입니다.",
+        "서랍이라는 명사입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day046-w07",
+      "targetWord": "光",
+      "targetReading": "ひかり",
+      "targetMeaning": "빛",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "暗[くら]い部屋[へや]で<u>光[ひかり]</u>を見[み]つけた。",
+      "translation_ko": "어두운 방에서 빛을 찾았다.",
+      "choices": [
+        "火[ひ]",
+        "日[ひ]",
+        "明[あか]るさ[あかるさ]",
+        "番組[ばんぐみ]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "光(빛)는 밝음을 뜻하는 '明るさ'와 유사한 의미로 통할 수 있습니다.",
+      "choice_details_ko": [
+        "불이라는 뜻입니다.",
+        "날이라는 뜻입니다.",
+        "밝음이라는 뜻으로 의미가 가장 가깝습니다.",
+        "프로그램입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day046-w08",
+      "targetWord": "光る",
+      "targetReading": "ひかる",
+      "targetMeaning": "빛나다, 반짝이다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "夜空[よぞら]の星[ほし]が<u>光[ひか]る</u>。",
+      "translation_ko": "밤하늘의 별이 빛난다.",
+      "choices": [
+        "輝[かがや]く",
+        "冷[ひ]える",
+        "払[はら]う",
+        "引[ひ]く"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "光る는 빛나다라는 뜻이며 輝く와 유의어입니다.",
+      "choice_details_ko": [
+        "빛나다라는 뜻으로 가장 알맞습니다.",
+        "차가워지다라는 뜻입니다.",
+        "지불하다라는 뜻입니다.",
+        "당기다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day046-w09",
+      "targetWord": "引き出し",
+      "targetReading": "ひきだし",
+      "targetMeaning": "서랍",
+      "instruction_ko": "제시된 단어가 문법적, 의미적으로 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>引[ひ]き出[だ]し</u> 】",
+      "translation_ko": "서랍",
+      "choices": [
+        "机[つくえ]の<u>引[ひ]き出[だ]し</u>の中[なか]にペンがあります。",
+        "財布[さいふ]の<u>引[ひ]き出[だ]し</u>でお金[かね]を払[はら]います。",
+        "テレビの<u>引[ひ]き出[だ]し</u>を見[み]ます。",
+        "窓[まど]の<u>引[ひ]き出[だ]し</u>を開[あ]けます。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "책상 서랍이라는 표현은 '机の引き出し'가 올바릅니다.",
+      "choice_details_ko": [
+        "책상 서랍 안에 펜이 있다는 올바른 문장입니다.",
+        "지갑 서랍이라는 표현은 어색합니다.",
+        "텔레비전 서랍은 자연스럽지 않습니다.",
+        "창문 서랍은 올바른 표현이 아닙니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day046-w10",
+      "targetWord": "引き出す",
+      "targetReading": "ひきだす",
+      "targetMeaning": "인출하다, 꺼내다",
+      "instruction_ko": "제시된 단어가 문법적, 의미적으로 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>引[ひ]き出[だ]す</u> 】",
+      "translation_ko": "인출하다",
+      "choices": [
+        "銀行[ぎんこう]で[金[きん]][かね]を<u>引[ひ]き出[だ]す</u>。",
+        "部屋[へや]の火[ひ]を<u>引[ひ]き出[だ]す</u>。",
+        "テレビの番組[ばんぐみ]を<u>引[ひ]き出[だ]す</u>。",
+        "光[ひかり]を<u>引[ひ]き出[だ]す</u>を消[け]す。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "은행에서 돈을 인출한다는 '銀行でお金を引き出す'가 올바른 용법입니다.",
+      "choice_details_ko": [
+        "돈을 인출한다는 올바른 표현입니다.",
+        "불을 인출하다는 어색합니다.",
+        "프로그램을 인출하다는 맞지 않습니다.",
+        "문법과 의미가 성립하지 않습니다."
+      ]
+    }
+  ]
+}
