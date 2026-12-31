@@ -1,0 +1,380 @@
+{
+  "day": 18,
+  "date": "2026-12-31",
+  "title": "JLPT N3 Day 18 핵심 어휘 및 퀴즈",
+  "theme": "쇼핑·일상·동작 표현",
+  "words": [
+    {
+      "id": "day018-w01",
+      "kanji": "預ける",
+      "ruby": "預[あず]ける",
+      "reading": "あずける",
+      "meaning_ko": "맡기다",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "荷物[にもつ]をロッカーに預[あず]けた。",
+        "ko": "짐을 락커에 맡겼다."
+      }
+    },
+    {
+      "id": "day018-w02",
+      "kanji": "汗",
+      "ruby": "汗[あせ]",
+      "reading": "あせ",
+      "meaning_ko": "땀",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "運動[うんどう]して汗[あせ]をかいた。",
+        "ko": "운동해서 땀을 흘렸다."
+      }
+    },
+    {
+      "id": "day018-w03",
+      "kanji": "与える",
+      "ruby": "与[あた]える",
+      "reading": "あたえる",
+      "meaning_ko": "주다, 부여하다",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]に大[おお]きな影響[えいきょう]を与[あた]えた。",
+        "ko": "그에게 큰 영향을 주었다."
+      }
+    },
+    {
+      "id": "day018-w04",
+      "kanji": "辺り",
+      "ruby": "辺[あた]り",
+      "reading": "あたり",
+      "meaning_ko": "근처, 부근",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "この辺[あた]りには静[しず]かなカフェが多[おお]い。",
+        "ko": "이 근처에는 조용한 카페가 많다."
+      }
+    },
+    {
+      "id": "day018-w05",
+      "kanji": "当たる",
+      "ruby": "当[あ]たる",
+      "reading": "あたる",
+      "meaning_ko": "맞다, 명중하다, 해당하다",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "宝[たから]くじに当[あ]たった。",
+        "ko": "복권에 당첨되었다."
+      }
+    },
+    {
+      "id": "day018-w06",
+      "kanji": "扱う",
+      "ruby": "扱[あつか]う",
+      "reading": "あつかう",
+      "meaning_ko": "다루다, 취급하다",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "この店[みせ]では免税品[めんぜいひん]も扱[あつか]っている。",
+        "ko": "이 가게에서는 면세품도 취급하고 있다."
+      }
+    },
+    {
+      "id": "day018-w07",
+      "kanji": "集まり",
+      "ruby": "集[あつ]まり",
+      "reading": "あつまり",
+      "meaning_ko": "모임, 집합",
+      "shinjitai_note": "일본 신자체와 한국 한자가 동일합니다.",
+      "example": {
+        "jp_ruby": "今週末[こんしゅうまつ]は家族[かぞく]の集[あつ]まりがある。",
+        "ko": "이번 주말에는 가족 모임이 있다."
+      }
+    },
+    {
+      "id": "day018-w08",
+      "kanji": "あと",
+      "ruby": "あと",
+      "reading": "あと",
+      "meaning_ko": "나중, 뒤, 흔적",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あとで連絡[れんらく]します。",
+        "ko": "나중에 연락하겠습니다."
+      }
+    },
+    {
+      "id": "day018-w09",
+      "kanji": "あらゆる",
+      "ruby": "あらゆる",
+      "reading": "あらゆる",
+      "meaning_ko": "모든, 온갖",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "あらゆる方法[ほうほう]を試[ため]してみた。",
+        "ko": "모든 방법을 시도해 보았다."
+      }
+    },
+    {
+      "id": "day018-w10",
+      "kanji": "あるいは",
+      "ruby": "あるいは",
+      "reading": "あるいは",
+      "meaning_ko": "또는, 혹은",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "明日[あした]は雨[あめ]、あるいは雪[ゆき]でしょう。",
+        "ko": "내일은 비, 혹은 눈일 것입니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day018-w01",
+      "targetWord": "預ける",
+      "targetReading": "あずける",
+      "targetMeaning": "맡기다",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "荷物[にもつ]をロッカーに<u>預けた</u>。",
+      "translation_ko": "짐을 락커에 맡겼다.",
+      "choices": [
+        "さずけた",
+        "あずけた",
+        "うけた",
+        "とどけた"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "預ける는 물건이나 책임을 남에게 맡긴다는 뜻으로 あずける라고 읽습니다.",
+      "choice_details_ko": [
+        "사주케타(잘못된 읽기)",
+        "정답: あずけた(맡겼다)",
+        "우케타(받았다의 과거형)",
+        "토도케타(배달했다, 届けた)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day018-w02",
+      "targetWord": "汗",
+      "targetReading": "あせ",
+      "targetMeaning": "땀",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "運動[うんどう]して<u>汗</u>がたくさん出[で]た。",
+      "translation_ko": "운동해서 땀이 많이 났다.",
+      "choices": [
+        "なみだ",
+        "ち",
+        "あせ",
+        "しお"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "汗는 신체에서 나는 땀을 뜻하며 あせ라고 읽습니다.",
+      "choice_details_ko": [
+        "나미다(눈물)",
+        "치(피)",
+        "정답: あせ(땀)",
+        "시오(소금)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day018-w03",
+      "targetWord": "与える",
+      "targetReading": "あたえる",
+      "targetMeaning": "주다, 부여하다",
+      "instruction_ko": "다음 괄호 안의 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "子[こ]どもに影響[えいきょう]を<u>あたえる</u>。",
+      "translation_ko": "아이에게 영향을 주다.",
+      "choices": [
+        "あたえる",
+        "うける",
+        "くわえる",
+        "つたえる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "영향이나 기회를 '주다, 부여하다'는 뜻의 あたえる는 漢字로 与える라고 씁니다.",
+      "choice_details_ko": [
+        "정답: 与える(주다)",
+        "우케루(받다)",
+        "쿠와에루(더하다)",
+        "츠타에루(전하다)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day018-w04",
+      "targetWord": "辺り",
+      "targetReading": "あたり",
+      "targetMeaning": "근처, 부근",
+      "instruction_ko": "다음 괄호 안의 발음에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "この<u>あたり</u>は夜[よる]になると静[しず]かだ。",
+      "translation_ko": "이 근처는 밤이 되면 조용하다.",
+      "choices": [
+        "あたり",
+        "かわり",
+        "まわり",
+        "つまり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'근처, 부근'을 뜻하는 あたり는 辺り라고 씁니다.",
+      "choice_details_ko": [
+        "정답: 辺り(근처)",
+        "카와리(대신)",
+        "마와리(주위)",
+        "츠마리(즉)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day018-w05",
+      "targetWord": "当たる",
+      "targetReading": "あたる",
+      "targetMeaning": "맞다, 명중하다, 해당하다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "天気予報[てんきよほう]がぴったり（　　）.",
+      "translation_ko": "일기예보가 딱 맞았다.",
+      "choices": [
+        "<u>当[あ]たった</u>",
+        "<u>預[あず]けた</u>",
+        "<u>扱[あつか]った</u>",
+        "<u>与[あた]えた</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "예측이나 예보 등이 '맞다'라는 의미로는 当たる를 사용합니다.",
+      "choice_details_ko": [
+        "정답: 当たった(맞았다)",
+        "아즈케타(맡겼다)",
+        "아츠카타(다루었다)",
+        "아타에타(주었다)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day018-w06",
+      "targetWord": "扱う",
+      "targetReading": "あつかう",
+      "targetMeaning": "다루다, 취급하다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この免税店[めんぜいてん]では高級[こうきゅう]ブランド品[ひん]を（　　）いる。",
+      "translation_ko": "이 면세점에서는 고급 브랜드 제품을 취급하고 있다.",
+      "choices": [
+        "<u>与[あた]えて</u>",
+        "<u>扱[あつか]って</u>",
+        "<u>当[あ]たって</u>",
+        "<u>預[あず]けて</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "상품이나 물품을 '취급하다, 다루다'는 扱う를 사용합니다.",
+      "choice_details_ko": [
+        "아타에테(주어서)",
+        "정답: 아츠캇테(취급하고)",
+        "아탓테(맞닥뜨려서)",
+        "아즈케테(맡겨서)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day018-w07",
+      "targetWord": "集まり",
+      "targetReading": "あつまり",
+      "targetMeaning": "모임, 집합",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "今週末[こんしゅうまつ]は地域[ちいき]の<u>会合[かいごう]</u>がある。",
+      "translation_ko": "이번 주말에는 지역 모임(회합)이 있다.",
+      "choices": [
+        "<u>集[あつ]まり</u>",
+        "<u>汗[あせ]</u>",
+        "<u>辺[あた]り</u>",
+        "<u>後[あと]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "会合(회합)은 사람들의 모임을 뜻하므로 集まり와 유의어입니다.",
+      "choice_details_ko": [
+        "정답: 集まり(모임)",
+        "아세(땀)",
+        "아타리(근처)",
+        "아토(뒤, 나중)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day018-w08",
+      "targetWord": "あと",
+      "targetReading": "あと",
+      "targetMeaning": "나중, 뒤, 흔적",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>後[あと]</u>で一緒[いっしょ]に映画[えいが]を見[み]に行[い]こう。",
+      "translation_ko": "나중에 같이 영화 보러 가자.",
+      "choices": [
+        "<u>先[さき]</u>に",
+        "<u>以前[いぜん]</u>",
+        "<u>後[のち]</u>に",
+        "<u>同時[どうじ]</u>に"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "후에, 나중에를 뜻하는 あと는 後のちに 해당합니다.",
+      "choice_details_ko": [
+        "사키니(먼저)",
+        "이젠니(이전에)",
+        "정답: 노치니(후에, 나중에)",
+        "도우지니(동시에)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day018-w09",
+      "targetWord": "あらゆる",
+      "targetReading": "あらゆる",
+      "targetMeaning": "모든, 온갖",
+      "instruction_ko": "제시된 어휘가 가장 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あらゆる</u> 】",
+      "translation_ko": "모든, 온갖",
+      "choices": [
+        "<u>あらゆる</u>方法[ほうほう]を試[ため]したが失敗[しっぱい]した。",
+        "<u>あらゆる</u>人[ひと]が水[みず]を飲[の]まなくても生[い]きられる。",
+        "<u>あらゆる</u>時間[じかん]に電車[でんしゃ]が止[と]まった。",
+        "<u>あらゆる</u>ペンでノートに名前[なまえ]を書[か]いた。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "あらゆる는 '존재하는 모든, 온갖'의 뜻으로 '모든 방법을 시도했다'는 표현에 자연스럽습니다.",
+      "choice_details_ko": [
+        "정답: 모든 방법을 시도해 보았지만 실패했다.",
+        "생물학적 사실이나 모순이 있는 문장.",
+        "시간의 양태와 어울리지 않는 표현.",
+        "특정 도구를 쓸 때의 문맥과 다소 어색함."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day018-w10",
+      "targetWord": "あるいは",
+      "targetReading": "あるいは",
+      "targetMeaning": "또는, 혹은",
+      "instruction_ko": "제시된 어휘가 가장 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>あるいは</u> 】",
+      "translation_ko": "또는, 혹은",
+      "choices": [
+        "明後日[あさって]は晴[は]れ、<u>あるいは</u>雨[あめ]かもしれない。",
+        "昨日[きのう]は学校[がっこう]に行[い]った、<u>あるいは</u>遊[あ]んだ。",
+        "彼[かれ]は親切[しんせつ]だ、<u>あるいは</u>賢[かしこ]い人[ひと]だ。",
+        "りんご、<u>あるいは</u>みかんは果物[くだもの]だ。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "あるいは는 'A일지 또는 B일지 모른다'와 같이 선택이나 가능성의 갈림길에서 주로 쓰입니다.",
+      "choice_details_ko": [
+        "정답: 모레는 맑을지, 혹은 비가 올지 모른다.",
+        "이미 일어난 과거의 사실 나열에는 보통 쓰지 않음.",
+        "단순 성질의 나열에는 적합하지 않음.",
+        "포함 관계의 사실 정의에는 부자연스러움."
+      ]
+    }
+  ]
+}

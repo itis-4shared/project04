@@ -1,0 +1,380 @@
+{
+  "day": 22,
+  "date": "2026-12-31",
+  "title": "JLPT N3 Day 22 복습 퀴즈",
+  "theme": "인간관계와 일상 생활",
+  "words": [
+    {
+      "id": "day022-w01",
+      "kanji": "恩",
+      "ruby": "恩[おん]",
+      "reading": "おん",
+      "meaning_ko": "은혜, 신뢰와 보답의 마음",
+      "shinjitai_note": "일본 신자체와 전통 한자(정체자)의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "先生[せんせい]の恩[おん]を忘[わす]れません。",
+        "ko": "선생님의 은혜를 잊지 않겠습니다."
+      }
+    },
+    {
+      "id": "day022-w02",
+      "kanji": "温暖",
+      "ruby": "温[おん]暖[だん]",
+      "reading": "おんだん",
+      "meaning_ko": "온난, 따뜻함",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この地域[ちいき]は一年中[いちねんじゅう]気候[きこう]が温暖[おんだん]です。",
+        "ko": "이 지역은 일 년 내내 기후가 온난합니다."
+      }
+    },
+    {
+      "id": "day022-w03",
+      "kanji": "温度",
+      "ruby": "温[おん]度[ど]",
+      "reading": "おんど",
+      "meaning_ko": "온도",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "お風呂[ふろ]の温度[おんど]を調[しら]べてください。",
+        "ko": "목욕물 온도를 확인해 주세요."
+      }
+    },
+    {
+      "id": "day022-w04",
+      "kanji": "可",
+      "ruby": "可[か]",
+      "reading": "か",
+      "meaning_ko": "가, 합격, 가함",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "今回[かい]の試験[こんかいのしけん]の判定[はんてい]は可[か]だった。",
+        "ko": "이번 시험의 판정은 가였다."
+      }
+    },
+    {
+      "id": "day022-w05",
+      "kanji": "課",
+      "ruby": "課[か]",
+      "reading": "か",
+      "meaning_ko": "과, 과목, (책의) 단원",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "教科書[きょうかしょ]の第三課[だいさんか]を読[よ]んでください。",
+        "ko": "교과서 제3과를 읽어 주세요."
+      }
+    },
+    {
+      "id": "day022-w06",
+      "kanji": "会",
+      "ruby": "会[かい]",
+      "reading": "かい",
+      "meaning_ko": "모임, 회",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "今週末[こんしゅうまつ]に同窓会[どうそうかい]の会[かい]を開[ひら]きます。",
+        "ko": "이번 주말에 동창회 모임을 엽니다."
+      }
+    },
+    {
+      "id": "day022-w07",
+      "kanji": "回",
+      "ruby": "回[かい]",
+      "reading": "かい",
+      "meaning_ko": "회, 횟수",
+      "shinjitai_note": "일본 신자체와 전통 한자의 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この映画[えいが]はもう三回[さんかい]も見[み]ました。",
+        "ko": "이 영화는 벌써 세 번이나 보았습니다."
+      }
+    },
+    {
+      "id": "day022-w08",
+      "kanji": "じっと",
+      "ruby": "じっと",
+      "reading": "じっと",
+      "meaning_ko": "가만히, 빤히, 꾹 참고",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼女[かのじょ]は窓[まど]の外[そと]をじっと見[み]つめていた。",
+        "ko": "그녀는 창밖을 가만히 응시하고 있었다."
+      }
+    },
+    {
+      "id": "day022-w09",
+      "kanji": "しばしば",
+      "ruby": "しばしば",
+      "reading": "しばしば",
+      "meaning_ko": "종종, 자주",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼[かれ]とは仕事[しごと]でしばしば意見[いけん]が衝突[しょうとつ]する。",
+        "ko": "그와는 일 때문에 종종 의견이 충돌한다."
+      }
+    },
+    {
+      "id": "day022-w10",
+      "kanji": "しまい",
+      "ruby": "しまい",
+      "reading": "しまい",
+      "meaning_ko": "자매",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼女[かのじょ]たちは似[に]たところがある美人[びじん]のしまいだ。",
+        "ko": "그녀들은 닮은 구석이 있는 미인 자매이다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day022-w01",
+      "targetWord": "恩",
+      "targetReading": "おん",
+      "targetMeaning": "은혜, 신뢰와 보답의 마음",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "先生[せんせい]の<u>恩</u>を忘[わす]れません。",
+      "translation_ko": "선생님의 은혜를 잊지 않겠습니다.",
+      "choices": [
+        "おん",
+        "あん",
+        "えん",
+        "うん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「恩」은 「おん」으로 읽으며 '은혜, 덕택'이라는 뜻입니다.",
+      "choice_details_ko": [
+        "정답입니다. おん",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day022-w02",
+      "targetWord": "温暖",
+      "targetReading": "おんだん",
+      "targetMeaning": "온난, 따뜻함",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "この地域[ちいき]は気候[きこう]が<u>温暖</u>です。",
+      "translation_ko": "이 지역은 기후가 온난합니다.",
+      "choices": [
+        "おんだん",
+        "おんたん",
+        "うんたん",
+        "おんてん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「温暖」은 「おんだん」으로 읽으며 기후 등이 따뜻함을 뜻합니다.",
+      "choice_details_ko": [
+        "정답입니다. おんだん",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day022-w03",
+      "targetWord": "温度",
+      "targetReading": "おんど",
+      "targetMeaning": "온도",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자 표기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "お風呂[ふろ]の<u>おんど</u>を調[しら]べてください。",
+      "translation_ko": "목욕물 온도를 확인해 주세요.",
+      "choices": [
+        "おんど",
+        "穏ど",
+        "おとど",
+        "とおたび"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물질의 차고 뜨거운 정도를 나타내는 '온도'는 「温度」로 씁니다.",
+      "choice_details_ko": [
+        "정답입니다. 温度",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day022-w04",
+      "targetWord": "可",
+      "targetReading": "か",
+      "targetMeaning": "가, 합격, 가함",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자 표기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "今回[かい]の試験[こんかいのしけん]の判定[はんてい]は<u>か</u>だった。",
+      "translation_ko": "이번 시험의 판정은 가였다.",
+      "choices": [
+        "か",
+        "よしみ",
+        "かり",
+        "はて"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "평가 등급 중 합격 또는 '가'에 해당하는 한자는 「可」입니다.",
+      "choice_details_ko": [
+        "정답입니다. 可",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day022-w05",
+      "targetWord": "課",
+      "targetReading": "か",
+      "targetMeaning": "과, 과목, (책의) 단원",
+      "instruction_ko": "다음 문장의 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "教科書[きょうかしょ]の第[だい]三[さん]<u>（　　）</u>を読[よ]んでください。",
+      "translation_ko": "교과서 제3과를 읽어 주세요.",
+      "choices": [
+        "課[か]",
+        "回[かい]",
+        "会[かい]",
+        "可[か]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "책의 단원을 셀 때는 「課(か)」를 사용합니다.",
+      "choice_details_ko": [
+        "정답입니다. 課[か]",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day022-w06",
+      "targetWord": "会",
+      "targetReading": "かい",
+      "targetMeaning": "모임, 회",
+      "instruction_ko": "다음 문장의 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "今週末[こんしゅうまつ]に同窓会[どうそうかい]の<u>（　　）</u>を開[ひら]きます。",
+      "translation_ko": "이번 주말에 동창회 모임을 엽니다.",
+      "choices": [
+        "会[かい]",
+        "回[かい]",
+        "課[か]",
+        "恩[おん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "모임이나 파티 등을 뜻할 때는 「会(かい)」를 사용합니다.",
+      "choice_details_ko": [
+        "정답입니다. 会[かい]",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day022-w07",
+      "targetWord": "回",
+      "targetReading": "かい",
+      "targetMeaning": "회, 횟수",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "この映画[えいが]はもう三[さん]<u>度[ど]</u>も見[み]ました。",
+      "translation_ko": "이 영화는 벌써 세 번이나 보았습니다.",
+      "choices": [
+        "回[かい]",
+        "課[か]",
+        "会[かい]",
+        "可[か]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "횟수를 나타내는 「三度(さんど)」는 「三回(さんかい)」와 의미가 통합니다.",
+      "choice_details_ko": [
+        "정답입니다. 回[かい]",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day022-w08",
+      "targetWord": "じっと",
+      "targetReading": "じっと",
+      "targetMeaning": "가만히, 빤히, 꾹 참고",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "彼女[かのじょ]は窓[まど]の外[そと]を<u>動[うご]かずに</u>見[み]つめていた。",
+      "translation_ko": "그녀는 창밖을 움직이지 않고 응시하고 있었다.",
+      "choices": [
+        "じっと",
+        "しばしば",
+        "ゆっくり",
+        "はっきり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「動かずに(움직이지 않고)」는 「じっと(가만히)」와 뜻이 통합니다.",
+      "choice_details_ko": [
+        "정답입니다. じっと",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day022-w09",
+      "targetWord": "しばしば",
+      "targetReading": "しばしば",
+      "targetMeaning": "종종, 자주",
+      "instruction_ko": "다음 중 제시어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>しばしば</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "彼[かれ]とは仕事[しごと]で<u>しばしば</u>意見[いけん]が衝突[しょうとつ]する。",
+        "昨日[きのう]は<u>しばしば</u>雨[あめ]が降[ふ]った。",
+        "明日[あした]は<u>しばしば</u>友達[ともだち]と会[あ]う予定[よてい]だ。",
+        "この漢字[かんじ]の書[か]き方[かた]を<u>しばしば</u>教[おし]えてください。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「しばしば」는 자주, 종종 일어나는 반복적인 일에 쓰입니다.",
+      "choice_details_ko": [
+        "정답입니다. 자주 의견이 충돌한다는 문맥에 알맞습니다.",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day022-w10",
+      "targetWord": "しまい",
+      "targetReading": "しまい",
+      "targetMeaning": "자매",
+      "instruction_ko": "다음 중 제시어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>しまい</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "彼女[かのじょ]たちは似[に]たところがある美人[びじん]の<u>しまい</u>だ。",
+        "机[つくえ]のうえに<u>しまい</u>を置[お]いた。",
+        "明日[あした]は朝[あさ]から<u>しまい</u>に出張[しゅっちょう]する。",
+        "この料理[りょうり]の<u>しまい</u>はとても簡単[かんたん]だ。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「しまい」는 자매를 뜻하는 단어로 미인 자매라는 표현에 알맞게 쓰였습니다.",
+      "choice_details_ko": [
+        "정답입니다. 자매를 뜻하는 문맥에 알맞습니다.",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    }
+  ]
+}
