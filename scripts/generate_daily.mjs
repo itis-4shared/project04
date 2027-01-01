@@ -1107,7 +1107,9 @@ export function validateDayData(
       } else {
         const uniqueChoices = new Set(quiz.choices);
         if (uniqueChoices.size !== 4) {
-          errors.push(`${prefix}.choices에 중복된 보기가 있습니다.`);
+          errors.push(
+            `${prefix}.choices에 중복된 보기가 있습니다: [${quiz.choices.join(' | ')}] — 중복 보기를 완전히 다른 일본어 단어로 교체하세요.`
+          );
         }
         quiz.choices.forEach((choice, cIdx) => {
           if (typeof choice !== 'string' || !choice.trim()) {

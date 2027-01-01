@@ -134,6 +134,11 @@ function extractMissingKanji(words, kanjiDict) {
 }
 
 function assignQuizSlots(words) {
+  const readingCounts = new Map();
+  for (const w of words) {
+    readingCounts.set(w.reading, (readingCounts.get(w.reading) ?? 0) + 1);
+  }
+
   const kanjiIndices = [];
   const otherIndices = [];
   words.forEach((w, idx) => {
@@ -144,6 +149,13 @@ function assignQuizSlots(words) {
   if (kanjiIndices.length < 4) {
     throw new Error(`Batch has fewer than 4 Kanji words (${kanjiIndices.length}).`);
   }
+
+  // Prefer unique-reading Kanji words for kanji_reading / kanji_writing to avoid homophone collisions
+  kanjiIndices.sort((a, b) => {
+    const aDup = (readingCounts.get(words[a].reading) ?? 1) > 1 ? 1 : 0;
+    const bDup = (readingCounts.get(words[b].reading) ?? 1) > 1 ? 1 : 0;
+    return aDup - bDup;
+  });
 
   const slots = new Array(words.length).fill(null);
   slots[kanjiIndices[0]] = 'kanji_reading';
@@ -728,7 +740,10 @@ async function main() {
         let validDay = null;
 
         for (let attempt = 1; attempt <= 6; attempt++) {
-          console.log(`  [Step B] Attempt ${attempt}/6 for ${level} Day ${nextDay}...`);
+          const isFreshReset = attempt === 3 || attempt === 5;
+          console.log(
+            `  [Step B] Attempt ${attempt}/6 for ${level} Day ${nextDay}${isFreshReset ? ' (fresh reset)' : ''}...`
+          );
           let candidate;
           try {
             candidate = await callGeminiQuotaAware({
@@ -740,11 +755,11 @@ async function main() {
                 targetDate,
                 theme: recommendedTheme,
                 preparedWords,
-                previousErrors,
-                previousCandidate,
+                previousErrors: isFreshReset ? [] : previousErrors,
+                previousCandidate: isFreshReset ? null : previousCandidate,
               }),
               responseSchema: ITEM_BANK_RESPONSE_SCHEMA,
-              temperature: 0.4,
+              temperature: isFreshReset ? 0.65 : 0.4,
             });
           } catch (err) {
             if (err instanceof QuotaExhaustedError) throw err;
@@ -754,7 +769,7 @@ async function main() {
             continue;
           }
 
-          // Lock deterministic master fields
+          // Lock deterministic master fields & auto-repair drifted ruby (e.g. 過古 -> 過去)
           if (candidate && Array.isArray(candidate.words)) {
             preparedWords.forEach((pw, idx) => {
               const target = candidate.words[idx];
@@ -765,6 +780,14 @@ async function main() {
                 if (!pw.isKanji) {
                   target.ruby = pw.kanji;
                   target.shinjitai_note = '';
+                } else {
+                  const strippedRuby = String(target.ruby ?? '').replace(
+                    /([\u4E00-\u9FFF\u3400-\u4DBF々ヶ〆〇]+)\[[^\[\]\n]+\]/g,
+                    '$1'
+                  );
+                  if (strippedRuby !== pw.kanji && pw.rubyHint) {
+                    target.ruby = pw.rubyHint;
+                  }
                 }
                 delete target.kanji_details;
               }
