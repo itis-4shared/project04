@@ -1,0 +1,380 @@
+{
+  "day": 24,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 24 복습 퀴즈",
+  "theme": "뉴스·사회·환경",
+  "words": [
+    {
+      "id": "day024-w01",
+      "kanji": "追う",
+      "ruby": "追[お]う",
+      "reading": "おう",
+      "meaning_ko": "쫓다, 뒤쫓다",
+      "shinjitai_note": "신자체 글자이며 일본어 상용한자입니다.",
+      "example": {
+        "jp_ruby": "犯人[はんじん]を追[お]う",
+        "ko": "범인을 뒤쫓다"
+      }
+    },
+    {
+      "id": "day024-w02",
+      "kanji": "王様",
+      "ruby": "王[おう]様[さま]",
+      "reading": "おうさま",
+      "meaning_ko": "왕, 국왕",
+      "shinjitai_note": "왕(王)과 접사 様이 결합된 표현입니다.",
+      "example": {
+        "jp_ruby": "昔[むかし]々[むかし]、ある国[くに]に王[おう]様[さま]がいました。",
+        "ko": "옛날 옛적에 어떤 나라에 왕이 있었습니다."
+      }
+    },
+    {
+      "id": "day024-w03",
+      "kanji": "王子",
+      "ruby": "王[おう]子[じ]",
+      "reading": "おうじ",
+      "meaning_ko": "왕자",
+      "shinjitai_note": "왕(王)과 자(子)로 구성된 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "物語[ものがたり]の中[なか]の王[おう]子[じ]様[さま]",
+        "ko": "이야기 속의 왕자님"
+      }
+    },
+    {
+      "id": "day024-w04",
+      "kanji": "応じる",
+      "ruby": "応[おう]じる",
+      "reading": "おうじる",
+      "meaning_ko": "응하다, 대답하다, 따르다",
+      "shinjitai_note": "응(応)의 신자체 표기입니다.",
+      "example": {
+        "jp_ruby": "質問[しつもん]に応[おう]じる",
+        "ko": "질문에 응하다"
+      }
+    },
+    {
+      "id": "day024-w05",
+      "kanji": "横断",
+      "ruby": "横[おう]断[だん]",
+      "reading": "おうだん",
+      "meaning_ko": "횡단",
+      "shinjitai_note": "가로지를 횡(横)과 끊을 단(断)의 신자체입니다.",
+      "example": {
+        "jp_ruby": "道路[どうろ]を横断[おうだん]する",
+        "ko": "도로를 횡단하다"
+      }
+    },
+    {
+      "id": "day024-w06",
+      "kanji": "終える",
+      "ruby": "終[お]える",
+      "reading": "おえる",
+      "meaning_ko": "끝내다, 마치다",
+      "shinjitai_note": "마칠 종(終)의 신자체입니다.",
+      "example": {
+        "jp_ruby": "仕事[しごと]を終[お]える",
+        "ko": "일을 마치다"
+      }
+    },
+    {
+      "id": "day024-w07",
+      "kanji": "大いに",
+      "ruby": "大[おお]いに",
+      "reading": "おおいに",
+      "meaning_ko": "대단히, 크게, 몹시",
+      "shinjitai_note": "큰 대(大)를 사용하는 부사 표현입니다.",
+      "example": {
+        "jp_ruby": "今日[きょう]は大[おお]いに楽[たの]しもう。",
+        "ko": "오늘은 크게 즐기자."
+      }
+    },
+    {
+      "id": "day024-w08",
+      "kanji": "コーチ",
+      "ruby": "コーチ",
+      "reading": "コーチ",
+      "meaning_ko": "코치, 지도자",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "サッカーのコーチに教[おし]えてもらう。",
+        "ko": "축구 코치에게 가르침을 받다."
+      }
+    },
+    {
+      "id": "day024-w09",
+      "kanji": "コード",
+      "ruby": "コード",
+      "reading": "コード",
+      "meaning_ko": "코드, 줄, 암호",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "電源[でんげん]のコードを抜[ぬ]く。",
+        "ko": "전원 코드를 뽑다."
+      }
+    },
+    {
+      "id": "day024-w10",
+      "kanji": "ゴール",
+      "ruby": "ゴール",
+      "reading": "ゴール",
+      "meaning_ko": "골, 결승점, 목표",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼[かれ]は一番[いちばん]でゴールした。",
+        "ko": "그는 1등으로 골인했다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day024-w01",
+      "targetWord": "追う",
+      "targetReading": "おう",
+      "targetMeaning": "쫓다, 뒤쫓다",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "警察[けいさつ]は犯人[はんじん]を<u>追う</u>。",
+      "translation_ko": "경찰은 범인을 뒤쫓는다.",
+      "choices": [
+        "かう",
+        "そう",
+        "おう",
+        "のう"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "'追う'는 '오우'라고 읽으며, 어떤 대상을 뒤쫓거나 쫓아간다는 의미입니다.",
+      "choice_details_ko": [
+        "1번 choice는 틀린 읽기입니다.",
+        "2번 choice는 틀린 읽기입니다.",
+        "3번 choice가 정답입니다.",
+        "4번 choice는 틀린 읽기입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day024-w02",
+      "targetWord": "王様",
+      "targetReading": "おうさま",
+      "targetMeaning": "왕, 국왕",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "お伽話[とぎばなし]に登[とじょう]場[じょう]する<u>王様</u>。",
+      "translation_ko": "옛날이야기에 등장하는 왕님(국왕).",
+      "choices": [
+        "こうさま",
+        "おうさま",
+        "おんさま",
+        "おうさん"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'王様'은 '오우사마'라고 읽으며 국왕을 뜻합니다.",
+      "choice_details_ko": [
+        "1번 choice는 탁음 오류입니다.",
+        "2번 choice가 정답입니다.",
+        "3번 choice는 잘못된 발음입니다.",
+        "4번 choice는 접사가 틀렸습니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day024-w03",
+      "targetWord": "王子",
+      "targetReading": "おうじ",
+      "targetMeaning": "왕자",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "おとぎ話[ばなし]のなかで、<u>おうじ</u>が馬[うま]に乗[の]っている。",
+      "translation_ko": "동화 속에서 왕자가 말을 타고 있다.",
+      "choices": [
+        "おうじ",
+        "こくおう",
+        "こうたいし",
+        "しゅくん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'おうじ'는 한자로 '王子'라고 씁니다.",
+      "choice_details_ko": [
+        "0번 choice가 올바른 한자 표기입니다.",
+        "1번 choice는 국왕을 의미합니다.",
+        "2번 choice는 황태자를 뜻하는 다른 한자어입니다.",
+        "3번 choice는 주군을 뜻합니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day024-w04",
+      "targetWord": "応じる",
+      "targetReading": "おうじる",
+      "targetMeaning": "응하다, 대답하다, 따르다",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "要求[ようきゅう]に<u>おうじる</u>。",
+      "translation_ko": "요구에 응하다.",
+      "choices": [
+        "おうじる",
+        "こたえる",
+        "うける",
+        "おうずる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'おうじる'는 '応じる'로 씁니다.",
+      "choice_details_ko": [
+        "0번 choice가 정답입니다.",
+        "1번 choice는 'こたえる'의 일반적인 표기입니다.",
+        "2번 choice는 다른 뉘앙스의 단어입니다.",
+        "3번 choice는 다른 한자 활용형입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day024-w05",
+      "targetWord": "横断",
+      "targetReading": "おうだん",
+      "targetMeaning": "횡단",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "歩道[ほどう]がない場所[ばしょ]で車道[しゃどう]を（　　）するのは危険[きけん]だ。",
+      "translation_ko": "보도가 없는 곳에서 차도를 횡단하는 것은 위험하다.",
+      "choices": [
+        "横断[おうだん]",
+        "横切[よこぎ]り",
+        "通過[つうか]",
+        "移動[いどう]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "차도나 도로를 가로질러 건너는 것은 '横断[おうだん]'이라고 합니다.",
+      "choice_details_ko": [
+        "0번 choice '横断[おうだん]'이 정답입니다.",
+        "1번 choice는 문법 형태가 어울리지 않습니다.",
+        "2번 choice는 통과한다는 뜻입니다.",
+        "3번 choice는 이동입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day024-w06",
+      "targetWord": "終える",
+      "targetReading": "おえる",
+      "targetMeaning": "끝내다, 마치다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "宿題[しゅくだい]を（　　）から遊[あそ]びに行[い]きます。",
+      "translation_ko": "숙제를 마치고 나서 놀러 갑니다.",
+      "choices": [
+        "終[お]える",
+        "止[と]める",
+        "消[け]す",
+        "失[うしな]う"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일을 끝내거나 마치다라는 뜻으로는 '終[お]える'를 사용합니다.",
+      "choice_details_ko": [
+        "0번 choice '終[お]える'가 정답입니다.",
+        "1번 choice는 멈추게 한다는 뜻입니다.",
+        "2번 choice는 지우거나 끄는 것입니다.",
+        "3번 choice는 잃어버리다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day024-w07",
+      "targetWord": "大いに",
+      "targetReading": "おおいに",
+      "targetMeaning": "대단히, 크게, 몹시",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 바꿔 쓰기 표현을 고르세요.",
+      "prompt_ruby": "その計画[けいかく]は<u>大[おお]いに</u>期待[きたい]できる。",
+      "translation_ko": "그 계획은 크게 기대할 수 있다.",
+      "choices": [
+        "非常[ひじょう]に",
+        "少[すこ]し",
+        "急[きゅう]に",
+        "決[けっ]して"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'大いに'는 정도가 몹시 심하거나 크다는 의미로 '非常に'와 뜻이 통합니다.",
+      "choice_details_ko": [
+        "0번 choice '非常[ひじょう]に'가 가장 적절한 유의어입니다.",
+        "1번 choice는 '조금'이라는 뜻입니다.",
+        "2번 choice는 '갑자기'라는 뜻입니다.",
+        "3번 choice는 부정 표현과 함께 쓰이는 '결코'입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day024-w08",
+      "targetWord": "コーチ",
+      "targetReading": "コーチ",
+      "targetMeaning": "코치, 지도자",
+      "instruction_ko": "밑줄 친 외래어와 의미가 가장 비슷한 바꿔 쓰기 표현을 고르세요.",
+      "prompt_ruby": "チームの<u>コーチ</u>からアドバイスをもらった。",
+      "translation_ko": "팀의 코치로부터 조언을 받았다.",
+      "choices": [
+        "指導者[しどうしゃ]",
+        "観客[かんきゃく]",
+        "選手[せんしゅ]",
+        "仲間[なかま]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'コーチ'는 운동이나 기술을 가르쳐주는 '指導者[しどうしゃ]'를 의미합니다.",
+      "choice_details_ko": [
+        "0번 choice '指導者[しどうしゃ]'가 올바른 유의어입니다.",
+        "1번 choice는 관객입니다.",
+        "2번 choice는 선수입니다.",
+        "3번 choice는 동료입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day024-w09",
+      "targetWord": "コード",
+      "targetReading": "コード",
+      "targetMeaning": "코드, 줄, 암호",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>コード</u> 】",
+      "translation_ko": "제시어: 코드",
+      "choices": [
+        "パソコンの電源[でんげん]<u>コード</u>が短[みじか]くて届[とど]かない。",
+        "買[か]い物[もの]の<u>コード</u>をレジで通[とお]す。",
+        "今日[きょう]は寒[さむ]いので、厚手[あつで]の<u>コード</u>を着[き]る。",
+        "試験[しけん]の<u>コード</u>を机[つくえ]の上[うえ]に置[お]く。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "전기 선이나 줄을 뜻하는 'コード'는 전원 코드(電源コード) 표현에 바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "0번 choice는 전원 코드가 짧다는 의미로 올바르게 쓰였습니다.",
+        "1번 choice는 바코드(バーコード)를 뜻하므로 부적절합니다.",
+        "2번 choice는 코트(コート)의 오기입니다.",
+        "3번 choice는 맥락에 맞지 않습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day024-w10",
+      "targetWord": "ゴール",
+      "targetReading": "ゴール",
+      "targetMeaning": "골, 결승점, 목표",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>ゴール</u> 】",
+      "translation_ko": "제시어: 골, 결승점",
+      "choices": [
+        "マラソン選手[せんしゅ]たちが次々[つぎつぎ]と<u>ゴール</u>に向[む]かって走[は]る。",
+        "部屋[へや]の<u>ゴール</u>を綺麗[きれい]に掃除[そうじ]する。",
+        "仕事[しごと]の<u>ゴール</u>を新[あたら]しく買[か]う。",
+        "美味[おい]しい<u>ゴール</u>を味[あじ]わう。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "마라톤 등의 결승점이나 목표 지점을 뜻하는 'ゴール'이 올바르게 쓰인 예문입니다.",
+      "choice_details_ko": [
+        "0번 choice는 결승점을 향해 달린다는 의미로 올바르게 쓰였습니다.",
+        "1번 choice는 방을 청소한다는 의미이므로 부적절합니다.",
+        "2번 choice는 물건을 산다는 맥락과 맞지 않습니다.",
+        "3번 choice는 음식 맛을 표현하는 문맥이므로 틀렸습니다."
+      ]
+    }
+  ]
+}
