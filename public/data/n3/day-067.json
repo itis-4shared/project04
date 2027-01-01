@@ -1,0 +1,380 @@
+{
+  "day": 67,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 67 복습 퀴즈",
+  "theme": "사회·환경·생활 어휘",
+  "words": [
+    {
+      "id": "day067-w01",
+      "kanji": "よい",
+      "ruby": "よい",
+      "reading": "よい",
+      "meaning_ko": "좋다, 훌륭하다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きょうはお<span class=\"ruby\">天[てん]</span>[てん]<span class=\"ruby\">気[き]</span>[き]がよい。",
+        "ko": "오늘은 날씨가 좋다."
+      }
+    },
+    {
+      "id": "day067-w02",
+      "kanji": "ヨーロッパ",
+      "ruby": "ヨーロッパ",
+      "reading": "ヨーロッパ",
+      "meaning_ko": "유럽",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "いつかヨーロッパへ<span class=\"ruby\">旅行[りょこう]</span>[りょこう]してみたい。",
+        "ko": "언젠가 유럽으로 여행해 보고 싶다."
+      }
+    },
+    {
+      "id": "day067-w03",
+      "kanji": "穀物",
+      "ruby": "穀物[こくもつ]",
+      "reading": "こくもつ",
+      "meaning_ko": "곡물",
+      "shinjitai_note": "곡(穀)자는 신신자체와 구자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "この<span class=\"ruby\">地域[ちいき]</span>[ちいき]では<span class=\"ruby\">多[た]</span>[おお]くの<span class=\"ruby\">穀物[こくもつ]</span>[こくもつ]が<span class=\"ruby\">栽培[さいばい]</span>[さいばい]されている。",
+        "ko": "이 지역에서는 많은 곡물이 재배되고 있다."
+      }
+    },
+    {
+      "id": "day067-w04",
+      "kanji": "腰",
+      "ruby": "腰[こし]",
+      "reading": "こし",
+      "meaning_ko": "허리",
+      "shinjitai_note": "요(腰)자는 신신자체와 구자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "<span class=\"ruby\">重[じゅう]</span>[おも]い<span class=\"ruby\">荷物[にもつ]</span>[にもつ]を<span class=\"ruby\">持[じ]</span>[も]って<span class=\"ruby\">腰[こし]</span>[こし]が<span class=\"ruby\">痛[つう]</span>[いた]くなった。",
+        "ko": "무거운 짐을 들어서 허리가 아파졌다."
+      }
+    },
+    {
+      "id": "day067-w05",
+      "kanji": "個人",
+      "ruby": "個人[こじん]",
+      "reading": "こじん",
+      "meaning_ko": "개인",
+      "shinjitai_note": "개인(個人)은 일상과 비즈니스에서 자주 쓰이는 한자어입니다.",
+      "example": {
+        "jp_ruby": "この<span class=\"ruby\">情報[じょうほう]</span>[じょうほう]は<span class=\"ruby\">個人[こじん]</span>[こじん]の<span class=\"ruby\">秘密[ひみつ]</span>[ひみつ]に<span class=\"ruby\">関[せき]</span>[かん]するものです。",
+        "ko": "이 정보는 개인의 비밀에 관한 것입니다."
+      }
+    },
+    {
+      "id": "day067-w06",
+      "kanji": "越す",
+      "ruby": "越[こ]す",
+      "reading": "こす",
+      "meaning_ko": "넘다, 건너다, (산을) 넘어가다",
+      "shinjitai_note": "월(越)자는 신신자체와 구자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "<span class=\"ruby\">山[さん]</span>[やま]を<span class=\"ruby\">越[えつ]</span>[こ]して<span class=\"ruby\">隣[となり]</span>[となり]の<span class=\"ruby\">町[まち]</span>[まち]へ<span class=\"ruby\">行[ゆき]</span>[い]った。",
+        "ko": "산을 넘어서 이웃 마을로 갔다."
+      }
+    },
+    {
+      "id": "day067-w07",
+      "kanji": "国家",
+      "ruby": "国家[こっか]",
+      "reading": "こっか",
+      "meaning_ko": "국가",
+      "shinjitai_note": "국가(国家)는 공공 기관이나 정부를 가리킬 때 자주 사용됩니다.",
+      "example": {
+        "jp_ruby": "その<span class=\"ruby\">問題[もんだい]</span>[もんだい]は<span class=\"ruby\">国家[こっか]</span>[こっか]の<span class=\"ruby\">将来[しょうらい]</span>[しょうらい]にかかわる。",
+        "ko": "그 문제는 국가의 장래와 관련되어 있다."
+      }
+    },
+    {
+      "id": "day067-w08",
+      "kanji": "国会",
+      "ruby": "国会[こっかい]",
+      "reading": "こっかい",
+      "meaning_ko": "국회",
+      "shinjitai_note": "국회(国会)는 입법부를 뜻합니다.",
+      "example": {
+        "jp_ruby": "<span class=\"ruby\">新[しん]</span>[あたら]しい<span class=\"ruby\">法律[ほうりつ]</span>[ほうりつ]が<span class=\"ruby\">国会[こっかい]</span>[こっかい]で<span class=\"ruby\">審議[しんぎ]</span>[しんぎ]されている。",
+        "ko": "새로운 법률이 국회에서 심의되고 있다."
+      }
+    },
+    {
+      "id": "day067-w09",
+      "kanji": "国境",
+      "ruby": "国境[こっきょう]",
+      "reading": "こっきょう",
+      "meaning_ko": "국경",
+      "shinjitai_note": "국경(国境)은 나라와 나라 사이의 경계를 의미합니다.",
+      "example": {
+        "jp_ruby": "<span class=\"ruby\">列車[れっしゃ]</span>[れっしゃ]に<span class=\"ruby\">乗[じょう]</span>[の]って<span class=\"ruby\">国境[こっきょう]</span>[こっきょう]を<span class=\"ruby\">越[えつ]</span>[こ]えた。",
+        "ko": "열차를 타고 국경을 넘었다."
+      }
+    },
+    {
+      "id": "day067-w10",
+      "kanji": "ヨット",
+      "ruby": "ヨット",
+      "reading": "ヨット",
+      "meaning_ko": "요트",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<span class=\"ruby\">週末[しゅうまつ]</span>[しゅうまつ]に<span class=\"ruby\">海[うみ]</span>[うみ]でヨットを<span class=\"ruby\">楽[らく]</span>[たの]しんだ。",
+        "ko": "주말에 바다에서 요트를 즐겼다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day067-w01",
+      "targetWord": "よい",
+      "targetReading": "よい",
+      "targetMeaning": "좋다, 훌륭하다",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "きょうは<u>よい</u>てんきだ。",
+      "translation_ko": "오늘은 좋은 날씨다.",
+      "choices": [
+        "わるい",
+        "すばらしい",
+        "おおきい",
+        "あたらしい"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "‘よい’는 ‘좋다’라는 뜻이며, ‘すばらしい(훌륭하다, 멋지다)’가 문맥상 긍정적인 의미를 가장 잘 통하게 합니다.",
+      "choice_details_ko": [
+        "1. 나쁘다",
+        "2. 훌륭하다, 멋지다 (정답)",
+        "3. 크다",
+        "4. 새롭다"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day067-w02",
+      "targetWord": "ヨーロッパ",
+      "targetReading": "ヨーロッパ",
+      "targetMeaning": "유럽",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 ヨーロッパ 】",
+      "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "<u>来月[らいげつ]</u>[らいげつ]からヨーロッパへ<u>留学[りゅうがく]</u>[りゅうがく]する。",
+        "ヨーロッパを<u>黒板[こくばん]</u>[こくばん]に<u>書[か]</u>[か]いてください。",
+        "ヨーロッパの<u>靴[くつ]</u>[くつ]を<u>買[か]</u>[か]って<u>履[は]</u>[は]いた。",
+        "このヨーロッパはとても<u>甘[あま]</u>[あま]くておいしい。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘ヨーロッパ(유럽)’는 지역 이름이므로 ‘유럽으로 유학하다’라는 표현과 자연스럽게 연결됩니다.",
+      "choice_details_ko": [
+        "1. 다음 달부터 유럽으로 유학한다. (정답)",
+        "2. 유럽을 칠판에 적어 주세요. (부적절)",
+        "3. 유럽 구두를 사서 신었다. (부적절)",
+        "4. 이 유럽은 아주 달고 맛있다. (부적절)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day067-w03",
+      "targetWord": "穀物",
+      "targetReading": "こくもつ",
+      "targetMeaning": "곡물",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この<u>穀物</u>はめずらしい。",
+      "translation_ko": "이 곡물은 희귀하다.",
+      "choices": [
+        "こくもつ",
+        "こくぶつ",
+        "こくみつ",
+        "こくもし"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘穀物’는 ‘こくもつ’라고 읽습니다.",
+      "choice_details_ko": [
+        "1. こくもつ (정답)",
+        "2. こくぶつ (오답)",
+        "3. こくみつ (오답)",
+        "4. こくもし (오답)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day067-w04",
+      "targetWord": "腰",
+      "targetReading": "こし",
+      "targetMeaning": "허리",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>腰</u>がいたくてあるけない。",
+      "translation_ko": "허리가 아파서 걸을 수 없다.",
+      "choices": [
+        "あし",
+        "うで",
+        "こし",
+        "せな"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "‘腰’는 ‘허리’를 뜻하며 ‘こし’라고 읽습니다.",
+      "choice_details_ko": [
+        "1. 다리",
+        "2. 팔",
+        "3. 허리 (정답)",
+        "4. 등"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day067-w05",
+      "targetWord": "個人",
+      "targetReading": "こじん",
+      "targetMeaning": "개인",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "<u>こじん</u>のいけんを聞[き]かせてください。",
+      "translation_ko": "개인의 의견을 들려주세요.",
+      "choices": [
+        "こじん",
+        "ぜんきょく",
+        "こうじん",
+        "ゆうじん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘こじん’은 한자로 ‘個人’이라고 씁니다.",
+      "choice_details_ko": [
+        "1. 個人 (정답)",
+        "2. 全局",
+        "3. 公人",
+        "4. 友人"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day067-w06",
+      "targetWord": "越す",
+      "targetReading": "こす",
+      "targetMeaning": "넘다, 건너다, (산을) 넘어가다",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "やまを<u>こす</u>のはむずかしい。",
+      "translation_ko": "산을 넘는 것은 어렵다.",
+      "choices": [
+        "こす",
+        "わたす",
+        "すごす",
+        "うつす"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "산이나 고개를 ‘넘다’라는 뜻의 ‘こす’는 ‘越す’로 씁니다.",
+      "choice_details_ko": [
+        "1. 越す (정답)",
+        "2. 건네다",
+        "3. 보내다",
+        "4. 옮기다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day067-w07",
+      "targetWord": "国家",
+      "targetReading": "こっか",
+      "targetMeaning": "국가",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "その<span class=\"ruby\">計画[けいかく]</span>[けいかく]は、<span class=\"ruby\">大[だい]</span>[おお]きな（　　）の<span class=\"ruby\">事業[じぎょう]</span>[じぎょう]として<span class=\"ruby\">進[しん]</span>[すす]められている。",
+      "translation_ko": "그 계획은 커다란 국가의 사업으로 추진되고 있다.",
+      "choices": [
+        "国家[こっか]",
+        "会社[かいしゃ]",
+        "学校[がっこう]",
+        "病院[びょういん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "거대한 규모의 사업을 수식할 때 ‘国家(국가)’가 가장 자연스럽습니다.",
+      "choice_details_ko": [
+        "1. 국가 (정답)",
+        "2. 회사",
+        "3. 학교",
+        "4. 병원"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day067-w08",
+      "targetWord": "国会",
+      "targetReading": "こっかい",
+      "targetMeaning": "국회",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "きょうの（　　）で<span class=\"ruby\">新[しん]</span>[あたら]しい<span class=\"ruby\">予算[よさん]</span>[よさん]が<span class=\"ruby\">決[けっ]</span>[き]まった。",
+      "translation_ko": "오늘 국회에서 새로운 예산이 정해졌다.",
+      "choices": [
+        "国会[こっかい]",
+        "公園[こうえん]",
+        "工場[こうじょう]",
+        "空港[くうこう]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "예산을 심의하고 결정하는 곳은 ‘国会(국회)’입니다.",
+      "choice_details_ko": [
+        "1. 국회 (정답)",
+        "2. 공원",
+        "3. 공장",
+        "4. 공항"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day067-w09",
+      "targetWord": "国境",
+      "targetReading": "こっきょう",
+      "targetMeaning": "국경",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "ふたつの<span class=\"ruby\">国[こく]</span>[くに]の<u>国境[こっきょう]</u>[こっきょう]を<span class=\"ruby\">歩[ふ]</span>[ある]いてわたった。",
+      "translation_ko": "두 나라의 국경을 걸어서 건넜다.",
+      "choices": [
+        "国[くに]の<span class=\"ruby\">境[さかい]</span>[さかい]",
+        "町[まち]の<span class=\"ruby\">中[ちゅう]</span>[なか]",
+        "道[みち]の<span class=\"ruby\">途中[とちゅう]</span>[とちゅう]",
+        "海[うみ]の<span class=\"ruby\">底[そこ]</span>[そこ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘国境(こっきょう)’는 나라와 나라 사이의 경계, 즉 ‘国の境(나라의 경계)’와 의미가 같습니다.",
+      "choice_details_ko": [
+        "1. 나라의 경계 (정답)",
+        "2. 마을의 안",
+        "3. 길의 도중",
+        "4. 바다의 바닥"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day067-w10",
+      "targetWord": "ヨット",
+      "targetReading": "ヨット",
+      "targetMeaning": "요트",
+      "instruction_ko": "제시된 단어가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 ヨット 】",
+      "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "<u>休日[きゅうじつ]</u>[きゅうじつ]に<span class=\"ruby\">海[うみ]</span>[うみ]でヨットに<span class=\"ruby\">乗[じょう]</span>[の]った。",
+        "ヨットで<span class=\"ruby\">手紙[てがみ]</span>[てがみ]を<span class=\"ruby\">書[しょ]</span>[か]いて<span class=\"ruby\">友達[ともだち]</span>[ともだち]に<span class=\"ruby\">送[おく]</span>[おく]った。",
+        "ヨットを<span class=\"ruby\">料理[りょうり]</span>[りょうり]して<span class=\"ruby\">夕食[ゆうしょく]</span>[ゆうしょく]に<span class=\"ruby\">食[しょく]</span>[た]べた。",
+        "ヨットの<span class=\"ruby\">音[おん]</span>[おと]で<span class=\"ruby\">朝[あさ]起[おこし]</span>[あさお]きることができた。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘ヨット(요트)’는 바다나 호수에서 타는 배이므로 ‘요트를 탔다’가 올바른 표현입니다.",
+      "choice_details_ko": [
+        "1. 휴일에 바다에서 요트를 탔다. (정답)",
+        "2. 요트로 편지를 써서 친구에게 보냈다. (부적절)",
+        "3. 요트를 요리해서 저녁식사로 먹었다. (부적절)",
+        "4. 요트 소리로 아침에 일어날 수 있었다. (부적절)"
+      ]
+    }
+  ]
+}

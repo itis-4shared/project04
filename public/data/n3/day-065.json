@@ -1,0 +1,380 @@
+{
+  "day": 65,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 65 필수 어휘 및 실전 문제",
+  "theme": "일상생활과 계약·비즈니스",
+  "words": [
+    {
+      "id": "day065-w01",
+      "kanji": "ビデオ",
+      "ruby": "ビデオ",
+      "reading": "ビデオ",
+      "meaning_ko": "비디오, 영상",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>ビデオ</u>を<見[み]>て<勉強[べんきょう]>します。",
+        "ko": "비디오를 보고 공부합니다."
+      }
+    },
+    {
+      "id": "day065-w02",
+      "kanji": "ピン",
+      "ruby": "ピン",
+      "reading": "ピン",
+      "meaning_ko": "핀, 압핀",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<紙[かみ]>をピンで<留[と]>める。",
+        "ko": "종이를 핀으로 고정하다."
+      }
+    },
+    {
+      "id": "day065-w03",
+      "kanji": "契約",
+      "ruby": "契約[けいやく]",
+      "reading": "けいやく",
+      "meaning_ko": "계약",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '계약'입니다.",
+      "example": {
+        "jp_ruby": "<来週[らいしゅう]>、<会社[かいしゃ]>と<契約[けいやく]>を<結[むす]>ぶ。",
+        "ko": "다음 주, 회사와 계약을 맺는다."
+      }
+    },
+    {
+      "id": "day065-w04",
+      "kanji": "経由",
+      "ruby": "経由[けいゆ]",
+      "reading": "けいゆ",
+      "meaning_ko": "경유",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '경유'입니다.",
+      "example": {
+        "jp_ruby": "<東京[とうきょう]><経由[けいゆ]>で<大阪[おおさか]>へ<行[い]>く。",
+        "ko": "도쿄 경유로 오사카에 간다."
+      }
+    },
+    {
+      "id": "day065-w05",
+      "kanji": "怪我",
+      "ruby": "怪我[けが]",
+      "reading": "けが",
+      "meaning_ko": "부상, 상처",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '괴아'입니다.",
+      "example": {
+        "jp_ruby": "<野球[やきゅう]>の<試合[しあい]>で<足[あし]>に<怪我[けが]>をした。",
+        "ko": "야구 경기에서 다리에 부상을 입었다."
+      }
+    },
+    {
+      "id": "day065-w06",
+      "kanji": "劇",
+      "ruby": "劇[げき]",
+      "reading": "げき",
+      "meaning_ko": "극, 연극",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '극'입니다.",
+      "example": {
+        "jp_ruby": "<文化祭[ぶんかさい]>で<劇[げき]>を<演[えん]>じる。",
+        "ko": "문화제에서 연극을 연기한다."
+      }
+    },
+    {
+      "id": "day065-w07",
+      "kanji": "劇場",
+      "ruby": "劇場[げきじょう]",
+      "reading": "げきじょう",
+      "meaning_ko": "극장",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '극장'입니다.",
+      "example": {
+        "jp_ruby": "<週末[しゅうまつ]>に<劇場[げきじょう]>へ<映画[えいが]>を<見[み]>に<行[い]>った。",
+        "ko": "주말에 극장에 영화를 보러 갔다."
+      }
+    },
+    {
+      "id": "day065-w08",
+      "kanji": "化粧",
+      "ruby": "化粧[けしょう]",
+      "reading": "けしょう",
+      "meaning_ko": "화장",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '화장'입니다.",
+      "example": {
+        "jp_ruby": "<彼女[かのじょ]>は<毎朝[まいあさ]>、<丁寧[ていねい]>に<化粧[けしょう]>をする。",
+        "ko": "그녀는 매아침 정중하게 화장을 한다."
+      }
+    },
+    {
+      "id": "day065-w09",
+      "kanji": "結果",
+      "ruby": "結果[けっか]",
+      "reading": "けっか",
+      "meaning_ko": "결과",
+      "shinjitai_note": "신자체이며, 한국어 한자음은 '결과'입니다.",
+      "example": {
+        "jp_ruby": "<試験[しけん]>の<結果[けっか]>を<待[ま]>っている。",
+        "ko": "시험 결과를 기다리고 있다."
+      }
+    },
+    {
+      "id": "day065-w10",
+      "kanji": "ふと",
+      "ruby": "ふと",
+      "reading": "ふと",
+      "meaning_ko": "문득, 우연히",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<窓[まど]>の<外[そと]>を<見[み]>ると、<雪[ゆき]>が<降[ふ]>っていた。",
+        "ko": "문득 창밖을 보니 눈이 내리고 있었다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day065-w01",
+      "targetWord": "ビデオ",
+      "targetReading": "ビデオ",
+      "targetMeaning": "비디오, 영상",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<映像[えいぞう]>を<記録[きろく]>するために<u>ビデオ</u>を<使[つか]>う。",
+      "translation_ko": "영상을 기록하기 위해 비디오를 사용한다.",
+      "choices": [
+        "えいが",
+        "どらいぶ",
+        "どくしょ",
+        "びでお"
+      ],
+      "answer_index": 3,
+      "explanation_ko": "비디오를 뜻하는 말은 ビデオ입니다.",
+      "choice_details_ko": [
+        "영화",
+        "드라이브",
+        "독서",
+        "비디오"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day065-w02",
+      "targetWord": "ピン",
+      "targetReading": "ピン",
+      "targetMeaning": "핀, 압핀",
+      "instruction_ko": "제시어의 쓰임이 올바른 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ピン</u> 】",
+      "translation_ko": "제시어의 올바른 문맥을 찾으세요.",
+      "choices": [
+        "<紙[かみ]>の<端[はし]>をピンで<固定[こてい]>した。",
+        "<電車[でんしゃ]>のピンを<買[か]>い<替[か]>えた。",
+        "あしたのピンに<出席[しゅっせき]>する。",
+        "<会議[かいぎ]>のピンを<忘[わす]>れた。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "핀(ピン)은 종이 등을 고정하는 도구로 쓰이는 표현입니다.",
+      "choice_details_ko": [
+        "종이의 끝을 핀으로 고정했다.",
+        "전차의 핀을 새로 바꿨다.",
+        "내일의 핀에 출석한다.",
+        "회의의 핀을 잊어버렸다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day065-w03",
+      "targetWord": "契約",
+      "targetReading": "けいやく",
+      "targetMeaning": "계약",
+      "instruction_ko": "밑줄 친 한자의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<会社[かいしゃ]>と<u>契約</u>を<結[むす]>んだ。",
+      "translation_ko": "회사와 계약을 맺었다.",
+      "choices": [
+        "きゅうやく",
+        "けいやく",
+        "けっかく",
+        "げいやく"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "契約은 'けいやく'라고 읽습니다.",
+      "choice_details_ko": [
+        "오답",
+        "정답 (けいやく)",
+        "오답",
+        "오답"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day065-w04",
+      "targetWord": "経由",
+      "targetReading": "けいゆ",
+      "targetMeaning": "경유",
+      "instruction_ko": "밑줄 친 한자의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<上海[しゃんはい]><u>経由</u>で<北京[ぺきん]>へ<向[む]>かう。",
+      "translation_ko": "상하이 경유로 베이징을 향한다.",
+      "choices": [
+        "きょうゆ",
+        "けいゆう",
+        "けいゆ",
+        "げいゆ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "経由는 'けいゆ'라고 읽습니다.",
+      "choice_details_ko": [
+        "오답",
+        "오답",
+        "정답 (けいゆ)",
+        "오답"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day065-w05",
+      "targetWord": "怪我",
+      "targetReading": "けが",
+      "targetMeaning": "부상, 상처",
+      "instruction_ko": "밑줄 친 발음에 해당하는 한자로 알맞은 것을 고르세요.",
+      "prompt_ruby": "サッカーの<練習[れんしゅう]>で<u>けが</u>をした。",
+      "translation_ko": "축구 연습에서 부상을 입었다.",
+      "choices": [
+        "けが",
+        "ふしょう",
+        "こっせつ",
+        "だぼく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "부상, 상처를 뜻하는 'けが'는 한자로 怪我라고 씁니다.",
+      "choice_details_ko": [
+        "정답 (怪我)",
+        "부상",
+        "골절",
+        "타박"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day065-w06",
+      "targetWord": "劇",
+      "targetReading": "げき",
+      "targetMeaning": "극, 연극",
+      "instruction_ko": "밑줄 친 발음에 해당하는 한자로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<学校[がっこう]>で<u>げき</u>の<練習[れんしゅう]>をしています。",
+      "translation_ko": "학교에서 연극 연습을 하고 있습니다.",
+      "choices": [
+        "撃",
+        "えいが",
+        "げき",
+        "しょうせつ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "연극 등을 뜻하는 'げき'는 한자로 劇라고 씁니다.",
+      "choice_details_ko": [
+        "격",
+        "영화",
+        "정답 (劇)",
+        "소설"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day065-w07",
+      "targetWord": "劇場",
+      "targetReading": "げきじょう",
+      "targetMeaning": "극장",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "<新[あたら]>しくできた（　　）で<演劇[えんげき]>を<観[み]>た。",
+      "translation_ko": "새로 생긴 극장에서 연극을 보았다.",
+      "choices": [
+        "<劇場[げきじょう]>",
+        "<会場[かいじょう]>",
+        "<工場[こうじょう]>",
+        "<市場[しじょう]>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "연극이나 공연을 보는 곳은 劇場(げきじょう)입니다.",
+      "choice_details_ko": [
+        "정답 (劇場)",
+        "회장",
+        "공장",
+        "시장"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day065-w08",
+      "targetWord": "化粧",
+      "targetReading": "けしょう",
+      "targetMeaning": "화장",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "<彼女[かのじょ]>は<鏡[かがみ]>を<見[み]>ながら、（　　）を<直[なお]>している。",
+      "translation_ko": "그녀는 거울을 보며 화장을 고치고 있다.",
+      "choices": [
+        "<散歩[さんぽ]>",
+        "<化粧[けしょう]>",
+        "<準備[じゅんび]>",
+        "<練習[れんしゅう]>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "거울을 보며 고치는 것은 화장(化粧)입니다.",
+      "choice_details_ko": [
+        "산책",
+        "정답 (化粧)",
+        "준비",
+        "연습"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day065-w09",
+      "targetWord": "結果",
+      "targetReading": "けっか",
+      "targetMeaning": "결과",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<一生懸命[いっしょうけんめい]><勉強[べんきょう]>した<u><結果[けっか]></u>、<合格[ごうかく]>できた。",
+      "translation_ko": "열심히 공부한 결과, 합격할 수 있었다.",
+      "choices": [
+        "<原因[げんいん]>",
+        "<成果[せいか]>",
+        "<努力[どりょく]>",
+        "<理由[りゆう]>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "결과(結果)는 성과(成果)와 뜻이 가깝습니다.",
+      "choice_details_ko": [
+        "원인",
+        "정답 (成果)",
+        "노력",
+        "이유"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day065-w10",
+      "targetWord": "ふと",
+      "targetReading": "ふと",
+      "targetMeaning": "문득, 우연히",
+      "instruction_ko": "제시어의 쓰임이 올바른 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ふと</u> 】",
+      "translation_ko": "제시어의 올바른 문맥을 찾으세요.",
+      "choices": [
+        "<u>ふと</u><空[そら]>を<見[み]>上[あ]げると、<星[ほし]>が<光[ひか]>っていた。",
+        "<u>ふと</u>した<荷物[にもつ]>を<運[はこ]>んだ。",
+        "<u>ふと</u>した<部屋[へや]>に<住[す]>んでいる。",
+        "<u>ふと</u>に<約束[やくそく]>をした。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ふと(문득)는 무언가를 우연히 하거나 생각이 불쑥 들 때 사용합니다.",
+      "choice_details_ko": [
+        "문득 하늘을 올려다보니 별이 빛나고 있었다.",
+        "오답",
+        "오답",
+        "오답"
+      ]
+    }
+  ]
+}
