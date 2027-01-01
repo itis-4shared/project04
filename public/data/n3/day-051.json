@@ -1,0 +1,380 @@
+{
+  "day": 51,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 51 복습 퀴즈",
+  "theme": "일상생활과 표현",
+  "words": [
+    {
+      "id": "day051-w01",
+      "kanji": "のんびり",
+      "ruby": "のんびり",
+      "reading": "のんびり",
+      "meaning_ko": "느긋하게, 한가롭게",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "きゅうじつに いえで のんびり すごした。",
+        "ko": "휴일에 집에서 느긋하게 보냈다."
+      }
+    },
+    {
+      "id": "day051-w02",
+      "kanji": "はあ",
+      "ruby": "はあ",
+      "reading": "はあ",
+      "meaning_ko": "하아 (한숨을 쉬거나 대답할 때 내는 소리)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "じょうしの まりを きいて かれは はあ とためいきをついた。",
+        "ko": "상사의 말을 듣고 그는 하아 하고 한숨을 쉬었다."
+      }
+    },
+    {
+      "id": "day051-w03",
+      "kanji": "句",
+      "ruby": "句[く]",
+      "reading": "く",
+      "meaning_ko": "구, 문구, 하이쿠의 구절",
+      "shinjitai_note": "통용되는 일반 한자입니다.",
+      "example": {
+        "jp_ruby": "この しの 句[く]は とても うつくしい。",
+        "ko": "이 시의 구절은 아주 아름답다."
+      }
+    },
+    {
+      "id": "day051-w04",
+      "kanji": "食う",
+      "ruby": "食[く]う",
+      "reading": "くう",
+      "meaning_ko": "(남자가 주로 쓰거나 거칠게) 먹다",
+      "shinjitai_note": "타베루의 거친 표현입니다.",
+      "example": {
+        "jp_ruby": "はらが へったので ごはんを 食[く]った。",
+        "ko": "배가 고파서 밥을 먹었다."
+      }
+    },
+    {
+      "id": "day051-w05",
+      "kanji": "偶然",
+      "ruby": "偶然[ぐうぜん]",
+      "reading": "ぐうぜん",
+      "meaning_ko": "우연",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "みちで 偶然[ぐうぜん] ゆうじんにあった。",
+        "ko": "길에서 우연히 친구를 만났다."
+      }
+    },
+    {
+      "id": "day051-w06",
+      "kanji": "臭い",
+      "ruby": "臭[くさ]い",
+      "reading": "くさい",
+      "meaning_ko": "냄새가 나다, 고약한 냄새가 나다",
+      "shinjitai_note": "기본형 형용사입니다.",
+      "example": {
+        "jp_ruby": "この へやは なんだか 臭[くさ]い。",
+        "ko": "이 방은 왠지 냄새가 난다."
+      }
+    },
+    {
+      "id": "day051-w07",
+      "kanji": "鎖",
+      "ruby": "鎖[くさり]",
+      "reading": "くさり",
+      "meaning_ko": "사슬, 쇠사슬",
+      "shinjitai_note": "명사로 자주 쓰이는 한자입니다.",
+      "example": {
+        "jp_ruby": "いぬを 鎖[くさり]で つないだ。",
+        "ko": "개를 쇠사슬로 묶어 두었다."
+      }
+    },
+    {
+      "id": "day051-w08",
+      "kanji": "腐る",
+      "ruby": "腐[くさ]る",
+      "reading": "くさる",
+      "meaning_ko": "(음식 등이) 썩다, 상하다",
+      "shinjitai_note": "식품 관련 어휘에서 자주 쓰입니다.",
+      "example": {
+        "jp_ruby": "てんきが あつくて さかなが 腐[くさ]ってしまった。",
+        "ko": "날씨가 더워서 생선이 상해 버렸다."
+      }
+    },
+    {
+      "id": "day051-w09",
+      "kanji": "癖",
+      "ruby": "癖[くせ]",
+      "reading": "くせ",
+      "meaning_ko": "버릇, 버릇장머리, 습관",
+      "shinjitai_note": "일상 회화에 자주 등장하는 명사입니다.",
+      "example": {
+        "jp_ruby": "はなすとき かみを さわる 癖[くせ]が ある。",
+        "ko": "말할 때 머리를 만지는 버릇이 있다."
+      }
+    },
+    {
+      "id": "day051-w10",
+      "kanji": "パーセント",
+      "ruby": "パーセント",
+      "reading": "パーセント",
+      "meaning_ko": "퍼센트, 백분율",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "しけんに ごうかくする かくりつは はちじゅう パーセント だ。",
+        "ko": "시험에 합격할 확률은 80퍼센트이다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day051-w01",
+      "targetWord": "のんびり",
+      "targetReading": "のんびり",
+      "targetMeaning": "느긋하게, 한가롭게",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "しゅうまつには いえで <u>のんびり</u> すごしたい。",
+      "translation_ko": "주말에는 집에서 느긋하게 보내고 싶다.",
+      "choices": [
+        "ゆっくり",
+        "すぐ",
+        "きびしく",
+        "はきはき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "のんびり는 느긋함이나 여유로운 상태를 뜻하며 ゆっくり와 유의어입니다.",
+      "choice_details_ko": [
+        "ゆっくり: 천천히, 느긋하게",
+        "すぐ: 바로, 즉시",
+        "きびしく: 엄격하게",
+        "はきはき: 똑똑히, 시원시원하게"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day051-w02",
+      "targetWord": "はあ",
+      "targetReading": "はあ",
+      "targetMeaning": "하아 (한숨을 쉬거나 대답할 때 내는 소리)",
+      "instruction_ko": "제시된 부사가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>はあ</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "じょうしの ちゅういをきいて かれは <u>はあ</u> とためいきをついた。",
+        "あさ おきてすぐに <u>はあ</u> と ちょうしょくをたべた。",
+        "にもつが おもすぎて <u>はあ</u> とあるいた。",
+        "あしたは <u>はあ</u> あめがふるらしい。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "はあ는 한숨을 쉬거나 난감할 때 내는 소리로 1번 문장이 적절합니다.",
+      "choice_details_ko": [
+        "상사의 주의를 듣고 그는 하아 하고 한숨을 쉬었다.",
+        "아침에 일어나서 바로 하아 하고 아침을 먹었다(부적절).",
+        "짐이 너무 무거워서 하아 하고 걸었다(부적절).",
+        "내일은 하아 비가 내릴 것 같다(부적절)."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day051-w03",
+      "targetWord": "句",
+      "targetReading": "く",
+      "targetMeaning": "구, 문구, 하이쿠의 구절",
+      "instruction_ko": "밑줄 친 한자의 읽기로 바른 것을 고르세요.",
+      "prompt_ruby": "この しの <u>句</u> は いみが ふかい。",
+      "translation_ko": "이 시의 구절은 의미가 깊다.",
+      "choices": [
+        "く",
+        "こう",
+        "き",
+        "か"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "句의 올바른 읽기는 く입니다.",
+      "choice_details_ko": [
+        "く (정답)",
+        "こう (오독)",
+        "き (오독)",
+        "か (오독)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day051-w04",
+      "targetWord": "食う",
+      "targetReading": "くう",
+      "targetMeaning": "(남자가 주로 쓰거나 거칠게) 먹다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 바른 것을 고르세요.",
+      "prompt_ruby": "はらが へったので なにか <u>食</u> う。",
+      "translation_ko": "배가 고프니 무언가 먹는다.",
+      "choices": [
+        "くう",
+        "かう",
+        "きう",
+        "こう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "食う의 읽기는 くう입니다.",
+      "choice_details_ko": [
+        "くう (정답)",
+        "かう (오독)",
+        "きう (오독)",
+        "こう (오독)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day051-w05",
+      "targetWord": "偶然",
+      "targetReading": "ぐうぜん",
+      "targetMeaning": "우연",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "えきで <u>ぐうぜん</u> きゅうゆうに あった。",
+      "translation_ko": "역에서 우연히 옛친구를 만났다.",
+      "choices": [
+        "ぐうぜん",
+        "ぐしか",
+        "ぐうしか",
+        "さかいしか"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "우연을 뜻하는 올바른 한자는 偶然입니다.",
+      "choice_details_ko": [
+        "偶然 (정답)",
+        "愚然 (오기)",
+        "遇然 (오기)",
+        "境然 (오기)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day051-w06",
+      "targetWord": "臭い",
+      "targetReading": "くさい",
+      "targetMeaning": "냄새가 나다, 고약한 냄새가 나다",
+      "instruction_ko": "밑줄 친 히라가나의 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "この ごみばこは なんだか <u>くさい</u>。",
+      "translation_ko": "이 쓰레기통은 왠지 냄새가 난다.",
+      "choices": [
+        "くさい",
+        "におい",
+        "すい",
+        "きたない"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "고약한 냄새를 뜻하는 형용사는 臭い입니다.",
+      "choice_details_ko": [
+        "臭い (정답)",
+        "匂い (명사로 냄새라는 뜻이나 형용사 활용이 다름)",
+        "酸い (시다)",
+        "汚い (더럽다)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day051-w07",
+      "targetWord": "鎖",
+      "targetReading": "くさり",
+      "targetMeaning": "사슬, 쇠사슬",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "じてんしゃを ぬすまれないように、 <u>（　　）</u> で つないだ。",
+      "translation_ko": "자전거를 도둑맞지 않도록 사슬로 묶어 두었다.",
+      "choices": [
+        "鎖[くさり]",
+        "釘[くぎ]",
+        "鍵[かぎ]",
+        "箱[はこ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "자전거를 잠그거나 묶어두는 도구로 쇠사슬(鎖)이 알맞습니다.",
+      "choice_details_ko": [
+        "鎖[くさり]: 사슬, 쇠사슬 (정답)",
+        "釘[くぎ]: 못",
+        "鍵[かぎ]: 열쇠",
+        "箱[はこ]: 상자"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day051-w08",
+      "targetWord": "腐る",
+      "targetReading": "くさる",
+      "targetMeaning": "(음식 등이) 썩다, 상하다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "れいぞうこに いれわすれた にくが <u>（　　）</u> てしまった。",
+      "translation_ko": "냉장고에 넣는 것을 깜빡한 고기가 썩어 버렸다.",
+      "choices": [
+        "腐[くさ]っ",
+        "割[わ]っ",
+        "裂[さ]っ",
+        "破[やぶ]っ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "고기나 음식 등이 상하거나 썩는 것은 腐る를 씁니다.",
+      "choice_details_ko": [
+        "腐[くさ]っ: 썩다 (정답)",
+        "割[わ]っ: 깨다, 나누다",
+        "裂[さ]っ: 찢다",
+        "破[やぶ]っ: 깨뜨리다, 찢다"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day051-w09",
+      "targetWord": "癖",
+      "targetReading": "くせ",
+      "targetMeaning": "버릇, 버릇장머리, 습관",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "かれには かんがえるときに かみをさわる <u>癖[くせ]</u> が ある。",
+      "translation_ko": "그에게는 생각할 때 머리를 만지는 버릇이 있다.",
+      "choices": [
+        "習慣[しゅうかん]",
+        "約束[やくそく]",
+        "予定[よてい]",
+        "希望[きぼう]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "癖는 몸에 밴 버릇이나 습관을 뜻하므로 習慣과 뜻이 통합니다.",
+      "choice_details_ko": [
+        "習慣[しゅうかん]: 습관 (정답)",
+        "約束[やくそく]: 약속",
+        "予定[よてい]: 예정",
+        "希望[きぼう]: 희망"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day051-w10",
+      "targetWord": "パーセント",
+      "targetReading": "パーセント",
+      "targetMeaning": "퍼센트, 백분율",
+      "instruction_ko": "제시된 외래어가 바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 パーセント 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "ことしの こうすいかくりつは ななじゅう <u>パーセント</u> だ。",
+        "ゆうはんに <u>パーセント</u> をたべた。",
+        "あしたの よていを <u>パーセント</u> する。",
+        "かいしゃに <u>パーセント</u> でかよう。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "퍼센트(%)는 비율을 나타낼 때 사용하므로 1번이 올바릅니다.",
+      "choice_details_ko": [
+        "올해의 강수 확률은 70퍼센트이다 (정답).",
+        "저녁밥으로 퍼센트를 먹었다 (부적절).",
+        "내일의 예정을 퍼센트 한다 (부적절).",
+        "회사에 퍼센트로 다닌다 (부적절)."
+      ]
+    }
+  ]
+}

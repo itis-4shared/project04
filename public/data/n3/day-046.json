@@ -1,0 +1,380 @@
+{
+  "day": 46,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 46 복습 퀴즈",
+  "theme": "생활과 일상 용품",
+  "words": [
+    {
+      "id": "day046-w01",
+      "kanji": "ドラマ",
+      "ruby": "ドラマ",
+      "reading": "ドラマ",
+      "meaning_ko": "드라마",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "今[こん]夜[や]のテレ<ruby>ビ</ruby>のドラマがとてもおもしろい。",
+        "ko": "오늘 밤 텔레비전 드라마가 아주 재미있다."
+      }
+    },
+    {
+      "id": "day046-w02",
+      "kanji": "トランプ",
+      "ruby": "トランプ",
+      "reading": "トランプ",
+      "meaning_ko": "트럼프 (카드 놀이)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "友[とも]達[だち]と<ruby>部屋[へや]</ruby>[へや]でトランプをして<ruby>遊[あそ]</ruby>[あそ]んだ。",
+        "ko": "친구들과 방에서 트럼프 카드를 하며 놀았다."
+      }
+    },
+    {
+      "id": "day046-w03",
+      "kanji": "給料",
+      "ruby": "給[きゅう]料[りょう]",
+      "reading": "きゅうりょう",
+      "meaning_ko": "급료, 월급",
+      "shinjitai_note": "급(給)과 료(料) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "毎[まい]月[つき]の<ruby>給[きゅう]料[りょう]</ruby>[きゅうりょう]が入[はい]ったら、<ruby>親[おや]</ruby>[おや]にプレゼントを<ruby>買[か]</ruby>[か]いたい。",
+        "ko": "매달 월급을 받으면 부모님께 선물을 사고 싶다."
+      }
+    },
+    {
+      "id": "day046-w04",
+      "kanji": "器用",
+      "ruby": "器[き]用[よう]",
+      "reading": "きよう",
+      "meaning_ko": "재주가 좋음, 손재주가 있음",
+      "shinjitai_note": "기(器)와 용(用) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は手[て]が<ruby>器[き]用[よう]</ruby>[きよう]で、なんでも自分[じぶん]で作[つく]ってしまう。",
+        "ko": "그는 손재주가 좋아서 무엇이든 스스로 만든다."
+      }
+    },
+    {
+      "id": "day046-w05",
+      "kanji": "教科書",
+      "ruby": "教[きょう]科[か]書[しょ]",
+      "reading": "きょうかしょ",
+      "meaning_ko": "교과서",
+      "shinjitai_note": "교(教), 과(科), 서(書) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "<ruby>明日[あした]</ruby>[あした]の<ruby>授業[じゅぎょう]</ruby>[じゅぎょう]のために<ruby>教[きょう]科[か]書[しょ]</ruby>[きょうかしょ]を<ruby>忘[わす]</ruby>[わす]れないようにしてください。",
+        "ko": "내일 수업을 위해 교과서를 잊지 않도록 하세요."
+      }
+    },
+    {
+      "id": "day046-w06",
+      "kanji": "競技",
+      "ruby": "競[きょう]技[ぎ]",
+      "reading": "きょうぎ",
+      "meaning_ko": "경기, 시합",
+      "shinjitai_note": "경(競)과 기(技) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "あの<ruby>選手[せんしゅ]</ruby>[せんしゅ]はさまざまな<ruby>競[きょう]技[ぎ]</ruby>[きょうぎ]でメダルを取[と]っている。",
+        "ko": "저 선수는 다양한 경기에서 메달을 따고 있다."
+      }
+    },
+    {
+      "id": "day046-w07",
+      "kanji": "行儀",
+      "ruby": "行[ぎょう]儀[ぎ]",
+      "reading": "ぎょうぎ",
+      "meaning_ko": "행실, 예의범절",
+      "shinjitai_note": "행(行)과 의(儀) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "食[た]べる<ruby>時[じ]</ruby>[とき]の<ruby>行[ぎょう]儀[ぎ]</ruby>[ぎょうぎ]がよくないと、<ruby>注意[ちゅうい]</ruby>[ちゅうい]される。",
+        "ko": "먹을 때의 예의범절이 좋지 않으면 주의를 받는다."
+      }
+    },
+    {
+      "id": "day046-w08",
+      "kanji": "供給",
+      "ruby": "供[きょう]給[きゅう]",
+      "reading": "きょうきゅう",
+      "meaning_ko": "공급",
+      "shinjitai_note": "공(供)과 급(給) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "この<ruby>地域[ちいき]</ruby>[ちいき]では、<ruby>安定[あんてい]的[てき]</ruby>[あんていてき]に<ruby>水[すい]</ruby>[みず]が<ruby>供[きょう]給[きゅう]</ruby>[きょうきゅう]されている。",
+        "ko": "이 지역에서는 안정적으로 물이 공급되고 있다."
+      }
+    },
+    {
+      "id": "day046-w09",
+      "kanji": "教師",
+      "ruby": "教[きょう]師[し]",
+      "reading": "きょうし",
+      "meaning_ko": "교사, 선생님",
+      "shinjitai_note": "교(教)와 사(師) 모두 상용한자입니다.",
+      "example": {
+        "jp_ruby": "<ruby>将来[しょうらい]</ruby>[しょうらい]は<ruby>日本語[にほんご]</ruby>[にほんご]の<ruby>教[きょう]師[し]</ruby>[きょうし]になりたいと<ruby>思[おも]</ruby>[おも]っている。",
+        "ko": "장래에는 일본어 교사가 되고 싶다고 생각하고 있다."
+      }
+    },
+    {
+      "id": "day046-w10",
+      "kanji": "ドレス",
+      "ruby": "ドレス",
+      "reading": "ドレス",
+      "meaning_ko": "드레스",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "パーティのためにきれいなドレスを<ruby>準備[じゅんび]</ruby>[じゅんび]した。",
+        "ko": "파티를 위해 예쁜 드레스를 준비했다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day046-w01",
+      "targetWord": "ドラマ",
+      "targetReading": "ドラマ",
+      "targetMeaning": "드라마",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "テレビで<u>ドラマ</u>を<ruby>見[み]</ruby>[み]るのが<ruby>好[こう]</ruby>[す]きです。",
+      "translation_ko": "텔레비전에서 드라마를 보는 것을 좋아합니다.",
+      "choices": [
+        "テレビ<ruby>番組[ばんぐみ]</ruby>[ばんぐみ]",
+        "コメディ",
+        "アニメーション",
+        "シネマ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "드라마는 텔레비전 방송 프로그램의 일종이므로 텔레비전 프로그램(テレビ番組)이 가장 근접한 의미로 쓰입니다.",
+      "choice_details_ko": [
+        "정답: 텔레비전 방송 프로그램",
+        "오답: 코미디",
+        "오답: 애니메이션",
+        "오답: 영화"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day046-w02",
+      "targetWord": "トランプ",
+      "targetReading": "トランプ",
+      "targetMeaning": "트럼프 (카드 놀이)",
+      "instruction_ko": "제시어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>トランプ</u> 】",
+      "translation_ko": "제시된 단어가 올바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "<ruby>雨[あめ]</ruby>[あめ]が<ruby>降[ふ]</ruby>[ふ]っているので、<ruby>家[いえ]</ruby>[いえ]でトランプをして<ruby>遊[あそ]</ruby>[あそ]んだ。",
+        "このトランプを<ruby>着[き]</ruby>[き]てパーティーに出[で]かける。",
+        "トランプを<ruby>書[か]</ruby>[か]いて<ruby>先生[せんせい]</ruby>[せんせい]に<ruby>提出[ていしゅつ]</ruby>[ていしゅつ]する。",
+        "レストランでトランプを注文[ちゅうもん]した。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "トランプ는 카드 놀이 도구를 의미하므로 집에서 트럼프를 하며 놀았다는 표현이 올바릅니다.",
+      "choice_details_ko": [
+        "정답: 비가 와서 집에서 트럼프를 하며 놀았다.",
+        "오답: 트럼프를 입고 파티에 나간다 (옷이 아님).",
+        "오답: 트럼프를 써서 선생님께 제출한다 (과제물이 아님).",
+        "오답: 식당에서 트럼프를 주문했다 (음식이 아님)."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day046-w03",
+      "targetWord": "給料",
+      "targetReading": "きゅうりょう",
+      "targetMeaning": "급료, 월급",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "今月[こんげつ]の<u>給料</u>[きゅうりょう]はすべて<ruby>貯金[ちょきん]</ruby>[ちょきん]した。",
+      "translation_ko": "이번 달 월급은 전부 저금했다.",
+      "choices": [
+        "きゅうりょう",
+        "きょうりょう",
+        "きゅうりお",
+        "きょうりお"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "給料는 'きゅうりょう'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답: きゅうりょう",
+        "오답: きょうりょう",
+        "오답: きゅうりお",
+        "오답: きょうりお"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day046-w04",
+      "targetWord": "器用",
+      "targetReading": "きよう",
+      "targetMeaning": "재주가 좋음, 손재주가 있음",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "彼女[かのじょ]はとても<u>器用</u>[きよう]に<ruby>料理[りょうり]</ruby>[りょうり]を作[つく]る。",
+      "translation_ko": "그녀는 아주 손재주 좋게 요리를 만든다.",
+      "choices": [
+        "きよう",
+        "きょう",
+        "けいよう",
+        "きゆ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "器用는 'きよう'라고 읽습니다.",
+      "choice_details_ko": [
+        "정답: きよう",
+        "오답: きょう",
+        "오답: けいよう",
+        "오답: きゆ"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day046-w05",
+      "targetWord": "教科書",
+      "targetReading": "きょうかしょ",
+      "targetMeaning": "교과서",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "新[あたら]しい学期[がっき]が始[はじ]まったので、<u>きょうかしょ</u>を新[あたら]しく買[か]った。",
+      "translation_ko": "새 학기가 시작되었기 때문에 교과서를 새로 샀다.",
+      "choices": [
+        "きょうかしょ",
+        "きょうしつしょ",
+        "きょうじゅしょ",
+        "きょうぎしょ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'きょうかしょ'의 올바른 한자 표기는 '教科書'입니다.",
+      "choice_details_ko": [
+        "정답: 教科書",
+        "오답: 教室書",
+        "오답: 教授書",
+        "오답: 競技書"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day046-w06",
+      "targetWord": "競技",
+      "targetReading": "きょうぎ",
+      "targetMeaning": "경기, 시합",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "オリンピックの新[あたら]しい<u>きょうぎ</u>が追加[ついか]された。",
+      "translation_ko": "올림픽의 새로운 경기가 추가되었다.",
+      "choices": [
+        "きょうぎ",
+        "おどろきわざ",
+        "きょうわざ",
+        "けいぎ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'きょうぎ'의 올바른 한자 표기는 '競技'입니다.",
+      "choice_details_ko": [
+        "정답: 競技",
+        "오답: 驚技",
+        "오답: 興技",
+        "오답: 競儀"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day046-w07",
+      "targetWord": "行儀",
+      "targetReading": "ぎょうぎ",
+      "targetMeaning": "행실, 예의범절",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "子供[こども]が<ruby>食卓[しょくたく]</ruby>[しょくたく]でふざけているので、<ruby>親[おや]</ruby>[おや]が（　　）を<ruby>悪[わる]</ruby>[わる]くしないように<ruby>注意[ちゅうい]</ruby>[ちゅうい]した。",
+      "translation_ko": "아이가 식탁에서 장난을 치고 있어서, 부모가 예의범절이 나빠지지 않도록 주의시켰다.",
+      "choices": [
+        "<ruby>行[ぎょう]儀[ぎ]</ruby>[ぎょうぎ]",
+        "<ruby>給[きゅう]料[りょう]</ruby>[きゅうりょう]",
+        "<ruby>競[きょう]技[ぎ]</ruby>[きょうぎ]",
+        "<ruby>教[きょう]師[し]</ruby>[きょうし]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "식사 예절이나 행동가지를 나타낼 때는 '行儀(ぎょうぎ)'를 사용합니다.",
+      "choice_details_ko": [
+        "정답: 행실, 예의범절 (行儀)",
+        "오답: 급료, 월급 (給料)",
+        "오답: 경기 (競技)",
+        "오답: 교사 (教師)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day046-w08",
+      "targetWord": "供給",
+      "targetReading": "きょうきゅう",
+      "targetMeaning": "공급",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この<ruby>工場[こうじょう]</ruby>[こうじょう]は、<ruby>市場[しじょう]</ruby>[しじょう]へ<ruby>製品[せいひん]</ruby>[せいひん]を<ruby>安定[あんてい]</ruby>[あんてい]して（　　）している。",
+      "translation_ko": "이 공장은 시장으로 제품을 안정적으로 공급하고 있다.",
+      "choices": [
+        "<ruby>供[きょう]給[きゅう]</ruby>[きょうきゅう]",
+        "<ruby>教[きょう]科[か]書[しょ]</ruby>[きょうかしょ]",
+        "<ruby>器[き]用[よう]</ruby>[きよう]",
+        "<ruby>行[ぎょう]儀[ぎ]</ruby>[ぎょうぎ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물품이나 자원을 시장 등에 내보내어 채워 주는 것은 '供給(きょうきゅう)'입니다.",
+      "choice_details_ko": [
+        "정답: 공급 (供給)",
+        "오답: 교과서 (教科書)",
+        "오답: 재주가 좋음 (器用)",
+        "오답: 예의범절 (行儀)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day046-w09",
+      "targetWord": "教師",
+      "targetReading": "きょうし",
+      "targetMeaning": "교사, 선생님",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "彼[かれ]は<ruby>高校[こうこう]</ruby>[こうこう]の<u>教[きょう]師[し]</u>[きょうし]として<ruby>働[はたら]</ruby>[はたら]いている。",
+      "translation_ko": "그는 고등학교 교사로 일하고 있다.",
+      "choices": [
+        "<ruby>先生[せんせい]</ruby>[せんせい]",
+        "<ruby>学生[がくせい]</ruby>[がくせい]",
+        "<ruby>生徒[せいと]</ruby>[せいと]",
+        "<ruby>選手[せんしゅ]</ruby>[せんしゅ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "教師(교사)는 先生(선생님)과 동의어로 자주 쓰입니다.",
+      "choice_details_ko": [
+        "정답: 선생님 (先生)",
+        "오답: 학생 (学生)",
+        "오답: 生徒 (생도)",
+        "오답: 선수 (選手)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day046-w10",
+      "targetWord": "ドレス",
+      "targetReading": "ドレス",
+      "targetMeaning": "드레스",
+      "instruction_ko": "제시어가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ドレス</u> 】",
+      "translation_ko": "제시된 단어가 올바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "ウエディングドレスを<ruby>着[き]</ruby>[き]て<ruby>写真[しゃしん]</ruby>[しゃしん]を<ruby>撮[と]</ruby>[と]った。",
+        "朝[あさ]ごはんとしてドレスを<ruby>食[しょく]</ruby>[た]べた。",
+        "バスのドレスを<ruby>確認[かくにん]</ruby>[かくにん]して<ruby>乗[じょう]</ruby>[の]る。",
+        "コンピュータでドレスを<ruby>作成[さくせい]</ruby>[さくせい]した。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ドレス는 웨딩드레스 등 의복을 의미하므로 입고 사진을 찍었다는 표현이 적절합니다.",
+      "choice_details_ko": [
+        "정답: 웨딩드레스를 입고 사진을 찍었다.",
+        "오답: 아침밥으로 드레스를 먹었다 (음식이 아님).",
+        "오답: 버스 드레스를 확인하고 탄다 (노선이나 시간이 아님).",
+        "오답: 컴퓨터로 드레스를 작성했다 (서류나 파일이 아님)."
+      ]
+    }
+  ]
+}

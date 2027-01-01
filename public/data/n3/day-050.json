@@ -1,0 +1,380 @@
+{
+  "day": 50,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 50 어휘 및 실전 문제",
+  "theme": "일상 및 경제·실용 어휘",
+  "words": [
+    {
+      "id": "day050-w01",
+      "kanji": "ね",
+      "ruby": "ね",
+      "reading": "ね",
+      "meaning_ko": "값, 가격, 비용",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "この品物[しなもの]は<u>ね</u>が張[は]っている。",
+        "ko": "이 물건은 가격이 비싸다."
+      }
+    },
+    {
+      "id": "day050-w02",
+      "kanji": "ノー",
+      "ruby": "ノー",
+      "reading": "ノー",
+      "meaning_ko": "아니오, 노(No)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼[かれ]は首[くび]を横[よこ]に振[ふ]って<u>ノー</u>と言[い]った。",
+        "ko": "그는 고개를 저으며 아니오라고 말했다."
+      }
+    },
+    {
+      "id": "day050-w03",
+      "kanji": "金銭",
+      "ruby": "金[きん]銭[せん]",
+      "reading": "きんせん",
+      "meaning_ko": "금전, 돈, 현금",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "<u>金銭[きんせん]</u>の管理[かんり]をしっかりする。",
+        "ko": "금전 관리를 철저히 한다."
+      }
+    },
+    {
+      "id": "day050-w04",
+      "kanji": "金属",
+      "ruby": "金[きん]属[ぞく]",
+      "reading": "きんぞく",
+      "meaning_ko": "금속",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "このゴミは<u>金属[きんぞく]</u>類[るい]として捨[す]てる。",
+        "ko": "이 쓰레기는 금속류로 버린다."
+      }
+    },
+    {
+      "id": "day050-w05",
+      "kanji": "近代",
+      "ruby": "近[きん]代[だい]",
+      "reading": "きんだい",
+      "meaning_ko": "근대",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "<u>近代[きんだい]</u>の日本[にほん]の歴史[れきし]を勉強[べんきょう]する。",
+        "ko": "근대의 일본 역사를 공부한다."
+      }
+    },
+    {
+      "id": "day050-w06",
+      "kanji": "緊張",
+      "ruby": "緊[きん]張[ちょう]",
+      "reading": "きんちょう",
+      "meaning_ko": "긴장",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "面接[めんせつ]の前[まえ]でとても<u>緊張[きんちょう]</u>した。",
+        "ko": "면접 앞에서 매우 긴장했다."
+      }
+    },
+    {
+      "id": "day050-w07",
+      "kanji": "筋肉",
+      "ruby": "筋[きん]肉[にく]",
+      "reading": "きんにく",
+      "meaning_ko": "근육",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "運動[うんどう]して<u>筋肉[きんにく]</u>をつける。",
+        "ko": "운동해서 근육을 키운다."
+      }
+    },
+    {
+      "id": "day050-w08",
+      "kanji": "金融",
+      "ruby": "金[きん]融[ゆう]",
+      "reading": "きんゆう",
+      "meaning_ko": "금융",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "大学[だいがく]で<u>金融[きんゆう]</u>について専攻[せんこう]する。",
+        "ko": "대학에서 금융에 대해 전공한다."
+      }
+    },
+    {
+      "id": "day050-w09",
+      "kanji": "金曜",
+      "ruby": "金[きん]曜[よう]",
+      "reading": "きんよう",
+      "meaning_ko": "금요일",
+      "shinjitai_note": "표준 한자 표기",
+      "example": {
+        "jp_ruby": "次[つぎ]の会議[かいぎ]は<u>金曜[きんよう]</u>に行[おこな]われる。",
+        "ko": "다음 회의는 금요일에 열린다."
+      }
+    },
+    {
+      "id": "day050-w10",
+      "kanji": "ノック",
+      "ruby": "ノック",
+      "reading": "ノック",
+      "meaning_ko": "노크",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "部屋[へや]に入[はい]る前[まえ]に<u>ノック</u>をする。",
+        "ko": "방에 들어가기 전에 노크를 한다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day050-w01",
+      "targetWord": "ね",
+      "targetReading": "ね",
+      "targetMeaning": "값, 가격, 비용",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "この品物[しなもの]は<u>ね</u>が高[たか]い。",
+      "translation_ko": "이 물건은 가격이 비싸다.",
+      "choices": [
+        "値段[ねだん]",
+        "意見[いけん]",
+        "理由[りゆう]",
+        "意味[いみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ね는 값이나 가격을 뜻하며, '値段[ねだん]'이 유의어입니다.",
+      "choice_details_ko": [
+        "가격",
+        "의견",
+        "이유",
+        "의미"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day050-w02",
+      "targetWord": "ノー",
+      "targetReading": "ノー",
+      "targetMeaning": "아니오, 노(No)",
+      "instruction_ko": "제시어가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ノー</u> 】",
+      "translation_ko": "제시어가 바르게 사용된 예문 찾기",
+      "choices": [
+        "彼女[かのじょ]は首[くび]を縦[たて]に振[ふ]って<u>ノー</u>と言[い]った。",
+        "質問[しつもん]に対[たい]して[にたいして]明快[めいかい]な<u>ノー</u>という意思表示[いしひょうじ]をした。",
+        "今日[きょう]は仕事[しごと]が多[おお]くて<u>ノー</u>休[やす]みだ。",
+        "彼[かれ]は朝[あさ]からずっと<u>ノー</u>を飲[の]んでいる。"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "노(No)는 거절이나 부정의 의사표시로 사용됩니다.",
+      "choice_details_ko": [
+        "고개를 끄덕이며 아니오라고 했다는 모순",
+        "명쾌한 아니오라는 의사표시를 했다는 올바른 용법",
+        "휴일 표현 오류",
+        "음료수 오용"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day050-w03",
+      "targetWord": "金銭",
+      "targetReading": "きんせん",
+      "targetMeaning": "금전, 돈, 현금",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "<u>金銭</u>のトラブルに巻[ま]き,込[こ]まれる。",
+      "translation_ko": "금전 트러블에 말려들다.",
+      "choices": [
+        "きんせん",
+        "きんぞく",
+        "きんだい",
+        "きんゆう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "金銭은 'きんせん'이라고 읽습니다.",
+      "choice_details_ko": [
+        "정답",
+        "금속",
+        "근대",
+        "금융"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day050-w04",
+      "targetWord": "金属",
+      "targetReading": "きんぞく",
+      "targetMeaning": "금속",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この製品[せいひん]は<u>金属</u>でできている。",
+      "translation_ko": "이 제품은 금속으로 만들어져 있다.",
+      "choices": [
+        "きんぞく",
+        "きんちょう",
+        "きんにく",
+        "きんせん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "金属은 'きんぞく'이라고 읽습니다.",
+      "choice_details_ko": [
+        "정답",
+        "긴장",
+        "근육",
+        "금전"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day050-w05",
+      "targetWord": "近代",
+      "targetReading": "きんだい",
+      "targetMeaning": "근대",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "日本[にほん]の(<u>きんだい</u>)美術[びじゅつ]を鑑賞[かんしょう]する。",
+      "translation_ko": "일본의 근대 미술을 감상하다.",
+      "choices": [
+        "きんだい",
+        "きんせん",
+        "きんぞく",
+        "きんゆう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "きんだ이는 '近代'로 씁니다.",
+      "choice_details_ko": [
+        "정답",
+        "금전",
+        "금속",
+        "금융"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day050-w06",
+      "targetWord": "緊張",
+      "targetReading": "きんちょう",
+      "targetMeaning": "긴장",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "スピーチの前[まえ]で(<u>きんちょう</u>)して声[こえ]が震[ふる]えた。",
+      "translation_ko": "스피치 앞에서 긴장해서 목소리가 떨렸다.",
+      "choices": [
+        "きんちょう",
+        "きんだい",
+        "きんぞく",
+        "きんにく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "きんちょう는 '緊張'로 씁니다.",
+      "choice_details_ko": [
+        "정답",
+        "근대",
+        "금속",
+        "근육"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day050-w07",
+      "targetWord": "筋肉",
+      "targetReading": "きんにく",
+      "targetMeaning": "근육",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "重[おも]い荷物[にもつ]を持[も]ち上[あ]げたら、腕[うで]の（　　）が痛[いた]くなった。",
+      "translation_ko": "무거운 짐을 들어 올렸더니 팔 근육이 아파졌다.",
+      "choices": [
+        "筋肉[きんにく]",
+        "金銭[きんせん]",
+        "金属[きんぞく]",
+        "近代[きんだい]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "팔의 '근육'이 아프다는 맥락이므로 筋肉가 적절합니다.",
+      "choice_details_ko": [
+        "정답",
+        "금전",
+        "금속",
+        "근대"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day050-w08",
+      "targetWord": "金融",
+      "targetReading": "きんゆう",
+      "targetMeaning": "금융",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "彼女[かのじょ]は大学[だいがく]を卒業[そつぎょう]後[ご]、（　　）業界[ぎょうかい]に就職[しゅうしょく]した。",
+      "translation_ko": "그녀는 대학 졸업 후 금융 업계에 취직했다.",
+      "choices": [
+        "金融[きんゆう]",
+        "緊張[きんちょう]",
+        "金属[きんぞく]",
+        "近代[きんだい]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "금융 업계는 '金融業界'라고 표현합니다.",
+      "choice_details_ko": [
+        "정답",
+        "긴장",
+        "금속",
+        "근대"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day050-w09",
+      "targetWord": "金曜",
+      "targetReading": "きんよう",
+      "targetMeaning": "금요일",
+      "instruction_ko": "밑줄 친 단어와 뜻이 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "次[つぎ]の<u>金曜[きんよう]</u>に予定[よてい]を入[い]れましょう。",
+      "translation_ko": "다음 금요일에 일정을 잡읍시다.",
+      "choices": [
+        "金曜日[きんようび]",
+        "木曜日[もくようび]",
+        "土曜日[どようび]",
+        "水曜日[すいようび]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "金曜는 金曜日의 줄임말입니다.",
+      "choice_details_ko": [
+        "정답",
+        "목요일",
+        "토요일",
+        "수요일"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day050-w10",
+      "targetWord": "ノック",
+      "targetReading": "ノック",
+      "targetMeaning": "노크",
+      "instruction_ko": "제시어가 올바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ノック</u> 】",
+      "translation_ko": "제시어가 바르게 사용된 예문 찾기",
+      "choices": [
+        "部屋[へや]に入[はい]る[はいる]前[まえ]に、ドアを二回[にかい]<u>ノック</u>した。",
+        "窓[まど]のガラスをきれいに<u>ノック</u>した。",
+        "パソコンのキーボードを<u>ノック</u>して文書[ぶんしょ]を作[つく]る。",
+        "喉[のど]が痛[いた]くて水[みず]を<u>ノック</u>する。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "노크(knock)는 문 등을 두드리는 행동을 뜻합니다.",
+      "choice_details_ko": [
+        "정답",
+        "유리창을 두드린다는 표현으로 부자연스러움",
+        "키보드 입력 오류",
+        "물을 마시는 행위 오용"
+      ]
+    }
+  ]
+}

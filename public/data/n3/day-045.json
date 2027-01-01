@@ -1,0 +1,380 @@
+{
+  "day": 45,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 45 복습 퀴즈",
+  "theme": "일상 대화 및 개념 어휘",
+  "words": [
+    {
+      "id": "day045-w01",
+      "kanji": "ところが",
+      "ruby": "ところが",
+      "reading": "ところが",
+      "meaning_ko": "그렇지만, 그런데, 예상과 달리",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>ところが</u>、 1 月[がつ]になって 寒[さむ]くなった。",
+        "ko": "그렇지만 1월이 되자 추워졌다."
+      }
+    },
+    {
+      "id": "day045-w02",
+      "kanji": "ところで",
+      "ruby": "ところで",
+      "reading": "ところで",
+      "meaning_ko": "그런데 (화제를 바꿀 때 사용)",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "<u>ところで</u>、 明[あ]日[にち]の 予定[よてい]は 何[なに]ですか。",
+        "ko": "그런데 내일 일정은 무엇입니까?"
+      }
+    },
+    {
+      "id": "day045-w03",
+      "kanji": "奇妙",
+      "ruby": "奇[き]妙[みょう]",
+      "reading": "きみょう",
+      "meaning_ko": "기묘함, 이상함",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "夜[よる]に <u>奇[き]妙[みょう]な</u> 音[おと]が 聞[き]こえた。",
+        "ko": "밤에 기묘한 소리가 들렸다."
+      }
+    },
+    {
+      "id": "day045-w04",
+      "kanji": "義務",
+      "ruby": "義[ぎ]務[む]",
+      "reading": "ぎむ",
+      "meaning_ko": "의무",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "国民[こくみん]の <u>義[ぎ]務[む]</u>を 果[は]たす。",
+        "ko": "국민의 의무를 다한다."
+      }
+    },
+    {
+      "id": "day045-w05",
+      "kanji": "疑問",
+      "ruby": "疑[ぎ]問[もん]",
+      "reading": "ぎもん",
+      "meaning_ko": "의문, 질문",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "その 話[はなし]に <u>疑[ぎ]問[もん]</u>を 持[も]つ。",
+        "ko": "그 이야기에 의문을 품다."
+      }
+    },
+    {
+      "id": "day045-w06",
+      "kanji": "逆",
+      "ruby": "逆[ぎゃく]",
+      "reading": "ぎゃく",
+      "meaning_ko": "반대",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "結果[けっか]は 予想[よそう]と <u>逆[ぎゃく]</u>だった。",
+        "ko": "결과는 예상과 반대였다."
+      }
+    },
+    {
+      "id": "day045-w07",
+      "kanji": "球",
+      "ruby": "球[きゅう]",
+      "reading": "きゅう",
+      "meaning_ko": "공, 구체",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "子供[こども]が <u>球[きゅう]</u>を 投[な]げている。",
+        "ko": "아이가 공을 던지고 있다."
+      }
+    },
+    {
+      "id": "day045-w08",
+      "kanji": "級",
+      "ruby": "級[きゅう]",
+      "reading": "きゅう",
+      "meaning_ko": "급, 등급, 학급",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は 日本語[にほんご]の 上[じょう]級[きゅう] クラスに いる。",
+        "ko": "그는 일본어 상급 반에 있다."
+      }
+    },
+    {
+      "id": "day045-w09",
+      "kanji": "旧",
+      "ruby": "旧[きゅう]",
+      "reading": "きゅう",
+      "meaning_ko": "구, 옛, 이전의",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "<u>旧[きゅう]</u> 友[ゆう]と 再会[さいかい]した。",
+        "ko": "오래된 친구와 재회했다."
+      }
+    },
+    {
+      "id": "day045-w10",
+      "kanji": "トップ",
+      "ruby": "トップ",
+      "reading": "トップ",
+      "meaning_ko": "톱, 최고, 선두",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼[かれ]は テストで <u>トップ</u>に 立[た]った。",
+        "ko": "그는 테스트에서 1등(선두)에 섰다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day045-w01",
+      "targetWord": "ところが",
+      "targetReading": "ところが",
+      "targetMeaning": "그렇지만, 그런데, 예상과 달리",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "1 月[がつ]は 暖[あたた]かいと 思[おも]っていた。 <u>ところが</u>、 実際[じっさい]は 寒[さむ]かった。",
+      "translation_ko": "1월은 따뜻할 거라고 생각했다. 그렇지만, 실제로는 추웠다.",
+      "choices": [
+        "しかし",
+        "それで",
+        "および",
+        "または"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ところが는 앞의 내용과 반대되는 결과나 상황이 나타날 때 쓰며 '그러나, 그렇지만'을 뜻하는 しかし와 유의어입니다.",
+      "choice_details_ko": [
+        "그러나(정답)",
+        "그래서",
+        "그리고",
+        "또는"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day045-w02",
+      "targetWord": "ところで",
+      "targetReading": "ところで",
+      "targetMeaning": "그런데 (화제를 바꿀 때 사용)",
+      "instruction_ko": "제시된 어휘가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ところで</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "<u>ところで</u>、 明日[あした]は 何[なに]を しますか。",
+        "雨[あめ]が 降[ふ]った <u>ところで</u>、 運動会[うんどうかい]を する。",
+        "彼[かれ]は 一生懸命[いっしょうけんめい] 勉強[べんきょう]した <u>ところで</u> 合格[ごうかく]した。",
+        "時間[じかん]が ない <u>ところで</u>、 急[きゅう]ぎましょう。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ところで는 대화 중에 화제를 전환할 때 '그런데'라는 의미로 사용됩니다.",
+      "choice_details_ko": [
+        "화제를 바꾸어 질문할 때 올바르게 사용되었습니다.",
+        "역접의 조건 표현(~라고 해도)으로는 문맥이 어색합니다.",
+        "결과 표현으로 적절하지 않습니다.",
+        "이유를 나타내는 표현으로는 부적절합니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day045-w03",
+      "targetWord": "奇妙",
+      "targetReading": "きみょう",
+      "targetMeaning": "기묘함, 이상함",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "部屋[へや]から <u>奇妙</u>な 音[おと]が 聞[き]こえた。",
+      "translation_ko": "방에서 기묘한 소리가 들렸다.",
+      "choices": [
+        "きみょう",
+        "きゆう",
+        "きめい",
+        "きもう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "奇妙는 'きみょう'라고 읽습니다.",
+      "choice_details_ko": [
+        "きみょう(정답)",
+        "잘못된 읽기입니다.",
+        "잘못된 읽기입니다.",
+        "잘못된 읽기입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day045-w04",
+      "targetWord": "義務",
+      "targetReading": "ぎむ",
+      "targetMeaning": "의무",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "税金[ぜいきん]を 払[はら]うのは 国民[こくみん]の <u>義務</u>だ。",
+      "translation_ko": "세금을 내는 것은 국민의 의무이다.",
+      "choices": [
+        "ぎむ",
+        "きむ",
+        "ぎむう",
+        "きむう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "義務는 'ぎむ'라고 읽습니다.",
+      "choice_details_ko": [
+        "ぎむ(정답)",
+        "탁음이 틀렸습니다.",
+        "장음이 잘못 들어갔습니다.",
+        "잘못된 읽기입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day045-w05",
+      "targetWord": "疑問",
+      "targetReading": "ぎもん",
+      "targetMeaning": "의문, 질문",
+      "instruction_ko": "밑줄 친 부분에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "この 問題[もんだい]について <u>ぎもん</u>を 感[かん]じる。",
+      "translation_ko": "이 문제에 대해 의문을 느낀다.",
+      "choices": [
+        "ぎもん",
+        "きじん",
+        "かくしん",
+        "しつもん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "의문을 뜻하는 단어는 疑問입니다.",
+      "choice_details_ko": [
+        "疑問(정답)",
+        "다른 단어입니다.",
+        "다른 단어입니다.",
+        "다른 단어입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day045-w06",
+      "targetWord": "逆",
+      "targetReading": "ぎゃく",
+      "targetMeaning": "반대",
+      "instruction_ko": "밑줄 친 부분에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "ドアを 押[お]すのではなくて、 <u>ぎゃく</u>に 引[ひ]いてください。",
+      "translation_ko": "문을 미는 것이 아니라, 반대로 당겨주세요.",
+      "choices": [
+        "ぎゃく",
+        "却",
+        "あし",
+        "つぼね"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "반대를 뜻하는 단어는 逆입니다.",
+      "choice_details_ko": [
+        "逆(정답)",
+        "다른 한자입니다.",
+        "다른 한자입니다.",
+        "다른 한자입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day045-w07",
+      "targetWord": "球",
+      "targetReading": "きゅう",
+      "targetMeaning": "공, 구체",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "子供[こども]たちが 外[そと]で <u>（　　）</u>を 追[お]っかけて 遊[あ]んでいる。",
+      "translation_ko": "아이들이 밖에서 공을 쫓아가며 놀고 있다.",
+      "choices": [
+        "球[きゅう]",
+        "級[きゅう]",
+        "旧[きゅう]",
+        "駅[えき]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "공을 쫓아간다는 문맥이므로 球(きゅう)가 가장 적절합니다.",
+      "choice_details_ko": [
+        "공(정답)",
+        "등급, 학급",
+        "옛, 이전",
+        "역"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day045-w08",
+      "targetWord": "級",
+      "targetReading": "きゅう",
+      "targetMeaning": "급, 등급, 학급",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "日本語[にほんご]の 試[し]験[けん]で 二[に]<u>（　　）</u>に 合格[ごうかく]した。",
+      "translation_ko": "일본어 시험에서 2급에 합격했다.",
+      "choices": [
+        "級[きゅう]",
+        "球[きゅう]",
+        "旧[きゅう]",
+        "円[えん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시험의 등급을 나타낼 때는 級(きゅう)를 사용합니다.",
+      "choice_details_ko": [
+        "급, 등급(정답)",
+        "공, 구체",
+        "옛",
+        "엔"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day045-w09",
+      "targetWord": "旧",
+      "targetReading": "きゅう",
+      "targetMeaning": "구, 옛, 이전의",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>旧[きゅう]</u> 正月[しょうがつ]の 行事[ぎょうじ]に 参加[さんか]する。",
+      "translation_ko": "구정(음력 설) 행사에 참가한다.",
+      "choices": [
+        "古[ふる]い",
+        "新[あたら]しい",
+        "同[おな]じ",
+        "大[おお]きな"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "旧는 '옛, 이전의'라는 뜻이므로 古い(오래된, 옛)와 뜻이 통합니다.",
+      "choice_details_ko": [
+        "오래된, 옛(정답)",
+        "새로운",
+        "같은",
+        "큰"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day045-w10",
+      "targetWord": "トップ",
+      "targetReading": "トップ",
+      "targetMeaning": "톱, 최고, 선두",
+      "instruction_ko": "제시된 어휘가 올바르게 사용된 문장을 고르세요.",
+      "prompt_ruby": "【 <u>トップ</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "マラソンで 彼女[かのじょ]が <u>トップ</u>を 走[は]っている。",
+        "この 料理[りょうり]の <u>トップ</u>を 食[た]べてください。",
+        "明日[あした]は <u>トップ</u>で 出[で]発[ぱつ]します。",
+        "仕事[しごと]の <u>トップ</u>を 決[き]める。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "トップ는 경주 등에서 '선두, 1위'를 뜻할 때 바르게 사용됩니다.",
+      "choice_details_ko": [
+        "마라톤에서 선두를 달리고 있다는 의미로 올바릅니다.",
+        "음식의 부위를 뜻하는 표현으로는 적절하지 않습니다.",
+        "출발 시각이나 장소를 나타내는 표현이 아닙니다.",
+        "업무의 순서나 책임자를 뜻하는 문맥으로는 어색합니다."
+      ]
+    }
+  ]
+}
