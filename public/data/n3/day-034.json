@@ -1,0 +1,380 @@
+{
+  "day": 34,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 34 복습 퀴즈",
+  "theme": "일상 행동 및 표현",
+  "words": [
+    {
+      "id": "day034-w01",
+      "kanji": "現す",
+      "ruby": "現[あらわ]す",
+      "reading": "あらわす",
+      "meaning_ko": "드러내다, 나타내다",
+      "shinjitai_note": "현재 신자체로 통용되는 표준 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "本[ほん]音[ねん]を現[あらわ]す。",
+        "ko": "본심을 드러내다."
+      }
+    },
+    {
+      "id": "day034-w02",
+      "kanji": "表す",
+      "ruby": "表[あらわ]す",
+      "reading": "あらわす",
+      "meaning_ko": "나타내다, 표현하다",
+      "shinjitai_note": "현재 신자체로 통용되는 표준 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "感[かん]謝[しゃ]の気[き]持[もち]を表[あらわ]す。",
+        "ko": "감사의 마음을 나타내다."
+      }
+    },
+    {
+      "id": "day034-w03",
+      "kanji": "現れ",
+      "ruby": "現[あらわ]れ",
+      "reading": "あらわれ",
+      "meaning_ko": "나타남, 표출, 징후",
+      "shinjitai_note": "현재 신자체로 통용되는 표준 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "成[せい]長[ちょう]の現[あらわ]れだ。",
+        "ko": "성장의 나타남이다."
+      }
+    },
+    {
+      "id": "day034-w04",
+      "kanji": "現れる",
+      "ruby": "現[あらわ]れる",
+      "reading": "あらわれる",
+      "meaning_ko": "나타나다, 출현하다",
+      "shinjitai_note": "현재 신자체로 통용되는 표준 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "空[そら]に月[つき]が現[あらわ]れる。",
+        "ko": "하늘에 달이 나타나다."
+      }
+    },
+    {
+      "id": "day034-w05",
+      "kanji": "或",
+      "ruby": "或[ある]",
+      "reading": "ある",
+      "meaning_ko": "어떤",
+      "shinjitai_note": "현재 신자체에서 주로 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "或[ある]日[ひ]の事[こと]。",
+        "ko": "어느 날의 일."
+      }
+    },
+    {
+      "id": "day034-w06",
+      "kanji": "泡",
+      "ruby": "泡[あわ]",
+      "reading": "あわ",
+      "meaning_ko": "거품",
+      "shinjitai_note": "현재 신자체로 통용되는 표준 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "石[せっ]鹸[けん]の泡[あわ]が立[た]つ。",
+        "ko": "비누 거품이 일다."
+      }
+    },
+    {
+      "id": "day034-w07",
+      "kanji": "合わせる",
+      "ruby": "合[あ]わせる",
+      "reading": "あわせる",
+      "meaning_ko": "맞추다, 합치다",
+      "shinjitai_note": "현재 신자체로 통용되는 표준 한자 형태입니다.",
+      "example": {
+        "jp_ruby": "手[て]を合[あ]わせる。",
+        "ko": "손을 모으다."
+      }
+    },
+    {
+      "id": "day034-w08",
+      "kanji": "いえ",
+      "ruby": "いえ",
+      "reading": "いえ",
+      "meaning_ko": "아니요, 저",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "いえ、違[ちが]います。",
+        "ko": "아니요, 다릅니다."
+      }
+    },
+    {
+      "id": "day034-w09",
+      "kanji": "いけない",
+      "ruby": "いけない",
+      "reading": "いけない",
+      "meaning_ko": "안 되다, 하면 안 된다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "ここでタバコを吸[す]ってはいけない。",
+        "ko": "여기서 담배를 피우면 안 된다."
+      }
+    },
+    {
+      "id": "day034-w10",
+      "kanji": "いずれ",
+      "ruby": "いずれ",
+      "reading": "いずれ",
+      "meaning_ko": "어느 쪽, 머지않아, 곧",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "いずれまたお目[め]にかかります。",
+        "ko": "머지않아 또 뵙겠습니다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "context_usage",
+      "word_id": "day034-w01",
+      "targetWord": "現す",
+      "targetReading": "あらわす",
+      "targetMeaning": "드러내다, 나타내다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "彼[かれ]は本[ほん]音[ねん]を（　　）た。",
+      "translation_ko": "그는 본심을 드러냈다.",
+      "choices": [
+        "現[あらわ]し",
+        "表[あらわ]し",
+        "現[あらわ]れ",
+        "合[あ]わせ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "비밀이나 감추어 두었던 마음을 겉으로 드러낼 때는 '現す'를 사용합니다.",
+      "choice_details_ko": [
+        "現す의 연용형으로 본심을 드러내다라는 의미에 정확히 부합합니다.",
+        "표현하다, 상징하다의 의미인 表す의 잘못된 활용입니다.",
+        "명사형인 現れ이므로 문맥에 맞지 않습니다.",
+        "합치다, 맞추다의 의미인 合わせる입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "synonym",
+      "word_id": "day034-w02",
+      "targetWord": "表す",
+      "targetReading": "あらわす",
+      "targetMeaning": "나타내다, 표현하다",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "意[い]図[ず]を<u>表[あらわ]す</u>。",
+      "translation_ko": "의도를 나타내다.",
+      "choices": [
+        "示[しめ]す",
+        "隠[かく]す",
+        "消[け]す",
+        "変[か]える"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "表す(나타내다, 표현하다)는 示す(보여주다, 나타내다)와 유의어 관계입니다.",
+      "choice_details_ko": [
+        "보여주다, 나타내다라는 뜻으로 표의와 가장 가까운 유의어입니다.",
+        "숨기다라는 뜻으로 반대말입니다.",
+        "지우다, 없애다라는 뜻입니다.",
+        "바꾸다라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day034-w03",
+      "targetWord": "現れ",
+      "targetReading": "あらわれ",
+      "targetMeaning": "나타남, 표출, 징후",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "これは努力[どりょく]の<u>現れ</u>だ。",
+      "translation_ko": "이것은 노력의 나타남이다.",
+      "choices": [
+        "あらわれ",
+        "あらわし",
+        "おもわれ",
+        "しめされ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "現れ는 'あらわれ'라고 읽습니다.",
+      "choice_details_ko": [
+        "올바른 읽기입니다.",
+        "오독입니다.",
+        "잘못된 읽기입니다.",
+        "잘못된 읽기입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day034-w04",
+      "targetWord": "現れる",
+      "targetReading": "あらわれる",
+      "targetMeaning": "나타나다, 출현하다",
+      "instruction_ko": "밑줄 친 단어의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "遠[とお]くに島[しま]が<u>現れる</u>。",
+      "translation_ko": "멀리 섬이 나타난다.",
+      "choices": [
+        "あらわれる",
+        "あらわす",
+        "すすむ",
+        "あつまる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "現れる는 'あらわれる'로 읽습니다.",
+      "choice_details_ko": [
+        "올바른 읽기입니다.",
+        "타동사 現す의 읽기입니다.",
+        "나아가다라는 뜻의 進む입니다.",
+        "모이다라는 뜻의 集まる입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day034-w05",
+      "targetWord": "或",
+      "targetReading": "ある",
+      "targetMeaning": "어떤",
+      "instruction_ko": "밑줄 친 부분에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "<u>ある</u>日[ひ]のことでした。",
+      "translation_ko": "어느 날의 일이었다.",
+      "choices": [
+        "ある",
+        "ゆう",
+        "ざい",
+        "ごう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'어떤'을 뜻하는 대명사적 수식어로 '或'를 씁니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기입니다.",
+        "소유하다, 존재하다를 뜻하는 有입니다.",
+        "존재하다를 뜻하는 在입니다.",
+        "맞추다, 합치다를 뜻하는 合입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day034-w06",
+      "targetWord": "泡",
+      "targetReading": "あわ",
+      "targetMeaning": "거품",
+      "instruction_ko": "밑줄 친 부분에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "ビールの<u>あわ</u>が消[き]える。",
+      "translation_ko": "맥주 거품이 사라지다.",
+      "choices": [
+        "あわ",
+        "なみ",
+        "なみだ",
+        "あせ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "거품을 뜻하는 한자는 '泡'입니다.",
+      "choice_details_ko": [
+        "올바른 한자 표기입니다.",
+        "파도를 뜻하는 波입니다.",
+        "눈물을 뜻하는 涙입니다.",
+        "땀을 뜻하는 汗입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day034-w07",
+      "targetWord": "合わせる",
+      "targetReading": "あわせる",
+      "targetMeaning": "맞추다, 합치다",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "相手[あいて]の気[き]持[もち]に（　　）る。",
+      "translation_ko": "상대의 기분에 맞추다.",
+      "choices": [
+        "合[あ]わせ",
+        "現[あらわ]し",
+        "表[あらわ]し",
+        "見[み]せ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "상대의 기분이나 상태에 조절하여 맞출 때는 '合わせる'를 사용합니다.",
+      "choice_details_ko": [
+        "合わせる의 연용형으로 문맥에 정확히 부합합니다.",
+        "드러내다의 현저하다와 관련 있는 現す입니다.",
+        "나타내다의 表す입니다.",
+        "보이다의 見せる입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day034-w08",
+      "targetWord": "いえ",
+      "targetReading": "いえ",
+      "targetMeaning": "아니요, 저",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>いえ</u>、違[ちが]いますよ。",
+      "translation_ko": "아니요, 다릅니다.",
+      "choices": [
+        "いいえ",
+        "はい",
+        "では",
+        "もしもし"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'いえ'는 정중하게 부정할 때 쓰는 'いいえ'와 같은 의미입니다.",
+      "choice_details_ko": [
+        "의미가 가장 가까운 부정의 대답입니다.",
+        "긍정을 나타내는 はい입니다.",
+        "그렇다면, 그럼이라는 뜻입니다.",
+        "전화 등을 할 때 쓰는 인사말입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day034-w09",
+      "targetWord": "いけない",
+      "targetReading": "いけない",
+      "targetMeaning": "안 되다, 하면 안 된다",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【<u>いけない</u>】",
+      "translation_ko": "제시어가 바르게 쓰인 문장 찾기",
+      "choices": [
+        "ここで大[おお]きな声[こえ]を出[だ]しては<u>いけない</u>。",
+        "明[あま]りをつけて<u>いけない</u>。",
+        "おいしいからたくさん<u>いけない</u>。",
+        "明日[あした]学校[がっこう]へ<u>いけない</u>。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'~ては いけない' 패턴으로 금지를 나타낼 때 올바르게 사용되었습니다.",
+      "choice_details_ko": [
+        "~てはいけない(하면 안 된다)의 문법 용례에 정확히 맞습니다.",
+        "문맥상 불필요한 부정 표현이 겹쳤습니다.",
+        "의미가 통하지 않는 부적절한 활용입니다.",
+        "갈 수 없다의 의미라면 가행 동사 可能性 표현을 쓰는 것이 적절합니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day034-w10",
+      "targetWord": "いずれ",
+      "targetReading": "いずれ",
+      "targetMeaning": "어느 쪽, 머지않아, 곧",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【<u>いずれ</u>】",
+      "translation_ko": "제시어가 바르게 쓰인 문장 찾기",
+      "choices": [
+        "<u>いずれ</u>またお越[こ]しください。",
+        "<u>いずれ</u>昨日[きのう]行[い]きました。",
+        "<u>いずれ</u>昨日[きのう]の夜[よる]に。",
+        "<u>いずれ</u>これを一[ひと]つください。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'いずれ'는 '머지않아', '조만간'이라는 뜻으로 장차 다가올 미래의 일을 나타낼 때 씁니다.",
+      "choice_details_ko": [
+        "머지않아 또 찾아와 주세요라는 미래의 권유에 올바르게 쓰였습니다.",
+        "과거 시제인 어제와는 함께 쓸 수 없습니다.",
+        "과거의 시점을 가리키는 표현에 어울리지 않습니다.",
+        "어떤 것을 가리키는 지시 대명사적 의미로 사용되어 부자연스럽습니다."
+      ]
+    }
+  ]
+}

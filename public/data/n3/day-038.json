@@ -1,0 +1,380 @@
+{
+  "day": 38,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 38 핵심 어휘 마스터",
+  "theme": "일상생활 및 기초 명사·부사",
+  "words": [
+    {
+      "id": "day038-w01",
+      "kanji": "それぞれ",
+      "ruby": "それぞれ",
+      "reading": "それぞれ",
+      "meaning_ko": "각각, 저마다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "3人[にん]が<u>それぞれ</u>の意見[いけん]を述[ぬ]べた。",
+        "ko": "세 사람이 저마다의 의견을 말했다."
+      }
+    },
+    {
+      "id": "day038-w02",
+      "kanji": "金持ち",
+      "ruby": "金持[かねも]ち",
+      "reading": "かねもち",
+      "meaning_ko": "부자, 돈이 많은 사람",
+      "shinjitai_note": "일본 신자체로 '金'과 '持'를 사용하며 일반적인 상용 한자입니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は子[こ]どものころから<u>金持[かねも]ち</u>になりたかった。",
+        "ko": "그는 어렸을 때부터 부자가 되고 싶어 했다."
+      }
+    },
+    {
+      "id": "day038-w03",
+      "kanji": "科目",
+      "ruby": "科目[かもく]",
+      "reading": "かもく",
+      "meaning_ko": "과목, 학과",
+      "shinjitai_note": "일본 신자체 '科'와 '目' 모두 한국 한자음과 동일합니다.",
+      "example": {
+        "jp_ruby": "今度[こんど]の試験[しけん]では数学[すうがく]が必修[ひっしゅう]<u>科目[かもく]</u>だ。",
+        "ko": "이번 시험에서는 수학이 필수 과목이다."
+      }
+    },
+    {
+      "id": "day038-w04",
+      "kanji": "火曜",
+      "ruby": "火曜[かよう]",
+      "reading": "かよう",
+      "meaning_ko": "화요일의 준말",
+      "shinjitai_note": "요일을 나타낼 때 자주 쓰이는 약칭입니다.",
+      "example": {
+        "jp_ruby": "会議[かいぎ]は来週[らいしゅう]の<u>火曜[かよう]</u>に行[おこな]われる予定[よてい]だ。",
+        "ko": "회의는 다음 주 화요일에 열릴 예정이다."
+      }
+    },
+    {
+      "id": "day038-w05",
+      "kanji": "刈る",
+      "ruby": "刈[か]る",
+      "reading": "かる",
+      "meaning_ko": "(머리를) 깎다, (풀을) 베다, 수확하다",
+      "shinjitai_note": "농경이나 이발 등에서 자주 쓰이는 동사입니다.",
+      "example": {
+        "jp_ruby": "庭[にわ]の芝生[しばふ]を<u>刈[か]る</u>作業[さぎょう]をする。",
+        "ko": "정원의 잔디를 깎는 작업을 한다."
+      }
+    },
+    {
+      "id": "day038-w06",
+      "kanji": "河",
+      "ruby": "河[かわ]",
+      "reading": "かわ",
+      "meaning_ko": "강, 하천",
+      "shinjitai_note": "큰 하천이나 강을 가리킬 때 주로 사용되는 한자입니다.",
+      "example": {
+        "jp_ruby": "夕方[ゆうがた]、<u>河[かわ]</u>の沿[そ]いを散歩[さんぽ]した。",
+        "ko": "저녁 무렵, 강둑을 따라 산책했다."
+      }
+    },
+    {
+      "id": "day038-w07",
+      "kanji": "革",
+      "ruby": "革[かわ]",
+      "reading": "かわ",
+      "meaning_ko": "가죽",
+      "shinjitai_note": "가죽 재질이나 제품을 나타낼 때 사용되는 명사입니다.",
+      "example": {
+        "jp_ruby": "この靴[くつ]は上質[じょうしつ]な<u>革[かわ]</u>で作[つく]られている。",
+        "ko": "이 신발은 양질의 가죽으로 만들어져 있다."
+      }
+    },
+    {
+      "id": "day038-w08",
+      "kanji": "皮",
+      "ruby": "皮[かわ]",
+      "reading": "かわ",
+      "meaning_ko": "(과일 등의) 껍질, 동물의 가죽",
+      "shinjitai_note": "주로 생물의 껍질이나 표면을 이르는 한자입니다.",
+      "example": {
+        "jp_ruby": "りんごの<u>皮[かわ]</u>をむいて食[た]べます。",
+        "ko": "사과 껍질을 깎아서 먹습니다."
+      }
+    },
+    {
+      "id": "day038-w09",
+      "kanji": "勘",
+      "ruby": "勘[かん]",
+      "reading": "かん",
+      "meaning_ko": "직감, 눈치, 육감",
+      "shinjitai_note": "감각이나 직관을 뜻하는 명사입니다.",
+      "example": {
+        "jp_ruby": "長年[ながねん]の<u>勘[かん]</u>が当[あ]たって大[おお]きな成功[せいこう]を収[おさ]めた。",
+        "ko": "오랜 경험에서 우러난 직감이 맞아떨어져 큰 성공을 거두었다."
+      }
+    },
+    {
+      "id": "day038-w10",
+      "kanji": "だが",
+      "ruby": "だが",
+      "reading": "だが",
+      "meaning_ko": "하지만, 그렇지만",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "一生懸命[いっしょうけんめい]勉強[べんきょう]した。<u>だが</u>、試験[しけん]は難[むずか]しかった。",
+        "ko": "열심히 공부했다. 하지만 시험은 어려웠다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "grammar_usage",
+      "word_id": "day038-w01",
+      "targetWord": "それぞれ",
+      "targetReading": "それぞれ",
+      "targetMeaning": "각각, 저마다",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 표현을 고르세요.",
+      "prompt_ruby": "参加者[さんかしゃ]は<u>【 　　 】</u>違[ちが]う意見[いけん]を持[も]っている。",
+      "translation_ko": "참가자들은 저마다 다른 의견을 가지고 있다.",
+      "choices": [
+        "それぞれ",
+        "たびたび",
+        "そろそろ",
+        "いよいよ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'저마다, 각각'이라는 뜻을 나타내는 'それぞれ'가 가장 적절합니다.",
+      "choice_details_ko": [
+        "각각, 저마다",
+        "자주, 거듭",
+        "이제 곧, 서서히",
+        "드디어, 마침내"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day038-w02",
+      "targetWord": "金持ち",
+      "targetReading": "かねもち",
+      "targetMeaning": "부자, 돈이 많은 사람",
+      "instruction_ko": "밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "彼[かれ]は<u>金持ち</u>になって豪邸[ごうてい]を建[た]てた。",
+      "translation_ko": "그는 부자가 되어 저택을 지었다.",
+      "choices": [
+        "かねもち",
+        "きんもち",
+        "かねずみ",
+        "きんじゅう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'金持ち'는 훈독으로 'かねもち'라고 읽습니다.",
+      "choice_details_ko": [
+        "올바른 읽기 (かねもち)",
+        "잘못된 읽기",
+        "잘못된 읽기",
+        "잘못된 읽기"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day038-w03",
+      "targetWord": "科目",
+      "targetReading": "かもく",
+      "targetMeaning": "과목, 학과",
+      "instruction_ko": "밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "専門[せんもん]<u>科目</u>の勉強[べんきょう]に集中[しゅうちゅう]する。",
+      "translation_ko": "전공 과목 공부에 집중한다.",
+      "choices": [
+        "かもく",
+        "かむく",
+        "きもく",
+        "きむく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'科目'의 올바른 음독은 'かもく'입니다.",
+      "choice_details_ko": [
+        "올바른 읽기 (かもく)",
+        "잘못된 읽기",
+        "잘못된 읽기",
+        "잘못된 읽기"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day038-w04",
+      "targetWord": "火曜",
+      "targetReading": "かよう",
+      "targetMeaning": "화요일의 준말",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "次[つぎ]の会議[かいぎ]は<u>かよう</u>に決[き]まった。",
+      "translation_ko": "다음 회의는 화요일로 정해졌다.",
+      "choices": [
+        "かよう",
+        "すいよう",
+        "げつよう",
+        "きんよう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'화요(요일)'를 뜻하는 한자는 '火曜'입니다.",
+      "choice_details_ko": [
+        "올바른 표기 (火曜)",
+        "수요일",
+        "월요일",
+        "금요일"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day038-w05",
+      "targetWord": "刈る",
+      "targetReading": "かる",
+      "targetMeaning": "(머리를) 깎다, (풀을) 베다, 수확하다",
+      "instruction_ko": "밑줄 친 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "庭[にわ]の雑草[ざっそう]を<u>かる</u>。",
+      "translation_ko": "정원의 잡초를 벤다.",
+      "choices": [
+        "かる",
+        "けずる",
+        "きる",
+        "おる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "풀이나 머리 등을 베거나 깎는 동작은 '刈る'를 씁니다.",
+      "choice_details_ko": [
+        "올바른 표기 (刈る)",
+        "깎다, 깎아내다",
+        "자르다",
+        "꺾다"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day038-w06",
+      "targetWord": "河",
+      "targetReading": "かわ",
+      "targetMeaning": "강, 하천",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "大雨[おおあめ]で<u>（　　）</u>の水[みず]があふれそうになった。",
+      "translation_ko": "큰비로 강물이 넘칠 뻔했다.",
+      "choices": [
+        "河[かわ]",
+        "山[やま]",
+        "海[うみ]",
+        "空[そら]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "물이 넘쳐흐를 수 있는 자연 지형은 '河(강)'입니다.",
+      "choice_details_ko": [
+        "올바른 선택 (河)",
+        "산",
+        "바다",
+        "하늘"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day038-w07",
+      "targetWord": "革",
+      "targetReading": "かわ",
+      "targetMeaning": "가죽",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "このジャンパーは上等[じょうとう]な<u>革[かわ]</u>でできている。",
+      "translation_ko": "이 점퍼는 상급 가죽으로 만들어져 있다.",
+      "choices": [
+        "皮革[ひかく]",
+        "布地[ぬのじ]",
+        "木綿[もめん]",
+        "紙製品[かみせいひん]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'革(가죽)'은 '皮革(피혁)'과 유의 관계입니다.",
+      "choice_details_ko": [
+        "피혁, 가죽",
+        "옷감, 천",
+        "무명, 면",
+        "종이제품"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day038-w08",
+      "targetWord": "皮",
+      "targetReading": "かわ",
+      "targetMeaning": "(과일 등의) 껍질, 동물의 가죽",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "オレンジの<u>皮[かわ]</u>をむいてジャムを作[つく]る。",
+      "translation_ko": "오렌지 껍질을 까서 잼을 만든다.",
+      "choices": [
+        "表皮[ひょうぴ]",
+        "果肉[かにく]",
+        "種子[しゅし]",
+        "葉脈[ようみゃく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'皮(껍질)'는 생물이나 과일의 겉껍질을 뜻하는 '表皮'나 '殻' 등의 의미와 통합니다.",
+      "choice_details_ko": [
+        "표피, 껍질",
+        "과육",
+        "종자, 씨",
+        "엽맥"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "context_usage",
+      "word_id": "day038-w09",
+      "targetWord": "勘",
+      "targetReading": "かん",
+      "targetMeaning": "직감, 눈치, 육감",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "商売[しょうばい]では長年[ながねん]の<u>（　　）</u>が武器[ぶき]になることもある。",
+      "translation_ko": "장사에서는 오랜 경험에 따른 직감이 무기가 될 수도 있다.",
+      "choices": [
+        "勘[かん]",
+        "影[かげ]",
+        "角[かど]",
+        "神[かみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "장사나 감각적 판단에서 오는 직감을 뜻하는 '勘'이 알맞습니다.",
+      "choice_details_ko": [
+        "올바른 선택 (勘)",
+        "그림자",
+        "모서리, 길목",
+        "신, 하느님"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day038-w10",
+      "targetWord": "だが",
+      "targetReading": "だが",
+      "targetMeaning": "하지만, 그렇지만",
+      "instruction_ko": "빈칸에 들어갈 가장 알맞은 접속사를 고르세요.",
+      "prompt_ruby": "天気予報[てんきよほう]では晴[は]れると言[い]っていた。<u>【 　　 】</u>、実際[じっさい]は雨[あめ]が降[ふ]った。",
+      "translation_ko": "일기예보에서는 맑다고 했다. 하지만 실제로는 비가 내렸다.",
+      "choices": [
+        "だが",
+        "および",
+        "なぜなら",
+        "つまり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "앞말과 반대되는 내용을 이끌어내는 역접 접속사 'だが'가 적절합니다.",
+      "choice_details_ko": [
+        "하지만, 그렇지만",
+        "및, 그리고",
+        "왜냐하면",
+        "즉, 요컨대"
+      ]
+    }
+  ]
+}
