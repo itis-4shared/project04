@@ -1,0 +1,380 @@
+{
+  "day": 60,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 60 복습 퀴즈",
+  "theme": "일상 실용 어휘 종합",
+  "words": [
+    {
+      "id": "day060-w01",
+      "kanji": "ぼんやり",
+      "ruby": "ぼんやり",
+      "reading": "ぼんやり",
+      "meaning_ko": "멍하니, 희미하게",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "窓[まど]の外[そと]を<u>ぼんやり</u>と見[み]つめる。",
+        "ko": "창밖을 멍하니 바라본다."
+      }
+    },
+    {
+      "id": "day060-w02",
+      "kanji": "まあ",
+      "ruby": "まあ",
+      "reading": "まあ",
+      "meaning_ko": "어머나, 그럭저럭, 뭐",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "「<u>まあ</u>、素敵[すてき]な帽子[ぼうし]ですね。」",
+        "ko": "\"어머, 멋진 모자네요.\""
+      }
+    },
+    {
+      "id": "day060-w03",
+      "kanji": "憲法",
+      "ruby": "憲[けん]法[ぽう]",
+      "reading": "けんぽう",
+      "meaning_ko": "헌법",
+      "shinjitai_note": "憲(막을 헌)과 法(법 법)으로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "日本[にほん]の<u>憲[けん]法[ぽう]</u>について学[まな]ぶ。",
+        "ko": "일본의 헌법에 대해 배운다."
+      }
+    },
+    {
+      "id": "day060-w04",
+      "kanji": "権利",
+      "ruby": "権[けん]利[り]",
+      "reading": "けんり",
+      "meaning_ko": "권리",
+      "shinjitai_note": "権(권세 권)과 利(이로울 리)로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "国民[こくみん]には当然[とうぜん]の<u>権[けん]利[り]</u>がある。",
+        "ko": "국민에게는 당연한 권리가 있다."
+      }
+    },
+    {
+      "id": "day060-w05",
+      "kanji": "語",
+      "ruby": "語[ご]",
+      "reading": "ご",
+      "meaning_ko": "말, 언어",
+      "shinjitai_note": "語(말씀 어)로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "新[あたら]しい外[がい]来[らい]<u>語[ご]</u>を覚[おぼ]える。",
+        "ko": "새로운 외래어를 외운다."
+      }
+    },
+    {
+      "id": "day060-w06",
+      "kanji": "濃い",
+      "ruby": "濃[こ]い",
+      "reading": "こい",
+      "meaning_ko": "진하다, (색깔·맛 등이) 짙다",
+      "shinjitai_note": "濃(진할 농)으로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "このコーヒーは少[すこ]し味[あじ]が<u>濃[こ]い</u>。",
+        "ko": "이 커피는 맛이 조금 진하다."
+      }
+    },
+    {
+      "id": "day060-w07",
+      "kanji": "恋",
+      "ruby": "恋[こい]",
+      "reading": "こい",
+      "meaning_ko": "사랑, 연애",
+      "shinjitai_note": "恋(사랑 련/연)으로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "甘[あま]くて切[せつ]ない初[はつ]<u>恋[こい]</u>の思[おも]い出[で]。",
+        "ko": "달콤하고 애틋한 첫사랑의 추억."
+      }
+    },
+    {
+      "id": "day060-w08",
+      "kanji": "恋人",
+      "ruby": "恋[こい]人[びと]",
+      "reading": "こいびと",
+      "meaning_ko": "연인, 애인",
+      "shinjitai_note": "恋(사랑 련/연)과 人(사람 인)으로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "週末[しゅうまつ]に<u>恋[こい]人[びと]</u>と映画[えいが]を観[み]る。",
+        "ko": "주말에 연인과 영화를 본다."
+      }
+    },
+    {
+      "id": "day060-w09",
+      "kanji": "幸運",
+      "ruby": "幸[こう]運[うん]",
+      "reading": "こううん",
+      "meaning_ko": "행운",
+      "shinjitai_note": "幸(다행 행)과 運(움직일 운)으로 구성된 일본 신자체 한자어입니다.",
+      "example": {
+        "jp_ruby": "テストで満点[まんてん]を取[と]るなんて何[なん]て<u>幸[こう]運[うん]</u>なのだろう。",
+        "ko": "테스트에서 만점을 받다니 정말 행운이구나."
+      }
+    },
+    {
+      "id": "day060-w10",
+      "kanji": "マーケット",
+      "ruby": "マーケット",
+      "reading": "マーケット",
+      "meaning_ko": "마켓, 시장",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "近[ちか]くのスーパー<u>マーケット</u>で野菜[やさい]を買[か]う。",
+        "ko": "근처 슈퍼마켓에서 채소를 산다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day060-w01",
+      "targetWord": "ぼんやり",
+      "targetReading": "ぼんやり",
+      "targetMeaning": "멍하니, 희미하게",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "景色[けしき]が霧[きり]で<u>ぼんやり</u>とかすんでいる。",
+      "translation_ko": "경치가 안개로 희미하게 흐려져 있다.",
+      "choices": [
+        "はっきり",
+        "うっすら",
+        "すっかり",
+        "ぴったり"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "ぼんやり는 '희미하게, 멍하니'라는 뜻이며, うっすら(어렴풋이, 희미하게)가 유의어입니다.",
+      "choice_details_ko": [
+        "1. 분명하게, 확실하게",
+        "2. 어렴풋이, 희미하게 (정답)",
+        "3. 모두, 완전히",
+        "4. 딱 맞게, 딱 들어맞게"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day060-w02",
+      "targetWord": "まあ",
+      "targetReading": "まあ",
+      "targetMeaning": "어머나, 그럭저럭, 뭐",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "まあ",
+      "translation_ko": "어머나, 정말 아름다운 꽃이네요.",
+      "choices": [
+        "<u>まあ</u>、本当[ほんとう]に綺麗[きれい]なお花[はな]ですね。",
+        "昨日[きのう]は<u>まあ</u>駅[えき]まで走[はし]りました。",
+        "明日[あした]の試[し]験[けん]は<u>まあ</u>合格[ごうかく]します。",
+        "本[ほん]を<u>まあ</u>一[いっ]冊[さつ]読[よ]みました。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「まあ」는 감탄사로 놀람이나 감상을 나타낼 때 사용됩니다.",
+      "choice_details_ko": [
+        "1. 어머나, 정말 예쁜 꽃이네요. (정답)",
+        "2. 문맥에 맞지 않는 부사 사용",
+        "3. 문맥에 맞지 않는 부사 사용",
+        "4. 문맥에 맞지 않는 부사 사용"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day060-w03",
+      "targetWord": "憲法",
+      "targetReading": "けんぽう",
+      "targetMeaning": "헌법",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "国[くに]の最高[さいこう]<u>法規</u>である<u>憲法</u>を改正[かいせい]する。",
+      "translation_ko": "나라의 최고 법규인 헌법을 개정한다.",
+      "choices": [
+        "けんぼう",
+        "けんぽう",
+        "げんぽう",
+        "げんぼう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「憲法」의 올바른 읽기는 「けんぽう」입니다.",
+      "choice_details_ko": [
+        "1. けんぼう (오답)",
+        "2. けんぽう (정답)",
+        "3. げんぽう (오답)",
+        "4. げんぼう (오답)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day060-w04",
+      "targetWord": "権利",
+      "targetReading": "けんり",
+      "targetMeaning": "권리",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "消費[しょうひ]者[しゃ]としての<u>権利</u>を主張[しゅちょう]する。",
+      "translation_ko": "소비자로서의 권리를 주장한다.",
+      "choices": [
+        "けんり",
+        "げんり",
+        "けんりょく",
+        "けんりき"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「権利」의 올바른 읽기는 「けんり」입니다.",
+      "choice_details_ko": [
+        "1. けんり (정답)",
+        "2. げんり (오답)",
+        "3. けんりょく (권력 - 다른 단어)",
+        "4. けんりき (오답)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day060-w05",
+      "targetWord": "語",
+      "targetReading": "ご",
+      "targetMeaning": "말, 언어",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "日本[にほん]の敬[けい]<u>ご</u>を使[つ]うのは難[むずか]しい。",
+      "translation_ko": "일본어의 경어를 쓰는 것은 어렵다.",
+      "choices": [
+        "かたり",
+        "げん",
+        "はなし",
+        "しょ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "여기서 '고'라는 발음을 가지며 언어나 단어를 뜻하는 한자는 「語」입니다.",
+      "choice_details_ko": [
+        "1. 語 (정답)",
+        "2. 言 (말씀 언)",
+        "3. 話 (말씀 화)",
+        "4. 書 (글 서)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day060-w06",
+      "targetWord": "濃い",
+      "targetReading": "こい",
+      "targetMeaning": "진하다, (색깔·맛 등이) 짙다",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "抹茶[まっちゃ]の色[いろ]がとても（　　）.",
+      "translation_ko": "말차의 색이 아주 진하다.",
+      "choices": [
+        "薄[うす]い",
+        "濃[こ]い",
+        "重[おも]い",
+        "浅[あさ]い"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "색이나 맛 등이 짙고 진함을 뜻할 때는 「濃い」를 사용합니다.",
+      "choice_details_ko": [
+        "1. 얇다, 연하다",
+        "2. 진하다 (정답)",
+        "3. 무겁다",
+        "4. 얕다"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day060-w07",
+      "targetWord": "恋",
+      "targetReading": "こい",
+      "targetMeaning": "사랑, 연애",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "大[おお]きな失[しっ]<u>恋[こい]</u>を経験[けいけん]して成長[せいちょう]した。",
+      "translation_ko": "큰 실연을 경험하고 성장했다.",
+      "choices": [
+        "愛[あい]",
+        "友情[ゆうじょう]",
+        "感心[かんしん]",
+        "興味[きょうみ]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「恋」는 사랑이나 연애 감정을 뜻하며 「愛」와 유의 관계입니다.",
+      "choice_details_ko": [
+        "1. 사랑 (정답)",
+        "2. 우정",
+        "3. 감탄, 감심",
+        "4. 흥미"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "kanji_writing",
+      "word_id": "day060-w08",
+      "targetWord": "恋人",
+      "targetReading": "こいびと",
+      "targetMeaning": "연인, 애인",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자를 고르세요.",
+      "prompt_ruby": "誕[たん]生[じょう]日[び]に<u>こいびと</u>からプレゼントをもらった。",
+      "translation_ko": "생일에 연인에게서 선물을 받았다.",
+      "choices": [
+        "こいびと",
+        "ゆうじん",
+        "しゅじん",
+        "たにん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "こいびと의 올바른 한자 표기는 「恋人」입니다.",
+      "choice_details_ko": [
+        "1. 연인 (정답)",
+        "2. 친구, 우인",
+        "3. 남편, 주인",
+        "4. 타인, 남"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "context_usage",
+      "word_id": "day060-w09",
+      "targetWord": "幸運",
+      "targetReading": "こううん",
+      "targetMeaning": "행운",
+      "instruction_ko": "문맥상 빈칸에 들어갈 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "無事[ぶじ]に帰[かえ]ってこられたのは（　　）だった。",
+      "translation_ko": "무사히 돌아올 수 있었던 것은 행운이었다.",
+      "choices": [
+        "不運[ふうん]",
+        "幸福[こうふく]",
+        "幸運[こううん]",
+        "都合[つごう]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "좋은 운이나 다행스러움을 뜻하는 「幸運」이 가장 적절합니다.",
+      "choice_details_ko": [
+        "1. 불운",
+        "2. 행복",
+        "3. 행운 (정답)",
+        "4. 사정, 형편"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day060-w10",
+      "targetWord": "マーケット",
+      "targetReading": "マーケット",
+      "targetMeaning": "마켓, 시장",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "マーケット",
+      "translation_ko": "주말에 대형 마켓에서 장을 본다.",
+      "choices": [
+        "週末[しゅうまつ]は大型[おおがた]の<u>マーケット</u>で買[か]い物[もの]をする。",
+        "この靴[くつ]は歩[ある]くときに<u>マーケット</u>する。",
+        "仕事[しごと]のあとで<u>マーケット</u>にすぐ帰[かえ]る。",
+        "明日[あした]は図書館[としょかん]で<u>マーケット</u>を調[しら]べる。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「マーケット」는 상점이나 시장을 의미하므로 쇼핑 장소로 쓰인 1번이 올바릅니다.",
+      "choice_details_ko": [
+        "1. 주말에는 대형 마켓에서 쇼핑을 한다. (정답)",
+        "2. 문맥에 맞지 않는 표현",
+        "3. 문맥에 맞지 않는 표현",
+        "4. 문맥에 맞지 않는 표현"
+      ]
+    }
+  ]
+}

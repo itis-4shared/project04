@@ -1,0 +1,380 @@
+{
+  "day": 63,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 63 복습 퀴즈",
+  "theme": "일상 동작 및 표현 어휘",
+  "words": [
+    {
+      "id": "day063-w01",
+      "kanji": "やがて",
+      "ruby": "やがて",
+      "reading": "やがて",
+      "meaning_ko": "머지않아, 곧, 이윽고",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "fuyugasugireba <u>やがて</u> atatakai haruga kuru.",
+        "ko": "겨울이 지나면 머지않아 따뜻한 봄이 온다."
+      }
+    },
+    {
+      "id": "day063-w02",
+      "kanji": "やや",
+      "ruby": "やや",
+      "reading": "やや",
+      "meaning_ko": "약간, 조금, 다소",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "kareno hyoujouga <u>やや</u> tukarete mieru.",
+        "ko": "그의 표정이 약간 피곤해 보인다."
+      }
+    },
+    {
+      "id": "day063-w03",
+      "kanji": "呼吸",
+      "ruby": "呼[こ]吸[きゅう]",
+      "reading": "こきゅう",
+      "meaning_ko": "호흡",
+      "shinjitai_note": "일본 신자체에서 呼와 吸 모두 일반 한자로 그대로 사용됩니다.",
+      "example": {
+        "jp_ruby": "fukaku <u>呼[こ]吸[きゅう]</u>wo site kudasai.",
+        "ko": "깊게 호흡을 해 주세요."
+      }
+    },
+    {
+      "id": "day063-w04",
+      "kanji": "故郷",
+      "ruby": "故[こ]郷[きょう]",
+      "reading": "こきょう",
+      "meaning_ko": "고향",
+      "shinjitai_note": "일본 신자체에서 故와 郷 모두 표준 형태를 유지합니다.",
+      "example": {
+        "jp_ruby": "syuugakuni natte <u>故[こ]郷[きょう]</u>ni kaetta.",
+        "ko": "명절이 되어 고향에 돌아갔다."
+      }
+    },
+    {
+      "id": "day063-w05",
+      "kanji": "極",
+      "ruby": "極[ごく]",
+      "reading": "ごく",
+      "meaning_ko": "극히, 대단히, 아주",
+      "shinjitai_note": "일본 신자체에서 極은 그대로 사용됩니다.",
+      "example": {
+        "jp_ruby": "sonokotowa <u>極[ごく]</u>hi kojinteki na mondai desu.",
+        "ko": "그 일은 극히 개인적인 문제입니다."
+      }
+    },
+    {
+      "id": "day063-w06",
+      "kanji": "国語",
+      "ruby": "国[こく]語[ご]",
+      "reading": "こくご",
+      "meaning_ko": "국어",
+      "shinjitai_note": "일본 신자체에서 国과 語 모두 그대로 쓰입니다.",
+      "example": {
+        "jp_ruby": "karewa <u>国[こく]語[ご]</u> senseida.",
+        "ko": "그는 국어 선생님이다."
+      }
+    },
+    {
+      "id": "day063-w07",
+      "kanji": "黒板",
+      "ruby": "黒[こく]板[ばん]",
+      "reading": "こくばん",
+      "meaning_ko": "칠판",
+      "shinjitai_note": "일본 신자체에서 黒와 板 모두 표준 형태를 가집니다.",
+      "example": {
+        "jp_ruby": "senseiga <u>黒[こく]板[ばん]</u>ni mojio kaita.",
+        "ko": "선생님이 칠판에 글자를 썼다."
+      }
+    },
+    {
+      "id": "day063-w08",
+      "kanji": "克服",
+      "ruby": "克[こく]服[ふく]",
+      "reading": "こくふく",
+      "meaning_ko": "극복",
+      "shinjitai_note": "일본 신자체에서 克와 服 모두 그대로 쓰입니다.",
+      "example": {
+        "jp_ruby": "nayamiwo <u>克[こく]服[ふく]</u>site seikouwo osameta.",
+        "ko": "어려움을 극복하여 성공을 거두었다."
+      }
+    },
+    {
+      "id": "day063-w09",
+      "kanji": "国民",
+      "ruby": "国[こく]民[みん]",
+      "reading": "こくみん",
+      "meaning_ko": "국민",
+      "shinjitai_note": "일본 신자체에서 国과 民 모두 그대로 사용됩니다.",
+      "example": {
+        "jp_ruby": "sono seisakuwa subeteno <u>国[こく]民[みん]</u>wo tameno monodearu.",
+        "ko": "그 정책은 모든 국민을 위한 것이다."
+      }
+    },
+    {
+      "id": "day063-w10",
+      "kanji": "ユーモア",
+      "ruby": "ユーモア",
+      "reading": "ユーモア",
+      "meaning_ko": "유머",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "karewa tuneni <u>ユーモア</u>ga afureru hitoda.",
+        "ko": "그는 늘 유머가 넘치는 사람이다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day063-w01",
+      "targetWord": "やがて",
+      "targetReading": "やがて",
+      "targetMeaning": "머지않아, 곧, 이윽고",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "<u>yamagate</u> musukoga seichou site iewo tatta.",
+      "translation_ko": "머지않아 아들이 성장하여 집을 떠났다.",
+      "choices": [
+        "まもなく",
+        "たまに",
+        "かならず",
+        "たしかに"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "やがて는 '머지않아, 곧'을 뜻하며 まもなく와 유의어입니다.",
+      "choice_details_ko": [
+        "まもなく: 머지않아, 곧",
+        "たまに: 가끔, 가끔가다",
+        "かならず: 반드시",
+        "たしかに: 확실히, 틀림없이"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day063-w02",
+      "targetWord": "やや",
+      "targetReading": "やや",
+      "targetMeaning": "약간, 조금, 다소",
+      "instruction_ko": "제시된 어휘가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>やや</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 선택하세요.",
+      "choices": [
+        "kono heya wa <u>やや</u> hirokute seikatsu ni benri da.",
+        "siken mondai ga <u>やや</u> muzukasikute jikan ga kakatta.",
+        "kare wa kyou <u>やや</u> chikoku shita.",
+        "bukka wo <u>やや</u> insuru koto ni shita."
+      ],
+      "answer_index": 1,
+      "explanation_ko": "やや는 정도가 '약간, 조금'임을 나타낼 때 주로 상태나 정도(어렵다 등)와 잘 어울립니다.",
+      "choice_details_ko": [
+        "공간의 절대적 넓이에는 다소 부자연스러울 수 있습니다.",
+        "시험 난이도가 '약간 어려웠다'는 표현으로 やや가 가장 자연스럽습니다.",
+        "시간적 지각에는 やや보다 少し 등이 더 어울립니다.",
+        "인상 폭이나 정도를 나타낼 때 보다 구체적 수치가 선호됩니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day063-w03",
+      "targetWord": "呼吸",
+      "targetReading": "こきゅう",
+      "targetMeaning": "호흡",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "darikiwo sita toni <u>呼吸</u>ga kasareta.",
+      "translation_ko": "달리기를 한 후에 호흡이 가빠졌다.",
+      "choices": [
+        "こきゅう",
+        "こきょう",
+        "こうきゅう",
+        "ごきゅう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "呼吸은 'こきゅう'라고 읽습니다.",
+      "choice_details_ko": [
+        "こきゅう: 올바른 읽기 (呼吸)",
+        "こきょう: 故郷 등의 읽기 혼동",
+        "こうきゅう: 장음 오류",
+        "ごきゅう: 탁음 오류"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day063-w04",
+      "targetWord": "故郷",
+      "targetReading": "こきょう",
+      "targetMeaning": "고향",
+      "instruction_ko": "밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "oorannis <u>故郷</u>no tomodachiwo matta.",
+      "translation_ko": "오랜만에 고향의 친구들을 만났다.",
+      "choices": [
+        "こきょう",
+        "こきゅう",
+        "くきょう",
+        "こっきょう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "故郷은 'こきょう'라고 읽습니다.",
+      "choice_details_ko": [
+        "こきょう: 올바른 읽기 (故郷)",
+        "こきゅう: 呼吸의 읽기 혼동",
+        "くきょう: 잘못된 음독",
+        "こっきょう: 国境 등의 읽기 혼동"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day063-w05",
+      "targetWord": "極",
+      "targetReading": "ごく",
+      "targetMeaning": "극히, 대단히, 아주",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 표기한 것을 고르세요.",
+      "prompt_ruby": "sonokotowa ( <u>ごく</u> ) sasoi na kotoda.",
+      "translation_ko": "그 일은 극히 사소한 일이다.",
+      "choices": [
+        "ごく",
+        "つぼね",
+        "きょく",
+        "く"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ごく에 해당하는 한자는 '極'입니다.",
+      "choice_details_ko": [
+        "極: 극히, 다할 극",
+        "局: 판 국",
+        "曲: 굽을 곡",
+        "区: 구역 구"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day063-w06",
+      "targetWord": "国語",
+      "targetReading": "こくご",
+      "targetMeaning": "국어",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 표기한 것을 고르세요.",
+      "prompt_ruby": "gakkoude ( <u>こくご</u> ) jikanno ichiban suki da.",
+      "translation_ko": "학교에서 국어 시간을 가장 좋아한다.",
+      "choices": [
+        "こくご",
+        "こくばん",
+        "こきょう",
+        "こくみん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "こくご에 해당하는 올바른 한자는 '国語'입니다.",
+      "choice_details_ko": [
+        "国語: 국어",
+        "黒板: 칠판",
+        "故郷: 고향",
+        "国民: 국민"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day063-w07",
+      "targetWord": "黒板",
+      "targetReading": "こくばん",
+      "targetMeaning": "칠판",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "senseiga <u>黒[こく]板[ばん]</u>ni kaita mojiwo kousakuni utsushita.",
+      "translation_ko": "선생님이 칠판에 적은 글씨를 공책에 옮겨 적었다.",
+      "choices": [
+        "<u>黒[こく]板[ばん]</u>",
+        "<u>国[こく]語[ご]</u>",
+        "<u>故[こ]郷[きょう]</u>",
+        "<u>国[こく]民[みん]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "선생님이 글씨를 적는 장소로는 칠판(黒板)이 가장 알맞습니다.",
+      "choice_details_ko": [
+        "黒板: 칠판",
+        "国語: 국어",
+        "故郷: 고향",
+        "国民: 국민"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day063-w08",
+      "targetWord": "克服",
+      "targetReading": "こくふく",
+      "targetMeaning": "극복",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 어휘를 고르세요.",
+      "prompt_ruby": "siyanwo <u>克[こく]服[ふく]</u>site tsuyoi hito ni natta.",
+      "translation_ko": "시련을 극복하여 더 강한 사람이 되었다.",
+      "choices": [
+        "<u>克[こく]服[ふく]</u>",
+        "<u>呼[こ]吸[きゅう]</u>",
+        "<u>国[こく]語[ご]</u>",
+        "<u>国[こく]民[みん]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "시련이나 어려움은 '극복(克服)'하는 것입니다.",
+      "choice_details_ko": [
+        "克服: 극복",
+        "呼吸: 호흡",
+        "国語: 국어",
+        "国民: 국민"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day063-w09",
+      "targetWord": "国民",
+      "targetReading": "こくみん",
+      "targetMeaning": "국민",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "karetachiwa hito no kuni no <u>国[こく]民[みん]</u>tosite sekininwo hatasanakereba naranai.",
+      "translation_ko": "그들은 한 나라의 국민으로서 책임을 다해야 한다.",
+      "choices": [
+        "<u>人[ひと]びと</u>",
+        "<u>学[がく]生[せい]</u>",
+        "<u>会[かい]社[しゃ]員[いん]</u>",
+        "<u>友[とも]達[だち]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "国民은 국가의 구성원인 '사람들(人々)'이라는 의미와 문맥상 통하는 면이 있습니다.",
+      "choice_details_ko": [
+        "人々: 사람들, 대중",
+        "学生: 학생",
+        "会社員: 회사원",
+        "友達: 친구"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day063-w10",
+      "targetWord": "ユーモア",
+      "targetReading": "ユーモア",
+      "targetMeaning": "유머",
+      "instruction_ko": "제시된 어휘가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 <u>ユーモア</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 선택하세요.",
+      "choices": [
+        "kareno hanasiniwa tuneni huubuna <u>ユーモア</u>ga atte minnaga waratta.",
+        "kyouwa karada ga warukute <u>ユーモア</u>ni itte kita.",
+        "kono ryouriniwa <u>ユーモア</u>ga fusattekute aji ga nai.",
+        "siken hani ni <u>ユーモア</u>ga hukuma rete iru."
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ユーモア는 '유머, 해학'을 뜻하므로 사람들을 웃게 만드는 대화나 분위기에 쓰입니다.",
+      "choice_details_ko": [
+        "이야기 속에 유머가 있어 사람들이 웃었다는 문맥이 자연스럽습니다.",
+        "병원이나 장소에 다녀왔다는 문맥에는 어울리지 않습니다.",
+        "요리의 맛이나 재료에 쓰는 표현이 아닙니다.",
+        "시험 범위와는 관련이 없습니다."
+      ]
+    }
+  ]
+}

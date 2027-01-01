@@ -1,0 +1,380 @@
+{
+  "day": 62,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 62 복습 퀴즈",
+  "theme": "일상생활과 비즈니스 표현",
+  "words": [
+    {
+      "id": "day062-w01",
+      "kanji": "マスター",
+      "ruby": "マスター",
+      "reading": "マスター",
+      "meaning_ko": "주인, 마스터, 숙달",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼[かれ]はカフェのマスターとして働[はたら]いている。",
+        "ko": "그는 카페의 주인으로 일하고 있다."
+      }
+    },
+    {
+      "id": "day062-w02",
+      "kanji": "ますます",
+      "ruby": "ますます",
+      "reading": "ますます",
+      "meaning_ko": "점점, 갈수록",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "寒[さむ]さはますます厳[きび]しくなってきた。",
+        "ko": "추위는 점점 더 심해졌다."
+      }
+    },
+    {
+      "id": "day062-w03",
+      "kanji": "航空",
+      "ruby": "航[こう]空[くう]",
+      "reading": "こうくう",
+      "meaning_ko": "항공",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "来週[らいしゅう]、航[こう]空[くう]会社[がいしゃ]の面接[めんせつ]がある。",
+        "ko": "다음 주에 항공회사 면접이 있다."
+      }
+    },
+    {
+      "id": "day062-w04",
+      "kanji": "光景",
+      "ruby": "光[こう]景[けい]",
+      "reading": "こうけい",
+      "meaning_ko": "광경, 모습",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "夕[ゆう]日[ひ]が沈[しず]む美[うつく]しい光[こう]景[けい]を見[み]た。",
+        "ko": "석양이 지는 아름다운 광경을 보았다."
+      }
+    },
+    {
+      "id": "day062-w05",
+      "kanji": "合計",
+      "ruby": "合[ごう]計[けい]",
+      "reading": "ごうけい",
+      "meaning_ko": "합계",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "買[か]い物[もの]の金[きん]額[がく]の合[ごう]計[けい]は五[ご]千[せん]円[えん]だった。",
+        "ko": "쇼핑 금액의 합계는 오천 엔이었다."
+      }
+    },
+    {
+      "id": "day062-w06",
+      "kanji": "攻撃",
+      "ruby": "攻[こう]撃[げき]",
+      "reading": "こうげき",
+      "meaning_ko": "공격",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "チームは試合[しあい]の初[はじ]めから強[つよ]い攻[こう]撃[げき]を続[つづ]けた。",
+        "ko": "팀은 경기 시작부터 강한 공격을 계속했다."
+      }
+    },
+    {
+      "id": "day062-w07",
+      "kanji": "貢献",
+      "ruby": "貢[こう]献[けん]",
+      "reading": "こうけん",
+      "meaning_ko": "공헌",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は新[しん]製[せい]品[ひん]の開発[かいはつ]に大[おお]きく貢[こう]献[けん]した。",
+        "ko": "그는 신제품 개발에 크게 공헌했다."
+      }
+    },
+    {
+      "id": "day062-w08",
+      "kanji": "広告",
+      "ruby": "広[こう]告[こく]",
+      "reading": "こうこく",
+      "meaning_ko": "광고",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "駅[えき]の壁[かべ]に新[しん]しい電[でん]車[しゃ]の広[こう]告[こく]が貼[は]ってある。",
+        "ko": "역 벽에 새로운 전차 광고가 붙어 있다."
+      }
+    },
+    {
+      "id": "day062-w09",
+      "kanji": "交際",
+      "ruby": "交[こう]際[さい]",
+      "reading": "こうさい",
+      "meaning_ko": "교제, 사귐",
+      "shinjitai_note": "신자체와 구자체의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "隣[となり]の住[じゅう]人[じん]とは深[ふか]い交[こう]際[さい]はない。",
+        "ko": "이웃 주민과는 깊은 교제가 없다."
+      }
+    },
+    {
+      "id": "day062-w10",
+      "kanji": "ママ",
+      "ruby": "ママ",
+      "reading": "ママ",
+      "meaning_ko": "엄마, ~인 대로, ~인 채로",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "靴[くつ]を履[は]いたまま部屋[へや]に入[はい]らないでください。",
+        "ko": "신발을 신은 채로 방에 들어오지 마세요."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day062-w01",
+      "targetWord": "マスター",
+      "targetReading": "マスター",
+      "targetMeaning": "주인, 마스터, 숙달",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "彼[かれ]はバーの<u>マスター</u>だ。",
+      "translation_ko": "그는 바의 주인이다.",
+      "choices": [
+        "てんちょう",
+        "きゃく",
+        "てんいん",
+        "がくせい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "マスター는 가게의 주인이나 점장을 의미하므로, てんちょう(점장)가 가장 가까운 유의어입니다.",
+      "choice_details_ko": [
+        "てんちょう: 점장 (정답)",
+        "きゃく: 손님",
+        "てんいん: 점원",
+        "がくせい: 학생"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day062-w02",
+      "targetWord": "ますます",
+      "targetReading": "ますます",
+      "targetMeaning": "점점, 갈수록",
+      "instruction_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ますます</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "事態[じたい]は<u>ますます</u>悪[わる]くなった。",
+        "<u>ますます</u>りんごを五[ご]個[こ]買[か]った。",
+        "<u>ますます</u>あした東京[とうきょう]へ行[い]く。",
+        "<u>ますます</u>ペンで字[じ]を書[か]いた。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ますます는 상태나 정도가 점점 더 심해지거나 진행됨을 나타낼 때 사용합니다. '사태가 점점 더 나빠졌다'가 올바른 용법입니다.",
+      "choice_details_ko": [
+        "사태가 점점 더 나빠졌다 (정답)",
+        "수량을 나타내는 명사 앞에는 어울리지 않습니다.",
+        "미래의 단순 계획이나 일정에는 어울리지 않습니다.",
+        "도구나 행동의 완료에는 어울리지 않습니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day062-w03",
+      "targetWord": "航空",
+      "targetReading": "こうくう",
+      "targetMeaning": "항공",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "<u>航空</u>会社[かいしゃ]で働[はたら]きたい。",
+      "translation_ko": "항공회사에서 일하고 싶다.",
+      "choices": [
+        "こうくう",
+        "こうこう",
+        "ごうくう",
+        "ごうこう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "航空은 'こうくう'라고 읽습니다.",
+      "choice_details_ko": [
+        "こうくう (정답)",
+        "こうこう (오답)",
+        "ごうくう (오답)",
+        "ごうこう (오답)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day062-w04",
+      "targetWord": "光景",
+      "targetReading": "こうけい",
+      "targetMeaning": "광경, 모습",
+      "instruction_ko": "밑줄 친 한자의 읽기로 올바른 것을 고르세요.",
+      "prompt_ruby": "すばらしい<u>光景</u>ですね。",
+      "translation_ko": "멋진 광경이네요.",
+      "choices": [
+        "こうけい",
+        "こうげい",
+        "こうき",
+        "こうぎ"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "光景은 'こうけい'라고 읽습니다.",
+      "choice_details_ko": [
+        "こうけい (정답)",
+        "こうげい (오답)",
+        "こうき (오답)",
+        "こうぎ (오답)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day062-w05",
+      "targetWord": "合計",
+      "targetReading": "ごうけい",
+      "targetMeaning": "합계",
+      "instruction_ko": "괄호 안에 들어갈 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "買[か]い物[もの]の（ <u>ごうけい</u> ）を計算[けいさん]する。",
+      "translation_ko": "쇼핑의 합계를 계산한다.",
+      "choices": [
+        "ごうけい",
+        "ごうくき",
+        "ごうちぎり",
+        "ごうがかり"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "합계를 뜻하는 올바른 한자는 合計입니다.",
+      "choice_details_ko": [
+        "合計 (정답)",
+        "合茎 (오답)",
+        "合契 (오답)",
+        "合係 (오답)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day062-w06",
+      "targetWord": "攻撃",
+      "targetReading": "こうげき",
+      "targetMeaning": "공격",
+      "instruction_ko": "괄호 안에 들어갈 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "敵[てき]の（ <u>こうげき</u> ）を防[ふせ]ぐ。",
+      "translation_ko": "적의 공격을 막다.",
+      "choices": [
+        "こうげき",
+        "こうぎょう",
+        "こうけん",
+        "こうこく"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "공격을 뜻하는 올바른 한자는 攻撃입니다.",
+      "choice_details_ko": [
+        "攻撃 (정답)",
+        "工業 (오답)",
+        "貢献 (오답)",
+        "広告 (오답)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day062-w07",
+      "targetWord": "貢献",
+      "targetReading": "こうけん",
+      "targetMeaning": "공헌",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "ボランティア活動[かつどう]は社会[しゃかい]に（　　）することだ。",
+      "translation_ko": "자원봉사 활동은 사회에 공헌하는 것이다.",
+      "choices": [
+        "貢[こう]献[けん]",
+        "広[こう]告[こく]",
+        "交[こう]際[さい]",
+        "攻[こう]撃[げき]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사회나 국가 등에 이바지하다는 의미이므로 貢献(こうけん)이 정답입니다.",
+      "choice_details_ko": [
+        "貢献: 공헌 (정답)",
+        "広告: 광고",
+        "交際: 교제",
+        "攻撃: 공격"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day062-w08",
+      "targetWord": "広告",
+      "targetReading": "こうこく",
+      "targetMeaning": "광고",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "新[しん]製品[せいひん]の（　　）をテレビで流[なが]す。",
+      "translation_ko": "신제품 광고를 TV로 내보낸다.",
+      "choices": [
+        "広[こう]告[こく]",
+        "光[こう]景[けい]",
+        "合[ごう]計[けい]",
+        "航[こう]空[くう]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "상품이나 서비스를 알리는 것은 広告(こうこく)입니다.",
+      "choice_details_ko": [
+        "広告: 광고 (정답)",
+        "光景: 광경",
+        "合計: 합계",
+        "航空: 항공"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day062-w09",
+      "targetWord": "交際",
+      "targetReading": "こうさい",
+      "targetMeaning": "교제, 사귐",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "彼[かれ]とは長[なが]い間[あいだ]の<u>交[こう]際[さい]</u>がある。",
+      "translation_ko": "그와는 오랜 기간 교제가 있다.",
+      "choices": [
+        "つきあい",
+        "しあい",
+        "あんない",
+        "うんてん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "交際(こうさい)는 사람과 어울려 사귀는 것을 뜻하므로 つきあい와 의미가 같습니다.",
+      "choice_details_ko": [
+        "つきあい: 사귐, 교제 (정답)",
+        "しあい: 시합",
+        "あんない: 안내",
+        "うんてん: 운전"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day062-w10",
+      "targetWord": "ママ",
+      "targetReading": "ママ",
+      "targetMeaning": "엄마, ~인 대로, ~인 채로",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>ママ</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "choices": [
+        "窓[まど]を開[あ]けた<u>ママ</u>寝[ね]てしまった。",
+        "<u>ママ</u>おいしいラーメンを食[た]べた。",
+        "<u>ママ</u>明日[あした]学校[がっこう]へ行[い]く。",
+        "<u>ママ</u>本[ほん]をたくさん読[よ]んだ。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "~한 채로라는 의미의 ~たまま / 명사のまま 용법으로 창문을 열어둔 채 잠들어 버렸다는 표현이 바릅니다.",
+      "choice_details_ko": [
+        "창문을 열어둔 채 잠들어 버렸다 (정답)",
+        "부사적 수식이나 엄마라는 호칭의 자연스러운 연결이 아닙니다.",
+        "미래의 계획에는 어울리지 않습니다.",
+        "행위의 완료에는 어울리지 않습니다."
+      ]
+    }
+  ]
+}
