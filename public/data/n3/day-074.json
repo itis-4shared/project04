@@ -1,0 +1,380 @@
+{
+  "day": 74,
+  "date": "2027-01-01",
+  "title": "JLPT N3 Day 74 집중 학습 어휘 및 퀴즈",
+  "theme": "비즈니스 및 일상 실용 어휘",
+  "words": [
+    {
+      "id": "day074-w01",
+      "kanji": "バン",
+      "ruby": "バン",
+      "reading": "バン",
+      "meaning_ko": "승합차, 밴",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "荷物[にもつ]をバンに積[つ]む。",
+        "ko": "짐을 밴에 싣는다."
+      }
+    },
+    {
+      "id": "day074-w02",
+      "kanji": "ハンサム",
+      "ruby": "ハンサム",
+      "reading": "ハンサム",
+      "meaning_ko": "핸섬하다, 잘생기다",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "彼[かれ]はとてもハンサムな青年[せいねん]だ。",
+        "ko": "그는 아주 잘생긴 청년이다."
+      }
+    },
+    {
+      "id": "day074-w03",
+      "kanji": "訓",
+      "ruby": "訓[くん]",
+      "reading": "くん",
+      "meaning_ko": "훈독, 새기",
+      "shinjitai_note": "일본 고유의 우리말로 한자를 읽는 방식을 뜻합니다.",
+      "example": {
+        "jp_ruby": "漢字[かんじ]の音[おん]と訓[くん]を覚[おぼ]える。",
+        "ko": "한자의 음과 훈을 외운다."
+      }
+    },
+    {
+      "id": "day074-w04",
+      "kanji": "軍",
+      "ruby": "軍[ぐん]",
+      "reading": "ぐん",
+      "meaning_ko": "군대, 군",
+      "shinjitai_note": "군사 조직이나 군대를 나타내는 상용 한자입니다.",
+      "example": {
+        "jp_ruby": "軍[ぐん]が演習[えんしゅう]を行[おこな]う。",
+        "ko": "군대가 연습을 실시한다."
+      }
+    },
+    {
+      "id": "day074-w05",
+      "kanji": "軍隊",
+      "ruby": "軍[ぐん]隊[たい]",
+      "reading": "ぐんたい",
+      "meaning_ko": "군대",
+      "shinjitai_note": "국방을 담당하는 군사 조직을 의미합니다.",
+      "example": {
+        "jp_ruby": "息子[むすこ]が軍隊[ぐんたい]に入[はい]る。",
+        "ko": "아들이 군대에 들어간다."
+      }
+    },
+    {
+      "id": "day074-w06",
+      "kanji": "訓練",
+      "ruby": "訓[くん]練[れん]",
+      "reading": "くんれん",
+      "meaning_ko": "훈련, 연습",
+      "shinjitai_note": "기능이나 기술을 익히기 위해 반복하여 연습함을 뜻합니다.",
+      "example": {
+        "jp_ruby": "厳[きび]しい訓練[くんれん]に耐[た]える。",
+        "ko": "엄격한 훈련을 견뎌낸다."
+      }
+    },
+    {
+      "id": "day074-w07",
+      "kanji": "計",
+      "ruby": "計[けい]",
+      "reading": "けい",
+      "meaning_ko": "계획, 셈, 총계",
+      "shinjitai_note": "셈이나 계획을 나타낼 때 사용하는 한자입니다.",
+      "example": {
+        "jp_ruby": "新[あたら]しい計[けい]を立[た]てる。",
+        "ko": "새로운 계획을 세운다."
+      }
+    },
+    {
+      "id": "day074-w08",
+      "kanji": "敬意",
+      "ruby": "敬[けい]意[い]",
+      "reading": "けいい",
+      "meaning_ko": "경의, 존경하는 마음",
+      "shinjitai_note": "상대방을 존중하는 마음을 뜻하는 한자어입니다.",
+      "example": {
+        "jp_ruby": "先輩[せんぱい]に敬意[けいい]を表[あらわ]す。",
+        "ko": "선배에게 경의를 표한다."
+      }
+    },
+    {
+      "id": "day074-w09",
+      "kanji": "経営",
+      "ruby": "経[けい]営[えい]",
+      "reading": "けいえい",
+      "meaning_ko": "경영, 운영",
+      "shinjitai_note": "기업이나 조직을 관리하고 이끌어 나가는 것을 뜻합니다.",
+      "example": {
+        "jp_ruby": "会社[かいしゃ]の経営[けいえい]が順調[じゅんちょう]だ。",
+        "ko": "회사의 경영이 순조롭다."
+      }
+    },
+    {
+      "id": "day074-w10",
+      "kanji": "ビール",
+      "ruby": "ビール",
+      "reading": "ビール",
+      "meaning_ko": "맥주",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "仕事[しごと]の後[あと]に冷[つめ]たいビールを飲[の]む。",
+        "ko": "일이 끝난 후에 차가운 맥주를 마신다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day074-w01",
+      "targetWord": "バン",
+      "targetReading": "バン",
+      "targetMeaning": "승합차, 밴",
+      "instruction_ko": "다음 밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "荷物[にもつ]を運[はこ]ぶのに<u>バン</u>を借[か]りた。",
+      "translation_ko": "짐을 나르는 데 승합차를 빌렸다.",
+      "choices": [
+        "トラック",
+        "ワゴン",
+        "タクシー",
+        "バス"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "バン은 화물이나 사람을 싣는 소형 승합차(ワゴン)를 의미합니다.",
+      "choice_details_ko": [
+        "트럭",
+        "왜건, 승합차",
+        "택시",
+        "버스"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day074-w02",
+      "targetWord": "ハンサム",
+      "targetReading": "ハンサム",
+      "targetMeaning": "핸섬하다, 잘생기다",
+      "instruction_ko": "다음 제시어가 문맥에 맞게 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ハンサム</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "彼[かれ]は優[やさ]しくて<u>ハンサム</u>な人[ひと]だ。",
+        "今日[きょう]のテストはとても<u>ハンサム</u>だった。",
+        "部屋[へや]の中[なか]が<u>ハンサム</u>に片付[かたづ]いた。",
+        "この服[ふく]の色[いろ]はとても<u>ハンサム</u>だ。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ハンサム는 주로 남성의 용모가 잘생겼을 때 사용하는 외래어입니다.",
+      "choice_details_ko": [
+        "그는 다정하고 잘생긴 사람이다.",
+        "오늘 테스트는 아주 잘생겼었다. (부적절)",
+        "방 안이 핸섬하게 정리되었다. (부적절)",
+        "이 옷의 색은 아주 핸섬하다. (부적절)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_reading",
+      "word_id": "day074-w03",
+      "targetWord": "訓",
+      "targetReading": "くん",
+      "targetMeaning": "훈독, 새기",
+      "instruction_ko": "다음 밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "この漢字[かんじ]の<u>訓</u>を調[しら]べる。",
+      "translation_ko": "이 한자의 훈을 조사한다.",
+      "choices": [
+        "くん",
+        "おん",
+        "かん",
+        "ぶん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "訓은 보통 'くん'으로 읽습니다.",
+      "choice_details_ko": [
+        "くん",
+        "おん",
+        "かん",
+        "ぶん"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day074-w04",
+      "targetWord": "軍",
+      "targetReading": "ぐん",
+      "targetMeaning": "군대, 군",
+      "instruction_ko": "다음 밑줄 친 한자의 올바른 읽기를 고르세요.",
+      "prompt_ruby": "大[おお]きな<u>軍</u>が移動[いどう]する。",
+      "translation_ko": "큰 군대가 이동한다.",
+      "choices": [
+        "ぐん",
+        "くん",
+        "きん",
+        "けん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "軍은 'ぐん'으로 읽습니다.",
+      "choice_details_ko": [
+        "ぐん",
+        "くん",
+        "きん",
+        "けん"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_writing",
+      "word_id": "day074-w05",
+      "targetWord": "軍隊",
+      "targetReading": "ぐんたい",
+      "targetMeaning": "군대",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "国[くに]を守[まも]るために<u>ぐんたい</u>がある。",
+      "translation_ko": "나라를 지키기 위해 군대가 있다.",
+      "choices": [
+        "ぐんたい",
+        "けいさつ",
+        "せいふ",
+        "しゃかい"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "군대는 '軍隊'로 씁니다.",
+      "choice_details_ko": [
+        "군대 (정답)",
+        "경찰",
+        "정부",
+        "사회"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day074-w06",
+      "targetWord": "訓練",
+      "targetReading": "くんれん",
+      "targetMeaning": "훈련, 연습",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "毎朝[まいあさ]の<u>くんれん</u>は欠[か]かさない。",
+      "translation_ko": "매아침의 훈련은 거르지 않는다.",
+      "choices": [
+        "くんれん",
+        "べんきょう",
+        "れんしゅう",
+        "けいけん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "훈련은 '訓練'으로 씁니다.",
+      "choice_details_ko": [
+        "훈련 (정답)",
+        "공부",
+        "연습",
+        "경험"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "context_usage",
+      "word_id": "day074-w07",
+      "targetWord": "計",
+      "targetReading": "けい",
+      "targetMeaning": "계획, 셈, 총계",
+      "instruction_ko": "다음 문맥의 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "旅行[りょこう]の（　　）をノートに書[か]き出[だ]す。",
+      "translation_ko": "여행의 계획을 노트에 적어낸다.",
+      "choices": [
+        "計[けい]",
+        "軍[ぐん]",
+        "訓[くん]",
+        "敬[けい]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "여행의 계획(計)을 세우거나 적는다는 의미가 자연스럽습니다.",
+      "choice_details_ko": [
+        "계획, 셈 (정답)",
+        "군대",
+        "훈",
+        "경"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day074-w08",
+      "targetWord": "敬意",
+      "targetReading": "けいい",
+      "targetMeaning": "경의, 존경하는 마음",
+      "instruction_ko": "다음 문맥의 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "功績[こうせき]を残[のこ]した科学者[かがくしゃ]に（　　）を表[あらわ]す。",
+      "translation_ko": "공적을 남긴 과학자에게 경의를 표한다.",
+      "choices": [
+        "敬意[けいい]",
+        "経営[けいえい]",
+        "訓練[くんれん]",
+        "軍隊[ぐんたい]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "공적을 남긴 사람에게는 '敬意(경의)를 표하다'라는 표현을 씁니다.",
+      "choice_details_ko": [
+        "경의 (정답)",
+        "경영",
+        "훈련",
+        "군대"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym",
+      "word_id": "day074-w09",
+      "targetWord": "経営",
+      "targetReading": "けいえい",
+      "targetMeaning": "경영, 운영",
+      "instruction_ko": "다음 밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "祖父[そふ]は長年[ながねん]レストランの<u>経[けい]営[えい]</u>を続[つづ]けてきた。",
+      "translation_ko": "할아버지는 오랫동안 레스토랑 경영을 계속해 오셨다.",
+      "choices": [
+        "運営[うんえい]",
+        "訓練[くんれん]",
+        "準備[じゅんび]",
+        "計画[けいかく]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "経営(경영)은 기업이나 가게를 꾸려 나가는 뜻으로 運営(운영)과 유의어입니다.",
+      "choice_details_ko": [
+        "운영 (정답)",
+        "훈련",
+        "준비",
+        "계획"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day074-w10",
+      "targetWord": "ビール",
+      "targetReading": "ビール",
+      "targetMeaning": "맥주",
+      "instruction_ko": "다음 제시어가 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>ビール</u> 】",
+      "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
+      "choices": [
+        "居酒屋[いざかや]で最初[さいしょ]に<u>ビール</u>を注文[ちゅうもん]した。",
+        "朝[あさ]起[お]きて一番[いちばん]に<u>ビール</u>を読[よ]む。",
+        "図書館[としょかん]で<u>ビール</u>を静[しず]かに勉強[べんきょう]する。",
+        "テストの前[まえ]に<u>ビール</u>をきれいに掃除[そうじ]した。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "ビール은 마시는 주류인 맥주를 뜻하므로 이자카야에서 주문하는 문장이 올바릅니다.",
+      "choice_details_ko": [
+        "선술집에서 처음에 맥주를 주문했다. (정답)",
+        "아침에 일어나 가장 먼저 맥주를 읽는다. (부적절)",
+        "도서관에서 맥주를 조용히 공부한다. (부적절)",
+        "시험 전에 맥주를 깨끗이 청소했다. (부적절)"
+      ]
+    }
+  ]
+}
