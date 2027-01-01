@@ -1062,6 +1062,12 @@ export function validateDayData(
         }
         errors.push(...detectKoreanPronunciation(quiz.prompt_ruby, `${prefix}.prompt_ruby`));
 
+        if (/<\/?(?!u\b)[a-z][a-z0-9]*\b[^>]*>/i.test(quiz.prompt_ruby)) {
+          errors.push(
+            `${prefix}.prompt_ruby: <u> 외의 HTML 태그(<span 등)는 허용되지 않습니다.`
+          );
+        }
+
         if (quiz.type === 'kanji_reading') {
           const underlineMatch = quiz.prompt_ruby.match(/<u>([\s\S]*?)<\/u>/);
           if (!underlineMatch) {
@@ -1090,6 +1096,18 @@ export function validateDayData(
             } else if (!PURE_HIRAGANA_RE.test(underlineMatch[1])) {
               errors.push(
                 `${prefix}.prompt_ruby: kanji_writing의 <u>...</u> 안은 순수 히라가나여야 합니다. (${underlineMatch[1]})`
+              );
+            }
+          } else if (quiz.type === 'context_usage') {
+            if (!/[（(][\s　]*[)）]/.test(quiz.prompt_ruby)) {
+              errors.push(
+                `${prefix}.prompt_ruby: context_usage 유형은 정답이 비어 있는 빈칸 （　　）이 필요합니다.`
+              );
+            }
+          } else if (quiz.type === 'synonym') {
+            if (!/<u>[\s\S]*?<\/u>/.test(quiz.prompt_ruby)) {
+              errors.push(
+                `${prefix}.prompt_ruby: synonym 유형은 <u>...</u> 밑줄이 필요합니다.`
               );
             }
           }
@@ -1121,14 +1139,27 @@ export function validateDayData(
           }
           errors.push(...detectKoreanPronunciation(choice, `${prefix}.choices[${cIdx}]`));
 
+          if (/<\/?(?!u\b)[a-z][a-z0-9]*\b[^>]*>/i.test(choice)) {
+            errors.push(
+              `${prefix}.choices[${cIdx}]: <u> 외의 HTML 태그(<span 등)는 허용되지 않습니다.`
+            );
+          }
+
           if (quiz.type === 'kanji_reading' && !PURE_HIRAGANA_RE.test(choice)) {
             errors.push(
               `${prefix}.choices[${cIdx}]: kanji_reading 보기는 순수 히라가나여야 합니다. (${choice})`
             );
-          } else if (quiz.type === 'kanji_writing' && (choice.includes('[') || choice.includes(']'))) {
-            errors.push(
-              `${prefix}.choices[${cIdx}]: kanji_writing 보기에 후리가나를 넣으면 안 됩니다. (${choice})`
-            );
+          } else if (quiz.type === 'kanji_writing') {
+            if (choice.includes('[') || choice.includes(']')) {
+              errors.push(
+                `${prefix}.choices[${cIdx}]: kanji_writing 보기에 후리가나를 넣으면 안 됩니다. (${choice})`
+              );
+            }
+            if (!HAS_KANJI_RE.test(choice)) {
+              errors.push(
+                `${prefix}.choices[${cIdx}]: kanji_writing 보기는 반드시 한자가 포함되어야 합니다. (현재 히라가나/가나: ${choice})`
+              );
+            }
           } else if (
             quiz.type === 'context_usage' ||
             quiz.type === 'synonym' ||
@@ -1151,6 +1182,16 @@ export function validateDayData(
       ) {
         errors.push(
           `${prefix}.answer_index는 0~3 사이의 정수여야 합니다. (현재: ${String(quiz.answer_index)})`
+        );
+      } else if (
+        Array.isArray(quiz.choices) &&
+        quiz.choices.length === 4 &&
+        quiz.type === 'kanji_writing' &&
+        refWord &&
+        quiz.choices[quiz.answer_index] !== refWord.kanji
+      ) {
+        errors.push(
+          `${prefix}.choices[${quiz.answer_index}](${String(quiz.choices[quiz.answer_index])})가 kanji_writing 정답(${refWord.kanji})과 불일치합니다.`
         );
       }
 

@@ -237,10 +237,10 @@
       "prompt_ruby": "sonokotowa ( <u>ごく</u> ) sasoi na kotoda.",
       "translation_ko": "그 일은 극히 사소한 일이다.",
       "choices": [
-        "ごく",
-        "つぼね",
-        "きょく",
-        "く"
+        "極",
+        "局",
+        "曲",
+        "区"
       ],
       "answer_index": 0,
       "explanation_ko": "ごく에 해당하는 한자는 '極'입니다.",
@@ -262,10 +262,10 @@
       "prompt_ruby": "gakkoude ( <u>こくご</u> ) jikanno ichiban suki da.",
       "translation_ko": "학교에서 국어 시간을 가장 좋아한다.",
       "choices": [
-        "こくご",
-        "こくばん",
-        "こきょう",
-        "こくみん"
+        "国語",
+        "黒板",
+        "故郷",
+        "国民"
       ],
       "answer_index": 0,
       "explanation_ko": "こくご에 해당하는 올바른 한자는 '国語'입니다.",
@@ -284,7 +284,7 @@
       "targetReading": "こくばん",
       "targetMeaning": "칠판",
       "instruction_ko": "문맥상 빈칸에 가장 알맞은 어휘를 고르세요.",
-      "prompt_ruby": "senseiga <u>黒[こく]板[ばん]</u>ni kaita mojiwo kousakuni utsushita.",
+      "prompt_ruby": "senseiga （　　）ni kaita mojiwo kousakuni utsushita.",
       "translation_ko": "선생님이 칠판에 적은 글씨를 공책에 옮겨 적었다.",
       "choices": [
         "<u>黒[こく]板[ばん]</u>",
@@ -309,7 +309,7 @@
       "targetReading": "こくふく",
       "targetMeaning": "극복",
       "instruction_ko": "문맥상 빈칸에 가장 알맞은 어휘를 고르세요.",
-      "prompt_ruby": "siyanwo <u>克[こく]服[ふく]</u>site tsuyoi hito ni natta.",
+      "prompt_ruby": "siyanwo （　　）site tsuyoi hito ni natta.",
       "translation_ko": "시련을 극복하여 더 강한 사람이 되었다.",
       "choices": [
         "<u>克[こく]服[ふく]</u>",

@@ -12,7 +12,7 @@
       "meaning_ko": "좋다, 훌륭하다",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "きょうはお<span class=\"ruby\">天[てん]</span>[てん]<span class=\"ruby\">気[き]</span>[き]がよい。",
+        "jp_ruby": "きょうはお天[てん][てん]気[き][き]がよい。",
         "ko": "오늘은 날씨가 좋다."
       }
     },
@@ -24,7 +24,7 @@
       "meaning_ko": "유럽",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "いつかヨーロッパへ<span class=\"ruby\">旅行[りょこう]</span>[りょこう]してみたい。",
+        "jp_ruby": "いつかヨーロッパへ旅行[りょこう][りょこう]してみたい。",
         "ko": "언젠가 유럽으로 여행해 보고 싶다."
       }
     },
@@ -36,7 +36,7 @@
       "meaning_ko": "곡물",
       "shinjitai_note": "곡(穀)자는 신신자체와 구자체가 동일합니다.",
       "example": {
-        "jp_ruby": "この<span class=\"ruby\">地域[ちいき]</span>[ちいき]では<span class=\"ruby\">多[た]</span>[おお]くの<span class=\"ruby\">穀物[こくもつ]</span>[こくもつ]が<span class=\"ruby\">栽培[さいばい]</span>[さいばい]されている。",
+        "jp_ruby": "この地域[ちいき][ちいき]では多[た][おお]くの穀物[こくもつ][こくもつ]が栽培[さいばい][さいばい]されている。",
         "ko": "이 지역에서는 많은 곡물이 재배되고 있다."
       }
     },
@@ -48,7 +48,7 @@
       "meaning_ko": "허리",
       "shinjitai_note": "요(腰)자는 신신자체와 구자체가 동일합니다.",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">重[じゅう]</span>[おも]い<span class=\"ruby\">荷物[にもつ]</span>[にもつ]を<span class=\"ruby\">持[じ]</span>[も]って<span class=\"ruby\">腰[こし]</span>[こし]が<span class=\"ruby\">痛[つう]</span>[いた]くなった。",
+        "jp_ruby": "重[じゅう][おも]い荷物[にもつ][にもつ]を持[じ][も]って腰[こし][こし]が痛[つう][いた]くなった。",
         "ko": "무거운 짐을 들어서 허리가 아파졌다."
       }
     },
@@ -60,7 +60,7 @@
       "meaning_ko": "개인",
       "shinjitai_note": "개인(個人)은 일상과 비즈니스에서 자주 쓰이는 한자어입니다.",
       "example": {
-        "jp_ruby": "この<span class=\"ruby\">情報[じょうほう]</span>[じょうほう]は<span class=\"ruby\">個人[こじん]</span>[こじん]の<span class=\"ruby\">秘密[ひみつ]</span>[ひみつ]に<span class=\"ruby\">関[せき]</span>[かん]するものです。",
+        "jp_ruby": "この情報[じょうほう][じょうほう]は個人[こじん][こじん]の秘密[ひみつ][ひみつ]に関[せき][かん]するものです。",
         "ko": "이 정보는 개인의 비밀에 관한 것입니다."
       }
     },
@@ -72,7 +72,7 @@
       "meaning_ko": "넘다, 건너다, (산을) 넘어가다",
       "shinjitai_note": "월(越)자는 신신자체와 구자체가 동일합니다.",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">山[さん]</span>[やま]を<span class=\"ruby\">越[えつ]</span>[こ]して<span class=\"ruby\">隣[となり]</span>[となり]の<span class=\"ruby\">町[まち]</span>[まち]へ<span class=\"ruby\">行[ゆき]</span>[い]った。",
+        "jp_ruby": "山[さん][やま]を越[えつ][こ]して隣[となり][となり]の町[まち][まち]へ行[ゆき][い]った。",
         "ko": "산을 넘어서 이웃 마을로 갔다."
       }
     },
@@ -84,7 +84,7 @@
       "meaning_ko": "국가",
       "shinjitai_note": "국가(国家)는 공공 기관이나 정부를 가리킬 때 자주 사용됩니다.",
       "example": {
-        "jp_ruby": "その<span class=\"ruby\">問題[もんだい]</span>[もんだい]は<span class=\"ruby\">国家[こっか]</span>[こっか]の<span class=\"ruby\">将来[しょうらい]</span>[しょうらい]にかかわる。",
+        "jp_ruby": "その問題[もんだい][もんだい]は国家[こっか][こっか]の将来[しょうらい][しょうらい]にかかわる。",
         "ko": "그 문제는 국가의 장래와 관련되어 있다."
       }
     },
@@ -96,7 +96,7 @@
       "meaning_ko": "국회",
       "shinjitai_note": "국회(国会)는 입법부를 뜻합니다.",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">新[しん]</span>[あたら]しい<span class=\"ruby\">法律[ほうりつ]</span>[ほうりつ]が<span class=\"ruby\">国会[こっかい]</span>[こっかい]で<span class=\"ruby\">審議[しんぎ]</span>[しんぎ]されている。",
+        "jp_ruby": "新[しん][あたら]しい法律[ほうりつ][ほうりつ]が国会[こっかい][こっかい]で審議[しんぎ][しんぎ]されている。",
         "ko": "새로운 법률이 국회에서 심의되고 있다."
       }
     },
@@ -108,7 +108,7 @@
       "meaning_ko": "국경",
       "shinjitai_note": "국경(国境)은 나라와 나라 사이의 경계를 의미합니다.",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">列車[れっしゃ]</span>[れっしゃ]に<span class=\"ruby\">乗[じょう]</span>[の]って<span class=\"ruby\">国境[こっきょう]</span>[こっきょう]を<span class=\"ruby\">越[えつ]</span>[こ]えた。",
+        "jp_ruby": "列車[れっしゃ][れっしゃ]に乗[じょう][の]って国境[こっきょう][こっきょう]を越[えつ][こ]えた。",
         "ko": "열차를 타고 국경을 넘었다."
       }
     },
@@ -120,7 +120,7 @@
       "meaning_ko": "요트",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">週末[しゅうまつ]</span>[しゅうまつ]に<span class=\"ruby\">海[うみ]</span>[うみ]でヨットを<span class=\"ruby\">楽[らく]</span>[たの]しんだ。",
+        "jp_ruby": "週末[しゅうまつ][しゅうまつ]に海[うみ][うみ]でヨットを楽[らく][たの]しんだ。",
         "ko": "주말에 바다에서 요트를 즐겼다."
       }
     }
@@ -237,10 +237,10 @@
       "prompt_ruby": "<u>こじん</u>のいけんを聞[き]かせてください。",
       "translation_ko": "개인의 의견을 들려주세요.",
       "choices": [
-        "こじん",
-        "ぜんきょく",
-        "こうじん",
-        "ゆうじん"
+        "個人",
+        "全局",
+        "公人",
+        "友人"
       ],
       "answer_index": 0,
       "explanation_ko": "‘こじん’은 한자로 ‘個人’이라고 씁니다.",
@@ -262,10 +262,10 @@
       "prompt_ruby": "やまを<u>こす</u>のはむずかしい。",
       "translation_ko": "산을 넘는 것은 어렵다.",
       "choices": [
-        "こす",
-        "わたす",
-        "すごす",
-        "うつす"
+        "越す",
+        "渡す",
+        "過ごす",
+        "移す"
       ],
       "answer_index": 0,
       "explanation_ko": "산이나 고개를 ‘넘다’라는 뜻의 ‘こす’는 ‘越す’로 씁니다.",
@@ -284,7 +284,7 @@
       "targetReading": "こっか",
       "targetMeaning": "국가",
       "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "その<span class=\"ruby\">計画[けいかく]</span>[けいかく]は、<span class=\"ruby\">大[だい]</span>[おお]きな（　　）の<span class=\"ruby\">事業[じぎょう]</span>[じぎょう]として<span class=\"ruby\">進[しん]</span>[すす]められている。",
+      "prompt_ruby": "その計画[けいかく][けいかく]は、大[だい][おお]きな（　　）の事業[じぎょう][じぎょう]として進[しん][すす]められている。",
       "translation_ko": "그 계획은 커다란 국가의 사업으로 추진되고 있다.",
       "choices": [
         "国家[こっか]",
@@ -309,7 +309,7 @@
       "targetReading": "こっかい",
       "targetMeaning": "국회",
       "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "きょうの（　　）で<span class=\"ruby\">新[しん]</span>[あたら]しい<span class=\"ruby\">予算[よさん]</span>[よさん]が<span class=\"ruby\">決[けっ]</span>[き]まった。",
+      "prompt_ruby": "きょうの（　　）で新[しん][あたら]しい予算[よさん][よさん]が決[けっ][き]まった。",
       "translation_ko": "오늘 국회에서 새로운 예산이 정해졌다.",
       "choices": [
         "国会[こっかい]",
@@ -334,13 +334,13 @@
       "targetReading": "こっきょう",
       "targetMeaning": "국경",
       "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
-      "prompt_ruby": "ふたつの<span class=\"ruby\">国[こく]</span>[くに]の<u>国境[こっきょう]</u>[こっきょう]を<span class=\"ruby\">歩[ふ]</span>[ある]いてわたった。",
+      "prompt_ruby": "ふたつの国[こく][くに]の<u>国境[こっきょう]</u>[こっきょう]を歩[ふ][ある]いてわたった。",
       "translation_ko": "두 나라의 국경을 걸어서 건넜다.",
       "choices": [
-        "国[くに]の<span class=\"ruby\">境[さかい]</span>[さかい]",
-        "町[まち]の<span class=\"ruby\">中[ちゅう]</span>[なか]",
-        "道[みち]の<span class=\"ruby\">途中[とちゅう]</span>[とちゅう]",
-        "海[うみ]の<span class=\"ruby\">底[そこ]</span>[そこ]"
+        "国[くに]の境[さかい][さかい]",
+        "町[まち]の中[ちゅう][なか]",
+        "道[みち]の途中[とちゅう][とちゅう]",
+        "海[うみ]の底[そこ][そこ]"
       ],
       "answer_index": 0,
       "explanation_ko": "‘国境(こっきょう)’는 나라와 나라 사이의 경계, 즉 ‘国の境(나라의 경계)’와 의미가 같습니다.",
@@ -362,10 +362,10 @@
       "prompt_ruby": "【 ヨット 】",
       "translation_ko": "제시어가 바르게 쓰인 문장을 고르세요.",
       "choices": [
-        "<u>休日[きゅうじつ]</u>[きゅうじつ]に<span class=\"ruby\">海[うみ]</span>[うみ]でヨットに<span class=\"ruby\">乗[じょう]</span>[の]った。",
-        "ヨットで<span class=\"ruby\">手紙[てがみ]</span>[てがみ]を<span class=\"ruby\">書[しょ]</span>[か]いて<span class=\"ruby\">友達[ともだち]</span>[ともだち]に<span class=\"ruby\">送[おく]</span>[おく]った。",
-        "ヨットを<span class=\"ruby\">料理[りょうり]</span>[りょうり]して<span class=\"ruby\">夕食[ゆうしょく]</span>[ゆうしょく]に<span class=\"ruby\">食[しょく]</span>[た]べた。",
-        "ヨットの<span class=\"ruby\">音[おん]</span>[おと]で<span class=\"ruby\">朝[あさ]起[おこし]</span>[あさお]きることができた。"
+        "<u>休日[きゅうじつ]</u>[きゅうじつ]に海[うみ][うみ]でヨットに乗[じょう][の]った。",
+        "ヨットで手紙[てがみ][てがみ]を書[しょ][か]いて友達[ともだち][ともだち]に送[おく][おく]った。",
+        "ヨットを料理[りょうり][りょうり]して夕食[ゆうしょく][ゆうしょく]に食[しょく][た]べた。",
+        "ヨットの音[おん][おと]で朝[あさ]起[おこし][あさお]きることができた。"
       ],
       "answer_index": 0,
       "explanation_ko": "‘ヨット(요트)’는 바다나 호수에서 타는 배이므로 ‘요트를 탔다’가 올바른 표현입니다.",

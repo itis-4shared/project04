@@ -12,7 +12,7 @@
       "meaning_ko": "와이셔츠, 드레스셔츠",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "<u>ワイシャツ</u>を<ruby>着[ぎ]<span style=\"font-size: 0.8em; vertical-align: super;\">き</span></ruby>ます。",
+        "jp_ruby": "<u>ワイシャツ</u>を着[ぎ]きます。",
         "ko": "와이셔츠를 입습니다."
       }
     },
@@ -24,7 +24,7 @@
       "meaning_ko": "매년, 해마다",
       "shinjitai_note": "매일의 '毎'는 신자체와 정자체가 동일하며 '年'도 기본 형태를 유지합니다.",
       "example": {
-        "jp_ruby": "<ruby>毎[まい]年[とし]</ruby> <ruby>日本[にっぽん]<span style=\"font-size: 0.8em; vertical-align: super;\">にほん</span></ruby>へ<ruby>行[ゆき]<span style=\"font-size: 0.8em; vertical-align: super;\">い</span></ruby>きます。",
+        "jp_ruby": "毎[まい]年[とし] 日本[にっぽん]にほんへ行[ゆき]いきます。",
         "ko": "매년 일본에 갑니다."
       }
     },
@@ -36,7 +36,7 @@
       "meaning_ko": "매일, 날마다",
       "shinjitai_note": "'毎'는 한자 '每'의 간소화된 형태이며, '日'은 N5 기초 한자입니다.",
       "example": {
-        "jp_ruby": "<ruby>毎[まい]日[にち]</ruby> <ruby>日本語[にほんご]<span style=\"font-size: 0.8em; vertical-align: super;\">にほんご</span></ruby>を<ruby>勉強[べんきょう]<span style=\"font-size: 0.8em; vertical-align: super;\">べんきょう</span></ruby>します。",
+        "jp_ruby": "毎[まい]日[にち] 日本語[にほんご]にほんごを勉強[べんきょう]べんきょうします。",
         "ko": "매일 일본어를 공부합니다."
       }
     },
@@ -48,7 +48,7 @@
       "meaning_ko": "매일 밤, 하룻밤마다",
       "shinjitai_note": "'晩'은 저녁 반자로 기초 N5 어휘에서 자주 사용됩니다.",
       "example": {
-        "jp_ruby": "<ruby>毎[まい]晩[ばん]</ruby> テレビを<ruby>見[み]<span style=\"font-size: 0.8em; vertical-align: super;\">み</span></ruby>ます。",
+        "jp_ruby": "毎[まい]晩[ばん] テレビを見[み]みます。",
         "ko": "매일 밤 텔레비전을 봅니다."
       }
     },
@@ -60,7 +60,7 @@
       "meaning_ko": "앞, 이전",
       "shinjitai_note": "상용한자 '前'의 독자적인 형태를 유지합니다.",
       "example": {
-        "jp_ruby": "<ruby>駅[えき]<span style=\"font-size: 0.8em; vertical-align: super;\">えき</span></ruby>の<ruby>前[まえ]<span style=\"font-size: 0.8em; vertical-align: super;\">まえ</span></ruby>で<ruby>待[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>ちます。",
+        "jp_ruby": "駅[えき]えきの前[まえ]まえで待[まち]まちます。",
         "ko": "역 앞에서 기다립니다."
       }
     },
@@ -72,7 +72,7 @@
       "meaning_ko": "구불러지다, 돌다, 방향을 바꾸다",
       "shinjitai_note": "'曲'은 방향이나 형태가 굽음을 나타내는 N5 상용한자입니다.",
       "example": {
-        "jp_ruby": "<ruby>次[じ]<span style=\"font-size: 0.8em; vertical-align: super;\">つぎ</span></ruby>の<ruby>角[かく]<span style=\"font-size: 0.8em; vertical-align: super;\">かど</span></ruby>を<ruby>右[みぎ]<span style=\"font-size: 0.8em; vertical-align: super;\">みぎ</span></ruby>へ<ruby>曲[きょく]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>がります。",
+        "jp_ruby": "次[じ]つぎの角[かく]かどを右[みぎ]みぎへ曲[きょく]まがります。",
         "ko": "다음 모퉁이를 오른쪽으로 돕니다."
       }
     },
@@ -84,7 +84,7 @@
       "meaning_ko": "마을, 거리, 도시",
       "shinjitai_note": "밭 전(田)과 무거울 정(町)의 결합으로 이루어진 기초 한자입니다.",
       "example": {
-        "jp_ruby": "この<ruby>町[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">まち</span></ruby>はきれいですね。",
+        "jp_ruby": "この町[まち]まちはきれいですね。",
         "ko": "이 마을은 예쁘네요."
       }
     },
@@ -96,7 +96,7 @@
       "meaning_ko": "기다리다",
       "shinjitai_note": "행동을 뜻하는 '待'는 N5 필수 동사 한자입니다.",
       "example": {
-        "jp_ruby": "ここで<ruby>友達[ともだち]<span style=\"font-size: 0.8em; vertical-align: super;\">ともだち</span></ruby>を<ruby>待[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>ちます。",
+        "jp_ruby": "ここで友達[ともだち]ともだちを待[まち]まちます。",
         "ko": "여기서 친구를 기다립니다."
       }
     },
@@ -108,7 +108,7 @@
       "meaning_ko": "창문",
       "shinjitai_note": "집 면(穴) 부수가 들어가는 건축 관련 N5 한자입니다.",
       "example": {
-        "jp_ruby": "<ruby>窓[まど]<span style=\"font-size: 0.8em; vertical-align: super;\">まど</span></ruby>を<ruby>開[ひらき]<span style=\"font-size: 0.8em; vertical-align: super;\">あ</span></ruby>けます。",
+        "jp_ruby": "窓[まど]まどを開[ひらき]あけます。",
         "ko": "창문을 엽니다."
       }
     },
@@ -120,7 +120,7 @@
       "meaning_ko": "둥글다, 동그랗다",
       "shinjitai_note": "둥근 모양을 나타내는 형용사 한자입니다.",
       "example": {
-        "jp_ruby": "<ruby>月[つき]<span style=\"font-size: 0.8em; vertical-align: super;\">つき</span></ruby>が<ruby>丸[まる]<span style=\"font-size: 0.8em; vertical-align: super;\">まる</span>いですね。",
+        "jp_ruby": "月[つき]つきが丸[まる]まるいですね。",
         "ko": "달이 둥그네요."
       }
     }
@@ -137,10 +137,10 @@
       "prompt_ruby": "【 <u>ワイシャツ</u> 】",
       "translation_ko": "와이셔츠를 입습니다.",
       "choices": [
-        "<ruby>今日[きょう]<span style=\"font-size: 0.8em; vertical-align: super;\">きょう</span></span>は<ruby>白[しろ]<span style=\"font-size: 0.8em; vertical-align: super;\">しろ</span>い<u>ワイシャツ</u>を<ruby>着[ぎ]<span style=\"font-size: 0.8em; vertical-align: super;\">き</span></ruby>ます。",
-        "<ruby>窓[まど]<span style=\"font-size: 0.8em; vertical-align: super;\">まど</span></span>の<u>ワイシャツ</u>を<ruby>食[しょく]<span style=\"font-size: 0.8em; vertical-align: super;\">た</span></ruby>べます。",
-        "<ruby>本棚[ほんだな]<span style=\"font-size: 0.8em; vertical-align: super;\">ほんだな</span></span>に<u>ワイシャツ</u>を<ruby>書[しょ]<span style=\"font-size: 0.8em; vertical-align: super;\">か</span></ruby>きます。",
-        "<ruby>山[さん]<span style=\"font-size: 0.8em; vertical-align: super;\">やま</span></span>で<u>ワイシャツ</u>を<ruby>泳[およ]<span style=\"font-size: 0.8em; vertical-align: super;\">およ</span></ruby>ぎます。"
+        "今日[きょう]きょうは白[しろ]しろい<u>ワイシャツ</u>を着[ぎ]きます。",
+        "窓[まど]まどの<u>ワイシャツ</u>を食[しょく]たべます。",
+        "本棚[ほんだな]ほんだなに<u>ワイシャツ</u>を書[しょ]かきます。",
+        "山[さん]やまで<u>ワイシャツ</u>を泳[およ]およぎます。"
       ],
       "answer_index": 0,
       "explanation_ko": "ワイシャツ는 상의이므로 '着ます(입습니다)'와 함께 쓰는 1번 문장이 올바릅니다.",
@@ -212,10 +212,10 @@
       "prompt_ruby": "<u>まいばん</u>",
       "translation_ko": "매일 밤 텔레비전을 봅니다.",
       "choices": [
-        "まいばん",
-        "まいあさ",
-        "まいとし",
-        "まいにち"
+        "毎晩",
+        "毎朝",
+        "毎年",
+        "毎日"
       ],
       "answer_index": 0,
       "explanation_ko": "매일 밤을 뜻하는 まいばん의 한자 표기는 毎晩입니다.",
@@ -237,10 +237,10 @@
       "prompt_ruby": "<u>まえ</u>",
       "translation_ko": "역 앞에서 기다립니다.",
       "choices": [
-        "まえ",
-        "のち",
-        "なか",
-        "うえ"
+        "前",
+        "後",
+        "中",
+        "上"
       ],
       "answer_index": 0,
       "explanation_ko": "'앞'을 뜻하는 まえ의 한자는 前입니다.",
@@ -259,13 +259,13 @@
       "targetReading": "まがる",
       "targetMeaning": "구불러지다, 돌다, 방향을 바꾸다",
       "instruction_ko": "빈칸에 들어가기에 가장 적절한 단어를 고르세요.",
-      "prompt_ruby": "<ruby>次[じ]<span style=\"font-size: 0.8em; vertical-align: super;\">つぎ</span></ruby>の<ruby>角[かく]<span style=\"font-size: 0.8em; vertical-align: super;\">かど</span></ruby>を（　　）ます。",
+      "prompt_ruby": "次[じ]つぎの角[かく]かどを（　　）ます。",
       "translation_ko": "다음 모퉁이를 돕니다.",
       "choices": [
-        "<ruby>曲[きょく]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>がります",
-        "<ruby>待[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>ちます",
-        "<ruby>開[ひらき]<span style=\"font-size: 0.8em; vertical-align: super;\">あ</span></ruby>けます",
-        "<ruby>見[み]<span style=\"font-size: 0.8em; vertical-align: super;\">み</span></ruby>ます"
+        "曲[きょく]まがります",
+        "待[まち]まちます",
+        "開[ひらき]あけます",
+        "見[み]みます"
       ],
       "answer_index": 0,
       "explanation_ko": "모퉁이나 길을 '돌다'라는 의미에는 曲がる가 알맞습니다.",
@@ -284,13 +284,13 @@
       "targetReading": "まち",
       "targetMeaning": "마을, 거리, 도시",
       "instruction_ko": "빈칸에 들어가기에 가장 적절한 단어를 고르세요.",
-      "prompt_ruby": "この（　　）は<ruby>静[せい]<span style=\"font-size: 0.8em; vertical-align: super;\">しず</span></ruby>かです。",
+      "prompt_ruby": "この（　　）は静[せい]しずかです。",
       "translation_ko": "이 마을은 조용합니다.",
       "choices": [
-        "<ruby>町[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">まち</span></ruby>",
-        "<ruby>窓[まど]<span style=\"font-size: 0.8em; vertical-align: super;\">まど</span></ruby>",
-        "<ruby>前[まえ]<span style=\"font-size: 0.8em; vertical-align: super;\">まえ</span></ruby>",
-        "<ruby>年[ねん]<span style=\"font-size: 0.8em; vertical-align: super;\">とし</span></ruby>"
+        "町[まち]まち",
+        "窓[まど]まど",
+        "前[まえ]まえ",
+        "年[ねん]とし"
       ],
       "answer_index": 0,
       "explanation_ko": "'이 마을은 조용합니다'라는 문맥이므로 町(마을)이 적절합니다.",
@@ -309,13 +309,13 @@
       "targetReading": "まつ",
       "targetMeaning": "기다리다",
       "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
-      "prompt_ruby": "<ruby>友達[ともだち]<span style=\"font-size: 0.8em; vertical-align: super;\">ともだち</span></ruby>を<u><ruby>待[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>ちます</u>。",
+      "prompt_ruby": "友達[ともだち]ともだちを<u>待[まち]まちます</u>。",
       "translation_ko": "친구를 기다립니다.",
       "choices": [
-        "<ruby>来[らい]<span style=\"font-size: 0.8em; vertical-align: super;\">く</span></ruby>るのを<ruby>待[まち]<span style=\"font-size: 0.8em; vertical-align: super;\">ま</span></ruby>ちます",
-        "<ruby>本[ほん]<span style=\"font-size: 0.8em; vertical-align: super;\">ほん</span></ruby>を<ruby>読[よ]<span style=\"font-size: 0.8em; vertical-align: super;\">よ</span></ruby>みます",
-        "<ruby>水[すい]<span style=\"font-size: 0.8em; vertical-align: super;\">みず</span></ruby>を<ruby>飲[いん]<span style=\"font-size: 0.8em; vertical-align: super;\">の</span></ruby>みます",
-        "<ruby>家[か]<span style=\"font-size: 0.8em; vertical-align: super;\">いえ</span></ruby>へ<ruby>帰[き]<span style=\"font-size: 0.8em; vertical-align: super;\">かえ</span></ruby>ります"
+        "来[らい]くるのを待[まち]まちます",
+        "本[ほん]ほんを読[よ]よみます",
+        "水[すい]みずを飲[いん]のみます",
+        "家[か]いえへ帰[き]かえります"
       ],
       "answer_index": 0,
       "explanation_ko": "待つ는 '오기를 기다리다'라는 의미와 일맥상통합니다.",
@@ -334,13 +334,13 @@
       "targetReading": "まど",
       "targetMeaning": "창문",
       "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
-      "prompt_ruby": "<u><ruby>窓[まど]<span style=\"font-size: 0.8em; vertical-align: super;\">まど</span></ruby></u>を<ruby>開[ひらき]<span style=\"font-size: 0.8em; vertical-align: super;\">あ</span></ruby>けます。",
+      "prompt_ruby": "<u>窓[まど]まど</u>を開[ひらき]あけます。",
       "translation_ko": "창문을 엽니다.",
       "choices": [
-        "<ruby>部屋[へや]<span style=\"font-size: 0.8em; vertical-align: super;\">へや</span></span>のガラスの<u><ruby>窓[まど]<span style=\"font-size: 0.8em; vertical-align: super;\">まど</span></ruby></u>",
-        "<ruby>学校[がっこう]<span style=\"font-size: 0.8em; vertical-align: super;\">がっこう</span></span>の<ruby>机[つくえ]<span style=\"font-size: 0.8em; vertical-align: super;\">つくえ</span></ruby>",
-        "<ruby>公園[こうえん]<span style=\"font-size: 0.8em; vertical-align: super;\">こうえん</span></span>の<ruby>木[き]<span style=\"font-size: 0.8em; vertical-align: super;\">き</span></ruby>",
-        "<ruby>道[どう]<span style=\"font-size: 0.8em; vertical-align: super;\">みち</span></span>の<ruby>車[しゃ]<span style=\"font-size: 0.8em; vertical-align: super;\">くるま</span></ruby>"
+        "部屋[へや]へやのガラスの<u>窓[まど]まど</u>",
+        "学校[がっこう]がっこうの机[つくえ]つくえ",
+        "公園[こうえん]こうえんの木[き]き",
+        "道[どう]みちの車[しゃ]くるま"
       ],
       "answer_index": 0,
       "explanation_ko": "窓는 창문을 의미하므로 '유리 창문'을 뜻하는 1번이 유의 관계에 가장 부합합니다.",
@@ -359,13 +359,13 @@
       "targetReading": "まるい",
       "targetMeaning": "둥글다, 동그랗다",
       "instruction_ko": "다음 문장 중 밑줄 친 단어의 사용이 올바른 것을 고르세요.",
-      "prompt_ruby": "【 <u><ruby>丸[まる]<span style=\"font-size: 0.8em; vertical-align: super;\">まる</span>い</span></u> 】",
+      "prompt_ruby": "【 <u>丸[まる]まるい</u> 】",
       "translation_ko": "달이 둥그네요.",
       "choices": [
-        "このパンは<u><ruby>丸[まる]<span style=\"font-size: 0.8em; vertical-align: super;\">まる</span>い</u>かたちです。",
-        "この<ruby>山[さん]<span style=\"font-size: 0.8em; vertical-align: super;\">やま</span></span>は<u><ruby>丸[まる]<span style=\"font-size: 0.8em; vertical-align: super;\">まる</span>い</u>おいしいです。",
-        "この<ruby>本[ほん]<span style=\"font-size: 0.8em; vertical-align: super;\">ほん</span></span>は<u><ruby>丸[まる]<span style=\"font-size: 0.8em; vertical-align: super;\">まる</span>い</u>います。",
-        "この<ruby>水[すい]<span style=\"font-size: 0.8em; vertical-align: super;\">みず</span></span>は<u><ruby>丸[まる]<span style=\"font-size: 0.8em; vertical-align: super;\">まる</span>い</u>きります。"
+        "このパンは<u>丸[まる]まるい</u>かたちです。",
+        "この山[さん]やまは<u>丸[まる]まるい</u>おいしいです。",
+        "この本[ほん]ほんは<u>丸[まる]まるい</u>います。",
+        "この水[すい]みずは<u>丸[まる]まるい</u>きります。"
       ],
       "answer_index": 0,
       "explanation_ko": "丸い(둥글다)는 형태를 설명할 때 'かたち(모양)'와 함께 알맞게 사용됩니다.",

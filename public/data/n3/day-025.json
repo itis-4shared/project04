@@ -12,7 +12,7 @@
       "meaning_ko": "해; 해독; 피해",
       "shinjitai_note": "신자체와 구자체의 형태가 동일한 한자입니다.",
       "example": {
-        "jp_ruby": "たばこは　<span class=\"ruby\">健[けん]康[こう]</span>に　<span class=\"ruby\">害[がい]</span>を　<span class=\"ruby\">与[あた]</span>える。",
+        "jp_ruby": "たばこは　健[けん]康[こう]に　害[がい]を　与[あた]える。",
         "ko": "담배는 건강에 해를 끼친다."
       }
     },
@@ -24,7 +24,7 @@
       "meaning_ko": "회원",
       "shinjitai_note": "회(会)와 원(員) 모두 일상적으로 자주 쓰이는 신자체입니다.",
       "example": {
-        "jp_ruby": "この　<span class=\"ruby\">店[みせ]</span>の　<span class=\"ruby\">会[かい]員[いん]</span>に　<span class=\"ruby\">登録[とうろく]</span>する。",
+        "jp_ruby": "この　店[みせ]の　会[かい]員[いん]に　登録[とうろく]する。",
         "ko": "이 가게의 회원으로 등록하다."
       }
     },
@@ -36,7 +36,7 @@
       "meaning_ko": "회화; 그림",
       "shinjitai_note": "그림 회(絵)는 전통 자체(繪)의 간략형인 신자체입니다.",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">美術館[びじゅつかん]</span>で　<span class=\"ruby\">美[うつく]</span>しい　<span class=\"ruby\">絵[かい]画[が]</span>を　<span class=\"ruby\">見[み]</span>た。",
+        "jp_ruby": "美術館[びじゅつかん]で　美[うつく]しい　絵[かい]画[が]を　見[み]た。",
         "ko": "미술관에서 아름다운 그림을 보았다."
       }
     },
@@ -48,7 +48,7 @@
       "meaning_ko": "해외",
       "shinjitai_note": "바다 해(海)와 바깥 외(外)로 구성된 기본 한자어입니다.",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">来週[らいしゅう]</span>から　<span class=\"ruby\">海[かい]外[がい]</span>へ　<span class=\"ruby\">出張[しゅっちょう]</span>に　<span class=\"ruby\">行[い]</span>きます。",
+        "jp_ruby": "来週[らいしゅう]から　海[かい]外[がい]へ　出張[しゅっちょう]に　行[い]きます。",
         "ko": "다음 주부터 해외로 출장을 갑니다."
       }
     },
@@ -60,7 +60,7 @@
       "meaning_ko": "회계; 계산; 계산대",
       "shinjitai_note": "모을 회(会)와 셈할 계(計)의 신자체 조합입니다.",
       "example": {
-        "jp_ruby": "お<span class=\"ruby\">勘定[かんじょう]</span>は　あちらの　<span class=\"ruby\">会[かい]計[けい]</span>で　おねがいします。",
+        "jp_ruby": "お勘定[かんじょう]は　あちらの　会[かい]計[けい]で　おねがいします。",
         "ko": "계산은 저쪽 회계(계산대)에서 부탁합니다."
       }
     },
@@ -72,7 +72,7 @@
       "meaning_ko": "해결",
       "shinjitai_note": "풀 해(解)와 터놓을 결(決)을 사용하는 신자체입니다.",
       "example": {
-        "jp_ruby": "この　<span class=\"ruby\">問題[もんだい]</span>は　<span class=\"ruby\">簡単[かんたん]</span>には　<span class=\"ruby\">解[かい]決[けつ]</span>しない。",
+        "jp_ruby": "この　問題[もんだい]は　簡単[かんたん]には　解[かい]決[けつ]しない。",
         "ko": "이 문제는 간단히 해결되지 않는다."
       }
     },
@@ -84,7 +84,7 @@
       "meaning_ko": "회합; 모임",
       "shinjitai_note": "모일 회(会)와 합할 합(合)의 신자체입니다.",
       "example": {
-        "jp_ruby": "今晩[こんばん]は　<span class=\"ruby\">会社[かいしゃ]</span>の　<span class=\"ruby\">会合[かいごう]</span>が　ある。",
+        "jp_ruby": "今晩[こんばん]は　会社[かいしゃ]の　会合[かいごう]が　ある。",
         "ko": "오늘 밤은 회사의 모임이 있다."
       }
     },
@@ -96,7 +96,7 @@
       "meaning_ko": "치우다; 보관하다; 다 해버리다",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "<span class=\"ruby\">使[つか]</span>い終[お]わったら、　<span class=\"ruby\">道具[どうぐ]</span>を　<span class=\"ruby\">箱[はこ]</span>に　しまう。",
+        "jp_ruby": "使[つか]い終[お]わったら、　道具[どうぐ]を　箱[はこ]に　しまう。",
         "ko": "사용이 끝나면 도구를 상자에 치운다(넣어둔다)."
       }
     },
@@ -108,7 +108,7 @@
       "meaning_ko": "이런!; 야단났네! (실수나 실패를 했을 때 내는 소리)",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "しまった！　<span class=\"ruby\">鍵[かぎ]</span>を　<span class=\"ruby\">部屋[へや]</span>に　<span class=\"ruby\">忘[わす]</span>れた。",
+        "jp_ruby": "しまった！　鍵[かぎ]を　部屋[へや]に　忘[わす]れた。",
         "ko": "이런! 열쇠를 방에 두고 왔다."
       }
     },
@@ -120,7 +120,7 @@
       "meaning_ko": "그럼; 그러면",
       "shinjitai_note": "",
       "example": {
-        "jp_ruby": "じゃあ、　<span class=\"ruby\">明後日[あさって]</span>の　<span class=\"ruby\">十時[じゅうじ]</span>に　<span class=\"ruby\">会[あ]</span>いましょう。",
+        "jp_ruby": "じゃあ、　明後日[あさって]の　十時[じゅうじ]に　会[あ]いましょう。",
         "ko": "그럼, 모레 10시에 만나요."
       }
     }
@@ -134,7 +134,7 @@
       "targetReading": "がい",
       "targetMeaning": "해; 해독; 피해",
       "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "たばこは　<span class=\"ruby\">健[けん]康[こう]</span>に <u>害</u> を　<span class=\"ruby\">与[あた]</span>える。",
+      "prompt_ruby": "たばこは　健[けん]康[こう]に <u>害</u> を　与[あた]える。",
       "translation_ko": "담배는 건강에 해를 끼친다.",
       "choices": [
         "かい",
@@ -159,7 +159,7 @@
       "targetReading": "かいいん",
       "targetMeaning": "회원",
       "instruction_ko": "다음 밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "この　<span class=\"ruby\">店[みせ]</span>の <u>会員</u> に　<span class=\"ruby\">登録[とうろく]</span>する。",
+      "prompt_ruby": "この　店[みせ]の <u>会員</u> に　登録[とうろく]する。",
       "translation_ko": "이 가게의 회원으로 등록하다.",
       "choices": [
         "かいいん",
@@ -184,13 +184,13 @@
       "targetReading": "かいが",
       "targetMeaning": "회화; 그림",
       "instruction_ko": "다음 밑줄 친 단어의 한자로 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "<span class=\"ruby\">美術館[びじゅつかん]</span>で　<span class=\"ruby\">美[うつく]</span>しい <u>かいが</u> を　<span class=\"ruby\">見[み]</span>た。",
+      "prompt_ruby": "美術館[びじゅつかん]で　美[うつく]しい <u>かいが</u> を　見[み]た。",
       "translation_ko": "미술관에서 아름다운 그림을 보았다.",
       "choices": [
-        "かいわ",
-        "かいが",
-        "かいごう",
-        "うみか"
+        "会話",
+        "絵画",
+        "会合",
+        "香り"
       ],
       "answer_index": 1,
       "explanation_ko": "그림을 뜻하는 단어는 '絵画'입니다.",
@@ -198,7 +198,7 @@
         "오답입니다. '会話'는 대화입니다.",
         "정답입니다. '絵画(かいが)'가 올바른 표기입니다.",
         "오답입니다. '会合'은 모임입니다.",
-        "오답입니다."
+        "오답입니다. 香り(かおり)는 다른 단어입니다."
       ]
     },
     {
@@ -209,21 +209,21 @@
       "targetReading": "かいがい",
       "targetMeaning": "해외",
       "instruction_ko": "다음 밑줄 친 단어의 한자로 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "<span class=\"ruby\">来週[らいしゅう]</span>から <u>かいがい</u> へ　<span class=\"ruby\">出張[しゅっちょう]</span>に　<span class=\"ruby\">行[い]</span>きます。",
+      "prompt_ruby": "来週[らいしゅう]から <u>かいがい</u> へ　出張[しゅっちょう]に　行[い]きます。",
       "translation_ko": "다음 주부터 해외로 출장을 갑니다.",
       "choices": [
-        "かいがい",
-        "うみかい",
-        "かいげ",
-        "えがい"
+        "海外",
+        "観客",
+        "評判",
+        "商人"
       ],
       "answer_index": 0,
       "explanation_ko": "해외를 뜻하는 올바른 한자는 '海外'입니다.",
       "choice_details_ko": [
         "정답입니다. '海外(かいがい)'가 올바른 표기입니다.",
-        "오답입니다.",
-        "오답입니다.",
-        "오답입니다."
+        "오답입니다. 観客(かんきゃく)는 다른 단어입니다.",
+        "오답입니다. 評判(ひょうばん)는 다른 단어입니다.",
+        "오답입니다. 商人(しょうにん)는 다른 단어입니다."
       ]
     },
     {
@@ -234,13 +234,13 @@
       "targetReading": "かいけい",
       "targetMeaning": "회계; 계산; 계산대",
       "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "お<span class=\"ruby\">勘定[かんじょう]</span>は　あちらの　（　<span class=\"ruby\">会[かい]計[けい]</span>　）　で　おねがいします。",
+      "prompt_ruby": "お勘定[かんじょう]は　あちらの　（　　）　で　おねがいします。",
       "translation_ko": "계산은 저쪽 회계(계산대)에서 부탁합니다.",
       "choices": [
-        "<span class=\"ruby\">会[かい]計[けい]</span>",
-        "<span class=\"ruby\">解[かい]決[けつ]</span>",
-        "<span class=\"ruby\">会[かい]合[ごう]</span>",
-        "<span class=\"ruby\">会[かい]員[いん]</span>"
+        "会[かい]計[けい]",
+        "解[かい]決[けつ]",
+        "会[かい]合[ごう]",
+        "会[かい]員[いん]"
       ],
       "answer_index": 0,
       "explanation_ko": "돈을 치르는 곳이나 계산을 뜻하는 단어는 '会計(かいけい)'입니다.",
@@ -259,13 +259,13 @@
       "targetReading": "かいけつ",
       "targetMeaning": "해결",
       "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 것을 고르세요.",
-      "prompt_ruby": "この　<span class=\"ruby\">問題[もんだい]</span>は　<span class=\"ruby\">簡単[かんたん]</span>には　（　<span class=\"ruby\">解[かい]決[けつ]</span>　）　しない。",
+      "prompt_ruby": "この　問題[もんだい]は　簡単[かんたん]には　（　　）　しない。",
       "translation_ko": "이 문제는 간단히 해결되지 않는다.",
       "choices": [
-        "<span class=\"ruby\">海[かい]外[がい]</span>",
-        "<span class=\"ruby\">会[かい]合[ごう]</span>",
-        "<span class=\"ruby\">解[かい]決[けつ]</span>",
-        "<span class=\"ruby\">会[かい]計[けい]</span>"
+        "海[かい]外[がい]",
+        "会[かい]合[ごう]",
+        "解[かい]決[けつ]",
+        "会[かい]計[けい]"
       ],
       "answer_index": 2,
       "explanation_ko": "문제가 풀려 매듭지어짐을 뜻할 때는 '解決(かいけつ)'를 사용합니다.",
@@ -284,13 +284,13 @@
       "targetReading": "かいごう",
       "targetMeaning": "회합; 모임",
       "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
-      "prompt_ruby": "今晩[こんばん]は　<span class=\"ruby\">会社[かいしゃ]</span>の <u>会[かい]合[ごう]</u> が　ある。",
+      "prompt_ruby": "今晩[こんばん]は　会社[かいしゃ]の <u>会[かい]合[ごう]</u> が　ある。",
       "translation_ko": "오늘 밤은 회사의 모임이 있다.",
       "choices": [
-        "<span class=\"ruby\">集[あつ]</span>まり",
-        "<span class=\"ruby\">買[か]</span>い<span class=\"ruby\">物[もの]</span>",
-        "<span class=\"ruby\">予[よ]約[やく]</span>",
-        "<span class=\"ruby\">連絡[れんらく]</span>"
+        "集[あつ]まり",
+        "買[か]い物[もの]",
+        "予[よ]約[やく]",
+        "連絡[れんらく]"
       ],
       "answer_index": 0,
       "explanation_ko": "会合(かいごう)는 여럿이 모이는 '集まり(모임)'와 유의어입니다.",
@@ -309,13 +309,13 @@
       "targetReading": "しまう",
       "targetMeaning": "치우다; 보관하다; 다 해버리다",
       "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
-      "prompt_ruby": "<span class=\"ruby\">使[つか]</span>い終[お]わったら、　<span class=\"ruby\">道具[どうぐ]</span>を　<span class=\"ruby\">箱[はこ]</span>に <u>しまう</u> 。",
+      "prompt_ruby": "使[つか]い終[お]わったら、　道具[どうぐ]を　箱[はこ]に <u>しまう</u> 。",
       "translation_ko": "사용이 끝나면 도구를 상자에 치운다(넣어둔다).",
       "choices": [
-        "<span class=\"ruby\">片[かた]</span>づける",
-        "<span class=\"ruby\">出[だ]</span>す",
-        "<span class=\"ruby\">捨[す]</span>てる",
-        "<span class=\"ruby\">壊[こ]</span>す"
+        "片[かた]づける",
+        "出[だ]す",
+        "捨[す]てる",
+        "壊[こ]す"
       ],
       "answer_index": 0,
       "explanation_ko": "여기서 'しまう'는 물건을 제자리에 넣거나 정리하는 의미이므로 '片づける'와 유의어입니다.",
@@ -337,10 +337,10 @@
       "prompt_ruby": "【 <u>しまった</u> 】",
       "translation_ko": "제시어가 바르게 사용된 예문을 고르세요.",
       "choices": [
-        "しまった！　<span class=\"ruby\">鍵[かぎ]</span>を　<span class=\"ruby\">部屋[へや]</span>に　<span class=\"ruby\">忘[わす]</span>れた。",
-        "お<span class=\"ruby\">腹[なか]</span>が　すいたので、　パンを　しまった。",
-        "あしたの　<span class=\"ruby\">試験[しけん]</span>の　ために　<span class=\"ruby\">本[ほん]</span>を　しまった。",
-        "<span class=\"ruby\">窓[まど]</span>を　きれいに　しまった。"
+        "しまった！　鍵[かぎ]を　部屋[へや]に　忘[わす]れた。",
+        "お腹[なか]が　すいたので、　パンを　しまった。",
+        "あしたの　試験[しけん]の　ために　本[ほん]を　しまった。",
+        "窓[まど]を　きれいに　しまった。"
       ],
       "answer_index": 0,
       "explanation_ko": "'しまった'는 실수나 실패를 깨달았을 때 내는 감탄사로 첫 번째 문장에서 올바르게 쓰였습니다.",
@@ -362,10 +362,10 @@
       "prompt_ruby": "【 <u>じゃあ</u> 】",
       "translation_ko": "제시어가 바르게 사용된 예문을 고르세요.",
       "choices": [
-        "じゃあ、　<span class=\"ruby\">明後日[あさって]</span>の　<span class=\"ruby\">十時[じゅうじ]</span>に　<span class=\"ruby\">会[あ]</span>いましょう。",
-        "この　<span class=\"ruby\">服[ふく]</span>は　じゃあ　ありません。",
+        "じゃあ、　明後日[あさって]の　十時[じゅうじ]に　会[あ]いましょう。",
+        "この　服[ふく]は　じゃあ　ありません。",
         "かばんの　なかに　じゃあが　はいっています。",
-        "あしたは　じゃあ　<span class=\"ruby\">学校[がっこう]</span>を　<span class=\"ruby\">休[やす]</span>みます。"
+        "あしたは　じゃあ　学校[がっこう]を　休[やす]みます。"
       ],
       "answer_index": 0,
       "explanation_ko": "'じゃあ'는 화제를 전환하거나 상대방의 말에 이어 대화를 매듭지을 때 쓰는 접속 표현입니다.",

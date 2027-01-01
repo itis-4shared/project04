@@ -465,9 +465,9 @@ ${specLines.join('\n')}
    - \`example.jp_ruby\`, \`prompt_ruby\`, \`choices\`에는 **한글(가~힣, ㄱ~ㅎ)을 단 1글자도 넣지 마세요**. (중국어 간체자 혼입 금지! 한국어는 \`ko\`, \`meaning_ko\`, \`shinjitai_note\`, \`instruction_ko\`, \`translation_ko\`, \`explanation_ko\`, \`choice_details_ko\`에만 작성)
    - 모든 문항의 4개 \`choices\`는 **반드시 서로 다른 4개의 값**이어야 합니다(중복 보기 절대 금지!).
    - \`kanji_reading\`: \`prompt_ruby\`의 \`<u>한자</u>\` 안에 후리가나 금지. \`choices\` 4개는 **100% 순수 히라가나만 사용**하세요(예: \`おんなの人\`처럼 한자를 절대 섞지 말고 \`おんなのひと\`로 작성).
-   - \`kanji_writing\`: \`prompt_ruby\`의 \`<u>순수히라가나</u>\` 사용. \`choices\`는 서로 다른 한자 4개(후리가나 없음).
-   - \`context_usage\`: \`（　　）\` 빈칸 문맥 규정. \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
-   - \`synonym\`: \`<u>...</u>\` 유의어/바꿔쓰기. \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
+   - \`kanji_writing\`: \`prompt_ruby\`의 \`<u>순수히라가나</u>\` 사용. \`choices\` 4개는 **반드시 한자가 포함된 서로 다른 4개 단어**(후리가나 금지, 히라가나 보기 절대 금지!, 정답 보기는 반드시 \`targetWord\`와 정확히 일치 — 예: \`targetWord="愛情"\` → \`choices=["友情","愛情","表情","感情"]\`).
+   - \`context_usage\`: 반드시 정답 단어를 비워 둔 빈칸 \`（　　）\`만 넣으세요(밑줄로 정답 노출 금지!). HTML 태그는 \`<u>\`만 허용(\`<span class="ruby">\` 금지). \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
+   - \`synonym\`: 반드시 \`<u>...</u>\` 밑줄로 대상 표현을 표시하세요. \`prompt_ruby\`와 \`choices\` 모두 한자에 후리가나 필수.
    - \`grammar_usage\`: \`【 <u>...</u> 】\` 제시어가 바르게 쓰인 예문 선택. \`choices\` 내 모든 한자에 후리가나 필수.
 4. **10문항 풀 규칙**:
    - 정확히 10문항(\`id\`: 1~10).

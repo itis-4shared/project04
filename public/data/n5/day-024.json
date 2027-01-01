@@ -187,10 +187,10 @@
       "prompt_ruby": "へやの中[なか]が <u>くらい</u> です。",
       "translation_ko": "방 안이 어둡습니다.",
       "choices": [
-        "くろい",
-        "くらい",
-        "しろい",
-        "あかい"
+        "黒い",
+        "暗い",
+        "白い",
+        "赤い"
       ],
       "answer_index": 1,
       "explanation_ko": "'어둡다'를 뜻하는 くらい의 한자는 暗い입니다.",
@@ -212,10 +212,10 @@
       "prompt_ruby": "あした学校[がっこう]へ <u>くる</u> 人[ひと]。",
       "translation_ko": "내일 학교에 오는 사람.",
       "choices": [
-        "かえる",
-        "くる",
-        "いく",
-        "みる"
+        "帰る",
+        "来る",
+        "行く",
+        "見る"
       ],
       "answer_index": 1,
       "explanation_ko": "'오다'를 뜻하는 くる의 한자는 来る입니다.",
@@ -234,7 +234,7 @@
       "targetReading": "くるま",
       "targetMeaning": "자동차, 차",
       "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
-      "prompt_ruby": "道[みち]に <u>車[くるま]</u> が たくさん あります。",
+      "prompt_ruby": "道[みち]に （　　） が たくさん あります。",
       "translation_ko": "길에 자동차가 많이 있습니다.",
       "choices": [
         "<u>車[くるま]</u>",
@@ -259,7 +259,7 @@
       "targetReading": "くろ",
       "targetMeaning": "검은색, 검정",
       "instruction_ko": "문맥상 빈칸에 들어가기에 가장 알맞은 단어를 고르세요.",
-      "prompt_ruby": "このかばんのいろは <u>黒[くろ]</u> です。",
+      "prompt_ruby": "このかばんのいろは （　　） です。",
       "translation_ko": "이 가방의 색은 검은색입니다.",
       "choices": [
         "<u>黒[くろ]</u>",
