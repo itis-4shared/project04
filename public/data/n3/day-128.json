@@ -1,0 +1,380 @@
+{
+  "day": 128,
+  "date": "2027-01-02",
+  "title": "JLPT N3 Day 128 복습 퀴즈",
+  "theme": "생활과 일상 어휘",
+  "words": [
+    {
+      "id": "day128-w01",
+      "kanji": "入場",
+      "ruby": "入[にゅう]場[じょう]",
+      "reading": "にゅうじょう",
+      "meaning_ko": "입장",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "チケットを持[も]って入[にゅう]場[じょう]してください。",
+        "ko": "표를 가지고 입장해 주세요."
+      }
+    },
+    {
+      "id": "day128-w02",
+      "kanji": "人気",
+      "ruby": "人[にん]気[き]",
+      "reading": "にんき",
+      "meaning_ko": "인기",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "このアニメは子供[こども]たちにとても人気[にんき]がある。",
+        "ko": "이 애니메이션은 아이들에게 아주 인기가 있다."
+      }
+    },
+    {
+      "id": "day128-w03",
+      "kanji": "人間",
+      "ruby": "人[にん]間[げん]",
+      "reading": "にんげん",
+      "meaning_ko": "인간, 사람",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "人間[にんげん]は誰[だれ]でも失敗[しっぱい]をすることがある。",
+        "ko": "인간은 누구나 실수를 할 때가 있다."
+      }
+    },
+    {
+      "id": "day128-w04",
+      "kanji": "抜く",
+      "ruby": "抜[ぬ]く",
+      "reading": "ぬく",
+      "meaning_ko": "빼내다, 뽑다, 제치다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "庭[にわ]の雑草[ざっそう]を根[ね]から抜[ぬ]いた。",
+        "ko": "정원의 잡초를 뿌리째 뽑았다."
+      }
+    },
+    {
+      "id": "day128-w05",
+      "kanji": "抜ける",
+      "ruby": "抜[ぬ]ける",
+      "reading": "ぬける",
+      "meaning_ko": "빠지다, 누락되다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "髪[かみ]の毛[け]が抜[ぬ]ける。",
+        "ko": "머리카락이 빠지다."
+      }
+    },
+    {
+      "id": "day128-w06",
+      "kanji": "布",
+      "ruby": "布[ぬの]",
+      "reading": "ぬの",
+      "meaning_ko": "천, 직물",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "この布[ぬの]は手触[てざわ]りがとてもいい。",
+        "ko": "이 천은 감촉이 아주 좋다."
+      }
+    },
+    {
+      "id": "day128-w07",
+      "kanji": "根",
+      "ruby": "根[ね]",
+      "reading": "ね",
+      "meaning_ko": "뿌리",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "木[き]の根[ね]が地[ち]面[めん]から出[で]ている。",
+        "ko": "나무뿌리가 땅에서 나와 있다."
+      }
+    },
+    {
+      "id": "day128-w08",
+      "kanji": "願い",
+      "ruby": "願[ねが]い",
+      "reading": "ねがい",
+      "meaning_ko": "소원, 부탁",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "私[わたし]の願[ねが]いは世界平和[せかいへいわ]だ。",
+        "ko": "나의 소원은 세계 평화다."
+      }
+    },
+    {
+      "id": "day128-w09",
+      "kanji": "願う",
+      "ruby": "願[ねが]う",
+      "reading": "ねがう",
+      "meaning_ko": "원하다, 부탁하다",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "成功[せいこう]を心[こころ]から願[ねが]っている。",
+        "ko": "성공을 진심으로 바라고 있다."
+      }
+    },
+    {
+      "id": "day128-w10",
+      "kanji": "鼠",
+      "ruby": "鼠[ねずみ]",
+      "reading": "ねずみ",
+      "meaning_ko": "쥐",
+      "shinjitai_note": "일본 신자체와 한국 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "台所[だいどころ]で鼠[ねずみ]が走[はし]っているのを見[み]た。",
+        "ko": "부엌에서 쥐가 달리고 있는 것을 보았다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day128-w01",
+      "targetWord": "入場",
+      "targetReading": "にゅうじょう",
+      "targetMeaning": "입장",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "美術館[びじゅつかん]の<u>入場</u>時間[じかん]を確認[かくにん]する。",
+      "translation_ko": "미술관의 입장 시간을 확인한다.",
+      "choices": [
+        "にょうじょう",
+        "にゅうじょう",
+        "にんじょう",
+        "ねゅうじょう"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「入場」은 [にゅうじょう]로 읽습니다.",
+      "choice_details_ko": [
+        "오답입니다.",
+        "정답입니다. にゅうじょう",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day128-w02",
+      "targetWord": "人気",
+      "targetReading": "にんき",
+      "targetMeaning": "인기",
+      "instruction_ko": "밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "彼女[かのじょ]はクラスで一番[いちばん]<u>人気</u>がある。",
+      "translation_ko": "그녀는 반에서 가장 인기가 있다.",
+      "choices": [
+        "じんき",
+        "にんき",
+        "にんぎ",
+        "じんぎ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「人気」는 [にんき]로 읽습니다.",
+      "choice_details_ko": [
+        "오답입니다.",
+        "정답입니다. にんき",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day128-w03",
+      "targetWord": "人間",
+      "targetReading": "にんげん",
+      "targetMeaning": "인간, 사람",
+      "instruction_ko": "괄호 안에 들어갈 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "<u>にんげん</u>の心[こころ]は複雑[ふくざつ]だ。",
+      "translation_ko": "인간의 마음은 복잡하다.",
+      "choices": [
+        "注文",
+        "人間",
+        "提出",
+        "神経"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「人間」은 [にんげん]으로 씁니다.",
+      "choice_details_ko": [
+        "오답입니다. 注文(ちゅうもん)는 다른 단어입니다.",
+        "정답입니다. 人間",
+        "오답입니다. 提出(ていしゅつ)는 다른 단어입니다.",
+        "오답입니다. 神経(しんけい)는 다른 단어입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day128-w04",
+      "targetWord": "抜く",
+      "targetReading": "ぬく",
+      "targetMeaning": "빼내다, 뽑다, 제치다",
+      "instruction_ko": "괄호 안에 들어갈 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "最後[さいご]の直線[ちょくせん]で前[まえ]の走者[そうしゃ]を<u>ぬく</u>。",
+      "translation_ko": "마지막 직선 코스에서 앞 주자를 제치다.",
+      "choices": [
+        "数字",
+        "女優",
+        "抜く",
+        "払く"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "「抜く」는 [ぬく]로 씁니다.",
+      "choice_details_ko": [
+        "오답입니다. 数字(すうじ)는 다른 단어입니다.",
+        "오답입니다. 女優(じょゆう)는 다른 단어입니다.",
+        "정답입니다. 抜く",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day128-w05",
+      "targetWord": "抜ける",
+      "targetReading": "ぬける",
+      "targetMeaning": "빠지다, 누락되다",
+      "instruction_ko": "문맥상 빈칸에 알맞은 단어를 고르세요.",
+      "prompt_ruby": "書類[しょるい]の大切[たいせつ]な部分[ぶぶん]が（　　）いる。",
+      "translation_ko": "서류의 중요한 부분이 빠져 있다.",
+      "choices": [
+        "抜[ぬ]けて",
+        "願[ねが]って",
+        "入[にゅう]場[じょう]して",
+        "抜[ぬ]いて"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "서류 등에서 빠지거나 누락된 상태를 나타낼 때는 「抜ける」를 사용합니다.",
+      "choice_details_ko": [
+        "정답입니다. 抜けて",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day128-w06",
+      "targetWord": "布",
+      "targetReading": "ぬの",
+      "targetMeaning": "천, 직물",
+      "instruction_ko": "문맥상 빈칸에 알맞은 단어를 고르세요.",
+      "prompt_ruby": "汚[よご]れたテーブルを（　　）で拭[ふ]いた。",
+      "translation_ko": "더러워진 테이블을 천으로 닦았다.",
+      "choices": [
+        "根[ね]",
+        "布[ぬの]",
+        "鼠[ねずみ]",
+        "人間[にんげん]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "닦는 용도로 사용하는 것은 '천'을 뜻하는 「布」가 알맞습니다.",
+      "choice_details_ko": [
+        "오답입니다.",
+        "정답입니다. 布[ぬの]",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day128-w07",
+      "targetWord": "根",
+      "targetReading": "ね",
+      "targetMeaning": "뿌리",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "植物[しょくぶつ]の<u>根[ね]</u>の部分[ぶぶん]に水[みず]をやる。",
+      "translation_ko": "식물의 뿌리 부분에 물을 준다.",
+      "choices": [
+        "布[ぬの]",
+        "土台[どだい]",
+        "願[ねが]い",
+        "人気[にんき]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「根」는 식물의 뿌리를 의미하며 의미상 사물의 기초나 토대를 뜻하는 「土台」와 유사한 문맥적 성격을 지닙니다.",
+      "choice_details_ko": [
+        "오답입니다.",
+        "정답입니다. 土台[どだい]",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day128-w08",
+      "targetWord": "願い",
+      "targetReading": "ねがい",
+      "targetMeaning": "소원, 부탁",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 비슷한 것을 고르세요.",
+      "prompt_ruby": "神[かみ]さまに<u>願[ねが]い</u>をする。",
+      "translation_ko": "신에게 소원을 빈다.",
+      "choices": [
+        "希望[きぼう]",
+        "人間[にんげん]",
+        "入場[にゅうじょう]",
+        "人気[にんき]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「願い」는 소원이나 바람을 뜻하므로 「希望」와 동의어 관계입니다.",
+      "choice_details_ko": [
+        "정답입니다. 希望[きぼう]",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day128-w09",
+      "targetWord": "願う",
+      "targetReading": "ねがう",
+      "targetMeaning": "원하다, 부탁하다",
+      "instruction_ko": "제시된 단어가 가장 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>願[ねが]う</u> 】",
+      "translation_ko": "원하다, 부탁하다",
+      "choices": [
+        "皆[みな]の幸福[こうふく]を心[こころ]から願[ねが]っている。",
+        "庭[にわ]の木[き]の根[ね]を願[ねが]う。",
+        "テーブルの上[うえ]の布[ぬの]を願[ねが]う。",
+        "美術館[びじゅつかん]を願[ねが]う。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "행복 등을 마음으로 바란다는 의미로 「願う」가 올바르게 사용되었습니다.",
+      "choice_details_ko": [
+        "정답입니다. 皆[みな]の幸福[こうふく]を心[こころ]から願[ねが]っている。",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day128-w10",
+      "targetWord": "鼠",
+      "targetReading": "ねずみ",
+      "targetMeaning": "쥐",
+      "instruction_ko": "제시된 단어가 가장 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "【 <u>鼠[ねずみ]</u> 】",
+      "translation_ko": "쥐",
+      "choices": [
+        "倉庫[そうこ]の荷物[にもつ]を鼠[ねずみ]にかじられてしまった。",
+        "彼女[かのじょ]の願[ねが]いは鼠[ねずみ]だ。",
+        "切符[きっぷ]を買[か]って鼠[ねずみ]する。",
+        "洋服[ようふく]の鼠[ねずみ]を抜[ぬ]く。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "창고의 짐을 쥐가 갉아먹었다는 표현으로 「鼠」가 올바르게 사용되었습니다.",
+      "choice_details_ko": [
+        "정답입니다. 倉庫[そうこ]の荷物[にもつ]を鼠[ねずみ]にかじられてしまった。",
+        "오답입니다.",
+        "오답입니다.",
+        "오답입니다."
+      ]
+    }
+  ]
+}
