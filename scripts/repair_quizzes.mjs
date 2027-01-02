@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { autoAnnotateJapanese } from './auto_furigana.mjs';
 import { validateDayData } from './generate_daily.mjs';
 
@@ -10,6 +11,7 @@ const KANJI_DICT_PATH = path.join(PUBLIC_DATA_DIR, 'kanji-dict.json');
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 
 const HAS_KANJI_RE = /[\u4E00-\u9FFF\u3400-\u4DBF]/;
+const KANJI_DETAIL_CHAR_RE = /[\u4E00-\u9FFF\u3400-\u4DBF]/g;
 const PURE_HIRAGANA_RE = /^[\u3041-\u3096ー]+$/;
 const KANJI_WORD_IN_DETAIL_RE =
   /([\u4E00-\u9FFF\u3400-\u4DBF々ヶ][\u4E00-\u9FFF\u3400-\u4DBF々ヶ\u3041-\u3096]*)/;
@@ -40,7 +42,7 @@ async function readJson(p, fallback = null) {
   }
 }
 
-async function buildVocabMaps() {
+export async function buildVocabMaps() {
   const byReading = new Map(); // reading -> [{ kanji, level, reading }]
   const byLevel = {}; // level -> [{ kanji, reading }]
 
@@ -84,7 +86,6 @@ function pickFallbackDistractor(level, targetWord, usedSet, byLevel) {
   const pool = byLevel[level] ?? [];
   const targetLen = targetWord.length;
 
-  // Deterministic pseudo-hash based on targetWord + usedSet size so output is stable
   let hash = 0;
   for (let i = 0; i < targetWord.length; i++) {
     hash = (hash * 31 + targetWord.charCodeAt(i)) >>> 0;
@@ -97,10 +98,12 @@ function pickFallbackDistractor(level, targetWord, usedSet, byLevel) {
       !w.kanji.includes('[') &&
       HAS_KANJI_RE.test(w.kanji)
   );
-  const candidates = sameLen.length > 0 ? sameLen : pool.filter((w) => !usedSet.has(w.kanji) && HAS_KANJI_RE.test(w.kanji));
+  const candidates =
+    sameLen.length > 0
+      ? sameLen
+      : pool.filter((w) => !usedSet.has(w.kanji) && HAS_KANJI_RE.test(w.kanji));
   if (candidates.length === 0) return null;
-  const picked = candidates[(hash + usedSet.size * 7) % candidates.length];
-  return picked;
+  return candidates[(hash + usedSet.size * 7) % candidates.length];
 }
 
 function extractKanjiFromDetail(detail, targetWord, usedSet) {
@@ -108,12 +111,7 @@ function extractKanjiFromDetail(detail, targetWord, usedSet) {
   const matches = detail.match(new RegExp(KANJI_WORD_IN_DETAIL_RE.source, 'g')) ?? [];
   for (const cand of matches) {
     const clean = cand.replace(/[はがをにでとのやもへ]+$/, '');
-    if (
-      clean &&
-      HAS_KANJI_RE.test(clean) &&
-      clean !== targetWord &&
-      !usedSet.has(clean)
-    ) {
+    if (clean && HAS_KANJI_RE.test(clean) && clean !== targetWord && !usedSet.has(clean)) {
       return clean;
     }
   }
@@ -122,15 +120,12 @@ function extractKanjiFromDetail(detail, targetWord, usedSet) {
 
 function repairContextBlank(prompt, refWord) {
   let p = prompt;
-  // 1. （ <u>...</u> ） or （ ... ） wrapping answer/blank
   p = p.replace(/[（(][\s　]*<u>[\s\S]*?<\/u>[\s　]*[)）]/g, '（　　）');
   if (EMPTY_BLANK_RE.test(p)) return p;
 
-  // 2. [<u>...</u>[...]] or [target]
   p = p.replace(/\[[\s　]*<u>[\s\S]*?<\/u>(?:\[[^\[\]]*\])?[\s　]*\]/g, '（　　）');
   if (EMPTY_BLANK_RE.test(p)) return p;
 
-  // 3. Plain （ word ） containing targetWord
   if (refWord) {
     const reParen = new RegExp(`[（(][^（）()]*${escapeRegExp(refWord.kanji)}[^（）()]*[)）]`);
     if (reParen.test(p)) {
@@ -144,23 +139,23 @@ function repairContextBlank(prompt, refWord) {
     }
   }
 
-  // 4. Bare [target] brackets (not furigana brackets attached to a kanji)
   p = p.replace(/(^|[^一-龥々ヶ〆〇])\[([^\[\]]+)\]/g, (m, pre, inner) => {
     const plain = stripRubyAndTags(inner);
-    if (refWord && (plain.includes(refWord.kanji) || plain === refWord.reading || inner.includes('['))) {
+    if (
+      refWord &&
+      (plain.includes(refWord.kanji) || plain === refWord.reading || inner.includes('['))
+    ) {
       return `${pre}（　　）`;
     }
     return m;
   });
   if (EMPTY_BLANK_RE.test(p)) return p;
 
-  // 5. <u>...</u> wrapping target word or okurigana part
   if (refWord && /<u>[\s\S]*?<\/u>/.test(p)) {
     p = p.replace(/([\u4E00-\u9FFF\u3400-\u4DBF々ヶ\u3041-\u3096]*)<u>[\s\S]*?<\/u>/, '（　　）');
     if (EMPTY_BLANK_RE.test(p)) return p;
   }
 
-  // 6. Direct occurrence of refWord.ruby or refWord.kanji
   if (refWord) {
     if (p.includes(refWord.ruby)) {
       p = p.replace(refWord.ruby, '（　　）');
@@ -172,10 +167,9 @@ function repairContextBlank(prompt, refWord) {
 }
 
 function repairSynonymUnderline(prompt, refWord) {
-  let p = prompt;
+  const p = prompt;
   if (/<u>[\s\S]*?<\/u>/.test(p)) return p;
 
-  // Bracketed target like [タイプライター]
   const bracketed = p.match(/(^|[^一-龥々ヶ〆〇])\[([^\[\]]+)\]/);
   if (bracketed) {
     return p.replace(bracketed[0], `${bracketed[1]}<u>${bracketed[2]}</u>`);
@@ -187,12 +181,213 @@ function repairSynonymUnderline(prompt, refWord) {
     if (p.includes(refWord.reading)) return p.replace(refWord.reading, `<u>${refWord.reading}</u>`);
   }
 
-  // Fallback: underline first space-delimited phrase or leading segment
   const spaceIdx = p.indexOf(' ');
   if (spaceIdx > 0) {
     return `<u>${p.slice(0, spaceIdx)}</u>${p.slice(spaceIdx)}`;
   }
   return `<u>${p.replace(/[。.]$/, '')}</u>${p.endsWith('。') ? '。' : ''}`;
+}
+
+function synthesizeShinjitaiNote(wordKanji, kanjiDict) {
+  if (!kanjiDict || typeof kanjiDict !== 'object') return '';
+  const chars = Array.from(new Set(String(wordKanji ?? '').match(KANJI_DETAIL_CHAR_RE) ?? []));
+  if (chars.length === 0) return '';
+  const parts = [];
+  for (const ch of chars) {
+    const info = kanjiDict[ch];
+    if (info?.hun_eum && info?.formation) {
+      parts.push(`${ch}(${info.hun_eum}·${info.formation})`);
+    }
+  }
+  if (parts.length === 0) return '';
+  return `${parts.join(', ')} 한자로 구성된 어휘입니다.`;
+}
+
+/**
+ * Deterministically repairs common LLM formatting defects in-place:
+ * - stray HTML tags (keeps only <u> / </u>)
+ * - empty shinjitai_note for Kanji words (synthesized from shared kanjiDict)
+ * - kanji_writing choices lacking Kanji, containing ruby, duplicated, or mismatched answer
+ * - context_usage missing an empty blank （　　）
+ * - synonym missing <u>...</u> underline
+ */
+export async function repairDayQuizzesInPlace(
+  dayData,
+  { level, byReading, byLevel, kanjiDict = null }
+) {
+  const report = {
+    modified: false,
+    strayTagsRemoved: 0,
+    shinjitaiNoteFilled: 0,
+    kanjiWritingFixed: 0,
+    kanjiWritingChoicesReplaced: 0,
+    kanjiWritingFromDetail: 0,
+    kanjiWritingFromDict: 0,
+    kanjiWritingFromPool: 0,
+    contextBlankFixed: 0,
+    synonymUnderlineFixed: 0,
+  };
+
+  if (!dayData || typeof dayData !== 'object') return report;
+
+  const wordById = new Map((dayData.words ?? []).map((w) => [w.id, w]));
+
+  for (const w of dayData.words ?? []) {
+    if (!w || typeof w !== 'object') continue;
+    if (w?.example?.jp_ruby && STRAY_TAG_RE.test(w.example.jp_ruby)) {
+      w.example.jp_ruby = stripStrayTags(w.example.jp_ruby);
+      report.strayTagsRemoved += 1;
+      report.modified = true;
+    }
+    if (
+      typeof w.kanji === 'string' &&
+      HAS_KANJI_RE.test(w.kanji) &&
+      (!w.shinjitai_note || !String(w.shinjitai_note).trim()) &&
+      kanjiDict
+    ) {
+      const synth = synthesizeShinjitaiNote(w.kanji, kanjiDict);
+      if (synth) {
+        w.shinjitai_note = synth;
+        report.shinjitaiNoteFilled += 1;
+        report.modified = true;
+      }
+    }
+  }
+
+  for (const q of dayData.quizzes ?? []) {
+    if (!q || typeof q !== 'object') continue;
+    const refWord = wordById.get(q.word_id);
+
+    if (typeof q.prompt_ruby === 'string' && STRAY_TAG_RE.test(q.prompt_ruby)) {
+      q.prompt_ruby = stripStrayTags(q.prompt_ruby);
+      report.strayTagsRemoved += 1;
+      report.modified = true;
+    }
+    if (Array.isArray(q.choices)) {
+      q.choices = q.choices.map((c) => {
+        if (typeof c === 'string' && STRAY_TAG_RE.test(c)) {
+          report.strayTagsRemoved += 1;
+          report.modified = true;
+          return stripStrayTags(c);
+        }
+        return c;
+      });
+    }
+
+    // 1. Repair kanji_writing choices (must ALL contain Kanji, no ruby, answer === targetWord)
+    if (
+      q.type === 'kanji_writing' &&
+      refWord &&
+      Array.isArray(q.choices) &&
+      q.choices.length === 4 &&
+      Number.isInteger(q.answer_index) &&
+      q.answer_index >= 0 &&
+      q.answer_index <= 3
+    ) {
+      const needsFix =
+        q.choices[q.answer_index] !== refWord.kanji ||
+        q.choices.some(
+          (c) =>
+            typeof c !== 'string' ||
+            !HAS_KANJI_RE.test(c) ||
+            c.includes('[') ||
+            c.includes(']')
+        ) ||
+        new Set(q.choices).size !== 4;
+
+      if (needsFix) {
+        report.kanjiWritingFixed += 1;
+        report.modified = true;
+        const nextChoices = [...q.choices];
+        const nextDetails = Array.isArray(q.choice_details_ko)
+          ? [...q.choice_details_ko]
+          : ['', '', '', ''];
+
+        nextChoices[q.answer_index] = refWord.kanji;
+        const used = new Set([refWord.kanji]);
+
+        for (let i = 0; i < 4; i++) {
+          if (i === q.answer_index) continue;
+          const clean = stripRubyAndTags(nextChoices[i]).trim();
+          if (HAS_KANJI_RE.test(clean) && !used.has(clean)) {
+            nextChoices[i] = clean;
+            used.add(clean);
+          } else {
+            nextChoices[i] = '';
+          }
+        }
+
+        for (let i = 0; i < 4; i++) {
+          if (i === q.answer_index || nextChoices[i]) continue;
+          report.kanjiWritingChoicesReplaced += 1;
+          const origReading = String(q.choices[i] ?? '').trim();
+
+          const fromDetail = extractKanjiFromDetail(nextDetails[i], refWord.kanji, used);
+          if (fromDetail) {
+            nextChoices[i] = fromDetail;
+            used.add(fromDetail);
+            report.kanjiWritingFromDetail += 1;
+            continue;
+          }
+
+          const dictMatches = PURE_HIRAGANA_RE.test(origReading)
+            ? (byReading.get(origReading) ?? []).filter((m) => !used.has(m.kanji))
+            : [];
+          if (dictMatches.length > 0) {
+            const sameLevel = dictMatches.find((m) => m.level === level) ?? dictMatches[0];
+            nextChoices[i] = sameLevel.kanji;
+            used.add(sameLevel.kanji);
+            if (!nextDetails[i] || nextDetails[i].trim() === '오답입니다.') {
+              nextDetails[i] = `오답입니다. ${sameLevel.kanji}(${sameLevel.reading})는 다른 단어입니다.`;
+            }
+            report.kanjiWritingFromDict += 1;
+            continue;
+          }
+
+          const fallback = pickFallbackDistractor(level, refWord.kanji, used, byLevel);
+          if (fallback) {
+            nextChoices[i] = fallback.kanji;
+            used.add(fallback.kanji);
+            nextDetails[i] = `오답입니다. ${fallback.kanji}(${fallback.reading})는 다른 단어입니다.`;
+            report.kanjiWritingFromPool += 1;
+          }
+        }
+
+        q.choices = nextChoices;
+        q.choice_details_ko = nextDetails;
+      }
+    }
+
+    // 2. Repair context_usage missing blank
+    if (
+      q.type === 'context_usage' &&
+      typeof q.prompt_ruby === 'string' &&
+      !EMPTY_BLANK_RE.test(q.prompt_ruby)
+    ) {
+      const repaired = repairContextBlank(q.prompt_ruby, refWord);
+      if (repaired !== q.prompt_ruby) {
+        q.prompt_ruby = await autoAnnotateJapanese(repaired, { protectUnderline: false });
+        report.contextBlankFixed += 1;
+        report.modified = true;
+      }
+    }
+
+    // 3. Repair synonym missing <u>...</u>
+    if (
+      q.type === 'synonym' &&
+      typeof q.prompt_ruby === 'string' &&
+      !/<u>[\s\S]*?<\/u>/.test(q.prompt_ruby)
+    ) {
+      const repaired = repairSynonymUnderline(q.prompt_ruby, refWord);
+      if (repaired !== q.prompt_ruby) {
+        q.prompt_ruby = await autoAnnotateJapanese(repaired, { protectUnderline: false });
+        report.synonymUnderlineFixed += 1;
+        report.modified = true;
+      }
+    }
+  }
+
+  return report;
 }
 
 async function main() {
@@ -203,6 +398,7 @@ async function main() {
     filesScanned: 0,
     filesModified: 0,
     strayTagsRemoved: 0,
+    shinjitaiNoteFilled: 0,
     kanjiWritingFixed: 0,
     kanjiWritingChoicesReplaced: 0,
     kanjiWritingFromDetail: 0,
@@ -231,139 +427,27 @@ async function main() {
       const dayData = await readJson(fullPath);
       if (!dayData) continue;
 
-      let modified = false;
-      const wordById = new Map((dayData.words ?? []).map((w) => [w.id, w]));
+      const report = await repairDayQuizzesInPlace(dayData, {
+        level,
+        byReading,
+        byLevel,
+        kanjiDict,
+      });
 
-      // Clean stray HTML tags in word examples
-      for (const w of dayData.words ?? []) {
-        if (w?.example?.jp_ruby && STRAY_TAG_RE.test(w.example.jp_ruby)) {
-          w.example.jp_ruby = stripStrayTags(w.example.jp_ruby);
-          stats.strayTagsRemoved += 1;
-          modified = true;
-        }
-      }
-
-      for (const q of dayData.quizzes ?? []) {
-        const refWord = wordById.get(q.word_id);
-
-        if (typeof q.prompt_ruby === 'string' && STRAY_TAG_RE.test(q.prompt_ruby)) {
-          q.prompt_ruby = stripStrayTags(q.prompt_ruby);
-          stats.strayTagsRemoved += 1;
-          modified = true;
-        }
-        if (Array.isArray(q.choices)) {
-          q.choices = q.choices.map((c) => {
-            if (typeof c === 'string' && STRAY_TAG_RE.test(c)) {
-              stats.strayTagsRemoved += 1;
-              modified = true;
-              return stripStrayTags(c);
-            }
-            return c;
-          });
-        }
-
-        // 1. Repair kanji_writing choices (must ALL contain Kanji, no ruby, answer === targetWord)
-        if (q.type === 'kanji_writing' && refWord && Array.isArray(q.choices) && q.choices.length === 4) {
-          const needsFix =
-            q.choices[q.answer_index] !== refWord.kanji ||
-            q.choices.some((c) => !HAS_KANJI_RE.test(c) || c.includes('[') || c.includes(']')) ||
-            new Set(q.choices).size !== 4;
-
-          if (needsFix) {
-            stats.kanjiWritingFixed += 1;
-            modified = true;
-            const nextChoices = [...q.choices];
-            const nextDetails = Array.isArray(q.choice_details_ko)
-              ? [...q.choice_details_ko]
-              : ['', '', '', ''];
-
-            nextChoices[q.answer_index] = refWord.kanji;
-            const used = new Set([refWord.kanji]);
-
-            // Keep any already-valid unique Kanji distractors first
-            for (let i = 0; i < 4; i++) {
-              if (i === q.answer_index) continue;
-              const clean = stripRubyAndTags(nextChoices[i]).trim();
-              if (HAS_KANJI_RE.test(clean) && !used.has(clean)) {
-                nextChoices[i] = clean;
-                used.add(clean);
-              } else {
-                nextChoices[i] = '';
-              }
-            }
-
-            // Fill missing distractors
-            for (let i = 0; i < 4; i++) {
-              if (i === q.answer_index || nextChoices[i]) continue;
-              stats.kanjiWritingChoicesReplaced += 1;
-              const origReading = String(q.choices[i] ?? '').trim();
-
-              // Strategy A: extract intended Kanji word from choice_details_ko[i]
-              const fromDetail = extractKanjiFromDetail(nextDetails[i], refWord.kanji, used);
-              if (fromDetail) {
-                nextChoices[i] = fromDetail;
-                used.add(fromDetail);
-                stats.kanjiWritingFromDetail += 1;
-                continue;
-              }
-
-              // Strategy B: lookup hiragana reading in master-vocab / existing days dictionary
-              const dictMatches = PURE_HIRAGANA_RE.test(origReading)
-                ? (byReading.get(origReading) ?? []).filter((m) => !used.has(m.kanji))
-                : [];
-              if (dictMatches.length > 0) {
-                const sameLevel = dictMatches.find((m) => m.level === level) ?? dictMatches[0];
-                nextChoices[i] = sameLevel.kanji;
-                used.add(sameLevel.kanji);
-                if (!nextDetails[i] || nextDetails[i].trim() === '오답입니다.') {
-                  nextDetails[i] = `오답입니다. ${sameLevel.kanji}(${sameLevel.reading})는 다른 단어입니다.`;
-                }
-                stats.kanjiWritingFromDict += 1;
-                continue;
-              }
-
-              // Strategy C: pick a clean unused same-level Kanji word from master-vocab
-              const fallback = pickFallbackDistractor(level, refWord.kanji, used, byLevel);
-              if (fallback) {
-                nextChoices[i] = fallback.kanji;
-                used.add(fallback.kanji);
-                nextDetails[i] = `오답입니다. ${fallback.kanji}(${fallback.reading})는 다른 단어입니다.`;
-                stats.kanjiWritingFromPool += 1;
-              }
-            }
-
-            q.choices = nextChoices;
-            q.choice_details_ko = nextDetails;
-          }
-        }
-
-        // 2. Repair context_usage missing blank
-        if (q.type === 'context_usage' && typeof q.prompt_ruby === 'string' && !EMPTY_BLANK_RE.test(q.prompt_ruby)) {
-          const repaired = repairContextBlank(q.prompt_ruby, refWord);
-          if (repaired !== q.prompt_ruby) {
-            q.prompt_ruby = await autoAnnotateJapanese(repaired, { protectUnderline: false });
-            stats.contextBlankFixed += 1;
-            modified = true;
-          }
-        }
-
-        // 3. Repair synonym missing <u>...</u>
-        if (q.type === 'synonym' && typeof q.prompt_ruby === 'string' && !/<u>[\s\S]*?<\/u>/.test(q.prompt_ruby)) {
-          const repaired = repairSynonymUnderline(q.prompt_ruby, refWord);
-          if (repaired !== q.prompt_ruby) {
-            q.prompt_ruby = await autoAnnotateJapanese(repaired, { protectUnderline: false });
-            stats.synonymUnderlineFixed += 1;
-            modified = true;
-          }
-        }
-      }
-
-      if (modified) {
+      if (report.modified) {
         stats.filesModified += 1;
+        stats.strayTagsRemoved += report.strayTagsRemoved;
+        stats.shinjitaiNoteFilled += report.shinjitaiNoteFilled;
+        stats.kanjiWritingFixed += report.kanjiWritingFixed;
+        stats.kanjiWritingChoicesReplaced += report.kanjiWritingChoicesReplaced;
+        stats.kanjiWritingFromDetail += report.kanjiWritingFromDetail;
+        stats.kanjiWritingFromDict += report.kanjiWritingFromDict;
+        stats.kanjiWritingFromPool += report.kanjiWritingFromPool;
+        stats.contextBlankFixed += report.contextBlankFixed;
+        stats.synonymUnderlineFixed += report.synonymUnderlineFixed;
         await fs.writeFile(fullPath, `${JSON.stringify(dayData, null, 2)}\n`, 'utf8');
       }
 
-      // Verify after repair
       const allowSelfWords = new Set((dayData.words ?? []).map((w) => w.kanji));
       const errs = validateDayData(dayData, {
         studiedWords: indexData.studiedWords ?? [],
@@ -386,7 +470,12 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const isMainModule =
+  process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+
+if (isMainModule) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

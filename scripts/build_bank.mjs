@@ -10,6 +10,7 @@ import {
   validateDayData,
   validateKanjiDetail,
 } from './generate_daily.mjs';
+import { buildVocabMaps, repairDayQuizzesInPlace } from './repair_quizzes.mjs';
 
 const ROOT_DIR = process.cwd();
 const PUBLIC_DATA_DIR = path.join(ROOT_DIR, 'public', 'data');
@@ -613,6 +614,7 @@ async function main() {
     !rawModel || rawModel === 'gemini-2.5-flash' ? 'gemini-3.5-flash-lite' : rawModel;
   const targetDate = process.env.TARGET_DATE?.trim() || getKstDateString();
 
+  const vocabMaps = await buildVocabMaps();
   const startedAtMs = Date.now();
   const maxDurationMs = Number.isFinite(args.maxMinutes)
     ? args.maxMinutes * 60_000
@@ -805,6 +807,17 @@ async function main() {
             studiedWordsSet: studiedSet,
             nextDay,
           });
+          const repairReport = await repairDayQuizzesInPlace(normalized, {
+            level,
+            byReading: vocabMaps.byReading,
+            byLevel: vocabMaps.byLevel,
+            kanjiDict,
+          });
+          if (repairReport.modified) {
+            console.log(
+              `  [Auto-Repair] kanji_writing=${repairReport.kanjiWritingFixed}, context_blank=${repairReport.contextBlankFixed}, synonym_u=${repairReport.synonymUnderlineFixed}, tags=${repairReport.strayTagsRemoved}, shinjitai_note=${repairReport.shinjitaiNoteFilled}`
+            );
+          }
           // Keep Item-Bank files compact: kanji_details live in shared kanji-dict.json
           if (Array.isArray(normalized?.words)) {
             for (const w of normalized.words) {
