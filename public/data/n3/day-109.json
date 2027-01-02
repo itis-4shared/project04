@@ -1,0 +1,380 @@
+{
+  "day": 109,
+  "date": "2027-01-02",
+  "title": "JLPT N3 Day 109 핵심 어휘",
+  "theme": "기본 명사 및 동사",
+  "words": [
+    {
+      "id": "day109-w01",
+      "kanji": "玉",
+      "ruby": "玉[たま]",
+      "reading": "たま",
+      "meaning_ko": "구슬, 공, 동전",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "子供[こども]が玉[たま]を投[な]げている。",
+        "ko": "아이가 공을 던지고 있다."
+      }
+    },
+    {
+      "id": "day109-w02",
+      "kanji": "偶",
+      "ruby": "偶[たま]",
+      "reading": "たま",
+      "meaning_ko": "우연히, 가끔",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "偶[たま]には外[そと]で食事[しょくじ]をしよう。",
+        "ko": "가끔은 밖에서 식사를 하자."
+      }
+    },
+    {
+      "id": "day109-w03",
+      "kanji": "弾",
+      "ruby": "弾[たま]",
+      "reading": "たま",
+      "meaning_ko": "총알, 탄환",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "訓練[くんれん]で弾[たま]を使用[しよう]する。",
+        "ko": "훈련에서 실탄을 사용한다."
+      }
+    },
+    {
+      "id": "day109-w04",
+      "kanji": "黙る",
+      "ruby": "黙[だま]る",
+      "reading": "だまる",
+      "meaning_ko": "말을 하지 않다, 침묵하다",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は突然[とつぜん]黙[だま]り込[こ]んでしまった。",
+        "ko": "그는 갑자기 입을 다물어버렸다."
+      }
+    },
+    {
+      "id": "day109-w05",
+      "kanji": "試し",
+      "ruby": "試[ため]し",
+      "reading": "ためし",
+      "meaning_ko": "시험, 시도",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "一[いち]度[ど]試[ため]しにやってみよう。",
+        "ko": "한번 시험 삼아 해보자."
+      }
+    },
+    {
+      "id": "day109-w06",
+      "kanji": "試す",
+      "ruby": "試[ため]す",
+      "reading": "ためす",
+      "meaning_ko": "시험해 보다, 시도하다",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "新[しん]しい方法[ほうほう]を試[ため]してみる。",
+        "ko": "새로운 방법을 시험해 보다."
+      }
+    },
+    {
+      "id": "day109-w07",
+      "kanji": "便り",
+      "ruby": "便[たよ]り",
+      "reading": "たより",
+      "meaning_ko": "소식, 편지",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "実家[じっか]から便[たよ]りが届[とど]いた。",
+        "ko": "고향 집에서 소식이 도착했다."
+      }
+    },
+    {
+      "id": "day109-w08",
+      "kanji": "頼る",
+      "ruby": "頼[たよ]る",
+      "reading": "たよる",
+      "meaning_ko": "의지하다, 기대다",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "困[こま]ったときは友人[ゆうじん]を頼[たよ]る。",
+        "ko": "곤란할 때는 친구를 의지한다."
+      }
+    },
+    {
+      "id": "day109-w09",
+      "kanji": "誰か",
+      "ruby": "誰[だれ]か",
+      "reading": "だれか",
+      "meaning_ko": "누군가, 누구든지",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "外[そと]で誰[だれ]かがあたっている。",
+        "ko": "밖에서 누군가 부르고 있다."
+      }
+    },
+    {
+      "id": "day109-w10",
+      "kanji": "段",
+      "ruby": "段[だん]",
+      "reading": "だん",
+      "meaning_ko": "계단, 단계, 등급",
+      "shinjitai_note": "일본의 신자체와 한국의 한자 형태가 동일합니다.",
+      "example": {
+        "jp_ruby": "階段[かいだん]の段[だん]を踏[ふ]み外[はず]す。",
+        "ko": "계단의 단을 헛디디다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "synonym",
+      "word_id": "day109-w01",
+      "targetWord": "玉",
+      "targetReading": "たま",
+      "targetMeaning": "구슬, 공, 동전",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "子供[こども]が<u>玉[たま]</u>を投[な]げている。",
+      "translation_ko": "아이가 공을 던지고 있다.",
+      "choices": [
+        "球[たま]",
+        "箱[はこ]",
+        "机[つくえ]",
+        "窓[まど]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘玉[たま]’는 공이나 구슬을 의미하며, ‘球[たま]’ 역시 공을 뜻하여 유의어입니다.",
+      "choice_details_ko": [
+        "정답: 구슬, 공",
+        "오답: 상자",
+        "오답: 책상",
+        "오답: 창문"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "grammar_usage",
+      "word_id": "day109-w02",
+      "targetWord": "偶",
+      "targetReading": "たま",
+      "targetMeaning": "우연히, 가끔",
+      "instruction_ko": "제시된 어휘가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 偶[たま] 】",
+      "translation_ko": "제시어: 偶[たま]",
+      "choices": [
+        "偶[たま]には外[そと]で食事[しょくじ]をしよう。",
+        "偶[たま]が空[そら]を飛[と]んでいる。",
+        "偶[たま]を鍵[かぎ]で開[あ]ける。",
+        "偶[たま]にノートを挟[はさ]む。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘偶[たま]には’는 ‘가끔은’이라는 뜻으로 부사적 용법으로 바르게 쓰였습니다.",
+      "choice_details_ko": [
+        "정답: 가끔은 밖에서 식사를 하자.",
+        "오답: 구슬이 하늘을 날고 있다.",
+        "오답: 구슬을 열쇠로 연다.",
+        "오답: 구슬을 공책에 끼운다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "grammar_usage",
+      "word_id": "day109-w03",
+      "targetWord": "弾",
+      "targetReading": "たま",
+      "targetMeaning": "총알, 탄환",
+      "instruction_ko": "제시된 어휘가 문맥에 맞게 바르게 쓰인 것을 고르세요.",
+      "prompt_ruby": "【 弾[たま] 】",
+      "translation_ko": "제시어: 弾[たま]",
+      "choices": [
+        "訓練[くんれん]で弾[たま]を使用[しよう]する。",
+        "弾[たま]を美味[おい]しく食[た]べる。",
+        "弾[たま]をきれいな布[ぬの]で拭[ふ]く。",
+        "弾[たま]を本棚[ほんだな]に並[なら]べる."
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘弾[たま]’은 총알을 의미하므로 훈련에서 사용한다는 문맥이 바릅니다.",
+      "choice_details_ko": [
+        "정답: 훈련에서 총알을 사용한다.",
+        "오답: 총알을 맛있게 먹는다.",
+        "오답: 총알을 예쁜 천으로 닦는다.",
+        "오답: 총알을 책장에 진열한다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_reading",
+      "word_id": "day109-w04",
+      "targetWord": "黙る",
+      "targetReading": "だまる",
+      "targetMeaning": "말을 하지 않다, 침묵하다",
+      "instruction_ko": "밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "彼[かれ]は突然[とつぜん]<u>黙る</u>。",
+      "translation_ko": "그는 갑자기 말을 멈춘다.",
+      "choices": [
+        "だまる",
+        "たまる",
+        "しゃべる",
+        "かたる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘黙る’는 ‘だまる’라고 읽으며 침묵하다라는 뜻입니다.",
+      "choice_details_ko": [
+        "정답: だまる",
+        "오답: たまる",
+        "오답: しゃべる",
+        "오답: かたる"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "kanji_reading",
+      "word_id": "day109-w05",
+      "targetWord": "試し",
+      "targetReading": "ためし",
+      "targetMeaning": "시험, 시도",
+      "instruction_ko": "밑줄 친 한자의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "一[いち]度[ど]<u>試し</u>にやってみよう。",
+      "translation_ko": "한번 시험 삼아 해보자.",
+      "choices": [
+        "ためし",
+        "たから",
+        "たより",
+        "たがいに"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘試し’는 ‘ためし’로 읽으며 시도, 시험을 뜻합니다.",
+      "choice_details_ko": [
+        "정답: ためし",
+        "오답: たから",
+        "오답: たより",
+        "오답: たがいに"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "kanji_writing",
+      "word_id": "day109-w06",
+      "targetWord": "試す",
+      "targetReading": "ためす",
+      "targetMeaning": "시험해 보다, 시도하다",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "新[しん]しい方法[ほうほう]を（<u>ためす</u>）",
+      "translation_ko": "새로운 방법을 시험해 보다.",
+      "choices": [
+        "試す",
+        "頼す",
+        "黙す",
+        "験す"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘ためす’의 올바른 한자 표기는 ‘試す’입니다.",
+      "choice_details_ko": [
+        "정답: 試す",
+        "오답: 頼す",
+        "오답: 黙す",
+        "오답: 験す"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "kanji_writing",
+      "word_id": "day109-w07",
+      "targetWord": "便り",
+      "targetReading": "たより",
+      "targetMeaning": "소식, 편지",
+      "instruction_ko": "괄호 안의 히라가나에 해당하는 올바른 한자 표기를 고르세요.",
+      "prompt_ruby": "実家[じっか]から（<u>たより</u>）が届[とど]いた。",
+      "translation_ko": "고향 집에서 소식이 도착했다.",
+      "choices": [
+        "便り",
+        "頼り",
+        "弾り",
+        "玉り"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘소식, 편지’를 뜻하는 ‘たより’의 한자는 ‘便り’입니다.",
+      "choice_details_ko": [
+        "정답: 便り",
+        "오답: 頼り",
+        "오답: 弾り",
+        "오답: 玉り"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "context_usage",
+      "word_id": "day109-w08",
+      "targetWord": "頼る",
+      "targetReading": "たよる",
+      "targetMeaning": "의지하다, 기대다",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "困[こま]ったときは友人[ゆうじん]を（　　）。",
+      "translation_ko": "곤란할 때는 친구를 의지한다.",
+      "choices": [
+        "頼[たよ]る",
+        "試[ため]す",
+        "黙[だま]る",
+        "投[な]げる"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "곤란할 때 친구에게 ‘의지하다’라는 의미이므로 ‘頼る’가 정답입니다.",
+      "choice_details_ko": [
+        "정답: 의지하다",
+        "오답: 시험하다",
+        "오답: 침묵하다",
+        "오답: 던지다"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "context_usage",
+      "word_id": "day109-w09",
+      "targetWord": "誰か",
+      "targetReading": "だれか",
+      "targetMeaning": "누군가, 누구든지",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "外[そと]で（　　）が呼[よ]んでいる。",
+      "translation_ko": "밖에서 누군가 부르고 있다.",
+      "choices": [
+        "誰[だれ]か",
+        "何[なに]か",
+        "常[つね]に",
+        "偶[たま]に"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "사람이 부르고 있으므로 ‘누군가’를 뜻하는 ‘誰か’가 적절합니다.",
+      "choice_details_ko": [
+        "정답: 누군가",
+        "오답: 무언가",
+        "오답: 늘, 항상",
+        "오답: 가끔"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "synonym",
+      "word_id": "day109-w10",
+      "targetWord": "段",
+      "targetReading": "だん",
+      "targetMeaning": "계단, 단계, 등급",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "階段[かいだん]の<u>段[だん]</u>を踏[ふ]み外[はず]す。",
+      "translation_ko": "계단의 단을 헛디디다.",
+      "choices": [
+        "階[かい]",
+        "壁[かべ]",
+        "床[ゆか]",
+        "扉[とびら]"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "‘段[だん]’은 계단의 층이나 단계를 뜻하며 ‘階[かい]’와 유사한 문맥적 의미를 지닙니다.",
+      "choice_details_ko": [
+        "정답: 층, 계단",
+        "오답: 벽",
+        "오답: 마루, 바닥",
+        "오답: 문, 문짝"
+      ]
+    }
+  ]
+}
