@@ -1,0 +1,380 @@
+{
+  "day": 136,
+  "date": "2027-01-02",
+  "title": "JLPT N2 Day 136 복습 퀴즈",
+  "theme": "일상 및 감정 표현",
+  "words": [
+    {
+      "id": "day136-w01",
+      "kanji": "煮える",
+      "ruby": "煮[に]える",
+      "reading": "にえる",
+      "meaning_ko": "익다, 끓다",
+      "shinjitai_note": "신자체 한자 '煮'를 사용합니다.",
+      "example": {
+        "jp_ruby": "鍋[なべ]のスープがぐつぐつと<u>煮[に]えている</u>。",
+        "ko": "냄비의 국물이 보글보글 끓고 있다."
+      }
+    },
+    {
+      "id": "day136-w02",
+      "kanji": "匂う",
+      "ruby": "匂[にお]う",
+      "reading": "におう",
+      "meaning_ko": "기분 좋은 냄새가 나다, 향기롭다",
+      "shinjitai_note": "신자체 한자 '匂'를 사용합니다.",
+      "example": {
+        "jp_ruby": "庭[にわ]の薔薇[ばら]が美[うつく]しく<u>匂[にお]う</u>。",
+        "ko": "정원의 장미가 아름답게 향기를 풍긴다."
+      }
+    },
+    {
+      "id": "day136-w03",
+      "kanji": "逃がす",
+      "ruby": "逃[に]がす",
+      "reading": "にがす",
+      "meaning_ko": "놓아주다, 놓치다",
+      "shinjitai_note": "신자체 한자 '逃'를 사용합니다.",
+      "example": {
+        "jp_ruby": "捕[つか]まえた小[こ]鳥[とり]を空[そら]へ<u>逃[に]がして</u>あげた。",
+        "ko": "잡은 작은새를 하늘로 놓아주었다."
+      }
+    },
+    {
+      "id": "day136-w04",
+      "kanji": "憎い",
+      "ruby": "憎[にく]い",
+      "reading": "にくい",
+      "meaning_ko": "밉다, 얄밉다",
+      "shinjitai_note": "신자체 한자 '憎'를 사용합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]の自分[じぶん]勝[か]手[て]な態度[たいど]がとても<u>憎[にく]い</u>。",
+        "ko": "그의 제멋대로인 태도가 너무 밉다."
+      }
+    },
+    {
+      "id": "day136-w05",
+      "kanji": "憎む",
+      "ruby": "憎[にく]む",
+      "reading": "にくむ",
+      "meaning_ko": "증오하다, 미워하다",
+      "shinjitai_note": "신자체 한자 '憎'를 사용합니다.",
+      "example": {
+        "jp_ruby": "犯罪[はんざい]を<u>憎[にく]む</u>心[こころ]は誰[だれ]もが持[も]っている。",
+        "ko": "범죄를 증오하는 마음은 누구나 가지고 있다."
+      }
+    },
+    {
+      "id": "day136-w06",
+      "kanji": "憎らしい",
+      "ruby": "憎[にく]らしい",
+      "reading": "にくらしい",
+      "meaning_ko": "얄밉다, 밉살스럽다",
+      "shinjitai_note": "신자체 한자 '憎'를 사용합니다.",
+      "example": {
+        "jp_ruby": "弟[おとうと]の<u>憎[にく]らしい</u>言[い]い訳[わけ]に腹[はら]が立[た]った。",
+        "ko": "동생의 얄미운 변명에 화가 났다."
+      }
+    },
+    {
+      "id": "day136-w07",
+      "kanji": "濁る",
+      "ruby": "濁[にご]る",
+      "reading": "にごる",
+      "meaning_ko": "탁해지다, 흐려지다",
+      "shinjitai_note": "신자체 한자 '濁'를 사용합니다.",
+      "example": {
+        "jp_ruby": "大雨[おおあめ]の後[あと]で川[かわ]の水[みず]が<u>濁[にご]って</u>いる。",
+        "ko": "큰비가 내린 후에 강물이 탁해져 있다."
+      }
+    },
+    {
+      "id": "day136-w08",
+      "kanji": "虹",
+      "ruby": "虹[にじ]",
+      "reading": "にじ",
+      "meaning_ko": "무지개",
+      "shinjitai_note": "신자체 한자 '虹'를 사용합니다.",
+      "example": {
+        "jp_ruby": "雨[あめ]が止[や]んだ空[そら]に美[うつく]しい<u>虹[にじ]</u>がかかった。",
+        "ko": "비가 갠 하늘에 아름다운 무지개가 걸렸다."
+      }
+    },
+    {
+      "id": "day136-w09",
+      "kanji": "日時",
+      "ruby": "日時[にちじ]",
+      "reading": "にちじ",
+      "meaning_ko": "일시, 날짜와 시간",
+      "shinjitai_note": "기본 한자들로 구성된 단어입니다.",
+      "example": {
+        "jp_ruby": "面接[めんせつ]の<u>日時[にちじ]</u>をメールで確認[かくにん]してください。",
+        "ko": "면접 일시를 메일로 확인해 주세요."
+      }
+    },
+    {
+      "id": "day136-w10",
+      "kanji": "日用品",
+      "ruby": "日用品[にちようひん]",
+      "reading": "にちようひん",
+      "meaning_ko": "일용품, 생활필수품",
+      "shinjitai_note": "기본 한자들로 구성된 복합어입니다.",
+      "example": {
+        "jp_ruby": "スーパーで洗剤[せんざい]などの<u>日用品[にちようひん]</u>を買[か]った。",
+        "ko": "슈퍼에서 세제 등의 일용품을 샀다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day136-w01",
+      "targetWord": "煮える",
+      "targetReading": "にえる",
+      "targetMeaning": "익다, 끓다",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르시오.",
+      "prompt_ruby": "野菜[やさい]がしっかりとお湯[ゆ]の中[なか]で<u>煮える</u>のを待[ま]つ。",
+      "translation_ko": "야채가 뜨거운 물 속에서 완전히 익기를 기다린다.",
+      "choices": [
+        "まえる",
+        "にえる",
+        "ふえる",
+        "たえる"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'煮える'는 '익다, 끓다'라는 뜻의 동사이며 'にえる'라고 읽습니다.",
+      "choice_details_ko": [
+        "1번 마에루는 오답입니다.",
+        "2번 니에루가 정답입니다.",
+        "3번 후에루는 '늘다'라는 뜻입니다.",
+        "4번 타에루는 '참다, 견디다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day136-w02",
+      "targetWord": "匂う",
+      "targetReading": "におう",
+      "targetMeaning": "기분 좋은 냄새가 나다, 향기롭다",
+      "instruction_ko": "다음 밑줄 친 단어의 올바른 읽기를 고르시오.",
+      "prompt_ruby": "台所[だいどころ]からおいしそうなスープが<u>匂う</u>。",
+      "translation_ko": "부엌에서 맛있는 스프 냄새가 난다.",
+      "choices": [
+        "におう",
+        "なおう",
+        "ねおう",
+        "ぬおう"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'匂う'는 '향기롭다, 냄새가 나다'라는 뜻이며 'におう'로 읽습니다.",
+      "choice_details_ko": [
+        "1번 니오우가 정답입니다.",
+        "2번 나오우는 오답입니다.",
+        "3번 네오우는 오답입니다.",
+        "4번 누오우는 오답입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day136-w03",
+      "targetWord": "逃がす",
+      "targetReading": "にがす",
+      "targetMeaning": "놓아주다, 놓치다",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 올바른 한자 표기를 고르시오.",
+      "prompt_ruby": "手[て]に入[はい]れたチャンスを<u>にがす</u>わけにはいかない。",
+      "translation_ko": "손에 넣은 기회를 놓칠 수는 없다.",
+      "choices": [
+        "逃がす",
+        "送がす",
+        "迫",
+        "迷がす"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'놓치다, 놓아주다'라는 뜻을 가진 단어는 '逃がす'입니다.",
+      "choice_details_ko": [
+        "1번 逃がす가 정답입니다.",
+        "2번 送がす는 존재하지 않는 표기입니다.",
+        "3번 迫が스는 존재하지 않는 표기입니다.",
+        "4번 迷が스는 존재하지 않는 표기입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day136-w04",
+      "targetWord": "憎い",
+      "targetReading": "にくい",
+      "targetMeaning": "밉다, 얄밉다",
+      "instruction_ko": "다음 밑줄 친 부분에 해당하는 올바른 한자 표기를 고르시오.",
+      "prompt_ruby": "嫌[いや]なことを言[い]われたので彼[かれ]の顔[かお]を見[み]るのも<u>にくい</u>。",
+      "translation_ko": "싫은 소리를 들었기 때문에 그의 얼굴을 보는 것도 밉다.",
+      "choices": [
+        "憎い",
+        "悔い",
+        "恥い",
+        "痛い"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'밉다, 얄밉다'를 뜻하는 단어는 '憎い'입니다.",
+      "choice_details_ko": [
+        "1번 憎い가 정답입니다.",
+        "2번 悔いは '후회하다'의 명사형 또는 다른 단어입니다.",
+        "3번 恥い는 잘못된 표기입니다.",
+        "4번 痛い는 '아프다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day136-w05",
+      "targetWord": "憎む",
+      "targetReading": "にくむ",
+      "targetMeaning": "증오하다, 미워하다",
+      "instruction_ko": "다음 문장의 빈칸에 들어갈 가장 알맞은 단어를 고르시오.",
+      "prompt_ruby": "他人[たにん]（　　）よりも、自分[じぶん]を磨[みが]くほうが大切[たいせつ]だ。",
+      "translation_ko": "다른 사람을 미워하기보다 자신을 갈고닦는 것이 중요하다.",
+      "choices": [
+        "<u>憎[にく]む</u>",
+        "<u>悔[く]やむ</u>",
+        "<u>悩[なや]む</u>",
+        "<u>進[すす]む</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "남을 '미워하다, 증오하다'라는 문맥이므로 '憎む'가 정답입니다.",
+      "choice_details_ko": [
+        "1번 憎む(증오하다)가 정답입니다.",
+        "2번 悔やむ는 '후회하다'라는 뜻입니다.",
+        "3번 悩む는 '고민하다'라는 뜻입니다.",
+        "4번 進む는 '나아가다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day136-w06",
+      "targetWord": "憎らしい",
+      "targetReading": "にくらしい",
+      "targetMeaning": "얄밉다, 밉살스럽다",
+      "instruction_ko": "다음 문장의 빈칸에 들어갈 가장 알맞은 단어를 고르시오.",
+      "prompt_ruby": "悪気[わるぎ]はないのだろうが、彼女[かのじょ]の物[もの]言[い]いは時々[ときどき]（　　）。",
+      "translation_ko": "악의는 없겠지만, 그녀의 말투는 가끔 얄밉다.",
+      "choices": [
+        "<u>憎[にく]らしい</u>",
+        "<u>慕[した]しい</u>",
+        "<u>親[した]しい</u>",
+        "<u>悲[かな]しい</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "말투나 행동이 얄밉고 밉살스럽다는 의미이므로 '憎らしい'가 적절합니다.",
+      "choice_details_ko": [
+        "1번 憎らしい(얄밉다)가 정답입니다.",
+        "2번 慕しい는 잘못된 활용이거나 쓰이지 않는 형태입니다.",
+        "3번 親しい는 '친하다'라는 뜻입니다.",
+        "4번 悲しい는 '슬프다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day136-w07",
+      "targetWord": "濁る",
+      "targetReading": "にごる",
+      "targetMeaning": "탁해지다, 흐려지다",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르시오.",
+      "prompt_ruby": "池[いけ]の水[みず]が<u>透明[とうめい]ではなくなる</u>。",
+      "translation_ko": "못의 물이 투명하지 않게 되다.",
+      "choices": [
+        "<u>濁[にご]る</u>",
+        "<u>澄[す]む</u>",
+        "<u>乾[かわ]く</u>",
+        "<u>濡[ぬ]れる</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "투명하지 않고 흐려지고 탁해진다는 의미는 '濁る'와 동의어입니다.",
+      "choice_details_ko": [
+        "1번 濁る(탁해지다)가 정답입니다.",
+        "2번 澄む는 '맑아지다'라는 뜻입니다.",
+        "3번 乾く는 '마르다'라는 뜻입니다.",
+        "4번 濡れる는 '젖다'라는 뜻입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day136-w08",
+      "targetWord": "虹",
+      "targetReading": "にじ",
+      "targetMeaning": "무지개",
+      "instruction_ko": "다음 밑줄 친 표현과 의미가 가장 가까운 것을 고르시오.",
+      "prompt_ruby": "空[そら]に架[か]かる<u>七色[なないろ]の光[ひかり]のアーチ</u>を見[み]た。",
+      "translation_ko": "하늘에 걸린 일곱 빛깔의 빛의 아치를 보았다.",
+      "choices": [
+        "<u>虹[にじ]</u>",
+        "<u>雲[くも]</u>",
+        "<u>雷[かみなり]</u>",
+        "<u>霧[きり]</u>"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "일곱 색깔의 빛의 아치는 무지개를 뜻하므로 '虹'가 정답입니다.",
+      "choice_details_ko": [
+        "1번 虹(무지개)가 정답입니다.",
+        "2번 雲은 '구름'입니다.",
+        "3번 雷는 '천둥, 번개'입니다.",
+        "4번 霧는 '안개'입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day136-w09",
+      "targetWord": "日時",
+      "targetReading": "にちじ",
+      "targetMeaning": "일시, 날짜와 시간",
+      "instruction_ko": "다음 중 제시된 단어의 쓰임이 가장 바른 것을 고르시오.",
+      "prompt_ruby": "【 <u>日時[にちじ]</u> 】",
+      "translation_ko": "일시",
+      "choices": [
+        "会議[かいぎ]の<u>日時[にちじ]</u>と場所[ばしょ]を参加者[さんかしゃ]に連絡[れんらく]した。",
+        "composing a wrong choice for 2",
+        "composing a wrong choice for 3",
+        "composing a wrong choice for 4"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'日時'는 회의나 행사 등의 날짜와 시간을 뜻하므로 1번 예문이 올바릅니다.",
+      "choice_details_ko": [
+        "1번 예문은 회의의 날짜와 시간을 뜻하므로 '日時'의 쓰임이 바릅니다.",
+        "2번 오답 보기입니다.",
+        "3번 오답 보기입니다.",
+        "4번 오답 보기입니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day136-w10",
+      "targetWord": "日用品",
+      "targetReading": "にちようひん",
+      "targetMeaning": "일용품, 생활필수품",
+      "instruction_ko": "다음 중 제시된 단어의 쓰임이 가장 바른 것을 고르시오.",
+      "prompt_ruby": "【 <u>日用品[にちようひん]</u> 】",
+      "translation_ko": "일용품",
+      "choices": [
+        "ティッシュやトイレットペーパーなどの<u>日用品[にちようひん]</u>を買[か]い足[た]した。",
+        "composing a wrong choice for 2",
+        "composing a wrong choice for 3",
+        "composing a wrong choice for 4"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "휴지나 화장지 같은 생활필수품을 뜻하므로 '日用品'의 용례로 적합합니다.",
+      "choice_details_ko": [
+        "1번 예문은 생필품 구매를 나타내어 '日用品'이 올바르게 쓰였습니다.",
+        "2번 오답 보기입니다.",
+        "3번 오답 보기입니다.",
+        "4번 오답 보기입니다."
+      ]
+    }
+  ]
+}
