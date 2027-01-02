@@ -1,0 +1,380 @@
+{
+  "day": 118,
+  "date": "2027-01-02",
+  "title": "JLPT N3 Day 118 복습 퀴즈",
+  "theme": "주거·이사·생활 시설 및 일상 표현",
+  "words": [
+    {
+      "id": "day118-w01",
+      "kanji": "敵",
+      "ruby": "敵[てき]",
+      "reading": "てき",
+      "meaning_ko": "적, 라이벌",
+      "shinjitai_note": "신자체와 구자체가 동일한 한자입니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は手[て]ごわい敵[てき]だ。",
+        "ko": "그는 다루기 힘든 적이다."
+      }
+    },
+    {
+      "id": "day118-w02",
+      "kanji": "出来事",
+      "ruby": "出来事[できごと]",
+      "reading": "できごと",
+      "meaning_ko": "사건, 일, 해프닝",
+      "shinjitai_note": "일상생활에서 자주 쓰이는 복합 명사입니다.",
+      "example": {
+        "jp_ruby": "その出来事[できごと]は今[いま]でもわすれられない。",
+        "ko": "그 사건은 지금도 잊을 수 없다."
+      }
+    },
+    {
+      "id": "day118-w03",
+      "kanji": "適する",
+      "ruby": "適[てき]する",
+      "reading": "てきする",
+      "meaning_ko": "적합하다, 알맞다",
+      "shinjitai_note": "신자체 '適'을 사용하는 동사입니다.",
+      "example": {
+        "jp_ruby": "この仕事[しごと]は彼[かれ]の性格[せいかく]に適[てき]する。",
+        "ko": "이 일은 그의 성격에 알맞다."
+      }
+    },
+    {
+      "id": "day118-w04",
+      "kanji": "適切",
+      "ruby": "適切[てきせつ]",
+      "reading": "てきせつ",
+      "meaning_ko": "적절",
+      "shinjitai_note": "명사 및 나형용사로 두루 쓰입니다.",
+      "example": {
+        "jp_ruby": "適切[てきせつ]なアドバイスをありがとう。",
+        "ko": "적절한 조언을 고마워."
+      }
+    },
+    {
+      "id": "day118-w05",
+      "kanji": "適度",
+      "ruby": "適度[てきど]",
+      "reading": "てきど",
+      "meaning_ko": "적당함",
+      "shinjitai_note": "정도나 수량이 알맞음을 나타냅니다.",
+      "example": {
+        "jp_ruby": "健康[けんこう]のために、適度[てきど]な運動[うんどう]が必要[ひつよう]だ。",
+        "ko": "건강을 위해 적당한 운동이 필요하다."
+      }
+    },
+    {
+      "id": "day118-w06",
+      "kanji": "適用",
+      "ruby": "適用[てきよう]",
+      "reading": "てきよう",
+      "meaning_ko": "적용",
+      "shinjitai_note": "법률이나 규칙 등을 들어맞게 함을 뜻합니다.",
+      "example": {
+        "jp_ruby": "この規則[きそく]は全員[ぜんいん]に適用[てきよう]される。",
+        "ko": "이 규칙은 전원에게 적용된다."
+      }
+    },
+    {
+      "id": "day118-w07",
+      "kanji": "手品",
+      "ruby": "手品[てじな]",
+      "reading": "てじな",
+      "meaning_ko": "요술, 마술",
+      "shinjitai_note": "손재주를 부려 신기한 일을 보여주는 놀이입니다.",
+      "example": {
+        "jp_ruby": "こどもが手品[てじな]を見[み]せてもらった。",
+        "ko": "아이가 요술을 보여주었다."
+      }
+    },
+    {
+      "id": "day118-w08",
+      "kanji": "鉄",
+      "ruby": "鉄[てつ]",
+      "reading": "てつ",
+      "meaning_ko": "철, 쇠",
+      "shinjitai_note": "금속의 일종인 쇠를 나타냅니다.",
+      "example": {
+        "jp_ruby": "この橋[はし]は鉄[てつ]で作[つく]られている。",
+        "ko": "이 다리는 쇠로 만들어져 있다."
+      }
+    },
+    {
+      "id": "day118-w09",
+      "kanji": "哲学",
+      "ruby": "哲学[てつがく]",
+      "reading": "てつがく",
+      "meaning_ko": "철학",
+      "shinjitai_note": "학문 분야를 나타내는 한자어입니다.",
+      "example": {
+        "jp_ruby": "大学[だいがく]で哲学[てつがく]を専攻[せんこう]する。",
+        "ko": "대학에서 철학을 전공한다."
+      }
+    },
+    {
+      "id": "day118-w10",
+      "kanji": "手伝い",
+      "ruby": "手伝[てつだ]い",
+      "reading": "てつだい",
+      "meaning_ko": "거듦, 돕기, 일손",
+      "shinjitai_note": "동사 '手伝う'의 명사형입니다.",
+      "example": {
+        "jp_ruby": "いつも手伝[てつだ]いをありがとう。",
+        "ko": "늘 도와주어서 고마워."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day118-w01",
+      "targetWord": "敵",
+      "targetReading": "てき",
+      "targetMeaning": "적, 라이벌",
+      "instruction_ko": "밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "かれは手[て]ごわい<u>敵</u>だ。",
+      "translation_ko": "그는 다루기 힘든 적이다.",
+      "choices": [
+        "てき",
+        "てつ",
+        "てい",
+        "てん"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'敵'는 'てき'라고 읽으며, 적이나 라이벌을 뜻합니다.",
+      "choice_details_ko": [
+        "1. てき (정답)",
+        "2. てつ ('鉄' 등의 읽기)",
+        "3. てい (오답)",
+        "4. てん (오답)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day118-w02",
+      "targetWord": "出来事",
+      "targetReading": "できごと",
+      "targetMeaning": "사건, 일, 해프닝",
+      "instruction_ko": "밑줄 친 단어의 읽기로 가장 알맞은 것을 고르세요.",
+      "prompt_ruby": "その<u>出来事</u>は今[いま]でもわすれられない。",
+      "translation_ko": "그 사건은 지금도 잊을 수 없다.",
+      "choices": [
+        "しゅくじつ",
+        "できごと",
+        "でかた",
+        "しゅつじ"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'出来事'는 'できごと'라고 읽으며, 일어난 사건이나 일을 의미합니다.",
+      "choice_details_ko": [
+        "1. しゅくじつ (오답)",
+        "2. できごと (정답)",
+        "3. でかた (오답)",
+        "4. しゅつじ (오답)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day118-w03",
+      "targetWord": "適する",
+      "targetReading": "てきする",
+      "targetMeaning": "적합하다, 알맞다",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 표기한 것을 고르세요.",
+      "prompt_ruby": "この仕事[しごと]は彼[かれ]の性格[せいかく]に<u>てきする</u>。",
+      "translation_ko": "이 일은 그의 성격에 알맞다.",
+      "choices": [
+        "属する",
+        "適する",
+        "訳する",
+        "試する"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'てきする'는 한자로 '適する'라고 씁니다.",
+      "choice_details_ko": [
+        "1. 属する (소속하다의 属する)",
+        "2. 適する (적합하다, 정답)",
+        "3. 訳する (번역하다의 訳する)",
+        "4. 試する (시험하다의 試する)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day118-w04",
+      "targetWord": "適切",
+      "targetReading": "てきせつ",
+      "targetMeaning": "적절",
+      "instruction_ko": "괄호 안의 히라가나를 올바른 한자로 표기한 것을 고르세요.",
+      "prompt_ruby": "<u>てきせつ</u>なアドバイスをありがとう。",
+      "translation_ko": "적절한 조언을 고마워.",
+      "choices": [
+        "摘せつ",
+        "適切",
+        "滴切",
+        "描く"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'てきせつ'는 '適切'로 표기합니다.",
+      "choice_details_ko": [
+        "1. 摘切 (오자)",
+        "2. 適切 (적절, 정답)",
+        "3. 滴切 (오자)",
+        "오답입니다. 描く(えがく)는 다른 단어입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day118-w05",
+      "targetWord": "適度",
+      "targetReading": "てきど",
+      "targetMeaning": "적당함",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "健康[けんこう]のために、<u>（　　）</u>な運動[うんどう]が必要[ひつよう]だ。",
+      "translation_ko": "건강을 위해 적당한 운동이 필요하다.",
+      "choices": [
+        "適度[てきど]な",
+        "直接[ちょくせつ]な",
+        "正確[せいかく]な",
+        "自由[じゆう]な"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "운동의 정도가 알맞다는 의미이므로 '適度(てきど)'가 가장 적절합니다.",
+      "choice_details_ko": [
+        "1. 適度な (적당한, 정답)",
+        "2. 直接な (직접적인)",
+        "3. 정확한 (正確な)",
+        "4. 자유로운 (自由な)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day118-w06",
+      "targetWord": "適用",
+      "targetReading": "てきよう",
+      "targetMeaning": "적용",
+      "instruction_ko": "문맥상 빈칸에 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "この規則[きそく]は全員[ぜんいん]に<u>（　　）</u>される。",
+      "translation_ko": "이 규칙은 전원에게 적용된다.",
+      "choices": [
+        "利用[りよう]",
+        "応用[おうよう]",
+        "適用[てきよう]",
+        "信用[しんよう]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "규칙이나 법률 등을 들어맞게 한다는 의미이므로 '適用(てきよう)'가 정답입니다.",
+      "choice_details_ko": [
+        "1. 利用 (이용)",
+        "2. 応用 (응용)",
+        "3. 適用 (적용, 정답)",
+        "4. 信用 (신용)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day118-w07",
+      "targetWord": "手品",
+      "targetReading": "てじな",
+      "targetMeaning": "요술, 마술",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "こどもが<u>手品[てじな]</u>を見[み]せてもらった。",
+      "translation_ko": "아이가 요술을 보여주었다.",
+      "choices": [
+        "手話[しゅわ]",
+        "手品[てじな]",
+        "手紙[てがみ]",
+        "手術[しゅじゅつ]"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "'手品(てじな)'는 요술, 마술을 뜻하며 보기 중 같은 단어가 정답입니다.",
+      "choice_details_ko": [
+        "1. 手話 (수화)",
+        "2. 手品 (요술/마술, 정답)",
+        "3. 手紙 (편지)",
+        "4. 手術 (수술)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day118-w08",
+      "targetWord": "鉄",
+      "targetReading": "てつ",
+      "targetMeaning": "철, 쇠",
+      "instruction_ko": "밑줄 친 단어와 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "この橋[はし]は<u>鉄[てつ]</u>で作[つく]られている。",
+      "translation_ko": "이 다리는 쇠로 만들어져 있다.",
+      "choices": [
+        "銅[どう]",
+        "銀[ぎん]",
+        "鉄[てつ]",
+        "金[きん]"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "'鉄(てつ)'는 철, 쇠를 의미하며 의미가 일치하는 것은 '鉄'입니다.",
+      "choice_details_ko": [
+        "1. 銅 (구리)",
+        "2. 銀 (은)",
+        "3. 鉄 (철/쇠, 정답)",
+        "4. 金 (금)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day118-w09",
+      "targetWord": "哲学",
+      "targetReading": "てつがく",
+      "targetMeaning": "철학",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>哲学[てつがく]</u> 】",
+      "translation_ko": "철학이 바르게 쓰인 문장 찾기",
+      "choices": [
+        "大学[だいがく]で哲学[てつがく]を専攻[せんこう]する。",
+        "風邪[かぜ]で哲学[てつがく]が痛[いた]む。",
+        "駅[えき]まで哲学[てつがく]を乗[の]る。",
+        "午後[ごご]から哲学[てつがく]が降[ふ]ってきた。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'哲学(てつがく)'은 학문 분야를 뜻하므로 '대학에서 철학을 전공한다'가 올바른 용법입니다.",
+      "choice_details_ko": [
+        "1. 대학에서 철학을 전공한다 (정답)",
+        "2. 감기로 철학이 아프다 (오답, 신체 부위가 아님)",
+        "3. 역까지 철학을 탄다 (오답, 탈것이 아님)",
+        "4. 오후부터 철학이 내려 내렸다 (오답, 날씨가 아님)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day118-w10",
+      "targetWord": "手伝い",
+      "targetReading": "てつだい",
+      "targetMeaning": "거듦, 돕기, 일손",
+      "instruction_ko": "제시어가 바르게 쓰인 예문을 고르세요.",
+      "prompt_ruby": "【 <u>手伝[てつだ]い</u> 】",
+      "translation_ko": "돕기가 바르게 쓰인 문장 찾기",
+      "choices": [
+        "いつも手伝[てつだ]いをありがとう。",
+        "夜[よる]は手伝[てつだ]いをしっかり閉[し]める。",
+        "部屋[へや]の手伝[てつだ]いを掃除[そうじ]する。",
+        "手伝[てつだ]いのチケットを買[か]う。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "'手伝い(てつだい)'는 일손 거들기, 돕기를 뜻하므로 '늘 도와주어서 고마워'라는 표현이 자연스럽습니다.",
+      "choice_details_ko": [
+        "1. 늘 도와주어서 고마워 (정답)",
+        "2. 밤에는 돕기를 확실히 닫는다 (오답)",
+        "3. 방의 돕기를 청소한다 (오답)",
+        "4. 돕기의 티켓을 산다 (오답)"
+      ]
+    }
+  ]
+}
