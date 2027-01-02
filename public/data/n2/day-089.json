@@ -1,0 +1,380 @@
+{
+  "day": 89,
+  "date": "2027-01-02",
+  "title": "JLPT N2 Day 89 실전 어휘 및 퀴즈",
+  "theme": "생활 및 비즈니스 환경 어휘",
+  "words": [
+    {
+      "id": "day089-w01",
+      "kanji": "蒸気",
+      "ruby": "蒸気[じょうき]",
+      "reading": "じょうき",
+      "meaning_ko": "증기",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "やかんから<u>蒸気[じょうき]</u>が上[あ]がっている。",
+        "ko": "주전자에서 증기가 피어오르고 있다."
+      }
+    },
+    {
+      "id": "day089-w02",
+      "kanji": "定規",
+      "ruby": "定規[じょうぎ]",
+      "reading": "じょうぎ",
+      "meaning_ko": "자 (측정용구)",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "線[せん]を引[ひ]くために<u>定規[じょうぎ]</u>を使[つか]う。",
+        "ko": "선을 그리기 위해 자를 사용한다."
+      }
+    },
+    {
+      "id": "day089-w03",
+      "kanji": "上級",
+      "ruby": "上級[じょうきゅう]",
+      "reading": "じょうきゅう",
+      "meaning_ko": "상급, 고급",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は日本語[にほんご]の<u>上級[じょうきゅう]</u>クラスに通[かよ]っている。",
+        "ko": "그는 일본어 상급 클래스에 다니고 있다."
+      }
+    },
+    {
+      "id": "day089-w04",
+      "kanji": "商業",
+      "ruby": "商業[しょうぎょう]",
+      "reading": "しょうぎょう",
+      "meaning_ko": "상업, 무역",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "この街[まち]は<u>商業[しょうぎょう]</u>が盛[さか]んだ。",
+        "ko": "이 거리는 상업이 성왕하다."
+      }
+    },
+    {
+      "id": "day089-w05",
+      "kanji": "消極的",
+      "ruby": "消極的[しょうきょくてき]",
+      "reading": "しょうきょくてき",
+      "meaning_ko": "소극적",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "彼[かれ]は新[あたら]しい計画[けいかく]に対[たい]して<u>消極的[しょうきょくてき]</u>だ。",
+        "ko": "그는 새로운 계획에 대해 소극적이다."
+      }
+    },
+    {
+      "id": "day089-w06",
+      "kanji": "賞金",
+      "ruby": "賞金[しょうきん]",
+      "reading": "しょうきん",
+      "meaning_ko": "상금",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "コンクールで優勝[ゆうしょう]して<u>賞金[しょうきん]</u>をもらった。",
+        "ko": "콩쿠르에서 우승하여 상금을 받았다."
+      }
+    },
+    {
+      "id": "day089-w07",
+      "kanji": "上下",
+      "ruby": "上下[じょうげ]",
+      "reading": "じょうげ",
+      "meaning_ko": "상하, 위아래, 승하차 및 상하차",
+      "shinjitai_note": "일본 신자체와 한국 한자체가 동일합니다.",
+      "example": {
+        "jp_ruby": "この道路[どうろ]は<u>上下[じょうげ]</u>線[せん]ともに混雑[こんざつ]している。",
+        "ko": "이 도로는 상하행선 모두 혼잡하다."
+      }
+    },
+    {
+      "id": "day089-w08",
+      "kanji": "マフラー",
+      "ruby": "マフラー",
+      "reading": "マフラー",
+      "meaning_ko": "머플러, 목도리",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "寒[さむ]いので温[あたた]かい<u>マフラー</u>を巻[ま]いた。",
+        "ko": "추우므로 따뜻한 목도리를 둘렀다."
+      }
+    },
+    {
+      "id": "day089-w09",
+      "kanji": "マラソン",
+      "ruby": "マラソン",
+      "reading": "マラソン",
+      "meaning_ko": "마라톤",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "来週[らいしゅう]、市民[しみん]<u>マラソン</u>大会[たいかい]に参加[さんか]する。",
+        "ko": "다음 주 시민 마라톤 대회에 참가한다."
+      }
+    },
+    {
+      "id": "day089-w10",
+      "kanji": "マンション",
+      "ruby": "マンション",
+      "reading": "マンション",
+      "meaning_ko": "맨션, 중대형 아파트",
+      "shinjitai_note": "",
+      "example": {
+        "jp_ruby": "駅[えき]の近[ちか]くの新[あたら]しい<u>マンション</u>に引[ひ]っ越[こ]した。",
+        "ko": "역 근처의 새로운 맨션으로 이사했다."
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "kanji_reading",
+      "word_id": "day089-w01",
+      "targetWord": "蒸気",
+      "targetReading": "じょうき",
+      "targetMeaning": "증기",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "やかんから<u>蒸気</u>が上[あ]がっている。",
+      "translation_ko": "주전자에서 증기가 피어오르고 있다.",
+      "choices": [
+        "こうき",
+        "じょうき",
+        "ていき",
+        "しょうき"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「蒸気」는 じょうき라고 읽으며 증기를 뜻합니다.",
+      "choice_details_ko": [
+        "1번 choice는 오독입니다.",
+        "2번 choice는 「蒸気(じょうき)」의 올바른 독음입니다.",
+        "3번 choice는 오독입니다.",
+        "4번 choice는 오독입니다."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "kanji_reading",
+      "word_id": "day089-w02",
+      "targetWord": "定規",
+      "targetReading": "じょうぎ",
+      "targetMeaning": "자 (측정용구)",
+      "instruction_ko": "다음 밑줄 친 단어의 읽기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "線[せん]を引[ひ]くために<u>定規</u>を使[つか]う。",
+      "translation_ko": "선을 그리기 위해 자를 사용한다.",
+      "choices": [
+        "ていき",
+        "じょうき",
+        "じょうぎ",
+        "しょうぎ"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "「定規」는 じょうぎ라고 읽으며 측정용 자를 의미합니다.",
+      "choice_details_ko": [
+        "1번 choice는 오독입니다.",
+        "2번 choice는 「上級」 등 다른 단어의 읽기입니다.",
+        "3번 choice는 「定規(じょうぎ)」의 올바른 독음입니다.",
+        "4번 choice는 오독입니다."
+      ]
+    },
+    {
+      "id": 3,
+      "type": "kanji_writing",
+      "word_id": "day089-w03",
+      "targetWord": "上級",
+      "targetReading": "じょうきゅう",
+      "targetMeaning": "상급, 고급",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "日本語[にほんご]の<u>じょうきゅう</u>クラスに通[かよ]う。",
+      "translation_ko": "일본어 상급 클래스에 다닌다.",
+      "choices": [
+        "水平",
+        "高級",
+        "上級",
+        "請求"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "「じょうきゅう」는 한자로 「上級」라고 씁니다.",
+      "choice_details_ko": [
+        "오답입니다. 水平(すいへい)는 다른 단어입니다.",
+        "2번 choice는 こうきゅう(고급)입니다.",
+        "3번 choice는 「上級(じょうきゅう)」의 올바른 표기입니다.",
+        "4번 choice는 존재하지 않는 표기입니다."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "kanji_writing",
+      "word_id": "day089-w04",
+      "targetWord": "商業",
+      "targetReading": "しょうぎょう",
+      "targetMeaning": "상업, 무역",
+      "instruction_ko": "다음 밑줄 친 발음에 해당하는 한자 표기로 알맞은 것을 고르세요.",
+      "prompt_ruby": "この街[まち]は<u>しょうぎょう</u>が盛[さか]んだ。",
+      "translation_ko": "이 거리는 상업이 성왕하다.",
+      "choices": [
+        "工業",
+        "商業",
+        "農業",
+        "興業"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「しょうぎょう」는 한자로 「商業」라고 씁니다.",
+      "choice_details_ko": [
+        "1번 choice는 こうぎょう(공업)입니다.",
+        "2번 choice는 「商業(しょうぎょう)」의 올바른 표기입니다.",
+        "3번 choice는 のうぎょう(농업)입니다.",
+        "4번 choice는 こうぎょう(흥업)입니다."
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "word_id": "day089-w05",
+      "targetWord": "消極的",
+      "targetReading": "しょうきょくてき",
+      "targetMeaning": "소극적",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "彼[かれ]は新[あたら]しい企画[きかく]に対[たい]して（　　）な態度[たいど]をとった。",
+      "translation_ko": "그는 새로운 기획에 대해 소극적인 태도를 취했다.",
+      "choices": [
+        "<u>積極的[せっきょくてき]</u>な",
+        "<u>消極的[しょうきょくてき]</u>な",
+        "<u>最終的[さいしゅうてき]</u>な",
+        "<u>相対的[そうたいてき]</u>な"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "새로운 기획에 대해 태도를 취한 맥락으로 보아 소극적이라는 뜻의 「消極的」가 적절합니다.",
+      "choice_details_ko": [
+        "1번 choice는 적극적이라는 뜻으로 문맥과 반대입니다.",
+        "2번 choice는 「消極的(しょうきょくてき)」로 문맥에 알맞습니다.",
+        "3번 choice는 최종적이라는 의미입니다.",
+        "4번 choice는 상대적이라는 의미입니다."
+      ]
+    },
+    {
+      "id": 6,
+      "type": "context_usage",
+      "word_id": "day089-w06",
+      "targetWord": "賞金",
+      "targetReading": "しょうきん",
+      "targetMeaning": "상금",
+      "instruction_ko": "문맥상 빈칸에 들어가 가장 알맞은 단어를 고르세요.",
+      "prompt_ruby": "作文[さくぶん]コンクールで特選[とくせん]に選[えら]ばれ、（　　）をもらった。",
+      "translation_ko": "작문 콩쿠르에서 특선으로 뽑혀 상금을 받았다.",
+      "choices": [
+        "<u>借金[しゃっきん]</u>",
+        "<u>募金[ぼきん]</u>",
+        "<u>賞金[しょうきん]</u>",
+        "<u>料金[りょうきん]</u>"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "콩쿠르에서 입상하여 받는 돈은 「賞金(상금)」입니다.",
+      "choice_details_ko": [
+        "1번 choice는 빚(차금)을 의미합니다.",
+        "2번 choice는 모금입니다.",
+        "3번 choice는 「賞金(しょうきん)」으로 정답입니다.",
+        "4번 choice는 요금입니다."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "synonym",
+      "word_id": "day089-w07",
+      "targetWord": "上下",
+      "targetReading": "じょうげ",
+      "targetMeaning": "상하, 위아래, 승하차 및 상하차",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "このエレベーターは<u>上下[じょうげ]</u>の移動[いどう]がスムーズだ。",
+      "translation_ko": "이 엘리베이터는 위아래 이동이 부드럽다.",
+      "choices": [
+        "<u>前後[ぜんご]</u>",
+        "<u>左右[さゆう]</u>",
+        "<u>昇降[しょうこう]</u>",
+        "<u>遠近[えんきん]</u>"
+      ],
+      "answer_index": 2,
+      "explanation_ko": "「上下(じょうげ)」는 위아래의 이동을 뜻하며, 승강(昇降)과 의미가 가장 가깝습니다.",
+      "choice_details_ko": [
+        "1번 choice는 전후입니다.",
+        "2번 choice는 좌우입니다.",
+        "3번 choice는 승강으로 上下와 뜻이 통합니다.",
+        "4번 choice는 원근입니다."
+      ]
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "word_id": "day089-w08",
+      "targetWord": "マフラー",
+      "targetReading": "マフラー",
+      "targetMeaning": "머플러, 목도리",
+      "instruction_ko": "밑줄 친 부분과 의미가 가장 가까운 것을 고르세요.",
+      "prompt_ruby": "首[くび]に暖[あたた]かい<u>マフラー</u>を巻[ま]いた。",
+      "translation_ko": "목에 따뜻한 머플러를 둘렀다.",
+      "choices": [
+        "<u>ネクタイ</u>",
+        "<u>スカーフ</u>",
+        "<u>ジャケット</u>",
+        "<u>セーター</u>"
+      ],
+      "answer_index": 1,
+      "explanation_ko": "「マフラー」는 목에 두르는 목도리(스카프류)를 의미합니다.",
+      "choice_details_ko": [
+        "1번 choice는 넥타이입니다.",
+        "2번 choice는 스카프 및 목도리 계열로 유의어입니다.",
+        "3번 choice는 재킷입니다.",
+        "4번 choice는 스웨터입니다."
+      ]
+    },
+    {
+      "id": 9,
+      "type": "grammar_usage",
+      "word_id": "day089-w09",
+      "targetWord": "マラソン",
+      "targetReading": "マラソン",
+      "targetMeaning": "마라톤",
+      "instruction_ko": "【 <u>마라톤</u> 】이(가) 가장 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "次[つぎ]のうち、用法[ようほう]が正[ただ]しいものを一[ひと]つ選[えら]びなさい。",
+      "translation_ko": "다음 중 용법이 바른 것을 하나 고르시오.",
+      "choices": [
+        "彼[かれ]は毎朝[まいあさ]、公園[こうえん]の周[まわ]りを<u>マラソン[まらそん]</u>している。",
+        "部屋[へや]のなかに大[おお]きな<u>マラソン[まらそん]</u>を置[お]いた。",
+        "暑[あつ]いので<u>マラソン[まらそん]</u>の冷房[れいぼう]をつけた。",
+        "<u>マラソン[まらそん]</u>の調味[ちょうみ]料[りょう]をスープに入[い]れた。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「マラソン」은 마라톤 달리기를 뜻하므로 달리다 또는 하다와 함께 쓰입니다.",
+      "choice_details_ko": [
+        "1번 choice는 마라톤을 한다는 의미로 올바릅니다.",
+        "2번 choice는 가구 등의 배치에 쓸 수 없습니다.",
+        "3번 choice는 냉방 기기류와 어울리지 않습니다.",
+        "4번 choice는 조미료가 아닙니다."
+      ]
+    },
+    {
+      "id": 10,
+      "type": "grammar_usage",
+      "word_id": "day089-w10",
+      "targetWord": "マンション",
+      "targetReading": "マンション",
+      "targetMeaning": "맨션, 중대형 아파트",
+      "instruction_ko": "【 <u>맨션</u> 】이(가) 가장 바르게 쓰인 문장을 고르세요.",
+      "prompt_ruby": "次[つぎ]のうち、用法[ようほう]が正[ただ]しいものを一[ひと]つ選[えら]びなさい。",
+      "translation_ko": "다음 중 용법이 바른 것을 하나 고르시오.",
+      "choices": [
+        "駅前[えきまえ]の<u>マンション[まんしょん]</u>に新[あたら]しい住民[じゅうみん]が引[ひ]っ越[こ]してきた。",
+        "夏[なつ]の暑[あつ]さで<u>マンション[まんしょん]</u>がすっかり溶[と]けてしまった。",
+        "白[しろ]い紙[かみ]の上[うえ]に<u>マンション[まんしょん]</u>をきれいに書[か]いた。",
+        "<u>マンション[まんしょん]</u>の切符[きっぷ]を駅[えき]の窓口[まどぐち]で購入[こうにゅう]した。"
+      ],
+      "answer_index": 0,
+      "explanation_ko": "「マンション」은 주거용 공동주택(맨션, 아파트)을 뜻합니다.",
+      "choice_details_ko": [
+        "1번 choice는 주거 건물로서 올바르게 쓰였습니다.",
+        "2번 choice는 건물이 녹는다는 어색한 표현입니다.",
+        "3번 choice는 그림이나 글쓰기의 대상이 아닙니다.",
+        "4번 choice는 교통편 승차권이 아니므로 부적절합니다."
+      ]
+    }
+  ]
+}
